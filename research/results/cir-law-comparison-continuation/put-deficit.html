@@ -1,0 +1,184 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Detecting a Gaussian CIR calibration defect from one terminal put</title>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+<style>body{max-width:56rem;margin:2rem auto;padding:0 1rem;font:1.05rem/1.55 Georgia,serif}h1,h2{line-height:1.2}</style>
+</head><body><main>
+<h1>Detecting a Gaussian CIR calibration defect from one terminal put</h1>
+<p>Fix any admissible CIR input and \(T>0\). Write \(A=a^2\) and let \(Y\) be the scalar
+Dupire log price starting at \(x_0\), with drift \(-A/2\) and diffusion coefficient \(a\).
+For each weak joint cluster \(Q\) of the specified Gaussian equations let \(p_t\) be its log-spot
+marginal. The projected-clock result gives \(r=\alpha p\), with \(0&lt;\alpha\le1\) almost everywhere
+under \(p(dt,dx)=dt\,p_t(dx)\). Define the finite nonnegative measure
+\(\lambda=A(1-\alpha)p\). Its total mass is the projected variance deficit \(D(Q)\). The
+projected-equality result gives \(Q\in\mathscr S\) exactly when this mass vanishes.
+<a href="../../branches/cir-heston-calibration/notebook.html#entry-2026-11-26-projected-clock-domination">Projected-clock domination</a> ·
+<a href="../../branches/cir-heston-calibration/notebook.html#entry-2026-11-26-projected-equality-self-consistency">Joint identification at equality</a>.</p>
+
+<p><strong>Terminal tests.</strong> Choose any one strike \(K>0\). For every Gaussian joint
+cluster the put price \(\mathbb E_Q(K-e^{X_T})_+\) is at most \(\mathbb E(K-e^{Y_T})_+\);
+equality holds exactly for original solutions. Every defective cluster strictly underprices
+the put at every positive strike. The terminal log-mean gap has a global two-sided estimate.
+With \(C=\|(A_{xx}-A_x)/2\|_\infty\),
+\[
+ \tfrac12 e^{-CT}D(Q)\ \le\ \mathbb E_Q X_T-\mathbb E Y_T\
+ \le\ \tfrac12 e^{CT}D(Q).
+\]
+The scalar comparison uses the one-time price law of \(Y\). Earlier work shows that its full
+path law cannot be the spot projection of a Gaussian cluster.
+<a href="../cir-observation-rigidity/spot-projection.html">Full-path distinction</a>.</p>
+
+<h2>Recovering the projected defect measure from option prices</h2>
+<p>Use log strike \(k=\log K\) and normalize the put by its strike. Set
+\[
+ F(z)=(1-e^{-z})_+,\qquad
+ g(t,k)=\mathbb EF(k-Y_t)-\mathbb E_Q F(k-X_t).
+\]
+In distributions \(F''+F'=\delta_0\). Thus both \((\partial_{kk}+\partial_k)F(k-x)\)
+and \((\partial_{xx}-\partial_x)F(k-x)\) are the point mass at \(x=k\).
+The first identity recovers the log-spot marginal from any one normalized put surface.
+For the second, first integrate a surface against a smooth compactly supported log-strike
+test, then use the projected forward equation
+\(\partial_t p=\tfrac12(\partial_{xx}+\partial_x)(A\alpha p)\).
+The resulting bounded test in \(x\) has bounded derivatives; multiplying by cutoffs and
+letting their radii increase is valid since the projected clock is finite. Subtracting
+the two forward equations gives, on the open strip,
+\[
+ 2\partial_t g-A(\partial_{kk}+\partial_k)g=\lambda,\qquad g(0,\cdot)=0 .
+\]
+The unknown projected measure is therefore determined by the ordinary one-time spot laws.
+The same identity holds before taking limits for the signed source
+\(\lambda_n=A(dt\,p_t^n-r_n)\), since the regularized spot forward equation has projected
+clock \(r_n(dt,dx)=dt\,\mathbb E_n[V_t/M_n(t,X_t);X_t\in dx]\). There is no use of an
+ordering on \(\lambda_n\) at fixed bandwidth. If \(g_n\) is the corresponding surface and
+\(\eta\) a smooth compactly supported space-time test, integration by parts yields
+\[
+ |\langle\lambda_n-\lambda,\eta\rangle|\le
+ \|g_n-g\|_\infty\left(2\|\partial_t\eta\|_1+
+ \|\partial_{kk}(A\eta)-\partial_k(A\eta)\|_1\right).
+\]
+Along a weak path-convergent sequence \(g_n\to g\) uniformly over the entire strip and over
+all strikes. Couple the continuous log-spot paths to converge uniformly almost surely and
+use \(|F(k-x)-F(k-y)|\le 1\wedge|x-y|\), uniformly in \(k\).</p>
+
+<h2>Positive backward curvature</h2>
+<p>Write \(\mathcal D=\partial_{xx}-\partial_x\) and fix a maturity \(s\le T\).
+For smooth terminal \(\phi\) with bounded positive-order derivatives and at most linear growth
+let \(u(t,x)=\mathbb E[\phi(Y_s)\mid Y_t=x]\), using the scalar transition started at \(x\).
+The backward equation is \(u_t+A\mathcal D u/2=0\).
+The coefficients are smooth with bounded derivatives and are uniformly elliptic. Spatial
+derivatives required below are bounded on the finite horizon: differentiate the scalar
+flow in its initial state, use the linear variational equations with bounded coefficients
+and finite moments of their solutions, and differentiate the terminal expectation.
+The backward equation then gives the time derivatives. This includes \(\phi(x)=-x\).
+Testing \(u\) in the projected forward equation gives
+\[
+ \mathbb E\phi(Y_s)-\mathbb E_Q\phi(X_s)
+ =\tfrac12\int_{[0,s]\times\mathbb R} W(t,x)\,\lambda(dt,dx),
+ \qquad W=\mathcal D u.
+\]
+Bounded spatial cutoffs justify the test. For a linear-growth \(u\), the derivatives of the
+cutoff on the annulus of radius \(R\) have orders \(1/R\) and \(1/R^2\), and all resulting
+flux errors are bounded by a constant times the projected mass on the annulus. The endpoints
+are integrable. The CIR clock estimates give
+\(\sup_n\mathbb E_n\int_0^T(V_t/M_n(t,X_t))^{1+\epsilon}dt&lt;\infty\) for some \(\epsilon>0\).
+Hölder's inequality for the drift and the martingale bracket estimate give a uniform moment
+above one for \(\sup_{t\le T}|X^n_t|\), hence integrability also in the limit. Time cutoffs
+give the endpoints by continuity and uniform integrability. The measure \(\lambda\) has no
+atoms in time.</p>
+
+<p>Differentiating the backward equation by \(\mathcal D\) gives
+\[
+ W_t+\tfrac A2 W_{xx}+(A_x-A/2)W_x+cW=0,\qquad c=(A_{xx}-A_x)/2.
+\]
+For the diffusion \(Z\) with diffusion coefficient \(a\) and drift \(A_x-A/2\), Itô's
+formula with an integrating factor gives
+\[
+ W(t,x)=\mathbb E_{t,x}\!\left[\exp\!\left(\int_t^s c(r,Z_r)dr\right)
+                            \mathcal D\phi(Z_s)\right].
+\]
+Taking \(\phi=-x\) gives \(\mathcal D\phi=1\), whence \(e^{-Cs}\le W\le e^{Cs}\) everywhere.
+With \(s=T\) the preceding identity proves the terminal log-mean bound. Equivalently the
+log-mean gap is \(\int_{\mathbb R}g(T,k)\,dk\). Indeed
+\(\int[F(k-x)-F(k-y)]\,dk=y-x\), with absolute integral \(|y-x|\), as follows by
+integrating \(F'\), a probability density. Fubini applies under any integrable coupling
+of the two log spots.</p>
+
+<h2>A fixed strike and a quantitative interior bound</h2>
+<p>For \(k=\log K\), smooth \(F(k-x)\) in \(x\) with a Gaussian \(\varphi_\epsilon\)
+of standard deviation \(\epsilon\). The smoothed terminal functions converge uniformly because
+\(F\) is Lipschitz. Their \(\mathcal D\)-curvatures are
+\(\varphi_\epsilon(x-k)\). The displayed formulas prove \(g(s,k)\ge0\). More precisely, for
+every \(R&lt;\infty\) and \(0&lt;\tau&lt;s\) there is a constant \(c_{R,\tau,s,k}>0\), depending
+only on the specified scalar diffusion and these indices, such that
+\[
+ g(s,k)\ \ge\ c_{R,\tau,s,k}\,
+       \lambda([0,s-\tau]\times[-R,R]).
+\]</p>
+<p>Here is a direct lower bound for the mollified curvatures, so no regularity of the
+cluster's transition probabilities is needed. Apply the time-dependent transformation
+\(\ell_t(y)=\int_0^y a(t,z)^{-1}dz\) to \(Z\). Its unit-diffusion drift
+\(\gamma(t,\ell_t(y))=\partial_t\ell_t(y)+(A_x-A/2)(t,y)/a(t,y)-a_x(t,y)/2\)
+has bounded derivatives on compact sets. Choose a fixed bounded interval containing
+all transformed starting points for \(0\le t\le s-\tau, |x|\le R\) and a neighborhood
+of \(\ell_s(k)\), with a positive margin. Up to exit, extend the drift smoothly by a
+bounded drift. Relative to Brownian motion its Girsanov factor on paths remaining in the
+interval is bounded below by a positive constant. Indeed, for
+\(G(t,z)=\int_{z_*}^{z}\gamma(t,y)dy\), Itô's formula expresses
+\(\int\gamma\,dB\) using two bounded endpoint values and the integral of bounded
+\(G_t+\gamma_z/2\); the quadratic term \(\int\gamma^2dt\) is also bounded there.
+The Dirichlet Brownian heat kernel on an interval is continuous and strictly positive
+at interior points and positive times (the one-dimensional killed heat equation and
+the strong maximum principle). It therefore has a uniform positive lower bound between
+the chosen compact starting and target regions, for durations in \([\tau,s]\).
+Changing the target coordinate back contributes the Jacobian \(1/a(s,y)\).
+Integrating \(\varphi_\epsilon(y-k)\) over a fixed neighborhood of \(k\) gives mass
+bounded below as \(\epsilon\downarrow0\). The potential factor is at least \(e^{-Cs}\).
+This proves the uniform curvature bound and its stated consequence by passing in the
+bounded terminal payoffs. The argument takes place in log coordinates over arbitrary
+bounded intervals; the price boundary \(e^x=0\) is outside the state space.</p>
+
+<p>If \(\lambda\) has positive mass before \(s=T\), it has positive mass on one of the
+compact cylinders in this bound, because \(\lambda\) is finite and has no time atom at \(T\).
+Every terminal normalized put gap is then strictly positive. If \(\lambda=0\), every
+smoothed identity gives zero, followed by uniform approximation at each strike.
+The same argument detects defects accumulated before any earlier positive maturity.</p>
+
+<h2>What the Gaussian family must attain</h2>
+<p>For any fixed \(K>0\), nonemptiness of \(\mathscr C_0\cap\mathscr S\) is equivalent to
+\[
+ \limsup_{b,\delta\downarrow0}\mathbb E_{b,\delta}(K-e^{X_T})_+
+          =\mathbb E(K-e^{Y_T})_+.
+\]
+The left side is always at most the right side by joint tightness, bounded continuous
+payoffs and cluster domination. Equality selects a deterministic parameter sequence approaching
+the supremum, then a jointly convergent subsequence. One terminal put forces that sublimit
+to be an original law. Conversely an original sublimit gives the equality. An equivalent
+test uses \(\liminf_{b,\delta\downarrow0}\mathbb E_{b,\delta}X_T=\mathbb E Y_T\), by the
+uniform integrability above. Along any sequence approaching either target, every joint sublimit
+is original. These tests do not compare arbitrary original laws, since their one-time marginals agree.</p>
+
+<p><strong>Strikes that vary inside a compact interval.</strong> Fix any nonempty compact
+interval \(J\subset\mathbb R\) of log strikes. If every Gaussian joint cluster is defective,
+there exist \(c_J,\epsilon_J>0\) such that every actual normalized gap satisfies
+\(g_{b,\delta}(T,k)\ge c_J\) for all \(k\in J\) and \(0&lt;b,\delta&lt;\epsilon_J\).
+Otherwise one could choose \(b_n,\delta_n\to0\) and \(k_n\in J\) with gaps at most \(1/n\).
+By tightness and compactness, a subsequence has a joint path limit \(Q\) and a finite
+log-strike limit \(k\in J\). Each normalized payoff is bounded and 1-Lipschitz in log
+strike, so the gaps converge to \(g_Q(T,k)\le0\). The one-strike test forces \(Q\) to
+be original. The same extraction applies whenever some vanishing parameter sequence
+and strikes in \(J\) have nonpositive lower limit of their gaps, by first taking a
+subsequence realizing the lower limit. Conversely, along any sequence converging to
+an original law the gaps converge uniformly to zero over <em>all</em> log strikes, by
+the uniform surface convergence proved above and equality of the one-time spot marginals.
+Compactness of \(J\) matters in the detection direction. Even a fixed defective law has
+normalized gap tending to zero as \(k\to-\infty\) or \(k\to+\infty\): both payoffs in
+the difference tend boundedly to the same constant, respectively zero or one.</p>
+
+<p>The projected bounds and exact agreement on an initial interval alone allow a positive gap.
+For a scalar control take \(\alpha(t)=1-\eta(t)\), with nonzero smooth \(0\le\eta\le1/2\)
+supported in \((T/2,T)\), and evolve a scalar log diffusion with drift \(-A\alpha/2\) and
+variance \(A\alpha\). Its projected equation has \(0&lt;r/p\le1\), agrees exactly with Dupire
+up to \(T/2\), and has strictly positive terminal gaps at every finite log strike by the
+same curvature proof. This is a test of the scalar information. Producing saturation
+for one actual Gaussian sequence still requires information from its joint feedback.</p>
+</main></body></html>

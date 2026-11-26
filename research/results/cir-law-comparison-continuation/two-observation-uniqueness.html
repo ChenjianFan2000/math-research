@@ -1,0 +1,80 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Testing uniqueness of calibrated CIR laws with two spot observations</title>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+<style>body{max-width:55rem;margin:2rem auto;padding:0 1rem;font:1.05rem/1.55 Georgia,serif}h1,h2{line-height:1.2}</style></head><body><main>
+<h1>Testing uniqueness of calibrated CIR laws with two spot observations</h1>
+<p>Fix an admissible input and write \(Z=(X,V)\) for the joint state. The original solution set \(\mathscr S\) is nonempty. Fix any deterministic sequence \(0&lt;h_n&lt;T\) decreasing to zero. The class is a singleton if and only if, for each \(n\) and each \(0&lt;r&lt;T-h_n\), the law of \((X_r,X_{r+h_n})\) is the same throughout \(\mathscr S\). Almost every start at each lag suffices, because these laws are weakly continuous in the start. In particular, the class is a singleton if and only if for every two deterministic times \(0&lt;r&lt;t\le T\) the probability law of \((X_r,X_t)\) is the same throughout \(\mathscr S\). Equivalently, if uniqueness fails, there exist two original laws, two times and bounded continuous functions \(g,f\) whose expectations of \(g(X_r)f(X_t)\) differ. For the version allowing all pairs it suffices to use strictly positive rational times below \(T\), by path continuity and because products of bounded continuous functions determine a probability on the plane. The argument uses comparisons throughout the entire solution class. The pair witnessing a difference may be constructed from the laws initially compared.</p>
+
+<h2>Comparing two solutions under one regression</h2>
+<p>Assume the two-time spot laws at the specified lags \(h_n\) agree throughout \(\mathscr S\). Choose any two members \(P_1,P_2\). The short-lag recovery theorem applied to these two gives a common one-time joint state law at every time, and a single finite positive Borel field \(m(t,x)\) for both original equations, after modification off a common spot-occupation null set. In particular both solve the same linear martingale problem with this field. Place them on one probability space by sampling a fair label \(I\in\{1,2\}\) and then sampling the associated path. Keep the label in the history throughout the argument. Write \(\mathbb E\) for mixture expectation. Its unlabeled law is again original because its state marginals and regression are the common ones. <a href="two-time-recovery.html">Recovery from short-lag spot pairs, including all correlations</a>.</p>
+
+<h2>A past price with conditional variation at a cut</h2>
+<p>Fix a deterministic \(0&lt;r&lt;T\). The law of \(X_r\) has a density, being the marginal of the smooth uniformly elliptic scalar local-volatility diffusion. For almost every deterministic \(s\in(r,T)\), the triple \((X_r,X_s,V_s)\) also has a density under the mixture. Indeed condition each labeled component on its joint history up to \(r\). Its regular conditional future law solves the same stopped martingale problem starting at that state. This follows by disintegrating the countable localized martingale tests at rational times and extending by continuity and a monotone class. The covariance determinant of the joint coordinate after \(r\) equals</p>
+\[
+ (1-\rho^2)\nu^2 a(t,X_t)^2 V_t^2/m(t,X_t)>0
+\]
+<p>for almost every time and path, also under almost every conditional future law by Fubini. This uses positivity of the CIR factor in time occupation and permits visits to zero. Krylov's determinant occupation estimate now makes the conditional time-state occupation absolutely continuous in \((t,x,v)\). More explicitly, for a Lebesgue-null Borel set in \((x_r,t,x,v)\), its section at \(x_r\) is Lebesgue-null for almost every value of \(X_r\). After conditioning, that section is deterministic and the occupation estimate applies. Integrating the conditional laws and disintegrating in time gives the triple density for almost every \(s\). All statements hold for the labeled mixture by averaging. <a href="../cir-observation-rigidity/spot-projection.html">Graph occupation estimate, hypotheses and source</a>.</p>
+<p>Thus \(\operatorname{Var}(\tanh X_r\mid Z_s)>0\) almost surely at each such \(s\): the conditional distribution of \(X_r\) given \(Z_s\) is absolutely continuous, and the bounded function \(\tanh\) is strictly increasing. Use the countable set of past times \(\mathcal R=\{t-h_\ell&gt;0 : t\in\mathbb Q\cap(0,T),\ \ell\ge1\}\). Intersect the full-measure conditions for \(r\in\mathcal R\), imposing each only for \(s&gt;r\). This gives a dense full-measure set of good cuts \(s\in(0,T)\). Fix one such cut, choose \(h_\ell&lt;s\), and choose any rational future time \(s&lt;t&lt;\min(T,s+h_\ell)\). Then \(r=t-h_\ell\) belongs to \(\mathcal R\) and satisfies \(0&lt;r&lt;s\).</p>
+
+<h2>Resampling future laws conditional on the cut state</h2>
+<p>Let \(H=(I,Z_{[0,s]})\) be the labeled history. Conditional laws exist on these standard Borel spaces. Given \(Z_s=z\), write \(\lambda_z\) for the law of \(H\) and \(Q_h\) for the conditional law of the future path given the labeled history \(h\). The future starts at its history's last state and solves the fixed-field martingale problem for almost every history. For the chosen future time and a bounded Borel function \(f\), put \(k(h)=\int f(X_t)\,dQ_h\) and \(g(h)=\tanh X_r\). Use bars for conditional averages under \(\lambda_z\).</p>
+<p>Sample \(z\) from the common cut-state distribution. Sample two histories \(h,h'\) with conditional density</p>
+\[
+ 1+\varepsilon\big(g(h)-\bar g(z)\big)\big(k(h')-\bar k(z)\big)
+ \quad\text{relative to }\lambda_z(dh)\lambda_z(dh').
+\]
+<p>Take \(\varepsilon=0\) or any sufficiently small strictly positive constant to make the density nonnegative. Both conditional marginals remain exactly \(\lambda_z\) by centering. Concatenate the path of \(h\) through \(s\) with a future sampled from \(Q_{h'}\); both pieces have state \(z\) at the cut. After discarding the labels and donor history, call the resulting path law \(P_\varepsilon\). The complete past marginal and the complete future marginal each coincide with the corresponding marginal of the mixture, so all one-time joint state laws are preserved.</p>
+<p>The concatenation solves the common fixed-field martingale problem. Up to \(s\) the canonical history has its original marginal law. After \(s\) each eligible \(Q_{h'}\) solves the future martingale tests conditionally on both histories. Testing after concatenation and taking conditional expectations gives the same martingale identities in the canonical filtration; tests across \(s\) split at that deterministic time. Localizations can use bracket, drift variation and position to obtain bounded or integrable stopped tests. Their finiteness and the integrated characteristic bounds follow separately on the two preserved segments. The unchanged one-time marginals give the same calibration field, and the joint bracket and drift yield the original Brownian weak formulation by the usual martingale representation with correlation \(\rho\) on the positive-clock set of full time occupation. Hence \(P_\varepsilon\in\mathscr S\) for both parameter choices.</p>
+<p>Direct integration gives</p>
+\[
+ E_{P_\varepsilon}[(\tanh X_r) f(X_t)]-E_{P_0}[(\tanh X_r) f(X_t)]
+ =\varepsilon\,\mathbb E\big[\operatorname{Var}(\tanh X_r\mid Z_s)
+                           \operatorname{Var}(k(H)\mid Z_s)\big],
+\]
+<p>The time difference on the left is precisely \(h_\ell\), so the universal hypothesis at the tested lags forces the left side to vanish. The first variance on the right is strictly positive almost surely. It follows that, for the rational future times just specified and each bounded spot test \(f\),</p>
+\[
+ \mathbb E[f(X_t)\mid H]=\mathbb E[f(X_t)\mid Z_s].
+\]
+<p>For each bounded continuous \(f\), the identity extends to every \(t\in(s,\min(T,s+h_\ell)]\): path continuity gives \(L^1\) convergence along rational times, and conditional expectation contracts \(L^1\). A monotone class extension gives every bounded Borel \(f\) at each time in this interval. This compares both labels simultaneously and uses no Markov assumption.</p>
+
+<h2>Recovering predictions of the full future state</h2>
+<p>Fix a good cut \(s\). Let \(G\) be any bounded function of the labeled past with \(\mathbb E[G\mid Z_s]=0\). For \(u\) in that future interval define the signed finite measures \(\mu_j(u,dx)=\mathbb E[G V_u^j;X_u\in dx]\), \(j=0,1,\ldots\). The last identity implies \(\mu_0(u)=0\) throughout the interval. Applying Itô's formula after the cut with the fixed past multiplier \(G\) gives on \((s,\min(T,s+h_\ell))\)</p>
+\[
+ \partial_u\mu_j=
+ \tfrac12(\partial_{xx}+\partial_x)(a^2\mu_{j+1}/m)
+ -j\rho\nu\partial_x(a\mu_j/\sqrt m)
+ +[j\kappa\theta+\tfrac12 j(j-1)\nu^2]\mu_{j-1}
+ -j\kappa\mu_j .
+\]
+<p>The terms multiplied by \(j\) are omitted for \(j=0\). On compact positive time strips all flux measures have finite total variation integrable in time. Indeed, the absolute values of the weighted measures are bounded by \(\|G\|_\infty\) times the corresponding positive moment measures of the originals. For the largest flux, conditional Hölder bounds \(E[V^k\mid X]/m\) by \(m^{-(k-1)/(N-1)} E[V^N\mid X]^{(k-1)/(N-1)}\) for \(N&gt;k\ge1\). Take \(N\) large enough to use a finite inverse CIR moment of any fixed positive order below \(2\kappa\theta/\nu^2\) and the positive CIR moments. Conditional Jensen transfers that inverse bound to \(m\). These estimates also bound the mixed fluxes and justify polynomial mark tests by truncation. <a href="two-time-recovery.html">Details of the forward hierarchy and its moment bounds</a>.</p>
+<p>When the terms of orders \(j\) and below vanish, \(a^2\mu_{j+1}/m\) at almost every time is a finite signed measure annihilated by \(\partial_{xx}+\partial_x\). Its continuous Fourier transform vanishes off zero and therefore everywhere. The occupied field is positive and finite, so \(\mu_{j+1}=0\) at almost every time. Weak continuity against bounded continuous spot tests extends the equality to all times through \(\min(T,s+h_\ell)\), by continuity of paths and uniform integrability from higher CIR moments. Starting with \(j=0\) and iterating gives all zero moment measures at every later time. The CIR marginal has an exponential moment of some positive order, uniformly up to \(T\); for instance localization of \(\exp(\lambda V_t-\kappa\theta\lambda t)\) suffices for \(0&lt;\lambda&lt;2\kappa/\nu^2\). Thus at every such future time the signed joint measure \(\mathbb E[G;Z_u\in dz]\) vanishes, by moment determinacy of the signed variance measure restricted to each spot event.</p>
+<p>The arbitrariness of \(G\) yields \(\mathbb E[F(Z_t)\mid H]=\mathbb E[F(Z_t)\mid Z_s]\) for each bounded Borel joint-state test \(F\) and each \(s&lt;t\le\min(T,s+h_\ell)\) with \(h_\ell&lt;s\). The resulting conditional kernel from \(Z_s\) is common to both labels. For any finite list of positive good times, choose \(0&lt;\tau\) below its first member and a single \(h_\ell&lt;\tau\). Refine the list with finitely many intermediate good times to make all adjacent gaps smaller than \(h_\ell\). On the refined list, condition successively at its next-to-last time in the labeled mixture. This expresses the finite-dimensional state law under either label by the common one-time initial marginal on the list and the same kernels. Marginalizing the added coordinates proves agreement on the original finite list. A countable dense subset of good times determines a continuous path including both endpoints, so \(P_1=P_2\). Since the pair was arbitrary this proves the forward implication from universal equality of the two-time spot distributions. The reverse implication follows from equality of path laws. The theorem leaves the comparison of these two-time spot distributions across the original class open. It also gives a uniform statement about which lags can witness failure: if the class is nonunique, there is an \(h_*&gt;0\) such that at every \(0&lt;h&lt;h_*\) some start has differing two-time spot laws among originals. Otherwise one could choose a sequence of lags decreasing to zero at which all starts agree throughout the class. The witnessing laws and start can depend on the lag.</p>
+
+<h2>Bounded payoffs and a countable test</h2>
+<p>One explicit family of spot pairs suffices. For real log strike \(k\), set
+\(F(k-x)=(1-e^{x-k})_+\), the put payoff on \(e^x\) divided by its strike.
+For rational \(0&lt;r&lt;t&lt;T\) and rational \(k_0,k\), compare across originals the single real numbers</p>
+\[
+ U^P(r,t;k_0,k)=E_P[F(k_0-X_r)F(k-X_t)] .
+\]
+<p>The original joint path law is unique if and only if every one of these numbers is independent of \(P\in\mathscr S\).
+Indeed \(F\) is bounded, continuous and Lipschitz, so continuity of paths and dominated convergence
+extend agreement from the rational grid to all strictly ordered times and all real strikes.
+In distributions on the log-strike line,
+\((\partial_{kk}+\partial_k)F(k-x)=\delta_x(dk)\).
+Applying this operator once in each strike to the common surface recovers
+the measure \(\mathcal L_P(X_r,X_t)\). The preceding theorem now applies.
+Equally, one may use only \(t=r+h_n\) with rational \(r\in(0,T-h_n)\) and rational strikes, leaving the prescribed lags unchanged. At fixed lag the same continuity extends equality to all starts and strikes, after which the strike derivatives recover all the required pairs. If uniqueness fails, every sufficiently small exact lag admits two admissible laws, a rational start and rational strikes with different bounded two-put product expectations. The theorem gives no uniform lower bound on the numerical size of the discrepancy.</p>
+<p>For a fixed earlier time and strike, the surface also gives a signed observation of the normalized clock.
+Let \(A(t,x)=a(t,x)^2\) and \(R_t=V_t/m(t,X_t)\), using the law's own field.
+On the open strip \(r&lt;t&lt;T\), in distributions in \((t,k)\),</p>
+\[
+  \big[2\partial_t-A(t,k)(\partial_{kk}+\partial_k)\big]U^P
+  = A(t,k)\,dt\,E_P[F(k_0-X_r)(R_t-1);X_t\in dk].
+\]
+<p>To check this, multiply the post-\(r\) spot equation by the bounded past payoff and test the later payoff after integrating against a smooth compactly supported log-strike test.
+For the spot generator one uses
+\((\partial_{xx}-\partial_x)F(k-x)=\delta_k(dx)\), and the log-strike operator yields the ordinary spot occupation with the same past weight.
+All interchanges are justified by bounded smooth test convolutions and the integrability of \(R_t\) in time and probability.
+The identity locates the part of a two-time payoff involving the past spot and the current calibration clock. Equality of these surfaces for arbitrary original solutions remains open.</p>
+</main></body></html>

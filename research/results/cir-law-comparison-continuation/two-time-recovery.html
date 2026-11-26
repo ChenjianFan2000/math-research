@@ -1,0 +1,224 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Recovering CIR state marginals from the conditional second moment of the spot clock</title>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+<style>body{max-width:55em;margin:2em auto;padding:0 1.1em;font:1.05rem/1.55 Georgia,serif}h1,h2{line-height:1.2}</style></head><body><main>
+<h1>Recovering CIR state marginals from the conditional second moment of the spot clock</h1>
+<p>Take two original calibrated solutions with the same admissible input and deterministic start.
+Write \(S=e^X\), \(p_t(ds)=\mathcal L(S_t)\) for their common price marginal,
+\(m_i(t,s)=E_i[V_t\mid S_t=s]\), and use finite positive Borel versions on their occupied sets.
+Set</p>
+\[
+ D_i(t,s)=E_i[(V_t/m_i(t,s))^2\mid S_t=s].
+\]
+<p><strong>State recovery.</strong> The one-time joint laws of \((X_t,V_t)\) agree for every
+\(t\in[0,T]\) if and only if \(D_1=D_2\) for \(dt\,p_t(ds)\)-almost every point.
+Equality of the short-lag observation laws
+\(\mathcal L(X_t,X_{t+h_n})\) for almost every \(t\in(0,T-h_n)\) at each member
+of a single deterministic sequence \(h_n\downarrow0\) suffices for this equality of fields.
+The theorem concerns every \(|\rho|&lt;1\) and permits CIR visits to zero.
+It compares one-time joint state laws. General joint path uniqueness still needs comparison of histories.</p>
+
+<h2>Inferring the field with bounded short-lag tests</h2>
+<p>Put \(A_t=a(t,X_t)^2V_t/m(t,S_t)\), the log-price bracket density.
+Since \(E[A_t]\le\|a\|_\infty^2\) for almost every time, \(\sqrt A\in L^2(dt\,dP)\).
+Extend it by zero outside the horizon. Translation continuity in this space and Itô isometry give</p>
+\[
+ \int_0^{T-h}E\left|h^{-1/2}\int_t^{t+h}(\sqrt{A_r}-\sqrt{A_t})dW_r\right|^2dt
+ \le\frac1h\int_0^h\|\sqrt A(\cdot+u)-\sqrt A(\cdot)\|_2^2du\longrightarrow0 .
+\]
+<p>The time-integrated expected absolute drift divided by \(\sqrt h\) is \(O(\sqrt h)\).
+For any bounded Borel \(g(t,X_t)\) and real \(u\), test the scaled increment by
+\(\exp(iu(X_{t+h}-X_t)/\sqrt h)\). Its integrated product with \(g\) converges to
+\(\int_0^T E[g(t,X_t)e^{-u^2 A_t/2}]dt\), since the frozen Brownian increment is
+independent of the time-\(t\) filtration. The stated two-time agreement thus gives equal
+conditional Laplace transforms of \(A_t\) given \((t,X_t)\) at a countable dense set of
+nonnegative arguments. Uniqueness of the Laplace transform and the known positive \(a\)
+recover the full conditional law of \(V_t/m_i(t,S_t)\), including its finite conditional second moment.
+No convergence of fourth moments of scaled returns is used.</p>
+
+<h2>The weighted price equation</h2>
+<p>Write \(Q_i(t,ds)=E_i[V_t;S_t\in ds]=m_i p_t\) and \(b(t,s)=s a(t,\log s)>0\)
+for \(s>0\). Assume now only that \(D_1=D_2=D\) almost everywhere, so \(D\ge1\).
+Itô's formula for \(V_t\phi(S_t)\) gives, with zero extension to \(s\le0\),</p>
+\[
+ \partial_t Q_i=\tfrac12\partial_{ss}(C Q_i)
+       -\partial_s(\rho\nu b p_t\sqrt{m_i})+\kappa\theta p_t-\kappa Q_i,
+ \qquad C=b^2D .
+\]
+<p>All statements involving densities below use Lebesgue measure on the price line.
+For \(w=Q_1-Q_2\) and \(F(t,s)=\int_{-\infty}^s w(t,y)dy\), subtraction and
+one spatial integration give</p>
+\[
+ \partial_tF=\tfrac12\partial_s(Cw)-B w-\kappa F,\qquad
+ B=\frac{\rho\nu b}{\sqrt{m_1}+\sqrt{m_2}},\qquad F_s=w .                 \tag{1}
+\]
+<p>The coefficients may be defined arbitrarily on the common marginal null set, with the
+fluxes extended by zero to the negative half-line. Equation (1) holds as a distribution
+on the whole line: differentiating gives the weighted forward equations and both sides
+vanish on \(s&lt;0\), fixing the integration constant. In particular it includes the price boundary
+without a boundary condition on coefficient values.</p>
+
+<h2>Bounds needed for an energy test</h2>
+<p>The common log-price marginal is the marginal of the scalar smooth uniformly elliptic
+local-volatility diffusion with drift \(-a^2/2\). Its density satisfies
+\(\|p_t^X\|_\infty\le C_T t^{-1/2}\). Here is a direct proof of the bound. Transform the
+scalar diffusion by \(y=\int_{x_0}^x a(t,r)^{-1}dr\). Its diffusion is one and its drift
+in \(y\) has a bounded spatial derivative, by bounded derivatives of \(a\) and its positive lower bound.
+Condition on the driving Brownian bridge up to \(t\), leaving the endpoint \(z\sim N(0,t)\)
+independent. For fixed bridge the transformed endpoint as a function of \(z\) has derivative
+\(t^{-1}\int_0^t\exp(\int_r^t \partial_y b_0(u,Y_u)du)dr\ge e^{-T\|\partial_y b_0\|_\infty}\),
+where \(b_0\) is the transformed drift. This follows by differentiation of the additive-noise
+integral equation. The derivative bound and inverse transformation give the density estimate.
+The bounded drift and volatility of the scalar log price also give uniformly finite moments
+of \(S_t\) and \(S_t^{-1}\) of every positive order by the exponential martingale bound.
+Writing \(p(t,s)=p_t^X(\log s)/s\) gives \(sp(t,s)\le C_\tau\) on \([\tau,T]\).</p>
+<p>The CIR factor has all positive moments, and on any strip \([\tau,T]\), \(\tau>0\),
+uniform inverse moments \(E[V_t^{-r}]\) for \(0&lt;r&lt;2\kappa\theta/\nu^2\), as follows
+from its scaled noncentral chi-square law. Its Poisson mixture has central chi-square degrees
+at least \(4\kappa\theta/\nu^2\), and the scale is bounded below on the strip. Conditional
+Jensen gives the corresponding inverse moment bound for \(m_i\). For any \(k\ge1\) and
+\(N>k\), conditional Hölder gives</p>
+\[
+ \frac{E[V^k\mid S]}{m_i}
+ \le m_i^{-(k-1)/(N-1)}
+       E[V^N\mid S]^{(k-1)/(N-1)} .
+\]
+<p>For \(k=1\) use the exact ratio one. Taking \(N\) sufficiently large and then Cauchy–Schwarz
+makes the ratio bounded in every prescribed finite \(L^j(p_t)\), uniformly on the strip.
+Thus \(m_i\) and \(D m_i=E[V^2\mid S]/m_i\) have these positive moment bounds.
+The density bound \(p\le C_\tau/s\), together with the positive and negative moments of
+\(S\), gives \(w,Cw,Bw\in L^2([\tau,T]\times\mathbb R)\). For example,
+\(\int(b^2p Dm_i)^2ds\le C_\tau E[S^3(Dm_i)^2]\);
+\(\int (pm_i)^2ds\le C_\tau E[S^{-1}m_i^2]\), and
+\(|Bw|\le |\rho|\nu b p(\sqrt{m_1}+\sqrt{m_2})\).
+Localization in Itô's formula is legitimate by these flux bounds on the strip,
+or by the same moment inequalities on the compact supports of the tests.</p>
+<p>The two measures \(Q_i\) have the same mass \(E[V_t]\). Their cumulative difference is
+bounded and has uniformly bounded spatial \(L^1\) norm: on either side of \(S_0\) bound it
+using the left or right tails of \(Q_1+Q_2\), whose integral is at most
+\(\sum_i E_i[V_t|S_t-S_0|]\). This gives \(F\in L^2_t H^1_s\)
+on each positive strip, and (1) gives \(\partial_tF\in L^2_t H^{-1}_s\).
+These bounds justify the quadratic energy and positive-part tests by time averaging and
+approximation in the unweighted Sobolev spaces. The resulting \(L^2\)-continuous
+representative agrees with the cumulative difference: its distributional spatial derivative
+is \(Q_1-Q_2\) at each time by weak continuity of the moment measures, and the spatially
+constant ambiguity vanishes in \(L^2\).</p>
+
+<h2>A maximum principle for the square-root drift</h2>
+<p>The drift \(B\) in (1) can be arbitrarily large compared with \(\sqrt C\) where
+the conditional means approach zero. For \(K>0\) take
+\(B_K=\operatorname{sign}(B)\min(|B|,K\sqrt C)\). On the truncation set,
+\(\sqrt{m_1}+\sqrt{m_2}&lt;|\rho|\nu/(K\sqrt D)\). Using the actual difference of densities gives</p>
+\[
+ |(B-B_K)w|\le |\rho|\nu b p |\sqrt{m_1}-\sqrt{m_2}|
+       \le \rho^2\nu^2 b p/K .
+\]
+<p>The same bound holds everywhere since the error is zero off this set. In particular
+\(E_K(t)=\|(B-B_K)w(t,\cdot)\|_\infty\le C_\tau/K\) on the strip.
+For \(\epsilon>0\) set \(U(t)=\epsilon+\|F(\tau)\|_\infty+\int_\tau^t E_K(r)dr\).
+Test (1) for either sign of \(F\) against \(Y=(\pm F-U)_+\).
+The positive barrier restricts the spatial support to a bounded interval uniformly on the strip:
+\(F=0\) on the negative half-line and the common-mass tail bound makes \(F\to0\) uniformly as \(s\to\infty\).
+The error term is absorbed by \(U'\) pointwise and the reaction has nonpositive sign.
+Young's inequality, using \(|B_K|\le K\sqrt C\), gives</p>
+\[
+ \tfrac12\frac{d}{dt}\int Y^2
+ \le -\tfrac12\int C|Y_s|^2 + \int |B_K Y_s Y|
+ \le \tfrac12K^2\int Y^2 .
+\]
+<p>The diffusion energy is integrable since both \(Cw\) and \(w\) are in \(L^2\).
+Zero initial positive part gives \(Y=0\). Take \(\epsilon\downarrow0\) and then \(K\uparrow\infty\)
+to get \(\|F(t)\|_\infty\le\|F(\tau)\|_\infty\).
+Finally \(\|F(\tau)\|_\infty\le\sum_i E_i|V_\tau-v_0|\to0\):
+subtract \(v_0p_\tau\) from each \(Q_i(\tau)\). Hence \(w=0\) and
+\(m_1=m_2\) almost everywhere on the common price occupation.</p>
+
+<h2 id="stability">Quantitative comparison when the observed fields differ</h2>
+<p>For two original laws with the same input and arbitrary fields \(D_i\), fix \(0&lt;\tau&lt;T\).
+The observable error on the strip is</p>
+\[
+ e(t,s)=\frac{|D_1(t,s)-D_2(t,s)|}{D_1(t,s)+D_2(t,s)},\qquad
+ \mathcal E_\tau=\int_\tau^T\!\int_0^\infty p(t,s)e(t,s)\,ds\,dt .
+\]
+<p>It uses the common scalar marginal and the two conditional second moments recovered from
+short-lag observations. For every \(K>0\) there is the estimate</p>
+\[
+ \sup_{\tau\le t\le T}\|F(t,\cdot)\|_\infty
+ \le 2E|V_\tau-v_0|+\frac{C_\tau}{K}
+       + C_\tau e^{K^2(T-\tau)/2}\mathcal E_\tau^{1/8}.                    \tag{2}
+\]
+<p>Here \(F\) is the cumulative difference of the two variance-weighted price measures,
+and \(C_\tau\) depends only on \(\tau\), the fixed input and the horizon.
+The constants below can be increased from one inequality to the next and are uniform over both original laws.</p>
+<p>Put \(\bar D=(m_1D_1+m_2D_2)/(m_1+m_2)\), \(H=2m_1m_2/(m_1+m_2)\),
+\(C=b^2\bar D\), and \(J=b^2pH(D_1-D_2)\). The identity
+\(m_1D_1-m_2D_2=\bar D(m_1-m_2)+H(D_1-D_2)\) gives (1) with one extra term
+\(\tfrac12\partial_s J\). The bounds \(\bar D\ge1\),
+\(\bar D|m_1-m_2|\le m_1D_1+m_2D_2\), and
+\(H(D_1+D_2)\le2(m_1D_1+m_2D_2)\) give the same strip integrability of \(Cw\) and \(J\)
+as above. The drift truncation error is still bounded by \(\rho^2\nu^2bp/K\).</p>
+<p>In particular \(b^2p\le C_\tau s\) and \(0\le e\le1\). Thus Cauchy–Schwarz in
+\(dt\,p(t,s)ds\) gives</p>
+\[
+ \int_\tau^T\!\int\frac{J^2}{C}\,ds\,dt
+ \le C_\tau
+ \left(\int_\tau^T\!\int p\,s^2(m_1D_1+m_2D_2)^4\,ds\,dt\right)^{1/2}
+ \left(\int_\tau^T\!\int p\,e^4\,ds\,dt\right)^{1/2}
+ \le C_\tau\mathcal E_\tau^{1/2}.
+\]
+<p>The first factor is uniformly bounded by the positive moments of price and the strip
+conditional interpolation estimates for each \(m_iD_i\); define the integrand as zero on the negative half-line.
+Use the same barrier \(U\) as above for both signs and let \(Y=(\pm F-U)_+\).
+The extra flux in the energy inequality contributes at most
+\(\tfrac12\|J/\sqrt C\|_2\|\sqrt C Y_s\|_2\).
+Young's inequality applied to this and to the truncated drift gives</p>
+\[
+ \frac{d}{dt}\|Y\|_2^2\le 2K^2\|Y\|_2^2+\tfrac12\|J/\sqrt C\|_2^2 .
+\]
+<p>The initial positive part is zero.
+The density and moment bounds give \(\sup_{\tau\le t\le T}\|w(t)\|_2\le C_\tau\)
+at almost every time, so \(\|Y_s\|_2\le C_\tau\) there. Grönwall and
+\(\|Y\|_\infty^2\le2\|Y\|_2\|Y_s\|_2\) give the last term of (2).
+The resulting bound holds at every time by the \(L^2\)-continuity of \(F\) and the
+closedness in \(L^2\) of a uniform essential-supremum bound. Send the barrier's
+auxiliary \(\epsilon\) to zero and use the initial bound already proved to obtain (2).</p>
+<p>For a sequence of comparisons whose observable errors vanish on every positive strip,
+first take the error to zero at fixed \(\tau,K\), then let \(K\) increase and finally let
+\(\tau\downarrow0\). For the omitted initial interval use
+\(\sup_{0\le t\le\tau}\|F(t)\|_\infty\le 2\sup_{0\le t\le\tau}E|V_t-v_0|\to0\).
+In this way the variance-weighted price distribution functions converge uniformly to one another in time and price.
+Estimate (2) bounds these cumulative measures; converting it into a pointwise stability estimate
+for conditional means would require additional spatial control.</p>
+
+<h2>Recovering the entire conditional variance distribution</h2>
+<p>For the implication from the scalar field \(D\) alone, work again in log price.
+Write \(m\) for the common field in these coordinates, and
+\(\mu^i_k(t,dx)=E_i[V_t^k;X_t\in dx]\). The zeroth and first moment measures now coincide.
+For each integer \(k\ge1\), application of the joint generator to \(v^k\phi(x)\) gives</p>
+\[
+ \partial_t\mu^i_k
+ =\tfrac12(\partial_{xx}+\partial_x)(a^2\mu^i_{k+1}/m)
+   -k\rho\nu\partial_x(a\mu^i_k/\sqrt m)
+   +(k\kappa\theta+\tfrac12 k(k-1)\nu^2)\mu^i_{k-1}
+   -k\kappa\mu^i_k .
+\]
+<p>If orders \(k-1,k\) agree, then for almost every positive time the signed measure
+\(a^2(\mu^1_{k+1}-\mu^2_{k+1})/m\) is annihilated by \(\partial_{xx}+\partial_x\).
+Its total variation is finite on time strips by the preceding conditional interpolation bound.
+The mixed term is integrable there as well by Cauchy–Schwarz with the same moment bounds.
+These estimates justify the generator identity by truncating the power and using dominated convergence.
+Its Fourier transform is continuous and vanishes at every nonzero frequency, so the measure is zero.
+Positivity of \(a\) and the common finite positive \(m\) then identifies the original order
+\(k+1\) moment measures. Weak continuity extends the equality to every time, by continuous
+paths and the uniform higher CIR moments. Induction gives all moment measures at each time.</p>
+<p>For any \(0&lt;\lambda&lt;2\kappa/\nu^2\), applying Itô and localization to
+\(e^{\lambda V_t-\kappa\theta\lambda t}\) gives \(\sup_{t\le T}Ee^{\lambda V_t}&lt;\infty\).
+The signed difference of the two variance measures restricted to an arbitrary spot event
+therefore has a Laplace transform analytic near zero, with derivatives determined by the
+moment measures. They all vanish, so the measures agree by Laplace uniqueness. This proves
+the stated implication from \(D\); the reverse implication follows directly from the
+definition of conditional moments. The comparison leaves open whether \(D\) must agree
+between arbitrary originals and whether their full path laws are determined by these state marginals.</p>
+<p><a href="../../branches/cir-heston-calibration/notebook.html#entry-2026-11-26-calibrated-lattice-existence">Common one-time scalar marginal and original existence</a> ·
+<a href="../cir-observation-rigidity/spot-projection.html">Earlier full spot-path comparison</a>.</p>
+</main></body></html>

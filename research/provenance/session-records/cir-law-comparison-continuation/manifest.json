@@ -1,0 +1,12 @@
+[
+  {
+    "original_path": "logs/cir-law-comparison-continuation.jsonl",
+    "archived_path": "session.jsonl.zst",
+    "sha256": "c8adeec77a786964dbb3e12b73c1ee72d0b759d8f7f16d27f1f6f1484b5b2406"
+  },
+  {
+    "original_path": "logs/cir-law-comparison-continuation.summary.json",
+    "archived_path": "summary.json",
+    "sha256": "6b0b643bb0ea2eda410102e26c7b7f380028a813cec9c9bbf303a7cf285ab4ef"
+  }
+]

@@ -677437,9 +677437,9 @@
       "reviews": {
         "mathematical_status": {
           "state": "reviewed",
-          "revision": "4310efd70e32b845957da2e4ff9b776b2e219d19",
+          "revision": "bc46f51f4582f40137d4945e474e39dd1167d33c",
           "date": "2026-11-26",
-          "reviewer": "Codex with fresh-context medium correctness review",
+          "reviewer": "Codex and independent fresh-context medium reviewer",
           "note": "Status checked against the entry and its verification gate.",
           "next_action": null,
           "claim_sha256": "09869c7fbc1615f0f2f73aa8faccc9660a02ddf6d0965c08ca6fa809c0893281",
@@ -677454,9 +677454,9 @@
         },
         "formalization": {
           "state": "reviewed",
-          "revision": "4310efd70e32b845957da2e4ff9b776b2e219d19",
+          "revision": "bc46f51f4582f40137d4945e474e39dd1167d33c",
           "date": "2026-11-26",
-          "reviewer": "Codex with fresh-context medium correctness review",
+          "reviewer": "Codex and independent fresh-context medium reviewer",
           "note": "No Lean artifact.",
           "next_action": null,
           "claim_sha256": "09869c7fbc1615f0f2f73aa8faccc9660a02ddf6d0965c08ca6fa809c0893281",
@@ -677471,9 +677471,9 @@
         },
         "topics": {
           "state": "reviewed",
-          "revision": "4310efd70e32b845957da2e4ff9b776b2e219d19",
+          "revision": "bc46f51f4582f40137d4945e474e39dd1167d33c",
           "date": "2026-11-26",
-          "reviewer": "Codex with fresh-context medium correctness review",
+          "reviewer": "Codex and independent fresh-context medium reviewer",
           "note": "Topics checked against the entry.",
           "next_action": null,
           "claim_sha256": "09869c7fbc1615f0f2f73aa8faccc9660a02ddf6d0965c08ca6fa809c0893281",
@@ -677488,9 +677488,9 @@
         },
         "significance": {
           "state": "reviewed",
-          "revision": "4310efd70e32b845957da2e4ff9b776b2e219d19",
+          "revision": "bc46f51f4582f40137d4945e474e39dd1167d33c",
           "date": "2026-11-26",
-          "reviewer": "Codex with fresh-context medium correctness review",
+          "reviewer": "Codex and independent fresh-context medium reviewer",
           "note": "Significance assessed at this checkpoint.",
           "next_action": null,
           "claim_sha256": "09869c7fbc1615f0f2f73aa8faccc9660a02ddf6d0965c08ca6fa809c0893281",
@@ -677505,13 +677505,13 @@
         },
         "relationships": {
           "state": "reviewed",
-          "revision": "4310efd70e32b845957da2e4ff9b776b2e219d19",
+          "revision": "bc46f51f4582f40137d4945e474e39dd1167d33c",
           "date": "2026-11-26",
-          "reviewer": "Codex with fresh-context medium correctness review",
-          "note": "New claim; relationships recorded. Self-consistency from equality of the projected variance: new relationship with lem:projected-equality-self-consistency. Calibration from one Gaussian bandwidth interval: new relationship with lem:gaussian-annulus-calibration. Existence of an original calibrated CIR weak solution: new relationship with thm:calibrated-lattice-existence. Physical-time control of Gaussian regression at two bandwidths: new relationship with lem:gaussian-initial-bandwidth-loss, lem:physical-gaussian-score-balance. Subband regularity and regional regression for Gaussian CIR calibration: new relationship with thm:gaussian-subband-spatial-regularity. Frozen variance and entropy in Gaussian CIR calibration: new relationship with thm:ancient-gaussian-calibration-profile, thm:gaussian-window-tracers.",
+          "reviewer": "Codex and independent fresh-context medium reviewer",
+          "note": "New claim; relationships recorded. Self-consistency from equality of the projected variance: new relationship with lem:projected-equality-self-consistency. Calibration from one Gaussian bandwidth interval: new relationship with lem:gaussian-annulus-calibration. Existence of an original calibrated CIR weak solution: new relationship with thm:calibrated-lattice-existence. Physical-time control of Gaussian regression at two bandwidths: new relationship with lem:gaussian-initial-bandwidth-loss, lem:physical-gaussian-score-balance. Subband regularity and regional regression for Gaussian CIR calibration: new relationship with thm:gaussian-subband-spatial-regularity. Frozen variance and entropy in Gaussian CIR calibration: new relationship with thm:ancient-gaussian-calibration-profile, thm:gaussian-window-tracers. CIR two-time observation and terminal payoff comparisons: new relationship with lem:terminal-put-calibration.",
           "next_action": null,
           "claim_sha256": "09869c7fbc1615f0f2f73aa8faccc9660a02ddf6d0965c08ca6fa809c0893281",
-          "value_sha256": "151254518837d6990f2d5095a6093bb1f957e35ddb1ea9c6dfb92a8e3c9bf133",
+          "value_sha256": "7739a779ca67a897f20ce09fce5fc6e3476db4497fc6d18c22e382fbe114d0f9",
           "evidence": [
             {
               "target": "branches/cir-heston-calibration/notebook.html#entry-2026-11-26-projected-clock-domination",
@@ -677552,7 +677552,7 @@
       "reviews": {
         "mathematical_status": {
           "state": "reviewed",
-          "revision": "1793507c0fe240e51cfea04655aeedf599428d94",
+          "revision": "bc46f51f4582f40137d4945e474e39dd1167d33c",
           "date": "2026-11-26",
           "reviewer": "Codex and independent fresh-context medium reviewer",
           "note": "Status checked against the entry and its verification gate.",
@@ -677569,7 +677569,7 @@
         },
         "formalization": {
           "state": "reviewed",
-          "revision": "1793507c0fe240e51cfea04655aeedf599428d94",
+          "revision": "bc46f51f4582f40137d4945e474e39dd1167d33c",
           "date": "2026-11-26",
           "reviewer": "Codex and independent fresh-context medium reviewer",
           "note": "No Lean artifact.",
@@ -677586,7 +677586,7 @@
         },
         "topics": {
           "state": "reviewed",
-          "revision": "1793507c0fe240e51cfea04655aeedf599428d94",
+          "revision": "bc46f51f4582f40137d4945e474e39dd1167d33c",
           "date": "2026-11-26",
           "reviewer": "Codex and independent fresh-context medium reviewer",
           "note": "Topics checked against the entry.",
@@ -677603,7 +677603,7 @@
         },
         "significance": {
           "state": "reviewed",
-          "revision": "1793507c0fe240e51cfea04655aeedf599428d94",
+          "revision": "bc46f51f4582f40137d4945e474e39dd1167d33c",
           "date": "2026-11-26",
           "reviewer": "Codex and independent fresh-context medium reviewer",
           "note": "Significance assessed at this checkpoint.",
@@ -677620,13 +677620,13 @@
         },
         "relationships": {
           "state": "reviewed",
-          "revision": "1793507c0fe240e51cfea04655aeedf599428d94",
+          "revision": "bc46f51f4582f40137d4945e474e39dd1167d33c",
           "date": "2026-11-26",
           "reviewer": "Codex and independent fresh-context medium reviewer",
-          "note": "New claim; relationships recorded. Calibration from one Gaussian bandwidth interval: new relationship with lem:gaussian-annulus-calibration. Existence of an original calibrated CIR weak solution: new relationship with thm:calibrated-lattice-existence. Physical-time control of Gaussian regression at two bandwidths: new relationship with lem:gaussian-initial-bandwidth-loss, lem:physical-gaussian-score-balance. Subband regularity and regional regression for Gaussian CIR calibration: new relationship with thm:gaussian-subband-spatial-regularity. Frozen variance and entropy in Gaussian CIR calibration: new relationship with thm:singular-gaussian-calibrations. CIR path-law comparison and stationary feedback excursion: new relationship with thm:spot-path-law-reconstruction.",
+          "note": "New claim; relationships recorded. Calibration from one Gaussian bandwidth interval: new relationship with lem:gaussian-annulus-calibration. Existence of an original calibrated CIR weak solution: new relationship with thm:calibrated-lattice-existence. Physical-time control of Gaussian regression at two bandwidths: new relationship with lem:gaussian-initial-bandwidth-loss, lem:physical-gaussian-score-balance. Subband regularity and regional regression for Gaussian CIR calibration: new relationship with thm:gaussian-subband-spatial-regularity. Frozen variance and entropy in Gaussian CIR calibration: new relationship with thm:singular-gaussian-calibrations. CIR path-law comparison and stationary feedback excursion: new relationship with thm:spot-path-law-reconstruction. CIR two-time observation and terminal payoff comparisons: new relationship with lem:terminal-put-calibration.",
           "next_action": null,
           "claim_sha256": "331fd1f406ff100668a032c324863f8f3c7b4a2e2234f49aa3cd733c134dc2eb",
-          "value_sha256": "41e3b16d5aa192fbb2b7b966d446dee294cc273e61e51cc642aa746c1fb12a8d",
+          "value_sha256": "5a2c1456528bbc9907b9658e4b431da7163d7fb060dde6c0a2e19fdee3230648",
           "evidence": [
             {
               "target": "branches/cir-heston-calibration/notebook.html#entry-2026-11-26-projected-equality-self-consistency",
@@ -677782,7 +677782,7 @@
       "reviews": {
         "mathematical_status": {
           "state": "reviewed",
-          "revision": "1793507c0fe240e51cfea04655aeedf599428d94",
+          "revision": "bc46f51f4582f40137d4945e474e39dd1167d33c",
           "date": "2026-11-26",
           "reviewer": "Codex and independent fresh-context medium reviewer",
           "note": "Status checked against the entry and its verification gate.",
@@ -677799,7 +677799,7 @@
         },
         "formalization": {
           "state": "reviewed",
-          "revision": "1793507c0fe240e51cfea04655aeedf599428d94",
+          "revision": "bc46f51f4582f40137d4945e474e39dd1167d33c",
           "date": "2026-11-26",
           "reviewer": "Codex and independent fresh-context medium reviewer",
           "note": "No Lean artifact.",
@@ -677816,7 +677816,7 @@
         },
         "topics": {
           "state": "reviewed",
-          "revision": "1793507c0fe240e51cfea04655aeedf599428d94",
+          "revision": "bc46f51f4582f40137d4945e474e39dd1167d33c",
           "date": "2026-11-26",
           "reviewer": "Codex and independent fresh-context medium reviewer",
           "note": "Topics checked against the entry.",
@@ -677833,7 +677833,7 @@
         },
         "significance": {
           "state": "reviewed",
-          "revision": "1793507c0fe240e51cfea04655aeedf599428d94",
+          "revision": "bc46f51f4582f40137d4945e474e39dd1167d33c",
           "date": "2026-11-26",
           "reviewer": "Codex and independent fresh-context medium reviewer",
           "note": "Significance assessed at this checkpoint.",
@@ -677850,13 +677850,13 @@
         },
         "relationships": {
           "state": "reviewed",
-          "revision": "1793507c0fe240e51cfea04655aeedf599428d94",
+          "revision": "bc46f51f4582f40137d4945e474e39dd1167d33c",
           "date": "2026-11-26",
           "reviewer": "Codex and independent fresh-context medium reviewer",
-          "note": "New claim; relationships recorded. Frozen variance and entropy in Gaussian CIR calibration: new relationship with thm:singular-gaussian-calibrations. CIR path-law comparison and stationary feedback excursion: new relationship with thm:spot-path-law-reconstruction.",
+          "note": "New claim; relationships recorded. Frozen variance and entropy in Gaussian CIR calibration: new relationship with thm:singular-gaussian-calibrations. CIR path-law comparison and stationary feedback excursion: new relationship with thm:spot-path-law-reconstruction. CIR two-time observation and terminal payoff comparisons: new relationship with lem:second-moment-calibration.",
           "next_action": null,
           "claim_sha256": "de7b189d3b7c33613e612875bfc01531772c3a2899631383fc576240c8823a00",
-          "value_sha256": "ec0d0c810c63a8c0a65ff2f00ade9b274a1da5a0eb392593c4d87f468a0794b3",
+          "value_sha256": "25be45e66bb42a6617ef1f00b9dd6840d1f51ad433422268d800b5e0d66154ee",
           "evidence": [
             {
               "target": "branches/cir-heston-calibration/notebook.html#entry-2026-11-26-calibrated-lattice-existence",
@@ -678929,7 +678929,7 @@
       "reviews": {
         "mathematical_status": {
           "state": "reviewed",
-          "revision": "1793507c0fe240e51cfea04655aeedf599428d94",
+          "revision": "bc46f51f4582f40137d4945e474e39dd1167d33c",
           "date": "2026-11-26",
           "reviewer": "Codex and independent fresh-context medium reviewer",
           "note": "Status checked against the entry and its verification gate.",
@@ -678950,7 +678950,7 @@
         },
         "formalization": {
           "state": "reviewed",
-          "revision": "1793507c0fe240e51cfea04655aeedf599428d94",
+          "revision": "bc46f51f4582f40137d4945e474e39dd1167d33c",
           "date": "2026-11-26",
           "reviewer": "Codex and independent fresh-context medium reviewer",
           "note": "No Lean artifact.",
@@ -678971,7 +678971,7 @@
         },
         "topics": {
           "state": "reviewed",
-          "revision": "1793507c0fe240e51cfea04655aeedf599428d94",
+          "revision": "bc46f51f4582f40137d4945e474e39dd1167d33c",
           "date": "2026-11-26",
           "reviewer": "Codex and independent fresh-context medium reviewer",
           "note": "Topics checked against the entry.",
@@ -678992,7 +678992,7 @@
         },
         "significance": {
           "state": "reviewed",
-          "revision": "1793507c0fe240e51cfea04655aeedf599428d94",
+          "revision": "bc46f51f4582f40137d4945e474e39dd1167d33c",
           "date": "2026-11-26",
           "reviewer": "Codex and independent fresh-context medium reviewer",
           "note": "Significance assessed at this checkpoint.",
@@ -679013,13 +679013,13 @@
         },
         "relationships": {
           "state": "reviewed",
-          "revision": "1793507c0fe240e51cfea04655aeedf599428d94",
+          "revision": "bc46f51f4582f40137d4945e474e39dd1167d33c",
           "date": "2026-11-26",
           "reviewer": "Codex and independent fresh-context medium reviewer",
-          "note": "New claim; relationships recorded. CIR path-law comparison and stationary feedback excursion: new relationship with lem:gaussian-feedback-barrier.",
+          "note": "New claim; relationships recorded. CIR path-law comparison and stationary feedback excursion: new relationship with lem:gaussian-feedback-barrier. CIR two-time observation and terminal payoff comparisons: new relationship with lem:periodic-traveling-feedback.",
           "next_action": null,
           "claim_sha256": "a69cbcbcd59172340b07fcb8925486f8183caa4d5de569f99bbc70cf398c6d0a",
-          "value_sha256": "d26350f2225f2c841561f7f46489d91db36767cf2c3b85a29ba0b5c1f3e3298b",
+          "value_sha256": "741793cb87cf99b7ac33e5919cb643174700144e9fbc3271cce6629ac0fb4c83",
           "evidence": [
             {
               "target": "branches/cir-heston-calibration/notebook.html#entry-2026-11-26-gaussian-window-tracers",
@@ -679064,7 +679064,7 @@
       "reviews": {
         "mathematical_status": {
           "state": "reviewed",
-          "revision": "1793507c0fe240e51cfea04655aeedf599428d94",
+          "revision": "bc46f51f4582f40137d4945e474e39dd1167d33c",
           "date": "2026-11-26",
           "reviewer": "Codex and independent fresh-context medium reviewer",
           "note": "Status checked against the entry and its verification gate.",
@@ -679081,7 +679081,7 @@
         },
         "formalization": {
           "state": "reviewed",
-          "revision": "1793507c0fe240e51cfea04655aeedf599428d94",
+          "revision": "bc46f51f4582f40137d4945e474e39dd1167d33c",
           "date": "2026-11-26",
           "reviewer": "Codex and independent fresh-context medium reviewer",
           "note": "No Lean artifact.",
@@ -679098,7 +679098,7 @@
         },
         "topics": {
           "state": "reviewed",
-          "revision": "1793507c0fe240e51cfea04655aeedf599428d94",
+          "revision": "bc46f51f4582f40137d4945e474e39dd1167d33c",
           "date": "2026-11-26",
           "reviewer": "Codex and independent fresh-context medium reviewer",
           "note": "Topics checked against the entry.",
@@ -679115,7 +679115,7 @@
         },
         "significance": {
           "state": "reviewed",
-          "revision": "1793507c0fe240e51cfea04655aeedf599428d94",
+          "revision": "bc46f51f4582f40137d4945e474e39dd1167d33c",
           "date": "2026-11-26",
           "reviewer": "Codex and independent fresh-context medium reviewer",
           "note": "Significance assessed at this checkpoint.",
@@ -679132,13 +679132,13 @@
         },
         "relationships": {
           "state": "reviewed",
-          "revision": "1793507c0fe240e51cfea04655aeedf599428d94",
+          "revision": "bc46f51f4582f40137d4945e474e39dd1167d33c",
           "date": "2026-11-26",
           "reviewer": "Codex and independent fresh-context medium reviewer",
-          "note": "New claim; relationships recorded.",
+          "note": "New claim; relationships recorded. CIR two-time observation and terminal payoff comparisons: new relationship with thm:two-time-spot-uniqueness.",
           "next_action": null,
           "claim_sha256": "83145bfc0ba278c898a63ca8cad6904a8f414bd43fc42abf58f6c2188cc303d1",
-          "value_sha256": "516680b6142c115199dfa14bd38545805a21ebb6593e185c5538fd6b88d2b90c",
+          "value_sha256": "f45466fa3bc9ba4a983995b7b28718cac90addd07a1c13d41524b55ac4cfcc04",
           "evidence": [
             {
               "target": "https://kbr.is-a.dev/math-research/branches/cir-heston-calibration/#entry-2026-11-26-cir-price-reconstruction",
@@ -679179,7 +679179,7 @@
       "reviews": {
         "mathematical_status": {
           "state": "reviewed",
-          "revision": "1793507c0fe240e51cfea04655aeedf599428d94",
+          "revision": "bc46f51f4582f40137d4945e474e39dd1167d33c",
           "date": "2026-11-26",
           "reviewer": "Codex and independent fresh-context medium reviewer",
           "note": "Status checked against the entry and its verification gate.",
@@ -679196,7 +679196,7 @@
         },
         "formalization": {
           "state": "reviewed",
-          "revision": "1793507c0fe240e51cfea04655aeedf599428d94",
+          "revision": "bc46f51f4582f40137d4945e474e39dd1167d33c",
           "date": "2026-11-26",
           "reviewer": "Codex and independent fresh-context medium reviewer",
           "note": "No Lean artifact.",
@@ -679213,7 +679213,7 @@
         },
         "topics": {
           "state": "reviewed",
-          "revision": "1793507c0fe240e51cfea04655aeedf599428d94",
+          "revision": "bc46f51f4582f40137d4945e474e39dd1167d33c",
           "date": "2026-11-26",
           "reviewer": "Codex and independent fresh-context medium reviewer",
           "note": "Topics checked against the entry.",
@@ -679230,7 +679230,7 @@
         },
         "significance": {
           "state": "reviewed",
-          "revision": "1793507c0fe240e51cfea04655aeedf599428d94",
+          "revision": "bc46f51f4582f40137d4945e474e39dd1167d33c",
           "date": "2026-11-26",
           "reviewer": "Codex and independent fresh-context medium reviewer",
           "note": "Significance assessed at this checkpoint.",
@@ -679247,17 +679247,477 @@
         },
         "relationships": {
           "state": "reviewed",
-          "revision": "1793507c0fe240e51cfea04655aeedf599428d94",
+          "revision": "bc46f51f4582f40137d4945e474e39dd1167d33c",
           "date": "2026-11-26",
           "reviewer": "Codex and independent fresh-context medium reviewer",
-          "note": "New claim; relationships recorded.",
+          "note": "New claim; relationships recorded. CIR two-time observation and terminal payoff comparisons: new relationship with lem:periodic-traveling-feedback.",
           "next_action": null,
           "claim_sha256": "6da945f7a5dabc4a064846dc4bcf5f2815212f77cce103fd508e95c4cd215fc6",
-          "value_sha256": "bbcc48d68e7730c871bc88d43b47705c58aaa1b0c52c6bcb43faad35235e90ae",
+          "value_sha256": "ae1223a11b2e3ac447ae2a416cbbd819c8968ecb387964172de032fbaba56075",
           "evidence": [
             {
               "target": "https://kbr.is-a.dev/math-research/branches/cir-heston-calibration/#entry-2026-11-26-cir-price-reconstruction",
               "sha256": "0bf701a69851afc5ab8f81a2932f2f140d5387d74416a469c06cd660c83913b5",
+              "normalization": "notebook-article-v1"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "lem:second-moment-calibration",
+      "summary": "For two original CIR calibrations at a common admissible input, let D_i(t,x) be the conditional second moment of V_t/m_i(t,x) given X_t=x. The joint state laws at each deterministic time agree if and only if D_1=D_2 almost everywhere in the common time-spot occupation. Agreement of the two-time spot laws (X_t,X_{t+h_n}) at almost every t for each h_n of one deterministic sequence decreasing to zero is sufficient. The result holds for all permitted CIR shapes and |rho|<1. For a sequence of original pairs at fixed input, convergence to zero of the strip occupation integral of |D_1-D_2|/(D_1+D_2) for every positive starting time implies uniform-in-time and price convergence of their variance-weighted price cumulative distributions to one another; the estimate is for cumulative measures.",
+      "assessment": "Working proof. A fresh-context reviewer checked short-lag characteristic functions, integrability at positive CIR shapes, the weighted maximum principle and moment determinacy. The explicit stability estimate for cumulative measures received a follow-up pass.",
+      "record": "[Two-time prices, a terminal put and periodic traveling feedback in CIR calibration](https://kbr.is-a.dev/math-research/branches/cir-heston-calibration/#entry-2026-11-26-cir-two-time-laws)",
+      "mathematical_status": "working_proof",
+      "formalization": {
+        "status": "not_started",
+        "scope": "Informal proof or computation; no Lean verification.",
+        "references": [
+          "https://kbr.is-a.dev/math-research/branches/cir-heston-calibration/#entry-2026-11-26-cir-two-time-laws"
+        ],
+        "artifacts": []
+      },
+      "topics": [
+        "local-stochastic-volatility"
+      ],
+      "significance": {
+        "category": "route_specific",
+        "rationale": "Reduces comparison of all one-time joint marginals to a common scalar conditional moment which bounded short-time price observations can identify.",
+        "novelty": "not_claimed",
+        "publication_status": "not_applicable",
+        "references": [
+          "https://kbr.is-a.dev/math-research/branches/cir-heston-calibration/#entry-2026-11-26-cir-two-time-laws"
+        ],
+        "next_action": "Compare the conditional normalized second moments directly under two original laws."
+      },
+      "reviews": {
+        "mathematical_status": {
+          "state": "reviewed",
+          "revision": "bc46f51f4582f40137d4945e474e39dd1167d33c",
+          "date": "2026-11-26",
+          "reviewer": "Codex and independent fresh-context medium reviewer",
+          "note": "Status checked against the entry and its verification gate.",
+          "next_action": null,
+          "claim_sha256": "73e3391d535054049b7d75d9a904154499f06ae29bdc0ce523c6bfeddecfd596",
+          "value_sha256": "758341548df3c608ddb89413e84e3bc8a6fa42d9577d3737bd5ec501464f7285",
+          "evidence": [
+            {
+              "target": "https://kbr.is-a.dev/math-research/branches/cir-heston-calibration/#entry-2026-11-26-cir-two-time-laws",
+              "sha256": "795cd5feee91bb44bd02c47e328c6ce7a059bf748b1a17ae86fe932933474351",
+              "normalization": "notebook-article-v1"
+            }
+          ]
+        },
+        "formalization": {
+          "state": "reviewed",
+          "revision": "bc46f51f4582f40137d4945e474e39dd1167d33c",
+          "date": "2026-11-26",
+          "reviewer": "Codex and independent fresh-context medium reviewer",
+          "note": "No Lean artifact.",
+          "next_action": null,
+          "claim_sha256": "73e3391d535054049b7d75d9a904154499f06ae29bdc0ce523c6bfeddecfd596",
+          "value_sha256": "7c3308ffbcce35fc07aee6a9c10f371b6c7f4b70b554282b6a779c242c87fcff",
+          "evidence": [
+            {
+              "target": "https://kbr.is-a.dev/math-research/branches/cir-heston-calibration/#entry-2026-11-26-cir-two-time-laws",
+              "sha256": "795cd5feee91bb44bd02c47e328c6ce7a059bf748b1a17ae86fe932933474351",
+              "normalization": "notebook-article-v1"
+            }
+          ]
+        },
+        "topics": {
+          "state": "reviewed",
+          "revision": "bc46f51f4582f40137d4945e474e39dd1167d33c",
+          "date": "2026-11-26",
+          "reviewer": "Codex and independent fresh-context medium reviewer",
+          "note": "Topics checked against the entry.",
+          "next_action": null,
+          "claim_sha256": "73e3391d535054049b7d75d9a904154499f06ae29bdc0ce523c6bfeddecfd596",
+          "value_sha256": "3c261e2b8878c99f4be1e44c7ee5ba7411c478b498977d889ebdce80a0d47ee0",
+          "evidence": [
+            {
+              "target": "https://kbr.is-a.dev/math-research/branches/cir-heston-calibration/#entry-2026-11-26-cir-two-time-laws",
+              "sha256": "795cd5feee91bb44bd02c47e328c6ce7a059bf748b1a17ae86fe932933474351",
+              "normalization": "notebook-article-v1"
+            }
+          ]
+        },
+        "significance": {
+          "state": "reviewed",
+          "revision": "bc46f51f4582f40137d4945e474e39dd1167d33c",
+          "date": "2026-11-26",
+          "reviewer": "Codex and independent fresh-context medium reviewer",
+          "note": "Significance assessed at this checkpoint.",
+          "next_action": null,
+          "claim_sha256": "73e3391d535054049b7d75d9a904154499f06ae29bdc0ce523c6bfeddecfd596",
+          "value_sha256": "628221d9eb4b911568831b401a7747b175d82c050c5af8682280a48118af713e",
+          "evidence": [
+            {
+              "target": "https://kbr.is-a.dev/math-research/branches/cir-heston-calibration/#entry-2026-11-26-cir-two-time-laws",
+              "sha256": "795cd5feee91bb44bd02c47e328c6ce7a059bf748b1a17ae86fe932933474351",
+              "normalization": "notebook-article-v1"
+            }
+          ]
+        },
+        "relationships": {
+          "state": "reviewed",
+          "revision": "bc46f51f4582f40137d4945e474e39dd1167d33c",
+          "date": "2026-11-26",
+          "reviewer": "Codex and independent fresh-context medium reviewer",
+          "note": "New claim; relationships recorded.",
+          "next_action": null,
+          "claim_sha256": "73e3391d535054049b7d75d9a904154499f06ae29bdc0ce523c6bfeddecfd596",
+          "value_sha256": "fef2fdfe58731aac8a6770c49c62f4c2702e9ab358508a8bc340253e693a31ab",
+          "evidence": [
+            {
+              "target": "https://kbr.is-a.dev/math-research/branches/cir-heston-calibration/#entry-2026-11-26-cir-two-time-laws",
+              "sha256": "795cd5feee91bb44bd02c47e328c6ce7a059bf748b1a17ae86fe932933474351",
+              "normalization": "notebook-article-v1"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "thm:two-time-spot-uniqueness",
+      "summary": "For each admissible input the set of original CIR joint path laws is a singleton if and only if every two-time spot distribution is common throughout the entire original class. One may fix in advance any deterministic positive sequence h_n decreasing to zero and test just spot pairs at these lags, using rational earlier sampling times, rational log strikes and products of bounded normalized put payoffs. Failure can be detected at every sufficiently small positive exact lag, possibly with varying witnessing original pairs. Failure of uniqueness gives a distinguishing pair of original laws, which may be constructed by splicing. Equality of one prespecified pair's two-time prices alone is not the hypothesis.",
+      "assessment": "Working proof. A fresh-context reviewer passed the preservation of original calibration under splicing, conditional density at good cuts, inference of common future predictions, and the dense-cut argument for the specified sparse lags. The class-wide quantifier and exact-lag consequence were confirmed.",
+      "record": "[Two-time prices, a terminal put and periodic traveling feedback in CIR calibration](https://kbr.is-a.dev/math-research/branches/cir-heston-calibration/#entry-2026-11-26-cir-two-time-laws)",
+      "mathematical_status": "working_proof",
+      "formalization": {
+        "status": "not_started",
+        "scope": "Informal proof or computation; no Lean verification.",
+        "references": [
+          "https://kbr.is-a.dev/math-research/branches/cir-heston-calibration/#entry-2026-11-26-cir-two-time-laws"
+        ],
+        "artifacts": []
+      },
+      "topics": [
+        "local-stochastic-volatility"
+      ],
+      "significance": {
+        "category": "route_specific",
+        "rationale": "Reduces full nonlinear path uniqueness to the class-wide comparison of two-time spot observations, a smaller family than arbitrary spot-path events.",
+        "novelty": "not_claimed",
+        "publication_status": "not_applicable",
+        "references": [
+          "https://kbr.is-a.dev/math-research/branches/cir-heston-calibration/#entry-2026-11-26-cir-two-time-laws"
+        ],
+        "next_action": "Determine a class-wide two-time spot distribution from the past-conditioned forward equation."
+      },
+      "reviews": {
+        "mathematical_status": {
+          "state": "reviewed",
+          "revision": "bc46f51f4582f40137d4945e474e39dd1167d33c",
+          "date": "2026-11-26",
+          "reviewer": "Codex and independent fresh-context medium reviewer",
+          "note": "Status checked against the entry and its verification gate.",
+          "next_action": null,
+          "claim_sha256": "74e204a987bc94f061aed5b1527028d959d2dcc031811baf6186709909215335",
+          "value_sha256": "758341548df3c608ddb89413e84e3bc8a6fa42d9577d3737bd5ec501464f7285",
+          "evidence": [
+            {
+              "target": "https://kbr.is-a.dev/math-research/branches/cir-heston-calibration/#entry-2026-11-26-cir-two-time-laws",
+              "sha256": "795cd5feee91bb44bd02c47e328c6ce7a059bf748b1a17ae86fe932933474351",
+              "normalization": "notebook-article-v1"
+            }
+          ]
+        },
+        "formalization": {
+          "state": "reviewed",
+          "revision": "bc46f51f4582f40137d4945e474e39dd1167d33c",
+          "date": "2026-11-26",
+          "reviewer": "Codex and independent fresh-context medium reviewer",
+          "note": "No Lean artifact.",
+          "next_action": null,
+          "claim_sha256": "74e204a987bc94f061aed5b1527028d959d2dcc031811baf6186709909215335",
+          "value_sha256": "7c3308ffbcce35fc07aee6a9c10f371b6c7f4b70b554282b6a779c242c87fcff",
+          "evidence": [
+            {
+              "target": "https://kbr.is-a.dev/math-research/branches/cir-heston-calibration/#entry-2026-11-26-cir-two-time-laws",
+              "sha256": "795cd5feee91bb44bd02c47e328c6ce7a059bf748b1a17ae86fe932933474351",
+              "normalization": "notebook-article-v1"
+            }
+          ]
+        },
+        "topics": {
+          "state": "reviewed",
+          "revision": "bc46f51f4582f40137d4945e474e39dd1167d33c",
+          "date": "2026-11-26",
+          "reviewer": "Codex and independent fresh-context medium reviewer",
+          "note": "Topics checked against the entry.",
+          "next_action": null,
+          "claim_sha256": "74e204a987bc94f061aed5b1527028d959d2dcc031811baf6186709909215335",
+          "value_sha256": "3c261e2b8878c99f4be1e44c7ee5ba7411c478b498977d889ebdce80a0d47ee0",
+          "evidence": [
+            {
+              "target": "https://kbr.is-a.dev/math-research/branches/cir-heston-calibration/#entry-2026-11-26-cir-two-time-laws",
+              "sha256": "795cd5feee91bb44bd02c47e328c6ce7a059bf748b1a17ae86fe932933474351",
+              "normalization": "notebook-article-v1"
+            }
+          ]
+        },
+        "significance": {
+          "state": "reviewed",
+          "revision": "bc46f51f4582f40137d4945e474e39dd1167d33c",
+          "date": "2026-11-26",
+          "reviewer": "Codex and independent fresh-context medium reviewer",
+          "note": "Significance assessed at this checkpoint.",
+          "next_action": null,
+          "claim_sha256": "74e204a987bc94f061aed5b1527028d959d2dcc031811baf6186709909215335",
+          "value_sha256": "28e74d2e7fb90078f08dec1318e3ab3f47bf6edd8e25db09607fb8d5cd41a983",
+          "evidence": [
+            {
+              "target": "https://kbr.is-a.dev/math-research/branches/cir-heston-calibration/#entry-2026-11-26-cir-two-time-laws",
+              "sha256": "795cd5feee91bb44bd02c47e328c6ce7a059bf748b1a17ae86fe932933474351",
+              "normalization": "notebook-article-v1"
+            }
+          ]
+        },
+        "relationships": {
+          "state": "reviewed",
+          "revision": "bc46f51f4582f40137d4945e474e39dd1167d33c",
+          "date": "2026-11-26",
+          "reviewer": "Codex and independent fresh-context medium reviewer",
+          "note": "New claim; relationships recorded.",
+          "next_action": null,
+          "claim_sha256": "74e204a987bc94f061aed5b1527028d959d2dcc031811baf6186709909215335",
+          "value_sha256": "3b26263c0dec611ee8085d05eed7f152d8d47743c921214c186150a8be88d26a",
+          "evidence": [
+            {
+              "target": "https://kbr.is-a.dev/math-research/branches/cir-heston-calibration/#entry-2026-11-26-cir-two-time-laws",
+              "sha256": "795cd5feee91bb44bd02c47e328c6ce7a059bf748b1a17ae86fe932933474351",
+              "normalization": "notebook-article-v1"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "lem:terminal-put-calibration",
+      "summary": "For every Gaussian joint cluster Q and any chosen terminal strike K>0, its put E_Q(K-exp X_T)_+ is bounded above by the scalar Dupire benchmark. Equality at one strike characterizes original clusters; every defective cluster strictly underprices every positive strike. With C=||((a^2)_{xx}-(a^2)_x)/2||_infinity its excess terminal log mean over Dupire lies between exp(-CT)D(Q)/2 and exp(CT)D(Q)/2. Under the given tightness the existence of an original cluster is equivalent to equality of the vanishing-parameter limsup put price to the benchmark (also to equality of the liminf terminal log mean). Along a joint-convergent sequence strike logarithms may vary in a fixed compact interval when testing convergence of the put gap to zero.",
+      "assessment": "Working proof. A fresh-context reviewer checked projected forcing, strict propagation at a fixed positive strike, the terminal log-mean estimate and selection using tightness. The moving-strike test on compact log-strike ranges was checked on follow-up.",
+      "record": "[Two-time prices, a terminal put and periodic traveling feedback in CIR calibration](https://kbr.is-a.dev/math-research/branches/cir-heston-calibration/#entry-2026-11-26-cir-two-time-laws)",
+      "mathematical_status": "working_proof",
+      "formalization": {
+        "status": "not_started",
+        "scope": "Informal proof or computation; no Lean verification.",
+        "references": [
+          "https://kbr.is-a.dev/math-research/branches/cir-heston-calibration/#entry-2026-11-26-cir-two-time-laws"
+        ],
+        "artifacts": []
+      },
+      "topics": [
+        "local-stochastic-volatility"
+      ],
+      "significance": {
+        "category": "route_specific",
+        "rationale": "Replaces an interior-time projected clock test by one bounded terminal payoff for each fixed input; it leaves attainment by the specified regularized family open.",
+        "novelty": "not_claimed",
+        "publication_status": "not_applicable",
+        "references": [
+          "https://kbr.is-a.dev/math-research/branches/cir-heston-calibration/#entry-2026-11-26-cir-two-time-laws"
+        ],
+        "next_action": "Seek a lower bound on the vanishing-parameter limsup put for the actual Gaussian laws."
+      },
+      "reviews": {
+        "mathematical_status": {
+          "state": "reviewed",
+          "revision": "bc46f51f4582f40137d4945e474e39dd1167d33c",
+          "date": "2026-11-26",
+          "reviewer": "Codex and independent fresh-context medium reviewer",
+          "note": "Status checked against the entry and its verification gate.",
+          "next_action": null,
+          "claim_sha256": "0d63e5d7885fdd699d10dd71bb077b1d0d26eb1f392bc2215bb82f79cef3be58",
+          "value_sha256": "758341548df3c608ddb89413e84e3bc8a6fa42d9577d3737bd5ec501464f7285",
+          "evidence": [
+            {
+              "target": "https://kbr.is-a.dev/math-research/branches/cir-heston-calibration/#entry-2026-11-26-cir-two-time-laws",
+              "sha256": "795cd5feee91bb44bd02c47e328c6ce7a059bf748b1a17ae86fe932933474351",
+              "normalization": "notebook-article-v1"
+            }
+          ]
+        },
+        "formalization": {
+          "state": "reviewed",
+          "revision": "bc46f51f4582f40137d4945e474e39dd1167d33c",
+          "date": "2026-11-26",
+          "reviewer": "Codex and independent fresh-context medium reviewer",
+          "note": "No Lean artifact.",
+          "next_action": null,
+          "claim_sha256": "0d63e5d7885fdd699d10dd71bb077b1d0d26eb1f392bc2215bb82f79cef3be58",
+          "value_sha256": "7c3308ffbcce35fc07aee6a9c10f371b6c7f4b70b554282b6a779c242c87fcff",
+          "evidence": [
+            {
+              "target": "https://kbr.is-a.dev/math-research/branches/cir-heston-calibration/#entry-2026-11-26-cir-two-time-laws",
+              "sha256": "795cd5feee91bb44bd02c47e328c6ce7a059bf748b1a17ae86fe932933474351",
+              "normalization": "notebook-article-v1"
+            }
+          ]
+        },
+        "topics": {
+          "state": "reviewed",
+          "revision": "bc46f51f4582f40137d4945e474e39dd1167d33c",
+          "date": "2026-11-26",
+          "reviewer": "Codex and independent fresh-context medium reviewer",
+          "note": "Topics checked against the entry.",
+          "next_action": null,
+          "claim_sha256": "0d63e5d7885fdd699d10dd71bb077b1d0d26eb1f392bc2215bb82f79cef3be58",
+          "value_sha256": "3c261e2b8878c99f4be1e44c7ee5ba7411c478b498977d889ebdce80a0d47ee0",
+          "evidence": [
+            {
+              "target": "https://kbr.is-a.dev/math-research/branches/cir-heston-calibration/#entry-2026-11-26-cir-two-time-laws",
+              "sha256": "795cd5feee91bb44bd02c47e328c6ce7a059bf748b1a17ae86fe932933474351",
+              "normalization": "notebook-article-v1"
+            }
+          ]
+        },
+        "significance": {
+          "state": "reviewed",
+          "revision": "bc46f51f4582f40137d4945e474e39dd1167d33c",
+          "date": "2026-11-26",
+          "reviewer": "Codex and independent fresh-context medium reviewer",
+          "note": "Significance assessed at this checkpoint.",
+          "next_action": null,
+          "claim_sha256": "0d63e5d7885fdd699d10dd71bb077b1d0d26eb1f392bc2215bb82f79cef3be58",
+          "value_sha256": "5f1a2e280ed524cc92bb6a1072cfd957238e3d8fe8c836d579b65b51a186e9ce",
+          "evidence": [
+            {
+              "target": "https://kbr.is-a.dev/math-research/branches/cir-heston-calibration/#entry-2026-11-26-cir-two-time-laws",
+              "sha256": "795cd5feee91bb44bd02c47e328c6ce7a059bf748b1a17ae86fe932933474351",
+              "normalization": "notebook-article-v1"
+            }
+          ]
+        },
+        "relationships": {
+          "state": "reviewed",
+          "revision": "bc46f51f4582f40137d4945e474e39dd1167d33c",
+          "date": "2026-11-26",
+          "reviewer": "Codex and independent fresh-context medium reviewer",
+          "note": "New claim; relationships recorded.",
+          "next_action": null,
+          "claim_sha256": "0d63e5d7885fdd699d10dd71bb077b1d0d26eb1f392bc2215bb82f79cef3be58",
+          "value_sha256": "18e5a0381d40c93365962a9978f6f424aeda6f2d03d421fe51cd232f7dde9cd8",
+          "evidence": [
+            {
+              "target": "https://kbr.is-a.dev/math-research/branches/cir-heston-calibration/#entry-2026-11-26-cir-two-time-laws",
+              "sha256": "795cd5feee91bb44bd02c47e328c6ce7a059bf748b1a17ae86fe932933474351",
+              "normalization": "notebook-article-v1"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "lem:periodic-traveling-feedback",
+      "summary": "For traveling solutions of the frozen unit-Gaussian calibration on a spatial circle of any length with normalized positive finite-mean velocity distribution beta, all velocity populations are constant for every wave speed when the support ratio is at most 9. For two-point label laws, d=E_beta|1-w|/2<=1/2 also suffices at arbitrary ratio. For arbitrary positive finite-mean beta, at fixed period any nonconstant wave must have absolute wave speed in a bounded interval separated from zero, depending on the period and beta.",
+      "assessment": "Working proof. A fresh-context reviewer verified the moving-coordinate equation and positive renewal kernel, support-ratio and binary bounds, and both speed cutoffs for finite-mean velocity distributions, after correction of the reference time normalization.",
+      "record": "[Two-time prices, a terminal put and periodic traveling feedback in CIR calibration](https://kbr.is-a.dev/math-research/branches/cir-heston-calibration/#entry-2026-11-26-cir-two-time-laws)",
+      "mathematical_status": "working_proof",
+      "formalization": {
+        "status": "not_started",
+        "scope": "Informal proof or computation; no Lean verification.",
+        "references": [
+          "https://kbr.is-a.dev/math-research/branches/cir-heston-calibration/#entry-2026-11-26-cir-two-time-laws"
+        ],
+        "artifacts": []
+      },
+      "topics": [
+        "local-stochastic-volatility"
+      ],
+      "significance": {
+        "category": "route_specific",
+        "rationale": "Tests the previously open traveling obstruction at long spatial periods and identifies the required support contrast or intermediate speed; general stationary profiles and reachability still require separate arguments.",
+        "novelty": "not_claimed",
+        "publication_status": "not_applicable",
+        "references": [
+          "https://kbr.is-a.dev/math-research/branches/cir-heston-calibration/#entry-2026-11-26-cir-two-time-laws"
+        ],
+        "next_action": "Compare intermediate-speed high-contrast waves with the self-consistent renewal equation."
+      },
+      "reviews": {
+        "mathematical_status": {
+          "state": "reviewed",
+          "revision": "bc46f51f4582f40137d4945e474e39dd1167d33c",
+          "date": "2026-11-26",
+          "reviewer": "Codex and independent fresh-context medium reviewer",
+          "note": "Status checked against the entry and its verification gate.",
+          "next_action": null,
+          "claim_sha256": "d8f582f4211ea9e98c6a7921d50e40ff20811eda9243100bf5c5064602cf72a1",
+          "value_sha256": "758341548df3c608ddb89413e84e3bc8a6fa42d9577d3737bd5ec501464f7285",
+          "evidence": [
+            {
+              "target": "https://kbr.is-a.dev/math-research/branches/cir-heston-calibration/#entry-2026-11-26-cir-two-time-laws",
+              "sha256": "795cd5feee91bb44bd02c47e328c6ce7a059bf748b1a17ae86fe932933474351",
+              "normalization": "notebook-article-v1"
+            }
+          ]
+        },
+        "formalization": {
+          "state": "reviewed",
+          "revision": "bc46f51f4582f40137d4945e474e39dd1167d33c",
+          "date": "2026-11-26",
+          "reviewer": "Codex and independent fresh-context medium reviewer",
+          "note": "No Lean artifact.",
+          "next_action": null,
+          "claim_sha256": "d8f582f4211ea9e98c6a7921d50e40ff20811eda9243100bf5c5064602cf72a1",
+          "value_sha256": "7c3308ffbcce35fc07aee6a9c10f371b6c7f4b70b554282b6a779c242c87fcff",
+          "evidence": [
+            {
+              "target": "https://kbr.is-a.dev/math-research/branches/cir-heston-calibration/#entry-2026-11-26-cir-two-time-laws",
+              "sha256": "795cd5feee91bb44bd02c47e328c6ce7a059bf748b1a17ae86fe932933474351",
+              "normalization": "notebook-article-v1"
+            }
+          ]
+        },
+        "topics": {
+          "state": "reviewed",
+          "revision": "bc46f51f4582f40137d4945e474e39dd1167d33c",
+          "date": "2026-11-26",
+          "reviewer": "Codex and independent fresh-context medium reviewer",
+          "note": "Topics checked against the entry.",
+          "next_action": null,
+          "claim_sha256": "d8f582f4211ea9e98c6a7921d50e40ff20811eda9243100bf5c5064602cf72a1",
+          "value_sha256": "3c261e2b8878c99f4be1e44c7ee5ba7411c478b498977d889ebdce80a0d47ee0",
+          "evidence": [
+            {
+              "target": "https://kbr.is-a.dev/math-research/branches/cir-heston-calibration/#entry-2026-11-26-cir-two-time-laws",
+              "sha256": "795cd5feee91bb44bd02c47e328c6ce7a059bf748b1a17ae86fe932933474351",
+              "normalization": "notebook-article-v1"
+            }
+          ]
+        },
+        "significance": {
+          "state": "reviewed",
+          "revision": "bc46f51f4582f40137d4945e474e39dd1167d33c",
+          "date": "2026-11-26",
+          "reviewer": "Codex and independent fresh-context medium reviewer",
+          "note": "Significance assessed at this checkpoint.",
+          "next_action": null,
+          "claim_sha256": "d8f582f4211ea9e98c6a7921d50e40ff20811eda9243100bf5c5064602cf72a1",
+          "value_sha256": "25a2e02a756b5f61769a5047975c3762befaeb64a5b7cfe2a2e068893925109a",
+          "evidence": [
+            {
+              "target": "https://kbr.is-a.dev/math-research/branches/cir-heston-calibration/#entry-2026-11-26-cir-two-time-laws",
+              "sha256": "795cd5feee91bb44bd02c47e328c6ce7a059bf748b1a17ae86fe932933474351",
+              "normalization": "notebook-article-v1"
+            }
+          ]
+        },
+        "relationships": {
+          "state": "reviewed",
+          "revision": "bc46f51f4582f40137d4945e474e39dd1167d33c",
+          "date": "2026-11-26",
+          "reviewer": "Codex and independent fresh-context medium reviewer",
+          "note": "New claim; relationships recorded.",
+          "next_action": null,
+          "claim_sha256": "d8f582f4211ea9e98c6a7921d50e40ff20811eda9243100bf5c5064602cf72a1",
+          "value_sha256": "a366c9136f231c681aa81a2809215854d953c00e90bcea4d21ad788871f5e535",
+          "evidence": [
+            {
+              "target": "https://kbr.is-a.dev/math-research/branches/cir-heston-calibration/#entry-2026-11-26-cir-two-time-laws",
+              "sha256": "795cd5feee91bb44bd02c47e328c6ce7a059bf748b1a17ae86fe932933474351",
               "normalization": "notebook-article-v1"
             }
           ]
@@ -1038100,6 +1038560,181 @@
         "date": "2026-11-26",
         "reviewer": "Codex and independent fresh-context medium reviewer",
         "note": "The strict excursion threshold applies to stationary components of the frozen flow extracted from a defective cluster; the analytic rigidity argument concerns the wider frozen class."
+      }
+    },
+    {
+      "id": "lem:second-moment-calibration::depends_on::thm:calibrated-lattice-existence",
+      "type": "depends_on",
+      "source": {
+        "namespace": "current",
+        "id": "lem:second-moment-calibration",
+        "locator": null
+      },
+      "target": {
+        "namespace": "current",
+        "id": "thm:calibrated-lattice-existence",
+        "locator": null
+      },
+      "scope": "Uses the common scalar one-time spot marginal and the nonempty original solution class in the comparison.",
+      "evidence": [
+        "https://kbr.is-a.dev/math-research/branches/cir-heston-calibration/#entry-2026-11-26-cir-two-time-laws"
+      ],
+      "review_status": "reviewed",
+      "review": {
+        "revision": "bc46f51f4582f40137d4945e474e39dd1167d33c",
+        "date": "2026-11-26",
+        "reviewer": "Codex and independent fresh-context medium reviewer",
+        "note": "Uses the common scalar one-time spot marginal and the nonempty original solution class in the comparison."
+      }
+    },
+    {
+      "id": "thm:two-time-spot-uniqueness::depends_on::lem:second-moment-calibration",
+      "type": "depends_on",
+      "source": {
+        "namespace": "current",
+        "id": "thm:two-time-spot-uniqueness",
+        "locator": null
+      },
+      "target": {
+        "namespace": "current",
+        "id": "lem:second-moment-calibration",
+        "locator": null
+      },
+      "scope": "The class-wide two-time agreement yields common calibration fields and one-time joint laws prior to cutting and rejoining the histories.",
+      "evidence": [
+        "https://kbr.is-a.dev/math-research/branches/cir-heston-calibration/#entry-2026-11-26-cir-two-time-laws"
+      ],
+      "review_status": "reviewed",
+      "review": {
+        "revision": "bc46f51f4582f40137d4945e474e39dd1167d33c",
+        "date": "2026-11-26",
+        "reviewer": "Codex and independent fresh-context medium reviewer",
+        "note": "The class-wide two-time agreement yields common calibration fields and one-time joint laws prior to cutting and rejoining the histories."
+      }
+    },
+    {
+      "id": "thm:two-time-spot-uniqueness::cites::thm:spot-path-law-reconstruction",
+      "type": "cites",
+      "source": {
+        "namespace": "current",
+        "id": "thm:two-time-spot-uniqueness",
+        "locator": null
+      },
+      "target": {
+        "namespace": "current",
+        "id": "thm:spot-path-law-reconstruction",
+        "locator": null
+      },
+      "scope": "The earlier path projection required common full price path laws; the new criterion uses two spot times throughout the whole original class.",
+      "evidence": [
+        "https://kbr.is-a.dev/math-research/branches/cir-heston-calibration/#entry-2026-11-26-cir-two-time-laws"
+      ],
+      "review_status": "reviewed",
+      "review": {
+        "revision": "bc46f51f4582f40137d4945e474e39dd1167d33c",
+        "date": "2026-11-26",
+        "reviewer": "Codex and independent fresh-context medium reviewer",
+        "note": "The earlier path projection required common full price path laws; the new criterion uses two spot times throughout the whole original class."
+      }
+    },
+    {
+      "id": "lem:terminal-put-calibration::depends_on::lem:projected-clock-domination",
+      "type": "depends_on",
+      "source": {
+        "namespace": "current",
+        "id": "lem:terminal-put-calibration",
+        "locator": null
+      },
+      "target": {
+        "namespace": "current",
+        "id": "lem:projected-clock-domination",
+        "locator": null
+      },
+      "scope": "Time-space nonnegative forcing is obtained from domination of the projected variance by spot occupation for actual Gaussian clusters.",
+      "evidence": [
+        "https://kbr.is-a.dev/math-research/branches/cir-heston-calibration/#entry-2026-11-26-cir-two-time-laws"
+      ],
+      "review_status": "reviewed",
+      "review": {
+        "revision": "bc46f51f4582f40137d4945e474e39dd1167d33c",
+        "date": "2026-11-26",
+        "reviewer": "Codex and independent fresh-context medium reviewer",
+        "note": "Time-space nonnegative forcing is obtained from domination of the projected variance by spot occupation for actual Gaussian clusters."
+      }
+    },
+    {
+      "id": "lem:terminal-put-calibration::depends_on::lem:projected-equality-self-consistency",
+      "type": "depends_on",
+      "source": {
+        "namespace": "current",
+        "id": "lem:terminal-put-calibration",
+        "locator": null
+      },
+      "target": {
+        "namespace": "current",
+        "id": "lem:projected-equality-self-consistency",
+        "locator": null
+      },
+      "scope": "Zero projected deficit identifies the joint cluster as original after propagating the terminal put inequality back to the source.",
+      "evidence": [
+        "https://kbr.is-a.dev/math-research/branches/cir-heston-calibration/#entry-2026-11-26-cir-two-time-laws"
+      ],
+      "review_status": "reviewed",
+      "review": {
+        "revision": "bc46f51f4582f40137d4945e474e39dd1167d33c",
+        "date": "2026-11-26",
+        "reviewer": "Codex and independent fresh-context medium reviewer",
+        "note": "Zero projected deficit identifies the joint cluster as original after propagating the terminal put inequality back to the source."
+      }
+    },
+    {
+      "id": "lem:periodic-traveling-feedback::cites::lem:gaussian-feedback-barrier",
+      "type": "cites",
+      "source": {
+        "namespace": "current",
+        "id": "lem:periodic-traveling-feedback",
+        "locator": null
+      },
+      "target": {
+        "namespace": "current",
+        "id": "lem:gaussian-feedback-barrier",
+        "locator": null
+      },
+      "scope": "Compares the new moving-coordinate estimate at every period with the earlier short-period spectral result for fully space-time periodic flows.",
+      "evidence": [
+        "https://kbr.is-a.dev/math-research/branches/cir-heston-calibration/#entry-2026-11-26-cir-two-time-laws"
+      ],
+      "review_status": "reviewed",
+      "review": {
+        "revision": "bc46f51f4582f40137d4945e474e39dd1167d33c",
+        "date": "2026-11-26",
+        "reviewer": "Codex and independent fresh-context medium reviewer",
+        "note": "Compares the new moving-coordinate estimate at every period with the earlier short-period spectral result for fully space-time periodic flows."
+      }
+    },
+    {
+      "id": "lem:periodic-traveling-feedback::cites::thm:ancient-gaussian-calibration-profile",
+      "type": "cites",
+      "source": {
+        "namespace": "current",
+        "id": "lem:periodic-traveling-feedback",
+        "locator": null
+      },
+      "target": {
+        "namespace": "current",
+        "id": "thm:ancient-gaussian-calibration-profile",
+        "locator": null
+      },
+      "scope": "A nonflat time-dependent stationary profile is necessary for a defective cluster; the traveling family is one special class in that comparison.",
+      "evidence": [
+        "https://kbr.is-a.dev/math-research/branches/cir-heston-calibration/#entry-2026-11-26-cir-two-time-laws"
+      ],
+      "review_status": "reviewed",
+      "review": {
+        "revision": "bc46f51f4582f40137d4945e474e39dd1167d33c",
+        "date": "2026-11-26",
+        "reviewer": "Codex and independent fresh-context medium reviewer",
+        "note": "A nonflat time-dependent stationary profile is necessary for a defective cluster; the traveling family is one special class in that comparison."
       }
     }
   ],

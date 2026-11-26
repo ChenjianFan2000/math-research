@@ -1,0 +1,141 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Renewal bounds for periodic traveling Gaussian calibration profiles</title>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+<style>body{max-width:55rem;margin:2rem auto;padding:0 1rem;font:1.05rem/1.55 Georgia,serif}h1,h2{line-height:1.2}</style>
+</head><body><main>
+<h1>Renewal bounds for periodic traveling Gaussian calibration profiles</h1>
+<p>Fix a spatial period \(L>0\). Normalize the positive mark \(w\) by its mean and
+the total spatial intensity to one. Write \(\beta\) for the mark distribution, with
+\(\int w\,d\beta=1\). Use normalized spatial Haar measure \(dx/L\). After rescaling fast
+time by the constant \(a_*^2/2\), the frozen equation, including its own unit-width
+periodized Gaussian feedback, is</p>
+\[
+ \partial_s U_w=w\partial_{xx}(H U_w),\qquad
+ p=\int U_w\,d\beta,\quad q=\int w U_w\,d\beta,\qquad H=\frac{K*p}{K*q}.
+\]
+<p>Each population has spatial mass one. A traveling solution has all its
+populations and its feedback depending on \(x+cs\), with the same real speed \(c\).
+We allow finite positive population measures at the outset.</p>
+<p><strong>Theorem.</strong> At every period and every traveling speed, all populations
+are uniform if the speed labels are supported in \([\alpha,\gamma]\subset(0,\infty)\)
+with \(\gamma/\alpha\le9\). For a two-point label law it also suffices that
+\(d=\frac12\int|1-w|\,d\beta\le1/2\), regardless of the support ratio. For arbitrary
+positive label laws of finite mean and each fixed period, a nonconstant wave must have
+its absolute traveling speed in a bounded interval separated from zero. Explicit
+necessary bounds appear below. The restrictions concern the frozen wave. The CIR
+problem allows nonperiodic and nontraveling microscopic flows.</p>
+
+<h2>Renewal formula in a new spatial coordinate</h2>
+<p>Use \(x\) for the wave coordinate. The finite positive marginals \(p,q\) and the
+strictly positive smooth periodized kernel make \(H\) smooth and bounded above and
+below. Disintegrate the marked wave equation against the spatial-average label law.
+Using a countable dense set of smooth spatial tests gives, for almost every \(w\),
+the scalar equation \(cU_w'=w(HU_w)''\) in distributions. Integration once on
+the circle and the mass normalization give \(w(HU_w)'=c(U_w-1)\). Here the
+constant denotes Haar density one. In measure notation the derivative of \(HU_w\)
+is a finite signed measure. Taking its bounded-variation primitive shows that
+\(HU_w\) itself has a density of bounded variation, up to an additive constant
+density. Since \(H>0\), the right hand side is now a density, and \(HU_w\) is
+absolutely continuous. When \(c=0\) each \(U_w\) is proportional to \(1/H\).
+The mass normalization makes all of them identical, yielding \(q=p\),
+\(H=1\), and \(U_w=1\).</p>
+<p>For \(c\ne0\), set \(y(x)=\int_0^xH(z)^{-1}dz\), with transformed period
+\(B=y(L)\), inverse \(x(y)\), \(Z(y)=H(x(y))\), and
+\(F_w(y)=Z(y)U_w(x(y))\). The first-order equation becomes
+\(F_w'=(c/w)(F_w-Z)\). Its homogeneous equation has period multiplier
+\(\exp(cB/w)\ne1\), and its unique periodic solution is</p>
+\[
+ F_w(y)=\int_0^\infty e^{-u} Z(y+wu/c)\,du.
+\]
+<p>The sign of \(c\) specifies the orientation. Every \(F_w\) has the same
+spatial mean as \(Z\) in the new coordinate. If \(Z\) is nonconstant, the strictly
+positive exponential average lies strictly between \(z_- =\min Z\) and
+\(z_+=\max Z\) at each point. The formula is continuous jointly in \(w>0,y\),
+so both strict gaps are uniform on compact positive label intervals.</p>
+<p>Changing variables in the two convolutions uses \(dx=Z\,dy\). For each wave
+position \(x\), let \(A_x(w)\) be the average of \(F_w(y)\) under the probability
+on the \(y\)-circle whose density is proportional to \(K(x-x(y))\,dy\).
+The same normalization cancels in the two integrals. Thus</p>
+\[
+ H(x)=\frac{\int A_x(w)\,\beta(dw)}{\int w A_x(w)\,\beta(dw)},\qquad
+ z_-\le A_x(w)\le z_+.
+\]
+<p>This represents the input to each local Gaussian regression as averages of
+one common spatial function, with a positive weight shared by all labels.</p>
+
+<h2>Comparing two observation locations</h2>
+<p>For a positive bounded function \(A\) bounded away from zero write
+\(J(A)=\int A\,d\beta/\int wA\,d\beta\). Given two such functions \(A,D\),
+put \(S_t=D^{1-t}A^t\), \(0\le t\le1\).
+The derivative of \(\log J(S_t)\) is the difference between the averages
+of \(\log(A/D)\) under the probability proportional to \(S_t\,d\beta\) and
+its size bias proportional to \(wS_t\,d\beta\). For any law \(\lambda\) on
+\([\alpha,\gamma]\), of mean \(u\), the total variation distance from its size bias is
+\(E_\lambda[(w-u)_+]/u\). When \(\alpha&lt;\gamma\), the chord bound for the convex
+function \((w-u)_+\) gives an upper bound of
+\((\gamma-u)(u-\alpha)/(u(\gamma-\alpha))\).
+Its maximum occurs at \(u=\sqrt{\alpha\gamma}\), giving</p>
+\[
+ |\log J(A)-\log J(D)|
+ \le k\,\operatorname{osc}_{w}\log(A/D),\qquad
+ k=\frac{\sqrt\gamma-\sqrt\alpha}{\sqrt\gamma+\sqrt\alpha}.
+\]
+<p>For equal endpoints the label is constant and \(H=1\) directly. Otherwise,
+take \(A,D\) at a maximum and a minimum of \(H\). If \(r=z_+/z_->1\), the uniform
+strict gaps of the renewal formula show
+\(\operatorname{osc}_w\log(A/D)&lt;2\log r\). Thus \(\log r&lt;2k\log r\) whenever
+\(k>0\). A ratio \(\gamma/\alpha\le9\) gives \(2k\le1\), including the endpoint
+9. This rules out every nonconstant feedback in the stated range. Constant feedback
+gives \(U_w=1\) by the renewal formula and hence \(H=1\).</p>
+<p>For two labels \(0&lt;\alpha&lt;\gamma\) with masses \(\pi,\tau=1-\pi\) both
+positive, normalization gives \(\pi\alpha+\tau\gamma=1\), and
+\(d=\pi\tau(\gamma-\alpha)\). Write
+\(\phi(t)=(\pi t+\tau)/(\pi\alpha t+\tau\gamma)\). It is strictly increasing.
+The ratio \(t=A_x(\alpha)/A_x(\gamma)\) is strictly between \(1/r\) and \(r\)
+in a nonconstant wave. Thus \(r&lt;\phi(r)/\phi(1/r)\).
+The difference after bringing terms to the same side of this inequality has the
+factorization</p>
+\[
+ r(\pi\alpha r+\tau\gamma)(\pi+\tau r)
+ -(\pi r+\tau)(\pi\alpha+\tau\gamma r)
+ =(r-1)\big[\pi\alpha\tau(r-1)^2+(1-2d)r\big].
+\]
+<p>Its left side would have to be negative. In particular \(d>1/2\) is necessary,
+and \(\pi\alpha\tau(r-1)^2&lt;(2d-1)r\) further bounds the excursion.
+This also treats a rare extreme label when the total size-bias change is small.</p>
+
+<h2>Bounds on traveling speed for an unrestricted label law</h2>
+<p>Let \(k_0=\min K>0\), \(k_1=\max K\) for the Gaussian density relative to
+normalized Haar measure on the spatial circle. Write \(h_0=k_0/k_1\),
+\(h_1=k_1/k_0\), \(B_0=L/h_0\), and
+\(C_0=(h_1/k_0)\|K'\|_\infty(1+2d/h_0)\). We have \(h_0\le H\le h_1\),
+\(B\le B_0\). Set \(O=z_+-z_-\). Since
+\(f=p-q=H^{-1}\int(1-w)(F_w-Z)\,d\beta\) in matching coordinates,
+\(\|f\|_1\le 2dO/h_0\). Put \(Q=K*q\). The equality
+\((H-1)Q=K*f\) and \(\int f=0\) imply \(\min H\le1\le\max H\).
+Differentiating this equality and using \(Q\ge k_0\),
+\(\|Q'\|_\infty\le\|K'\|_\infty\), gives
+\(\|Z'\|_\infty=\|HH'\|_\infty\le C_0 O\).</p>
+<p>The renewal formula and \(\int_0^\infty u e^{-u}du=1\) bound
+\(\|F_w-Z\|_\infty\le O\min(1,C_0 w/|c|)\).
+Alternatively all \(F_w\) have the same spatial mean \(\bar Z\) and
+\(\|F_w'\|_\infty\le |c|O/w\). Hence
+\(\|F_w-\bar Z\|_\infty\le O\min(1,B_0 |c|/w)\).
+Replace the common reference \(Z\) by \(\bar Z\) in the integral for \(f\)
+without changing its value. If \(O>0\), apply
+\(O\le2\|H-1\|_\infty\le2\|f\|_\infty/k_0\) with either reference and cancel
+\(O\). Both necessary conditions follow:</p>
+\[
+ \int |1-w|\min(1,B_0|c|/w)\,d\beta\ \ge\ h_0 k_0/2,\qquad
+ \int |1-w|\min(1,C_0 w/|c|)\,d\beta\ \ge\ h_0 k_0/2 .
+\]
+<p>The first integral tends to zero as \(|c|\downarrow0\), and the second as
+\(|c|\to\infty\), by dominated convergence with the integrable bound \(|1-w|\).
+This restricts nonconstant waves of any period and finite-mean label law.
+The earlier periodic estimate covers all label distributions and all wave speeds
+for \(L\le\pi\), as well as periodic solutions with other time dependence.
+The comparison here leaves general time dependence, and intermediate speeds at
+large contrast and long period, open.
+<a href="../cir-observation-rigidity/feedback-barrier.html#short-period">Earlier periodic bound</a>.</p>
+</main></body></html>
