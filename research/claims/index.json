@@ -677291,6 +677291,121 @@
           ]
         }
       }
+    },
+    {
+      "id": "lem:gaussian-clock-energy",
+      "summary": "For the Gaussian-regularized CIR local stochastic volatility equation, write r_t(dx)=E[(V_t/M(t,X_t))1_{X_t in dx}]. The integral over t and x of (K_{b/sqrt(2)}*r_t)^2 is uniformly bounded for b>0 and 0<delta<=1. Every vague limit on (0,T) x R of dt r_t(dx) as b tends to zero has an L2 density.",
+      "assessment": "Working proof. A fresh-context medium reviewer passed the kernel estimate, independent-copy collision bound, symmetric identity and weak L2 passage. The estimate leaves identification of the conditional joint clock open.",
+      "record": "[Gaussian clock energy](https://kbr.is-a.dev/math-research/branches/cir-heston-calibration/#entry-2026-11-26-gaussian-clock-energy)",
+      "mathematical_status": "working_proof",
+      "formalization": {
+        "status": "not_started",
+        "scope": "Informal proof or computation; no Lean verification.",
+        "references": [
+          "branches/cir-heston-calibration/notebook.html#entry-2026-11-26-gaussian-clock-energy"
+        ],
+        "artifacts": []
+      },
+      "topics": [
+        "local-stochastic-volatility"
+      ],
+      "significance": {
+        "category": "route_specific",
+        "rationale": "An unconditional space-time density bound for the projected quadratic variation uses the true regularized dynamics and applies to all CIR parameters. It gives neither a self-consistent cluster nor uniqueness.",
+        "novelty": "not_claimed",
+        "publication_status": "not_applicable",
+        "references": [
+          "branches/cir-heston-calibration/notebook.html#entry-2026-11-26-gaussian-clock-energy"
+        ],
+        "next_action": "Use cutoff pair collisions to compare the limiting projected clock against the spot occupation measure."
+      },
+      "reviews": {
+        "mathematical_status": {
+          "state": "reviewed",
+          "revision": "7c3800d9f23ae945ff9fe8a72bc1280fdf9b8b48",
+          "date": "2026-11-26",
+          "reviewer": "Codex with fresh-context medium correctness review",
+          "note": "Status checked against the entry and its verification gate.",
+          "next_action": null,
+          "claim_sha256": "2f0b02b8ea409d3ecb594109d5ba07d3e1863ea7c8a453e45836c9365d2183f1",
+          "value_sha256": "758341548df3c608ddb89413e84e3bc8a6fa42d9577d3737bd5ec501464f7285",
+          "evidence": [
+            {
+              "target": "branches/cir-heston-calibration/notebook.html#entry-2026-11-26-gaussian-clock-energy",
+              "sha256": "68025f47d5919636e89725688ef3e1c304bd642d614c698a9c8e27d8f1f11b26",
+              "normalization": "notebook-article-v1"
+            }
+          ]
+        },
+        "formalization": {
+          "state": "reviewed",
+          "revision": "7c3800d9f23ae945ff9fe8a72bc1280fdf9b8b48",
+          "date": "2026-11-26",
+          "reviewer": "Codex with fresh-context medium correctness review",
+          "note": "No Lean artifact.",
+          "next_action": null,
+          "claim_sha256": "2f0b02b8ea409d3ecb594109d5ba07d3e1863ea7c8a453e45836c9365d2183f1",
+          "value_sha256": "ad3bf926b32cdd62acbabb120ef1624920d31023eccc01c36a5eaff87ee56586",
+          "evidence": [
+            {
+              "target": "branches/cir-heston-calibration/notebook.html#entry-2026-11-26-gaussian-clock-energy",
+              "sha256": "68025f47d5919636e89725688ef3e1c304bd642d614c698a9c8e27d8f1f11b26",
+              "normalization": "notebook-article-v1"
+            }
+          ]
+        },
+        "topics": {
+          "state": "reviewed",
+          "revision": "7c3800d9f23ae945ff9fe8a72bc1280fdf9b8b48",
+          "date": "2026-11-26",
+          "reviewer": "Codex with fresh-context medium correctness review",
+          "note": "Topics checked against the entry.",
+          "next_action": null,
+          "claim_sha256": "2f0b02b8ea409d3ecb594109d5ba07d3e1863ea7c8a453e45836c9365d2183f1",
+          "value_sha256": "3c261e2b8878c99f4be1e44c7ee5ba7411c478b498977d889ebdce80a0d47ee0",
+          "evidence": [
+            {
+              "target": "branches/cir-heston-calibration/notebook.html#entry-2026-11-26-gaussian-clock-energy",
+              "sha256": "68025f47d5919636e89725688ef3e1c304bd642d614c698a9c8e27d8f1f11b26",
+              "normalization": "notebook-article-v1"
+            }
+          ]
+        },
+        "significance": {
+          "state": "reviewed",
+          "revision": "7c3800d9f23ae945ff9fe8a72bc1280fdf9b8b48",
+          "date": "2026-11-26",
+          "reviewer": "Codex with fresh-context medium correctness review",
+          "note": "Significance assessed at this checkpoint.",
+          "next_action": null,
+          "claim_sha256": "2f0b02b8ea409d3ecb594109d5ba07d3e1863ea7c8a453e45836c9365d2183f1",
+          "value_sha256": "dfa230774556e19d92d3da18a433e19600411b7b44b5bf399c74bf145f609cc4",
+          "evidence": [
+            {
+              "target": "branches/cir-heston-calibration/notebook.html#entry-2026-11-26-gaussian-clock-energy",
+              "sha256": "68025f47d5919636e89725688ef3e1c304bd642d614c698a9c8e27d8f1f11b26",
+              "normalization": "notebook-article-v1"
+            }
+          ]
+        },
+        "relationships": {
+          "state": "reviewed",
+          "revision": "7c3800d9f23ae945ff9fe8a72bc1280fdf9b8b48",
+          "date": "2026-11-26",
+          "reviewer": "Codex with fresh-context medium correctness review",
+          "note": "New claim; relationships recorded.",
+          "next_action": null,
+          "claim_sha256": "2f0b02b8ea409d3ecb594109d5ba07d3e1863ea7c8a453e45836c9365d2183f1",
+          "value_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "evidence": [
+            {
+              "target": "branches/cir-heston-calibration/notebook.html#entry-2026-11-26-gaussian-clock-energy",
+              "sha256": "68025f47d5919636e89725688ef3e1c304bd642d614c698a9c8e27d8f1f11b26",
+              "normalization": "notebook-article-v1"
+            }
+          ]
+        }
+      }
     }
   ],
   "relationships": [
@@ -1034976,6 +1035091,11 @@
       "id": "random-matchings",
       "title": "Random matchings",
       "description": "Matchings of random point samples, transportation costs and the discrepancy bounds behind them."
+    },
+    {
+      "id": "local-stochastic-volatility",
+      "title": "Local stochastic volatility",
+      "description": "Weak solutions, calibration, conditional variance and limits of regularized local stochastic volatility equations."
     }
   ],
   "dependency_decisions": [

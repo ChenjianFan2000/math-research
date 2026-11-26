@@ -1,0 +1,114 @@
+{
+  "agent": "Codex",
+  "model": "GPT-6, reasoning setting unknown",
+  "total_instrumented_s": 865.5870205779997,
+  "exclusive_categories_s": {
+    "preparation": 257.3989259959999,
+    "mathematics": 608.1880945819998
+  },
+  "command_runs": 0,
+  "failed_or_timed_out_commands": 0,
+  "unfinished_commands": 0,
+  "scope": "Phases label observed work windows, not internal cognition or pure latency. Unexpected interruptions may remain mixed with the active phase. Tool windows include service overhead; overlapping intervals count once. Work after the final snapshot is excluded.",
+  "recovery_proxy": {
+    "version": 1,
+    "snapshot_unix_s": 1795659570.7782419,
+    "collection": "available",
+    "episodes": [
+      {
+        "episode": "42efcca9d18b4b2b936a77444f3d8b39",
+        "timing_session": "heston-path-rigidity",
+        "started_unix_s": 1795658457.994256,
+        "outcome": "work_phase:mathematics",
+        "elapsed_to_work_s": 253.31201593600008,
+        "largest_observation_gap_s": 204.42409467697144,
+        "emitted_reads": 7,
+        "emitted_bytes": 139755,
+        "unchanged_repeat_reads": 1,
+        "reads_seen_before_resume": 0,
+        "saved_only_operations": 0,
+        "read_observations": [
+          {
+            "at_unix_s": 1795658457.9964254,
+            "tool": "resume-part",
+            "selector_fingerprint": "a4f8ceab850c984079e82907dac7542ecc61d911f101d4f3c895213db4be6f10",
+            "content_fingerprint": "66058f89025f6280e36027afea82758d1352a6e772986bbfe27163dc89cea1b5",
+            "bytes": 27915,
+            "emitted": true,
+            "unchanged_repeat": false,
+            "seen_before_resume": false
+          },
+          {
+            "at_unix_s": 1795658462.5404634,
+            "tool": "resume-part",
+            "selector_fingerprint": "a4f8ceab850c984079e82907dac7542ecc61d911f101d4f3c895213db4be6f10",
+            "content_fingerprint": "66058f89025f6280e36027afea82758d1352a6e772986bbfe27163dc89cea1b5",
+            "bytes": 27915,
+            "emitted": true,
+            "unchanged_repeat": true,
+            "seen_before_resume": false
+          },
+          {
+            "at_unix_s": 1795658465.9223318,
+            "tool": "resume-part",
+            "selector_fingerprint": "a4c567bae21274b6b85b6b86292c9e53cb4fbdb5f12426b0f453222743888c14",
+            "content_fingerprint": "c94a3b4d3ee6b7a2b8f164a7ab8397d3b6f7f8d5fb85b9efff84f8ce19fbd209",
+            "bytes": 27924,
+            "emitted": true,
+            "unchanged_repeat": false,
+            "seen_before_resume": false
+          },
+          {
+            "at_unix_s": 1795658469.2059789,
+            "tool": "resume-part",
+            "selector_fingerprint": "d769df529c28c4d02ff06673386d258a4eab9e56ac54f13829065d85bccbffc4",
+            "content_fingerprint": "b9277868bfe2fb6b0f89aa79ced7c8721ad6181c866eb7a1524503a27bcff6df",
+            "bytes": 27978,
+            "emitted": true,
+            "unchanged_repeat": false,
+            "seen_before_resume": false
+          },
+          {
+            "at_unix_s": 1795658474.867428,
+            "tool": "resume-part",
+            "selector_fingerprint": "387940f65aa3f2c67061b884573d33bbd9174bee6464bdad5933e1218cdcbef9",
+            "content_fingerprint": "3175deabd5f2003c7239535b15030fadceb4febcaee7f6f0e0ecd328f5343447",
+            "bytes": 12253,
+            "emitted": true,
+            "unchanged_repeat": false,
+            "seen_before_resume": false
+          },
+          {
+            "at_unix_s": 1795658491.1903248,
+            "tool": "claim-search",
+            "selector_fingerprint": "0b7d1abb7347f6baaa4f25b35fa0c7e2cb160d779b7fd2a0e497bc18292deb70",
+            "content_fingerprint": "fc4588e8877ee64999605f03e9c6936d30f3176770796b8a6057f6e31c8f99b1",
+            "bytes": 8549,
+            "emitted": true,
+            "unchanged_repeat": false,
+            "seen_before_resume": false
+          },
+          {
+            "at_unix_s": 1795658695.6144195,
+            "tool": "claim-search",
+            "selector_fingerprint": "af354c5a4288c1e50d699ec876a8f590897263a54a9dda4e4297d220d4e18040",
+            "content_fingerprint": "aceede3f101b00ec50f2c9e51d92985ed38cc834662935ce1ddc586de7097396",
+            "bytes": 7221,
+            "emitted": true,
+            "unchanged_repeat": false,
+            "seen_before_resume": false
+          }
+        ],
+        "jobs_after_resume": []
+      }
+    ],
+    "session_tracked": true,
+    "unattributed_reads": 0,
+    "known_collection_failures": 0,
+    "scope": "An explicit resume command marks restoration, not necessarily compaction. Elapsed time includes idle time and excludes reading before the trigger. Repeat reads/commands are proxies, not wasted work or proof of lost reasoning. Shell reads, internal reconstruction and actual token usage are unobserved. Emitted payload bytes may be captured or truncated downstream. Unidentified streams have no attributed recovery duration."
+  },
+  "model_use": {
+    "measured": false,
+    "reason": "no rollout of the Codex thread was found"
+  }
+}

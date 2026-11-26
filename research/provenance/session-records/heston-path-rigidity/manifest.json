@@ -1,0 +1,12 @@
+[
+  {
+    "original_path": "logs/heston-path-rigidity.jsonl",
+    "archived_path": "session.jsonl.zst",
+    "sha256": "3e7aa90e103a97b0ccd4170492bf88c627821a6a5d76363af7d43747bf3d3bfc"
+  },
+  {
+    "original_path": "logs/heston-path-rigidity.summary.json",
+    "archived_path": "summary.json",
+    "sha256": "23568dd955e01e4376565f0332e7208ccced9f750f707c8e2e4fe54cec894c31"
+  }
+]

@@ -6,11 +6,11 @@
 </section>
 <section id="where-we-stand">
 <h2>Where we stand</h2>
-<p>The user supplies existence and uniqueness of each fixed regularization and tightness as both parameters vanish. Tightness yields a path cluster point. The conditional mean in the limiting generator and uniqueness over all original weak solutions both remain open.</p>
+<p>The user supplies well-posedness for each fixed regularization and joint path tightness. The <a href="#entry-2026-11-26-gaussian-clock-energy">two-copy estimate</a> gives square-integrable densities for limits of the projected normalized variance. Identification of a joint limiting generator with its own conditional mean and uniqueness over all original weak solutions both remain open.</p>
 </section>
 <section id="open-statements">
 <h2>Open statements</h2>
-<ol><li id="self-consistent-cluster">For every admissible input, some joint path cluster point of the stated Gaussian equations solves the equation with its own conditional mean.</li><li id="joint-law-uniqueness">For every admissible input, any two original weak solutions have identical joint laws on continuous path space.</li></ol>
+<ol><li id="self-consistent-cluster">For every admissible input, some joint path cluster point of the stated Gaussian equations solves the equation with its own conditional mean. The projected clock now has an integrability estimate for all inputs.</li><li id="joint-law-uniqueness">For every admissible input, any two original weak solutions have identical joint laws on continuous path space. This remains open.</li></ol>
 </section>
 <section id="remaining-route">
 <h2>The remaining route</h2>
@@ -18,16 +18,72 @@
 </section>
 <section id="proposed-next-step">
 <h2>Proposed next step</h2>
-<p>Test whether the joint forward equations give a coercive estimate on the conditional variance flux. Compare the two quadratic variations for a candidate cluster point. For a proposed contraction test its sign on positive conditional distributions with common spot marginal.</p>
+<p>On the identify-cluster route, localize the kernel identity with two variance cutoffs. Test whether the limiting projected clock is dominated by the spot occupation measure. Control the passage to the collision diagonal before removing the cutoffs; an inequality alone would still require a proof of equality and of conditional joint-flux identification.</p>
 </section>
 <section id="working-context">
 <h2>Working mathematical context</h2>
+<p>The projected normalized variance is the measure obtained by weighting the time marginal by \(V_t/M(t,X_t)\) and projecting onto the spot coordinate. Its Gaussian smoothing at standard deviation \(b/\sqrt{2}\) is controlled in space-time \(L^2\) by the <a href="#entry-2026-11-26-gaussian-clock-energy">clock energy estimate</a>.</p>
 <p>Fix \(T>0,\ x_0\in\mathbb R,\ v_0,\kappa,\theta,\nu>0,\ |\rho|<1\) and a smooth bounded \(a(t,x)\) with bounded derivatives and \(0<\underline a\le a\le\overline a\). Let \(dV=\kappa(\theta-V)dt+\nu\sqrt V\,dB\), \(dX=-a^2V/(2m)\,dt+a\sqrt{V/m}\,dW\), \(d\langle W,B\rangle=\rho\,dt\), with the stated deterministic initial point. For an original law \(m(t,x)=E[V_t\mid X_t=x]\) takes finite positive values at the observed state for almost all times and paths.</p><p>For a fixed regularization define \(\lambda_t(A)=P(X_t\in A)\), \(\gamma_t(A)=E[V_t1_{\{X_t\in A\}}]\). Replace \(m\) by \((K_b*\gamma_t+\delta v_0)/(K_b*\lambda_t+\delta)\), where \(K_b\) has Gaussian standard deviation \(b\). Limits are weak limits of laws on \(C([0,T];\mathbb R\times[0,\infty))\) under the uniform topology along deterministic \(b,\delta\downarrow0\). No spatial regularity, uniform lower bound for \(m\), or Feller restriction is part of the conjecture.</p>
 </section>
 <section id="formalization-gaps">
 <h2>Gaps identified by formalization</h2>
 <p>No formalization was assigned. No formal certificate of either open statement is recorded.</p>
 </section>
+<section id="lead-queue">
+<h2>Lead and bridge queue</h2>
+<p>Passed Outside leads and Absurd bridges and listed sub-ideas awaiting development, oldest first (FIFO), each sub-idea under the item it belongs to; rules in <code>tools/lead_queue.py</code>.</p>
+<ol>
+<li data-check="entry-2026-11-26-gaussian-clock-energy:s1" data-summary="Verify removal of the small-variance cutoff from the localized collision integral." data-queue="math"><a href="#entry-2026-11-26-gaussian-clock-energy">entry-2026-11-26-gaussian-clock-energy:s1</a> (check): Verify that the cutoff at small variance can be removed in the collision-scale estimate when the CIR process can reach zero.</li>
+<li data-idea="cutoff-clock-comparison" data-source="Two-copy collision estimate, 26 November 2026" data-after="entry-2026-11-26-gaussian-clock-energy" data-summary="Compare limiting clock and spot occupation with variance cutoffs and collision local time.">Test domination of the limiting projected variance clock by spot occupation using localized collision identities and two variance cutoffs before passing to zero variance.</li>
+<li data-idea="fixed-marginal-entropy" data-source="Unverified existence construction from the 26 November investigation" data-after="entry-2026-11-26-gaussian-clock-energy" data-summary="Test entropy and moment matching with both marginals fixed to construct an original weak solution.">Test a Galerkin scheme that fixes the Dupire and CIR marginals: for finitely many smooth product tests select the positive joint density by a bounded exponential tilt with row and column potentials, evolve its mixed moments by the original generator, and derive relative entropy dissipation. Audit existence of the moment ODE, control down to deterministic initial data, convergence to a nonlinear forward solution and path superposition. Even successful construction still needs a link to the specified Gaussian sequence.</li>
+<li data-idea="frozen-survival-comparison" data-source="Unverified uniqueness argument from the 26 November investigation" data-after="entry-2026-11-26-gaussian-clock-energy" data-summary="Compare integrated forward equations for common and distinct conditional means; check the zero boundary.">Work in price coordinates and integrate the forward equation over a price half-line. Test the energy of this survival function weighted by the common CIR density for two solutions with the same measurable conditional mean. Check velocity cutoffs at zero, the mixed term and the extension from densities to path laws. Then test the distinct-means error in the self-consistent comparison.</li>
+</ol>
+</section>
 <section id="research-record">
 <h2>Research record</h2>
-</section>
+
+<article id="entry-2026-11-26-gaussian-clock-energy" data-kind="research" data-route="identify-cluster" data-obligation="self-consistent-cluster" data-goal-progress="unchanged" data-claims="lem:gaussian-clock-energy">
+<h3>Gaussian clock energy</h3>
+<p class="entry-meta">Working proof. The projected normalized variance has a square-integrable density in every vanishing-bandwidth measure limit. <span data-generated="finish-turn-producer-v1">Produced by Codex (GPT-6, reasoning setting unknown).</span></p>
+<p><strong>General statement.</strong> The proposed estimate is lem:gaussian-clock-energy.</p>
+<p><strong>Shortest route.</strong> Test the Gaussian calibration identity for the occupation measure of the spot quadratic variation against itself.</p>
+<p><strong>Record comparison.</strong> The earlier scalar criterion in the conversation would identify a limit from equality of conditional regression energies. It assumed that equality. Here the intended estimate follows directly from the Gaussian identity and the dynamics of two independent copies.</p>
+<p><strong>Plainest bound.</strong> First bound the total mass of the projected clock, then test its smoothed density against itself.</p>
+<p><strong>New mathematics.</strong> For anchors at most one, the bandwidth-scale smoothing of the projected normalized variance has a uniform space-time square integral. Every vague limit of these measures on the open time strip along vanishing bandwidths has a square-integrable density.</p>
+<p><strong>Goal progress.</strong> Unchanged. Self-consistency of a path cluster remains open because lem:gaussian-clock-energy integrates out the variance coordinate. It controls a projected clock while the joint generator depends on the variance and its conditional mean at the spot, including through the mixed covariance.</p>
+<p><strong>Hypotheses, each with its step.</strong> Use the positive Gaussian kernel for the weighted integral identity, the drift equal to minus half the variance rate for the difference of two spot processes, and the positive lower and finite upper bounds on \(a\) to compare the actual rate with \(V/M\). Only the bounded first moment of the autonomous variance is used. The input CIR law supplies it at every time.</p>
+<p><strong>Degenerate cases.</strong> The proof divides by the regularized positive \(M\). It does not divide by the sample variance. The CIR boundary, \(\rho=0\), and the initial point mass cause no exception.</p>
+<p><strong>Nonvacuity.</strong> For \(T=1,x_0=0,v_0=\kappa=\theta=\nu=a=1,\rho=0\), the supplied regularized laws exist at every positive bandwidth and anchor. Here the mean variance is identically one. For \(\nu=2\) with the other data fixed, the CIR boundary is accessible and the same first moment applies. <strong>Plainest bound.</strong> In both instances the cell estimate bounds the total mass by the absolute kernel constant plus one. It gives no space-time density bound without the collision and symmetrization steps.</p>
+<p><strong>Baseline.</strong> Uniform first moments give bounded total mass for the projected clock. A point mass illustrates how little that fact alone controls. The estimate gives an \(L^2(dt\,dx)\) density on the open time strip for each vague limit at vanishing bandwidth and anchors at most one.</p>
+<h4>Statement and proof</h4>
+<p><strong>Lemma.</strong> Write \(p_t=\mathop{\rm Law}(X_t)\), \(q_t(A)=E[V_t1_{\{X_t\in A\}}]\), \(M=(K_b*q_t+\delta v_0)/(K_b*p_t+\delta)\), and \(r_t(dx)=q_t(dx)/M(t,x)\) under a fixed regularized joint law. Uniformly over \(b>0,\,0<\delta\le1\),</p>
+<p>\[\int_0^T\!\int (K_{b/\sqrt 2}*r_t)^2\,dx\,dt\le C.\]</p>
+<p>For a sequence with \(b\downarrow0\), any vague limit of \(dt\,r_t(dx)\) on \((0,T)\times\mathbb R\) has an \(L^2\) density with the same squared-norm bound.</p>
+<p><strong>Proof.</strong> Suppress \(t\) in a convolution. For any finite nonzero positive measure \(\xi\), the integral of \(K_b(x-y)/(K_b*\xi)(x)\) against \(\xi(dx)\) is bounded by an absolute constant, uniformly in \(y,b\). Partition into intervals \([y+kb,y+(k+1)b)\). On each nonempty interval the denominator is at least \(c\xi(I)/b\), and the numerator is bounded by \(b^{-1}\) times a summable Gaussian tail in \(k\). Consequently \(\int dr\le C+\int dq/v_0\), by splitting the numerator \(K_b*p+\delta\) of the reciprocal estimator. The CIR mean is \(\theta+(v_0-\theta)e^{-\kappa t}\), so the mass bound is uniform in time and in both regularization parameters.</p>
+<p>Let \(X',V'\) be an independent copy and \(A=a(t,X)^2V/M(t,X)\), with \(A'\) defined in the copy. The difference \(Y=X-X'\) has drift \(-(A-A')/2\) and variance rate \(A+A'\). Put \(\psi_e=K_e*|\cdot|\). Then \(|\psi'_e|\le1\), \(\psi_e''=2K_e\) and \(\psi_e(Y_T)-\psi_e(0)\le|Y_T|\). Taking expectations in Itô's formula gives</p>
+<p>\[\int_0^T E[K_e(Y)(A+A')]\,dt\le E|Y_T|+\tfrac12 E\int_0^T(A+A')\,dt.\]</p>
+<p>Both terms are uniformly bounded by the mass estimate and the martingale isometry. Independence and \(a\ge\underline a\) give \(\int_0^T\!\int (K_e*p_t)\,dr_t\,dt\le C\) for every \(e>0\).</p>
+<p>The defining relation for the Gaussian estimator reads \((K_b*p+\delta)M=K_b*(M r)+\delta v_0\). Divide by \(M\), integrate against \(r\), and average this equality with the expression with integration variables interchanged. This gives the exact identity</p>
+<p>\[\int(K_b*p+\delta)\,dr-\int(K_b*r)\,dr=\frac12\iint K_b(x-y)\frac{(M(x)-M(y))^2}{M(x)M(y)}\,r(dx)r(dy)+\delta v_0\int M^{-1}\,dr.\]</p>
+<p>At fixed positive parameters the estimator is bounded above and below by finite positive constants since the Gaussian is bounded, \(q(\mathbb R)\) is finite and \(\delta>0\). Thus these manipulations are integrable. By positivity, the collision bound at \(e=b\) now bounds \(\int_0^T\int(K_b*r)\,dr\,dt\). The Gaussian semigroup gives the claimed squared norm exactly. Finally, convolution of a compactly supported continuous test function in the space variable converges uniformly to that function, and the time-integrated mass of \(r\) is bounded. The smoothed and unsmoothed measures therefore have the same vague subsequential limits. Weak compactness in \(L^2\) gives the density assertion.</p>
+<p><strong>Remaining issue.</strong> The positive double integral in the identity is bounded. Its convergence to zero has not been proved. The clock estimate also does not determine the conditional distribution of \(V\) at a prescribed spot, even if the limiting projected clock happens to be known.</p>
+<p><strong>Record search.</strong> Searched Heston, CIR, McKean–Vlasov, calibration, conditional expectation, quadratic variation, martingale and Gaussian regression. Closest broad matches concern finite-dimensional Gaussian sums or matching, and the exact-term scan of the registry and historical index for clock energy and collision local time yielded no instance used here.</p>
+<h4>Reviewer's suggestions, unverified</h4>
+<ul><li>The reviewer suggested separating vanishing of the double integral at fixed positive bandwidth from its asymptotic vanishing. At vanishing bandwidth a smooth nonconstant function can have a small local difference. <strong>Record.</strong> Searches for kernel oscillation and Gaussian regression in the project found no applicable stochastic calibration result.</li>
+<li>The reviewer proposed testing the estimator on a conditional mean oscillating on exactly the kernel bandwidth. The tail estimates and any transfer to a solution of the dynamics require separate arguments. <strong>Record.</strong> Searches for conditional variance, oscillatory regression and Gaussian clock energy yielded no applicable project result.</li></ul>
+<p><strong>Verification gate.</strong> The fresh-context medium reviewer checked the uniform cell bound, the Itô collision estimate, kernel symmetrization, the half-variance convolution and weak compactness on the open time strip. Verdict: pass. <strong>Process audit.</strong> The reviewer compared the title and the unchanged goal assessment with the proof, found no scope issue, and reported strength count zero.</p>
+<p><strong>Process assessment.</strong> The review found no mathematical error. The clock measures this investigation after notebook setup; preceding restoration and preparation are outside its interval. <strong>Meta.</strong> The update to research/branches/cir-heston-calibration/notebook.html places the projected estimate under the open identification question, so its scope is visible to the next researcher. <strong>Prevention.</strong> No agent mistake was found in the reviewed proof. The two stable open statements in research/branches/cir-heston-calibration/notebook.html record the distinction that the reviewer checked.</p>
+<h4>Sub-ideas</h4>
+<ul><li data-sub="check" data-queue="math" data-parent="idea:cutoff-clock-comparison" data-summary="Verify removal of the small-variance cutoff from the localized collision integral.">Verify that the cutoff at small variance can be removed in the collision-scale estimate when the CIR process can reach zero.</li></ul>
+<div data-generated="finish-turn-timing-v1" class="timing-report" data-session="heston-path-rigidity">
+<table class="timing-table">
+<caption>Measured timing</caption>
+<thead><tr><th scope="col">Measured category</th><th scope="col">Elapsed</th></tr></thead>
+<tbody>
+<tr><th scope="row">Total instrumented interval</th><td class="elapsed"><strong>14 min 25.59 s</strong></td></tr>
+<tr><td>Mathematical reasoning and proof writing</td><td class="elapsed">10 min 8.19 s</td></tr>
+<tr><td>Preparation and checkpoint work</td><td class="elapsed">4 min 17.40 s</td></tr>
+</tbody></table>
+<p class="timing-note">Through final snapshot; overlapping time counted once.</p>
+</div>
+</article></section>
