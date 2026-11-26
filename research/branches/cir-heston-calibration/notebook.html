@@ -6,7 +6,7 @@
 </section>
 <section id="where-we-stand">
 <h2>Where we stand</h2>
-<p>The <a href="#entry-2026-11-26-calibrated-lattice-existence">original solution set is nonempty and weakly compact</a> for every admissible input. Gaussian coefficient substitution using each original law’s own marginals has uniformly vanishing error on this set. Whether an exact Gaussian path cluster belongs to it remains open; the <a href="#entry-2026-11-26-gaussian-annulus-calibration">two-bandwidth criterion</a> detects that membership. Uniqueness over all original weak solutions remains open.</p>
+<p>The <a href="#entry-2026-11-26-calibrated-lattice-existence">original solution set is nonempty and weakly compact</a> for every admissible input, with uniform Gaussian coefficient substitution on its own laws. <a href="#entry-2026-11-26-physical-gaussian-score">After the regularization limit</a>, the two-bandwidth loss on an initial interval of length \(\tau\) is at most \(C_m\tau^m\) for each fixed \(m>0\). Membership of a Gaussian cluster still requires <a href="#entry-2026-11-26-gaussian-annulus-calibration">vanishing loss over the full interval</a>. Uniqueness among all original joint laws remains open.</p>
 </section>
 <section id="open-statements">
 <h2>Open statements</h2>
@@ -18,7 +18,7 @@
 </section>
 <section id="proposed-next-step">
 <h2>Proposed next step</h2>
-<p>Compare a Gaussian martingale problem with coefficients evaluated on an original solution to the exact Gaussian fixed point. Derive the dependence of the comparison on b and the anchor, and test whether it controls the bandwidth loss before the first putative positive deficit.</p>
+<p>Test the signed physical score identity on a fixed positive-time cylinder, with positive velocity tilts and the actual correlated CIR generator. Determine whether cancellation can control the unweighted score square when the variance has a nondegenerate conditional law.</p>
 </section>
 <section id="working-context">
 <h2>Working mathematical context</h2>
@@ -33,7 +33,9 @@
 <h2>Lead and bridge queue</h2>
 <p>Passed Outside leads and Absurd bridges and listed sub-ideas awaiting development, oldest first (FIFO), each sub-idea under the item it belongs to; rules in <code>tools/lead_queue.py</code>.</p>
 <ol>
-<li data-check="entry-2026-11-26-gaussian-clock-energy:s1" data-summary="Verify removal of the small-variance cutoff from the localized collision integral." data-queue="math"><a href="#entry-2026-11-26-gaussian-clock-energy">entry-2026-11-26-gaussian-clock-energy:s1</a> (check): Verify that the cutoff at small variance can be removed in the collision-scale estimate when the CIR process can reach zero.</li>
+<li data-check="entry-2026-11-26-gaussian-clock-energy:s1" data-summary="Verify removal of the small-variance cutoff from the localized collision integral." data-queue="math"><a href="#entry-2026-11-26-gaussian-clock-energy">entry-2026-11-26-gaussian-clock-energy:s1</a> (check): Verify that the cutoff at small variance can be removed in the collision-scale estimate when the CIR process can reach zero.<ul>
+<li data-check="entry-2026-11-26-physical-gaussian-score:s1" data-summary="Test velocity tilts in the physical Gaussian score balance on an interior time interval." data-queue="math"><a href="#entry-2026-11-26-physical-gaussian-score">entry-2026-11-26-physical-gaussian-score:s1</a> (check): Test a velocity-tilted version of the physical balance on a positive-time interval and track derivatives of the tilt in the mixed generator. The resulting sign must be checked for the original variance factor and jointly varying Gaussian laws.</li>
+</ul></li>
 <li data-idea="cutoff-clock-comparison" data-source="Two-copy collision estimate, 26 November 2026" data-after="entry-2026-11-26-gaussian-clock-energy" data-summary="Compare limiting clock and spot occupation with variance cutoffs and collision local time.">Test domination of the limiting projected variance clock by spot occupation using localized collision identities and two variance cutoffs before passing to zero variance.</li>
 <li data-idea="fixed-marginal-entropy" data-source="Unverified existence construction from the 26 November investigation" data-after="entry-2026-11-26-gaussian-clock-energy" data-summary="Test entropy and moment matching with both marginals fixed to construct an original weak solution.">Test a Galerkin scheme that fixes the Dupire and CIR marginals: for finitely many smooth product tests select the positive joint density by a bounded exponential tilt with row and column potentials, evolve its mixed moments by the original generator, and derive relative entropy dissipation. Audit existence of the moment ODE, control down to deterministic initial data, convergence to a nonlinear forward solution and path superposition. Even successful construction still needs a link to the specified Gaussian sequence.</li>
 <li data-idea="frozen-survival-comparison" data-source="Unverified uniqueness argument from the 26 November investigation" data-after="entry-2026-11-26-gaussian-clock-energy" data-summary="Compare integrated forward equations for common and distinct conditional means; check the zero boundary.">Work in price coordinates and integrate the forward equation over a price half-line. Test the energy of this survival function weighted by the common CIR density for two solutions with the same measurable conditional mean. Check velocity cutoffs at zero, the mixed term and the extension from densities to path laws. Then test the distinct-means error in the self-consistent comparison.</li>
@@ -613,6 +615,438 @@ Write \(p(t,x)\,dt\,dx\) for limiting spot occupation and \(m(t,x)=E[V_t\mid X_t
 <tr><td>Marked reading and review windows</td><td class="elapsed">2.46 s</td></tr>
 <tr><td>Mathematical reasoning and proof writing</td><td class="elapsed">11 min 35.50 s</td></tr>
 <tr><td>Preparation and checkpoint work</td><td class="elapsed">3 min 53.38 s</td></tr>
+</tbody></table>
+<p class="timing-note">Through final snapshot; overlapping time counted once.</p>
+</div>
+</article>
+<article id="entry-2026-11-26-physical-gaussian-score" data-kind="research" data-obligation="self-consistent-cluster" data-goal-progress="unchanged" data-route="identify-cluster" data-check="entry-2026-11-26-gaussian-clock-energy:s1" data-claims="lem:physical-gaussian-score-balance lem:gaussian-initial-bandwidth-loss lem:raw-noisy-regression-interpolation">
+<h3>Physical-time control of Gaussian regression at two bandwidths</h3>
+<p class="entry-meta">Working proof. The limiting Gaussian regression loss on the initial interval is bounded by every fixed positive power of its length, with a power-dependent constant. <span data-generated="finish-turn-producer-v1">Produced by Codex (GPT-6, reasoning setting unknown).</span></p>
+<p><strong>General statement.</strong> With deterministic initial state and all admissible model parameters, lem:physical-gaussian-score-balance proves \(\limsup_n L_n[0,\tau]\le C_{m,\lambda,\Lambda}\tau^m\) for every fixed \(m&gt;0\) and \(0&lt;\tau\le1\wedge T\). The limit in both regularization parameters is taken at fixed physical time. lem:raw-noisy-regression-interpolation gives the quantitative change of Gaussian observations used in the induction. For every fixed \(B&gt;0\), lem:gaussian-initial-bandwidth-loss computes \(\lim_n b_n^{-4}L_n[0,Bb_n^2]\) for the same laws.</p>
+<p><strong>Shortest route.</strong> Apply the joint generator to the two Gaussian-smoothed moments themselves and differentiate their quotient energy in physical time. Estimate its unsigned part using the deterministic initial variance.</p>
+<p><strong>Chosen.</strong> The initial point and the small-variance cutoff at the head of the queue both matter for this estimate. At the user's request we test the step using convergence arguments from geometric flows, dispersive equations, kinetic theory, filtering and molecular dynamics.</p>
+<p><strong>Owed attempt.</strong> The preceding <a href="#entry-2026-11-26-calibrated-lattice-existence">original existence proof</a> left the comparison between a law with a small Gaussian generator residual and a true fixed point. The comparison below identifies the price displacement divided by bandwidth as a cost. We also test the Gaussian equations directly, including inputs where the variance can hit zero.</p>
+<p>The <a href="#entry-2026-11-26-projected-clock-domination">projected-clock proof</a> asked to “Test the opposite comparison by introducing a second velocity weight in the collision formula”. The <a href="#entry-2026-11-26-projected-equality-self-consistency">equality proof</a> asked to “Test the sign of the evolution of the Gaussian conditional-mean oscillation”. The <a href="#entry-2026-11-26-gaussian-annulus-calibration">two-width proof</a> asked to “examine whether time evolution on intervals of length” \(b_n^2\) excludes a nonconstant regression. The deterministic starting state permits this last calculation directly. The later-time signed product retains a separate velocity-weighted term.</p>
+<p><strong>Record comparison.</strong> lem:gaussian-annulus-calibration obtains the localized time derivative of the squared regression and leaves its covariance term without a sign. lem:projected-clock-domination gives moments of the velocity divided by the regularized mean. lem:gaussian-clock-energy controls a smoothed clock square without a decay rate for the loss. lem:projected-equality-self-consistency proves that a zero-deficit Gaussian joint path limit is an original solution. Here integration by parts in space and the clock moments yield a signed estimate uniform in both widths, and the small-time rescaling computes a coefficient before choosing any path cluster.</p>
+<p><strong>New mathematics.</strong> A signed physical score balance gives an initial cubic estimate. Gaussian changes of observation and high-order finite differences transfer a wider loss to the raw conditional regression. Iteration on rescaled polynomial velocity marks and on the unmarked spot entropy gives every finite power of the initial-interval length after the regularization limit. A coupled Brownian scaling computes the leading coefficient when the physical horizon itself scales as the squared input bandwidth.</p>
+<p><strong>Goal progress.</strong> Unchanged for self-consistent cluster membership on the full time interval. The initial-interval estimate leaves the loss on a fixed interior interval uncontrolled. Uniqueness of original joint laws also remains open.</p>
+<p><strong>Hypotheses, each with its step.</strong> The deterministic positive starting variance gives all positive centered small-time moments. Positive CIR parameters give a clock moment above one even at attainable zero. Smooth bounded positive local volatility justifies the generator and the Lipschitz comparison between a raw and a noisy spot. The correlation enters the joint bracket and the explicit initial-layer coefficient.</p>
+<p><strong>Degenerate cases.</strong> For lem:gaussian-initial-bandwidth-loss the leading coefficient vanishes at zero correlation. For lem:physical-gaussian-score-balance a CIR shape below one still permits a clock moment strictly above one and below one plus the shape. Both conclusions allow arbitrary joint rates of decrease of the bandwidth and anchor. In lem:raw-noisy-regression-interpolation a deterministic price is allowed, the raw value uses the canonical convolution ratio even at an atom, and zero comparison loss gives zero interpolation error by sending the extrapolation step to zero.</p>
+<p><strong>Nonvacuity.</strong> Take the constant local volatility and all positive parameters equal to one except the vol-of-vol, which is two. With correlation one half the CIR shape is one half and the explicit initial-layer coefficient is strictly positive. At zero correlation the same expression vanishes. <strong>Plainest bound.</strong> Conditional projection bounds the pointwise loss by the variance of the CIR factor, giving an integrated bound of order tau squared. The physical balance gives order tau cubed after taking the bandwidth limit.</p>
+<p><strong>Baseline.</strong> lem:gaussian-annulus-calibration tests each path limit by a vanishing full-interval loss. lem:projected-clock-domination controls the positive clock moments needed for that test. For either correlation in the witness lem:gaussian-clock-energy supplies the same type of square-integrability bound and lem:projected-equality-self-consistency would establish self-consistency of a Gaussian path limit upon proof of zero deficit. <strong>Composed.</strong> At each correlation lem:gaussian-clock-energy bounds the smoothed clock and lem:projected-clock-domination gives a moment above one and the nonnegative limiting deficit. Applying lem:gaussian-annulus-calibration separately on both inputs characterizes a zero-loss cluster and lem:projected-equality-self-consistency then identifies that cluster as an original solution. These conditional implications leave the order of the short-time loss undetermined. An upper bound on the limiting projected flux alone also leaves the positive-time error undetermined.</p>
+<h4>Statement and proof on the stated Gaussian equations</h4>
+<p>Write \(I_{n,t}(h)=E[(E[V_t\mid X_t+hG])^2]\) where the expectation uses the actual \(P_{b_n,\delta_n}\), \(G\) is an independent standard normal, and \(h\) is an observation width. For \(0&lt;\lambda&lt;\Lambda\) put \(L_n[0,\tau]=\int_0^\tau[I_{n,t}(\lambda b_n)-I_{n,t}(\Lambda b_n)]dt\). This is the time integral of a squared difference under nested observations. First establish centered short-time moments and the exact calculation for \(\tau=Bb_n^2\), then bound the signed physical balance and deduce \(\limsup_n L_n[0,\tau]\le C_{\lambda,\Lambda}\tau^3\) for \(0&lt;\tau\le\min(1,T)\).</p>
+<p><strong>Initial physical-time layer.</strong> Fix \(0&lt;\lambda&lt;\Lambda\), \(B&gt;0\),
+\(b=b_n\downarrow0\), and the given \(\delta_n\downarrow0\). Write \(a_0=a(0,x_0)\),
+\(d=\nu\sqrt{v_0}\), \(C=(\rho a_0d)^2\). Take \(G\) standard Gaussian independent of
+the regularized solution. For
+\(I_{n,t}(h)=E[(E[V_t^n\mid X_t^n+hG])^2]\), the actual regularized laws satisfy
+\[
+ \lim_{n\to\infty}b^{-4}\int_0^{B b^2}
+    [I_{n,t}(\lambda b)-I_{n,t}(\Lambda b)]\,dt
+ = C\int_0^B u^2\left(\frac1{a_0^2u+\lambda^2}
+                      -\frac1{a_0^2u+\Lambda^2}\right)du .
+\]
+The coefficient is positive whenever \(\rho\ne0\). Thus this part of the loss is exactly
+of order \(b^4\) for correlated drivers and is \(o(b^4)\) at zero correlation. It does
+not identify the loss on any fixed positive-time interval.</p>
+
+<p>Here and below estimates hold for all the regularizations. CIR moments and the
+Burkholder–Davis–Gundy inequality give \(E|V_t-v_0|^k\le C_k t^{k/2}\) for
+\(k\ge2\) and \(t\le T\). The Gaussian cell estimate and Jensen give
+\(E|M_n(t,X_t)-v_0|^k\le C E|V_t-v_0|^k\). In fact the anchored numerator after
+subtracting \(v_0\) has mark \(v-v_0\), and the normalized Gaussian averaging
+operator is uniformly bounded on \(L^1(p_t)\) by the cell estimate.
+Set \(R=V/M_n\) at the observed spot and \(\alpha=2\kappa\theta/\nu^2\).
+For \(1\le l&lt;1+\alpha\), on \(M_n\ge v_0/2\) use
+\(|R-1|\le 2|V-M_n|/v_0\). On the complement apply Hölder with any
+\(l&lt;s&lt;1+\alpha\), the uniform bound \(E R^s\le C_s\), and the arbitrarily high
+power in \(P(M_n&lt;v_0/2)\le C_k t^{k/2}\). This proves
+\[
+ E|R-1|^l\le C_l t^{l/2}.
+\]
+The same good-set bound uses \(|\sqrt R-1|\le |R-1|\), while the bad-set estimate
+uses \(E R^s\) with \(l/2&lt;s&lt;1+\alpha\). Thus
+\(E|\sqrt R-1|^l\le C_l t^{l/2}\) for \(2\le l&lt;2(1+\alpha)\).</p>
+
+<p>Writing \(X-x_0=N-J/2\) for its martingale and its bracket \(J=\int a^2R\,dt\)
+gives \(E|N_t|^2+E J_t=O(t)\). Boundedness and Lipschitz continuity of \(a\),
+together with \(\min(J_t^2,1)\le J_t\), give \(E|a(t,X_t)-a_0|^2=O(t)\).
+Consequently
+\[
+ E\sup_{s\le t}|X_s-x_0-a_0W_s|\le Ct,\qquad
+ E\sup_{s\le t}|V_s-v_0-dB_s|^2\le Ct^2 .
+\]
+For the second inequality use \(|\sqrt V-\sqrt{v_0}|\le|V-v_0|/\sqrt{v_0}\)
+and the square-integrable CIR drift. Hence with
+\(W^b_u=W_{b^2u}/b,\ B^b_u=B_{b^2u}/b\), the rescaled state
+\(((X_{b^2u}-x_0)/b,(V_{b^2u}-v_0)/b)\) differs from
+\((a_0W^b_u,dB^b_u)\) by \(o_P(1)\) uniformly for \(u\le B\), with uniformly
+integrable squared rescaled velocity marks.</p>
+
+<p>At \(t=b^2u\), the noise in the rescaled spot observation has fixed width
+\(\lambda\). For convergent input laws with uniformly integrable squared marks,
+their Gaussian-observation regression energies converge at this fixed positive width.
+Indeed the Gaussian convolutions of the spot measure and the signed mark measure
+converge locally uniformly, by truncation of the mark and bounded Lipschitz Gaussian
+translates. The limiting denominator is strictly positive. Jensen bounds the tail of
+the energy by the squared mark on the event that the noisy observation is outside a
+compact interval, and the observations are tight. The Gaussian regression of \(dB_u\)
+on \(a_0W_u+\lambda G\) has explained variance
+\(C u^2/(a_0^2 u+\lambda^2)\). Subtracting the deterministic mean \(EV_t\) does
+not change the difference of the two energies. After division by \(b^2\) that
+difference is bounded by \(b^{-2}\operatorname{Var}(V_{b^2u})\le C' u\).
+Integration in \(u\) gives the asserted limit.</p>
+
+<p>The CIR moment input for all Feller ratios is recorded by Christoph Reisinger and
+Maria Olympia Tsianni in <a href="https://arxiv.org/html/2504.14343#S2.SS2">Lemma 1
+of their calibrated Heston particle-system analysis</a>. The leading coefficient above
+comes from the coupled small-time approximation and Gaussian regression.</p>
+
+<p><strong>Physical-time score balance at general observation widths.</strong> Distinguish
+the Gaussian observation width \(h&gt;0\) from the width defining \(M_n\) in the dynamics.
+For \(f\in C_c^\infty((0,\infty))\) or \(f(v)=v\), write \(U_f=E[f(V_t)\mid Z]\),
+\(N=(X_t-Z)/h\), \(S_f=E[(f(V_t)-U_f)N\mid Z]\),
+and \(T_f=E[A(f(V_t)-U_f)N\mid Z]\), with \(Z,A\) as defined below. Then for any
+\(\phi\in C_c^\infty((0,T)\times\mathbb R)\),
+\[
+ \left|\int_0^T E[\phi(t,Z) S_f T_f]\,dt\right|\le C_{\phi,f}h,\qquad 0&lt;h\le1.
+\]
+The bound holds for every regularized law, with one constant for all bandwidth and anchor
+parameters. By polarization it gives the same order for \(S_fT_g+S_gT_f\).
+An auxiliary observation \(Z\) can be sampled separately at each time in all these identities.</p>
+
+<p>
+Suppress \(n\). Set \(Z=X_t+hG\), let \(P(t,z)\) be its density, \(U=E[V_t\mid Z=z]\),
+\(A=a(t,X_t)^2 V_t/M_n(t,X_t)\), \(J=\rho\nu a(t,X_t)V_t/\sqrt{M_n(t,X_t)}\),
+\(\bar A=E[A\mid Z=z]\), and \(B=\operatorname{Cov}(V_t,A\mid Z=z)\).
+All distributions below include time integration. Convolving the forward equations
+with the fixed Gaussian gives, for \(D=\partial_{zz}+\partial_z\),
+\[
+ P_t=\tfrac12 D(P\bar A),\qquad
+ (PU)_t=\tfrac12 D(P E[AV_t\mid Z=z])-\partial_z(P E[J\mid Z=z])
+                +\kappa P(\theta-U).
+\]
+For each actual regularized law these smoothed quantities are absolutely continuous in
+time on compact spatial sets. At fixed \(h\) their needed spatial derivatives exist,
+and \(P\) has a positive minimum on every compact cylinder. Multiply by \(-U^2\) and
+\(2U\), respectively, and integrate by parts. With unit spatial weight the identity is
+\[
+ \frac{d}{dt}\int P U^2 dz
+ =-\int P\bar A\,U_z^2 dz+\int P B(U_{zz}-U_z)dz
+   +2\int P E[J\mid Z=z]U_z\,dz+2\kappa(\theta EV_t-I_{n,t}(h)).
+\]
+One can first use smooth spatial cutoffs and then exhaust the line. Indeed if
+\(N=(X_t-Z)/h=-G\), differentiation of the Gaussian convolutions gives the scores
+\[
+ hU_z=E[(V_t-U)N\mid Z=z],\qquad
+ h^2U_{zz}=\operatorname{Cov}(V_t,(N-E[N\mid Z=z])^2\mid Z=z).
+\]
+They have uniform moments of every positive order under \(P\,dz\,dt\), by conditional
+Jensen and Hölder, Gaussian moments and CIR moments. The fields \(B,\bar A,E[J\mid Z]\)
+have some uniform moment above one, from the bound on \(R\) and CIR moments. These
+estimates justify the cutoff limits and bound all terms containing at most one spatial
+derivative of \(U\) by \(O(1+h^{-1})\). Thus for any fixed smooth compact space-time
+test \(\phi\), or for the unit test on \([0,T]\),
+\[
+ \int \phi P\{\bar A(hU_z)^2-B h^2 U_{zz}\}\,dt\,dz=O_\phi(h)
+ \qquad(0&lt;h\le1).
+\]
+The constant is independent of the regularization. The derivatives landing on \(\phi\)
+have the same lower order. The endpoint regression energies are bounded by \(EV_t^2\).
+Gaussian differentiation also gives \(h(PB)_z=P E[(V_t-U)(A-\bar A)N\mid Z=z]\).
+A spatial integration by parts hence yields
+\[
+ \int \phi P\, E[(V_t-U)N\mid Z=z]\,E[A(V_t-U)N\mid Z=z]\,dt\,dz=O_\phi(h).
+\]
+The same identity holds with a compact smooth velocity mark \(f(V_t)\) in place of the
+mark \(V_t\). Its forward equation has the cross coefficient \(f'(V_t)J\) and source
+\(\kappa(\theta-V_t)f'(V_t)+\nu^2V_t f''(V_t)/2\), which obey the same lower-order
+bounds. Polarization gives the symmetrized formula for two marks.</p>
+
+<p>In detail, after differentiating \(\int \phi P U_f^2\) the terms besides
+\(\phi P[-\bar A(U_f)_z^2+B_f((U_f)_{zz}-(U_f)_z)]\), where
+\(B_f=\operatorname{Cov}(f(V_t),A\mid Z)\), have integrand \(P\) times
+\[
+ \phi_t U_f^2+2\phi_z B_f(U_f)_z+
+ (\phi_{zz}-\phi_z)\{U_f E[A f(V_t)\mid Z]-U_f^2\bar A/2\}
+ +2(\phi_z U_f+\phi(U_f)_z)E[Jf'(V_t)\mid Z]
+ +2\phi U_f E[\mathcal L_V f(V_t)\mid Z].
+\]
+The CIR source is \(\mathcal L_V f=\kappa(\theta-v)f'+\nu^2v f''/2\).
+For \(f(v)=v\) this gives the constant contribution \(2\kappa\theta EV_t\) with
+unit test, as well as the term \(-2\kappa I_{n,t}(h)\). The test-gradient term in the
+second integration by parts is \(-h\int\phi_z P B_f S_f\), again \(O_\phi(h)\).
+Exhaustion by spatial cutoffs \(\chi(z/L)\) has derivative bounds \(C/L,C/L^2\).
+After multiplication by \(h^2\) all cutoff-derivative errors are bounded by
+\(C(h/L+h^2/L+h^2/L^2)\), using the global moments above. Hence a unit spatial
+test requires no uniform pointwise bound on any smoothed density or its tails.</p>
+
+<p>The independent heat variable satisfies
+\(-\partial_{h^2} I_{n,t}(h)=\int P U_z^2\,dz\) by differentiating
+\(K_h*q\) and \(K_h*p\) in their variance and integrating by parts. Thus an annular
+loss is the integral of the unweighted score square over logarithmic observation
+variance. The physical-time balance identifies its weighted counterpart with an
+integrated curvature–covariance term. Weighted and unweighted score squares vanish
+together: \(\bar A\) has a moment above one and some negative moment by conditional
+Jensen, the positive moments of \(M_n(t,X_t)\), the CIR inverse moments below
+\(\alpha\), and Hölder. Truncating \(\bar A\) above and below and using all moments
+of the score proves the assertion, also after integrating over a fixed observation
+annulus. No estimate here forces the curvature–covariance term to tend to zero.
+The conditional score identity is the Gaussian-channel derivative formula of
+Alex Dytso, H. Vincent Poor and Shlomo Shamai. The physical-time equation above
+uses the Heston generator of the moving input law separately.
+<a href="https://doi.org/10.1109/TIT.2022.3216012">Dytso, Poor and Shamai, IEEE Transactions on Information Theory (2023)</a>.</p>
+
+<p><strong>Small fixed physical intervals.</strong> For the mark \(f(v)=v\), put
+\(S=S_f,T_1=T_f\). For all regularization parameters, \(0&lt;h\le1\) and
+\(0&lt;\tau\le T\wedge1\),
+\[
+ \int_0^\tau E S^2\,dt
+ \le C\bigl(\tau^3+h^2\tau^2+h\tau^{3/2}+h^2\tau\bigr).
+\]
+Indeed \(E|V_t-v_0|^j+E|M_n(t,X_t)-v_0|^j\le C_jt^{j/2}\) for every \(j\ge2\),
+by CIR increments, Jensen, and the Gaussian cell estimate. Jensen gives the same
+bound for \(U-v_0\). Since \(N\) is standard normal up to sign, Hölder then yields
+\(\|S\|_j+\|(V_t-U)N\|_j\le C_j\sqrt t\) for each finite \(j\ge1\).
+Centering the velocity mark by \(v_0\) leaves \(S,T_1,B\) unchanged. Use the unit
+test on \([0,\tau]\) in the exact integrated score identity. Its endpoint energies
+are \(0\) and \(E(U-v_0)^2\le C\tau\). The remaining terms with one score contain
+\(B S\) or \(E[J\mid Z] S\), whose expectations are \(O(\sqrt t)\) by their uniform
+moments above one. The CIR source gives
+\(2\kappa E[(U-v_0)(\theta-U)]\). Consequently
+\[
+ \left|\int_0^\tau E[ST_1]dt\right|
+ \le C(h\tau^{3/2}+h^2\tau).
+\]
+For \(G_0=\{M_n(t,X_t)\ge v_0/2\}\) and \(a_Z=a(t,Z)\), boundedness and spatial
+Lipschitz continuity of \(a\) give
+\[
+ {\bf1}_{G_0}|A-a_Z^2|
+   \le C(|V_t-v_0|+|M_n(t,X_t)-v_0|+h|N|).
+\]
+Using the centered moment bounds once more,
+\(E[{\bf1}_{G_0}|(A-a_Z^2)(V_t-U)N|^2]\le C(t^2+h^2t)\).
+On \(G_0^c\), its probability is at most \(C_jt^{j/2}\) for every \(j\ge2\).
+The random variable \(|S|(A+\overline a^2)|V_t-U||N|\) has some uniform moment
+strictly above one by Hölder and the uniform \(L^{1+\eta}\) bound on \(A\).
+Increasing \(j\) gives an expectation on \(G_0^c\) bounded by \(Ct^2\), even when
+the Feller ratio does not provide a second moment of \(A\). Now
+\[
+ E[ST_1]= E[a_Z^2 S^2]+E[S(A-a_Z^2)(V_t-U)N].
+\]
+Apply Young's inequality on \(G_0\), absorbing at most
+\(\underline a^2 E S^2/2\). Integration gives the displayed estimate. For fixed
+\(0&lt;\lambda&lt;\Lambda\), integrate it in \(d(h^2)/h^2\) over
+\([\lambda b_n,\Lambda b_n]\) in the bandwidth \(h\). The variance heat identity yields
+\[
+ \limsup_n\int_0^\tau
+     [I_{n,t}(\lambda b_n)-I_{n,t}(\Lambda b_n)]\,dt
+       \le C\log(\Lambda^2/\lambda^2)\,\tau^3 .
+\]
+The estimate controls the initial portion of the actual moving-law loss for every
+Feller ratio.</p>
+<h4>Transfer between Gaussian observations and iteration on shrinking time intervals</h4>
+<p><strong>All finite orders on the initial interval.</strong>
+Let \(L_n(J;\lambda,\Lambda)=\int_J[I_{n,t}(\lambda b_n)-I_{n,t}(\Lambda b_n)]dt\).
+The argument below gives, for each finite \(m\), fixed \(0&lt;\lambda&lt;\Lambda\), and
+\(0&lt;\tau\le1\wedge T\),
+\[
+ \limsup_n L_n([0,\tau];\lambda,\Lambda)\le C_{m,\lambda,\Lambda}\tau^m .
+\]
+The limit in the regularization parameters precedes shrinking physical time.
+Even all these estimates admit a positive deficit growing as \(\exp(-1/t)\).</p>
+
+<p><strong>Quantitative Gaussian observation transfer.</strong> Consider arbitrary raw
+position \(X\), mark \(\xi\) with uniformly bounded moments of all orders, and an optional
+observed time parameter. Conditional expectations below retain that parameter. At raw positions take the canonical ratio \(u_c(z)=(K_{cb}*q)(z)/(K_{cb}*p)(z)\), where \(p\) is the spot law and \(q\) its signed mark measure, conditionally on any retained parameter. Write
+\(u_c(z)=E[\xi\mid X+cbG=z]\). For any compact range \(0&lt;l\le c\le L\) and any
+\(0&lt;\sigma&lt;1\), there are \(0&lt;r&lt;\min(l,1),\,d\ge\max(L,1)\) and a constant such that
+\[
+ E|u_1(X)-u_c(X+cbG)|^2
+ \le C\Delta^\sigma,\qquad
+ \Delta=E[u_r(X+rbG)^2]-E[u_d(X+dbG)^2].
+\]
+The constants depend only on the scale range, \(\sigma\), and finitely many moment
+bounds. It suffices to consider \(\Delta&lt;1\), since the raw regression at \(X\) has
+uniform moments by Gaussian cell averaging.</p>
+
+<p>For \(s\in\{1,c\}\), put \(Y=X+rbG\). The reference joint law draws the second
+query \(Z=Y+\sqrt{s^2-r^2}\,bG'\); it obeys
+\(E|u_s(Z)-u_r(Y)|^2\le\Delta\) by the conditional expectation tower.
+Instead draw \(Z=X+wbG'\) independently of \(Y\) conditionally on \(X\), \(0&lt;w\le s\).
+The density ratio \(D\) of the second joint law relative to the first is, under the
+second law,
+\[
+ D=\frac{\sqrt{s^2-r^2}}w
+     \exp\left\{-\frac{(G')^2}2+
+           \frac{(wG'-rG)^2}{2(s^2-r^2)}\right\}.
+\]
+The exponent is bounded above by
+\(\tfrac{r/s}{2(1-r/s)}((G')^2+G^2)\), uniformly for \(w\le s\).
+Choose \(r/\min(l,1)\) small enough for any prescribed \(q&gt;1\).
+Then \(E_{\rm ref}D^q=E_{\rm new}D^{q-1}\le Cw^{1-q}\).
+Apply Hölder and interpolate the squared difference under the reference law between
+its first moment \(\Delta\) and its uniformly bounded high moments. By choosing \(q\)
+and those moments sufficiently large, for each prescribed \(\theta&lt;1\) this gives
+\[
+ E_{\rm new}|u_s(Z)-u_r(Y)|^2\le C\max(1,w^{-1})\Delta^\theta .
+\]
+Use this with \(s=c,w=c\), and with \(s=1,w=j\epsilon\), \(1\le j\le k\) and
+\(k\epsilon\le1\). The reference gap \(\Delta\) is common to all the estimates.</p>
+
+<p>Repeated quotient differentiation of the Gaussian convolution shows
+\(E|b^k\partial_z^k u_1(X+bG)|^p\le C_{k,p}\) for every finite \(p\). Each term
+is a product of conditional expectations of Hermite polynomials of \(G\), with at
+most one factor carrying the mark \(\xi\). Conditional Hölder gives the bound.
+For \(0&lt;w\le1\), the query density at \(wb\) is at most \(w^{-1}\) times the
+query density at \(b\), as \(K_{wb}\le w^{-1}K_b\). Thus for \(p&gt;2\)
+\(\|(bG')^k\partial_z^k u_1(X+wbG')\|_2\le Cw^{-1/p}\) by Hölder.
+The \(k\)-fold forward difference, written as the integral of the \(k\)-th
+derivative over \([0,\epsilon]^k\) with \(w\) equal to the sum of its coordinates,
+has \(L^2\) norm at most \(C\epsilon^{k-1/p}\). Hence \(u_1(X)\) is approximated
+in that norm to this accuracy by
+\(\sum_{j=1}^k(-1)^{j-1}\binom kj u_1(X+j\epsilon bG')\).
+The coefficients sum to one. Comparing these evaluations and \(u_c(X+cbG')\)
+to \(u_r(Y)\) bounds the squared difference by
+\(C(\epsilon^{2k-2/p}+\epsilon^{-1}\Delta^\theta)\).
+Optimizing over \(0&lt;\epsilon\le1/k\) gives any \(\sigma&lt;1\) by taking \(k\)
+large and \(\theta\) close to one. The case \(\Delta=0\) follows by sending
+\(\epsilon\) to zero. An observed random time remains unchanged in all changes of
+noise density and Jensen estimates.</p>
+
+<p><strong>Two physical-time orthogonalities.</strong> Fix \(\tau\), average time
+uniformly on \([\tau/2,\tau]\), and use \(E_*\) for the resulting expectation.
+Set \(s=\sqrt\tau\), \(\xi=(V-v_0)/s\), \(\zeta=(M_n(t,X)-v_0)/s\),
+\(Z=X+hG\), \(N=(X-Z)/h\), \(N_0=E[N\mid t,Z]\).
+Write \(U_f=E[f(\xi)\mid t,Z]\), \(U=U_{\rm id}\), and
+\[
+ S_f=E[(f(\xi)-U_f)N\mid t,Z],\qquad
+ T_f=E[A(f(\xi)-U_f)N\mid t,Z].
+\]
+All polynomial functions of \(\xi,\zeta,N,U\) and the conditional moments of \(\xi,N\)
+have bounded moments of each fixed order, uniformly in \(0&lt;\tau\le1\wedge T\),
+by the centered CIR and Gaussian cell estimates. For fixed \(\tau\) and every polynomial
+\(f\), the marked score balance gives \(E_*S_f T_f=o_n(1)\), uniformly for
+\(h/b_n\) in a compact subinterval of \((0,\infty)\). The proof for polynomial marks uses
+the same Gaussian differentiation, the CIR generator applied to the polynomial, and
+Hölder with the finite moments of every power of \(V\). Constants before taking the
+limit may depend on \(\tau\). Time endpoint terms are finite since this slab is fixed.</p>
+
+<p>The corresponding unmarked equation is
+\[
+ E_*[N_0 E[AN\mid t,Z]]=o_n(1).
+\]
+Indeed the spot equation \(P_t=(\partial_{zz}+\partial_z)(P\bar A)/2\) for the
+observation density \(P\) and \(\bar A=E[A\mid t,Z]\) yields
+\[
+ 2h^2\left[\int P\log P\,dz\right]_{\tau/2}^{\tau}
+ =-\int_{\tau/2}^{\tau}E[N_0E[AN\mid t,Z]+h\bar A N_0]\,dt.
+\]
+For a rigorous derivation test first with the convex entropy
+\(\Theta_\epsilon(x)=\int_0^x\log(y+\epsilon)\,dy\) and smooth expanding spatial cutoffs.
+For fixed \(h,\epsilon\), \(\Theta_\epsilon'(P)\) is bounded and the cutoff errors vanish
+by the first moments of \(P\bar A\) and \(\partial_z(P\bar A)=P E[AN\mid t,Z]/h\).
+Then \(\epsilon\downarrow0\) gives the formula by dominated convergence, since the
+principal multiplier \(P/(P+\epsilon)\) lies in \([0,1]\). For each endpoint,
+\(\int P\log P\le\log^+(C/h)\) from the Gaussian density upper bound, while
+\(\int P\log P\ge-C-E|Z|\) by relative entropy against a Laplace law. These bounds
+and \(\sup_{n,t}E|X_t|&lt;\infty\) control the endpoints uniformly in \(n\).
+Consequently the displayed unmarked expectation tends to zero uniformly on the scale range.</p>
+
+<p><strong>Induction.</strong> For a nonnegative exponent \(a\) take as induction
+hypothesis that for every polynomial \(f\) and compact scale range the upper limit
+over \(n\) of the supremum on that range of
+\(E_*S_f^2+E_*N_0^2\) is at most \(C_{a,f}\tau^a\). Constants may depend on
+the chosen range. The moment estimates prove this for \(a=0\). For any two fixed
+scale multiples, the loss in the squared regression of \(\xi\) is the integral,
+in logarithmic observation variance, of \(E_*S_{\rm id}^2\), by the heat identity.
+The induction hypothesis and the quantitative transfer therefore show, for every
+\(\sigma&lt;1\), that
+\[
+ \limsup_n\ \sup_{l b_n\le h\le L b_n} E_*|\zeta-U|^2
+ \le C\tau^{a\sigma}.
+\]
+Here the unanchored raw regression of \(\xi\) differs from \(\zeta\) by a term
+tending to zero in slab \(L^2\) for each fixed \(\tau\): their difference is the
+unanchored raw regression times \(\delta_n/(K_b*p_n(X)+\delta_n)\). The Gaussian
+cell estimate bounds this last factor's expectation on \(|X|\le L_0\) by
+\(C\delta_n(L_0+b)\). Tight spot marginals and the high moments of the normalized
+raw regression remove the complement.</p>
+
+<p>Set \(c=(v_0+sU)\vee(v_0/2)\) and \(a_Z=a(t,Z)\). On the event
+\(G_0=\{M_n(t,X)\ge v_0/2,\ v_0+sU\ge v_0/2\}\) the exact algebraic expansion is
+\[
+ A-a_Z^2=\frac{s a_Z^2}{c}(\xi-U)+D,\qquad
+ |D|\le C(1+s|\xi|)(h|N|+s|\zeta-U|).
+\]
+This follows by comparing \(a(t,X)^2(v_0+s\xi)/M_n(t,X)\) with
+\(a_Z^2(v_0+s\xi)/c\). On the complement define \(D\) by the equality above.
+There \(P_*(G_0^c)\le C_j\tau^j\) for every \(j\) from the centered moments.
+Since \(A\) has a uniform moment above one, the contribution of \(D\,\mathbf1_{G_0^c}\)
+to \(E_*[S_f D(f(\xi)-U_f)N]\) is \(O_j(\tau^j)\) for every fixed \(j\), by
+Hölder and the unlimited moments of the other factors. The identical argument applies
+to \(E_*[N_0 D N]\). On the good event interpolation of the \(L^2\) transfer with
+arbitrarily high moments, followed by Hölder, gives
+\[
+ \limsup_n\sup_{l b_n\le h\le L b_n}
+ E_*[{\bf1}_{G_0}D^2(1+|f(\xi)-U_f|)^2 N^2]
+ \le C\tau^{1+a\sigma'}
+\]
+for every \(\sigma'&lt;1\), choosing the transfer exponent and Hölder powers sufficiently
+close to their limiting values. This includes \(a=0\).</p>
+
+<p>For any polynomial \(f\),
+\[
+ E[(\xi-U)(f(\xi)-U_f)N\mid t,Z]
+ = S_{\xi f}-U S_f-U_f S_{\rm id}
+       +\operatorname{Cov}(\xi,f(\xi)\mid t,Z)\,N_0.
+\]
+Here \(\xi f\) denotes the polynomial \(x f(x)\). The induction hypothesis,
+Hölder and interpolation with uniform high moments bound the slab squared norm
+of the right side, in upper limit, by \(C\tau^{a\sigma'}\) for any \(\sigma'&lt;1\).
+Insert the expansion of \(A\) in \(E_*S_fT_f=o_n(1)\). The leading term is
+\(E_*a_Z^2 S_f^2\ge\underline a^2E_*S_f^2\). Apply Young's inequality to the
+good \(D\) remainder and to the term with factor \(s a_Z^2/c\), absorbing less
+than half the leading square in total. The bad remainder is already bounded.
+This yields the induction hypothesis for \(S_f\) with exponent \(1+a\sigma'\).
+For \(N_0\) use the unmarked orthogonality. Its leading term is
+\(E_*a_Z^2N_0^2\) and the corresponding conditional score in the \(s a_Z^2/c\)
+term is simply \(S_{\rm id}\). The same estimates give the new exponent for \(N_0\).
+All constants in these upper limits are independent of \(\tau\).</p>
+
+<p>Starting from zero and iterating \(a\mapsto 1+\sigma'a\) gives arbitrarily large
+finite exponents by first choosing \(\sigma'&lt;1\) sufficiently close to one. Undoing
+the mark normalization and the slab time normalization gives
+\(\limsup_n L_n([\tau/2,\tau];\lambda,\Lambda)\le C_a\tau^{2+a}\).
+Sum over finitely many dyadic subintervals. Their missing initial tail
+\([0,\tau 2^{-J}]\) has loss at most \(\int_0^{\tau2^{-J}}\operatorname{Var}(V_t)dt
+\le C\tau^2 2^{-2J}\), uniformly in \(n\). Taking \(n\to\infty\) before \(J\to\infty\)
+gives the announced fixed-power bounds.</p>
+
+<h4>Reading across fields and testing transfer</h4>
+<p>The <a href="../../results/cir-gaussian-stability/transfer-notes.html">primary-source comparisons, derivations and restricted-model tests</a> include the manuscripts at their verified GitHub revision. OpenAI presents these manuscripts as research outputs at different stages of verification. Here the relevant inequalities are derived on the calibration objects.</p>
+<p>In the mean-curvature-flow manuscript the energy decreases across rescalings of the same flow. For the CIR problem let \(b_{j+1}=b_j/2\), \(w_j=2b_j\), and \(F_w(\mu)=\int_0^T E[E(V_t\mid X_t+wG)^2]dt\) for a time marginal flow \(\mu\). Put \(H_j=F_{w_j}(\mu_j)\), \(e_j=F_{w_{j+1}}(\mu_{j+1})-F_{w_{j+1}}(\mu_j)\). Then the annular losses satisfy \(\sum_{j=0}^{J-1}L_j[0,T]=H_J-H_0-\sum_{j=0}^{J-1}e_j\). In particular a subsequence of vanishing Cesàro means of the negative parts of these neighboring-law changes suffices. The endpoint Schrödinger manuscripts use a smooth common approximant for all Gaussian widths. Testing the squared-regression variational formula on two laws gives a price displacement divided by the bandwidth. The fixed-marginal oscillatory example in the supplement realizes a positive limiting loss when the price transport cost is of order the bandwidth. Its proof preserves the prescribed single-time CIR marginal and does not produce paths solving the SDE.</p>
+<p>The Boltzmann proof suggested splitting spatial and temporal frequencies. Applying the actual marked forward equation proves an estimate for the temporally smoothed flux difference at scales much longer than \(b^2\); it leaves frequencies of order \(b^{-2}\) in time. The planar-map clock proof uses a dual current to recover a reverse inequality. A backward parabolic tracer gives an oriented pairing on a smooth periodic auxiliary problem. The prescribed Gaussian law only calibrates the forward distribution. In the periodic model with frozen velocity labels, an explicit rank-one resolvent yields bandwidth-uniform perturbative stability. With a bounded positive horizontal variance mark of sufficiently small contrast, the conditional-entropy calculation tests absorption of the feedback term. Neither model has the full set of features of the stated CIR problem. The supplement gives the precise hypotheses and comparisons to the primary papers on conditional mean forces, local stochastic volatility, and nonlocal cross-diffusion.</p>
+<p><strong>Follow-up.</strong> Continuing. Use the physical score balance on an interior time cylinder to test whether one can dominate the covariance term there by a strict fraction of the squared score. <strong>Smallest case.</strong> With constant local volatility one and zero correlation the leading initial-layer coefficient is zero. The positive-time covariance term still contains the random variance. <strong>Plainest bound.</strong> On an interval starting at the deterministic state the factor concentration yields the cubic estimate. At a new deterministic time the factor has a nondegenerate law, and the denominator is computed using that entire law. <strong>Own statements.</strong> lem:gaussian-annulus-calibration characterizes every Gaussian cluster by zero loss. lem:projected-clock-domination bounds moments even when zero is accessible. lem:projected-equality-self-consistency recovers both joint characteristics if the deficit vanishes. thm:calibrated-lattice-existence gives a candidate original solution and uniform substitution on that class. Applying these results jointly still supplies no upper bound forcing the full loss on an actual Gaussian sequence to vanish.</p>
+<p><strong>Record search.</strong> Searched Gaussian posterior means, conditional physical-time estimates, local stochastic volatility, regularized clock moments, kernel entropy, and stability for moving conditional laws. The pre-existing annulus entry already calculates the physical derivative and its frozen homogeneous principal symbol. Its sign calculation does not estimate the covariance term on an initial interval.</p>
+<h4>Sub-ideas</h4>
+<ul><li data-sub="check" data-queue="math" data-summary="Test velocity tilts in the physical Gaussian score balance on an interior time interval.">Test a velocity-tilted version of the physical balance on a positive-time interval and track derivatives of the tilt in the mixed generator. The resulting sign must be checked for the original variance factor and jointly varying Gaussian laws.</li></ul>
+<h4>Reviewer's suggestions, unverified</h4>
+<ul><li>On an interior cylinder, first exclude cells whose local conditional-resolvent bound exceeds a fixed threshold. Estimate the error of replacing the local conditional law by a single reference on the retained cells before increasing the threshold. <strong>Record.</strong> The conditional inverse-moment test in the supplement bounds the exceptional score energy. lem:gaussian-annulus-calibration still requires a vanishing full-interval loss on the exact Gaussian laws. A bound for the varying reference and the mixed generator on the retained cells is open.</li></ul>
+<p><strong>Verification gate.</strong> A fresh-context medium reviewer checked the physical balance, cutoff terms, the cubic estimate including accessible zero, and the exact inner coefficient. The same reviewer checked the transferred arguments in the auxiliary files, their hypotheses and their scope. On follow-up the reviewer verified the Gaussian change of measure, extrapolation, entropy endpoints, polynomial induction, exceptional-cell moment estimate and dyadic summation. Both verdicts passed with zero strength findings. <strong>Process audit.</strong> The title and status concern the initial loss and the signed physical identity. The constants depend on the chosen finite power. Source manuscripts were located and read during the investigation. The internal reviewer assessed the transferred estimates and did not certify the external papers.</p>
+<p><strong>Process assessment.</strong> The initial preparation interval includes idle time since the preceding checkpoint. <strong>Meta.</strong> The revised status in research/branches/cir-heston-calibration/notebook.html states the order of limits beside the unresolved full-time criterion. <strong>Prevention.</strong> In research/branches/cir-heston-calibration/notebook.html the signed product is displayed beside the unsigned square whose vanishing remains to be proved, and the inner time scale is stated separately.</p>
+<div data-generated="finish-turn-timing-v1" class="timing-report" data-session="cir-gaussian-stability">
+<table class="timing-table">
+<caption>Measured timing</caption>
+<thead><tr><th scope="col">Measured category</th><th scope="col">Elapsed</th></tr></thead>
+<tbody>
+<tr><th scope="row">Total instrumented interval</th><td class="elapsed"><strong>144 min 1.52 s</strong></td></tr>
+<tr><td>Context restoration</td><td class="elapsed">18.63 s</td></tr>
+<tr><td>Marked reading and review windows</td><td class="elapsed">28.14 s</td></tr>
+<tr><td>Mathematical reasoning and proof writing</td><td class="elapsed">19 min 16.13 s</td></tr>
+<tr><td>Preparation and checkpoint work</td><td class="elapsed">123 min 42.53 s</td></tr>
+<tr><td>Dedicated web and download-attempt windows</td><td class="elapsed">16.10 s</td></tr>
 </tbody></table>
 <p class="timing-note">Through final snapshot; overlapping time counted once.</p>
 </div>

@@ -677322,9 +677322,9 @@
       "reviews": {
         "mathematical_status": {
           "state": "reviewed",
-          "revision": "a9e1c6e6d319fd5c3954c68e141d7d9c741c5a5f",
+          "revision": "26ead7403acf28e7e0a3d581e2e0c45c8fe77ea1",
           "date": "2026-11-26",
-          "reviewer": "Codex with fresh-context medium correctness review and scope follow-up",
+          "reviewer": "Codex with fresh-context medium correctness review and follow-up",
           "note": "Status checked against the entry and its verification gate.",
           "next_action": null,
           "claim_sha256": "2f0b02b8ea409d3ecb594109d5ba07d3e1863ea7c8a453e45836c9365d2183f1",
@@ -677339,9 +677339,9 @@
         },
         "formalization": {
           "state": "reviewed",
-          "revision": "a9e1c6e6d319fd5c3954c68e141d7d9c741c5a5f",
+          "revision": "26ead7403acf28e7e0a3d581e2e0c45c8fe77ea1",
           "date": "2026-11-26",
-          "reviewer": "Codex with fresh-context medium correctness review and scope follow-up",
+          "reviewer": "Codex with fresh-context medium correctness review and follow-up",
           "note": "No Lean artifact.",
           "next_action": null,
           "claim_sha256": "2f0b02b8ea409d3ecb594109d5ba07d3e1863ea7c8a453e45836c9365d2183f1",
@@ -677356,9 +677356,9 @@
         },
         "topics": {
           "state": "reviewed",
-          "revision": "a9e1c6e6d319fd5c3954c68e141d7d9c741c5a5f",
+          "revision": "26ead7403acf28e7e0a3d581e2e0c45c8fe77ea1",
           "date": "2026-11-26",
-          "reviewer": "Codex with fresh-context medium correctness review and scope follow-up",
+          "reviewer": "Codex with fresh-context medium correctness review and follow-up",
           "note": "Topics checked against the entry.",
           "next_action": null,
           "claim_sha256": "2f0b02b8ea409d3ecb594109d5ba07d3e1863ea7c8a453e45836c9365d2183f1",
@@ -677373,9 +677373,9 @@
         },
         "significance": {
           "state": "reviewed",
-          "revision": "a9e1c6e6d319fd5c3954c68e141d7d9c741c5a5f",
+          "revision": "26ead7403acf28e7e0a3d581e2e0c45c8fe77ea1",
           "date": "2026-11-26",
-          "reviewer": "Codex with fresh-context medium correctness review and scope follow-up",
+          "reviewer": "Codex with fresh-context medium correctness review and follow-up",
           "note": "Significance assessed at this checkpoint.",
           "next_action": null,
           "claim_sha256": "2f0b02b8ea409d3ecb594109d5ba07d3e1863ea7c8a453e45836c9365d2183f1",
@@ -677390,13 +677390,13 @@
         },
         "relationships": {
           "state": "reviewed",
-          "revision": "a9e1c6e6d319fd5c3954c68e141d7d9c741c5a5f",
+          "revision": "26ead7403acf28e7e0a3d581e2e0c45c8fe77ea1",
           "date": "2026-11-26",
-          "reviewer": "Codex with fresh-context medium correctness review and scope follow-up",
-          "note": "New claim; relationships recorded. Projected clock domination: new relationship with lem:projected-clock-domination. Self-consistency from equality of the projected variance: new relationship with lem:projected-equality-self-consistency. Calibration from one Gaussian bandwidth interval: new relationship with lem:gaussian-annulus-calibration. Existence of an original calibrated CIR weak solution: new relationship with thm:calibrated-lattice-existence.",
+          "reviewer": "Codex with fresh-context medium correctness review and follow-up",
+          "note": "New claim; relationships recorded. Projected clock domination: new relationship with lem:projected-clock-domination. Self-consistency from equality of the projected variance: new relationship with lem:projected-equality-self-consistency. Calibration from one Gaussian bandwidth interval: new relationship with lem:gaussian-annulus-calibration. Existence of an original calibrated CIR weak solution: new relationship with thm:calibrated-lattice-existence. Physical-time control of Gaussian regression at two bandwidths: new relationship with lem:gaussian-initial-bandwidth-loss, lem:physical-gaussian-score-balance, lem:raw-noisy-regression-interpolation.",
           "next_action": null,
           "claim_sha256": "2f0b02b8ea409d3ecb594109d5ba07d3e1863ea7c8a453e45836c9365d2183f1",
-          "value_sha256": "b30e9a5ebe4034b58be72f4eeccce1b62e6fde0c3ed4e11efbdd3de3f20c8d1c",
+          "value_sha256": "5d22801abd1ea7983ccdc14f4bea74ecb456af5ac46a7a6e5ee823ec97f07d4a",
           "evidence": [
             {
               "target": "branches/cir-heston-calibration/notebook.html#entry-2026-11-26-gaussian-clock-energy",
@@ -677437,9 +677437,9 @@
       "reviews": {
         "mathematical_status": {
           "state": "reviewed",
-          "revision": "a9e1c6e6d319fd5c3954c68e141d7d9c741c5a5f",
+          "revision": "26ead7403acf28e7e0a3d581e2e0c45c8fe77ea1",
           "date": "2026-11-26",
-          "reviewer": "Codex with fresh-context medium correctness review and scope follow-up",
+          "reviewer": "Codex with fresh-context medium correctness review and follow-up",
           "note": "Status checked against the entry and its verification gate.",
           "next_action": null,
           "claim_sha256": "09869c7fbc1615f0f2f73aa8faccc9660a02ddf6d0965c08ca6fa809c0893281",
@@ -677454,9 +677454,9 @@
         },
         "formalization": {
           "state": "reviewed",
-          "revision": "a9e1c6e6d319fd5c3954c68e141d7d9c741c5a5f",
+          "revision": "26ead7403acf28e7e0a3d581e2e0c45c8fe77ea1",
           "date": "2026-11-26",
-          "reviewer": "Codex with fresh-context medium correctness review and scope follow-up",
+          "reviewer": "Codex with fresh-context medium correctness review and follow-up",
           "note": "No Lean artifact.",
           "next_action": null,
           "claim_sha256": "09869c7fbc1615f0f2f73aa8faccc9660a02ddf6d0965c08ca6fa809c0893281",
@@ -677471,9 +677471,9 @@
         },
         "topics": {
           "state": "reviewed",
-          "revision": "a9e1c6e6d319fd5c3954c68e141d7d9c741c5a5f",
+          "revision": "26ead7403acf28e7e0a3d581e2e0c45c8fe77ea1",
           "date": "2026-11-26",
-          "reviewer": "Codex with fresh-context medium correctness review and scope follow-up",
+          "reviewer": "Codex with fresh-context medium correctness review and follow-up",
           "note": "Topics checked against the entry.",
           "next_action": null,
           "claim_sha256": "09869c7fbc1615f0f2f73aa8faccc9660a02ddf6d0965c08ca6fa809c0893281",
@@ -677488,9 +677488,9 @@
         },
         "significance": {
           "state": "reviewed",
-          "revision": "a9e1c6e6d319fd5c3954c68e141d7d9c741c5a5f",
+          "revision": "26ead7403acf28e7e0a3d581e2e0c45c8fe77ea1",
           "date": "2026-11-26",
-          "reviewer": "Codex with fresh-context medium correctness review and scope follow-up",
+          "reviewer": "Codex with fresh-context medium correctness review and follow-up",
           "note": "Significance assessed at this checkpoint.",
           "next_action": null,
           "claim_sha256": "09869c7fbc1615f0f2f73aa8faccc9660a02ddf6d0965c08ca6fa809c0893281",
@@ -677505,13 +677505,13 @@
         },
         "relationships": {
           "state": "reviewed",
-          "revision": "a9e1c6e6d319fd5c3954c68e141d7d9c741c5a5f",
+          "revision": "26ead7403acf28e7e0a3d581e2e0c45c8fe77ea1",
           "date": "2026-11-26",
-          "reviewer": "Codex with fresh-context medium correctness review and scope follow-up",
-          "note": "New claim; relationships recorded. Self-consistency from equality of the projected variance: new relationship with lem:projected-equality-self-consistency. Calibration from one Gaussian bandwidth interval: new relationship with lem:gaussian-annulus-calibration. Existence of an original calibrated CIR weak solution: new relationship with thm:calibrated-lattice-existence.",
+          "reviewer": "Codex with fresh-context medium correctness review and follow-up",
+          "note": "New claim; relationships recorded. Self-consistency from equality of the projected variance: new relationship with lem:projected-equality-self-consistency. Calibration from one Gaussian bandwidth interval: new relationship with lem:gaussian-annulus-calibration. Existence of an original calibrated CIR weak solution: new relationship with thm:calibrated-lattice-existence. Physical-time control of Gaussian regression at two bandwidths: new relationship with lem:gaussian-initial-bandwidth-loss, lem:physical-gaussian-score-balance.",
           "next_action": null,
           "claim_sha256": "09869c7fbc1615f0f2f73aa8faccc9660a02ddf6d0965c08ca6fa809c0893281",
-          "value_sha256": "ea301618010f3f7f79e66836644717d80b5236865544f4d55d928af2a6b8601f",
+          "value_sha256": "4304ed7a4f93def4661b84cd8bdce029d174a2ebbe02e2221e7ad39f60c6e0f1",
           "evidence": [
             {
               "target": "branches/cir-heston-calibration/notebook.html#entry-2026-11-26-projected-clock-domination",
@@ -677552,9 +677552,9 @@
       "reviews": {
         "mathematical_status": {
           "state": "reviewed",
-          "revision": "a9e1c6e6d319fd5c3954c68e141d7d9c741c5a5f",
+          "revision": "26ead7403acf28e7e0a3d581e2e0c45c8fe77ea1",
           "date": "2026-11-26",
-          "reviewer": "Codex with fresh-context medium correctness review and scope follow-up",
+          "reviewer": "Codex with fresh-context medium correctness review and follow-up",
           "note": "Status checked against the entry and its verification gate.",
           "next_action": null,
           "claim_sha256": "331fd1f406ff100668a032c324863f8f3c7b4a2e2234f49aa3cd733c134dc2eb",
@@ -677569,9 +677569,9 @@
         },
         "formalization": {
           "state": "reviewed",
-          "revision": "a9e1c6e6d319fd5c3954c68e141d7d9c741c5a5f",
+          "revision": "26ead7403acf28e7e0a3d581e2e0c45c8fe77ea1",
           "date": "2026-11-26",
-          "reviewer": "Codex with fresh-context medium correctness review and scope follow-up",
+          "reviewer": "Codex with fresh-context medium correctness review and follow-up",
           "note": "No Lean artifact.",
           "next_action": null,
           "claim_sha256": "331fd1f406ff100668a032c324863f8f3c7b4a2e2234f49aa3cd733c134dc2eb",
@@ -677586,9 +677586,9 @@
         },
         "topics": {
           "state": "reviewed",
-          "revision": "a9e1c6e6d319fd5c3954c68e141d7d9c741c5a5f",
+          "revision": "26ead7403acf28e7e0a3d581e2e0c45c8fe77ea1",
           "date": "2026-11-26",
-          "reviewer": "Codex with fresh-context medium correctness review and scope follow-up",
+          "reviewer": "Codex with fresh-context medium correctness review and follow-up",
           "note": "Topics checked against the entry.",
           "next_action": null,
           "claim_sha256": "331fd1f406ff100668a032c324863f8f3c7b4a2e2234f49aa3cd733c134dc2eb",
@@ -677603,9 +677603,9 @@
         },
         "significance": {
           "state": "reviewed",
-          "revision": "a9e1c6e6d319fd5c3954c68e141d7d9c741c5a5f",
+          "revision": "26ead7403acf28e7e0a3d581e2e0c45c8fe77ea1",
           "date": "2026-11-26",
-          "reviewer": "Codex with fresh-context medium correctness review and scope follow-up",
+          "reviewer": "Codex with fresh-context medium correctness review and follow-up",
           "note": "Significance assessed at this checkpoint.",
           "next_action": null,
           "claim_sha256": "331fd1f406ff100668a032c324863f8f3c7b4a2e2234f49aa3cd733c134dc2eb",
@@ -677620,13 +677620,13 @@
         },
         "relationships": {
           "state": "reviewed",
-          "revision": "a9e1c6e6d319fd5c3954c68e141d7d9c741c5a5f",
+          "revision": "26ead7403acf28e7e0a3d581e2e0c45c8fe77ea1",
           "date": "2026-11-26",
-          "reviewer": "Codex with fresh-context medium correctness review and scope follow-up",
-          "note": "New claim; relationships recorded. Calibration from one Gaussian bandwidth interval: new relationship with lem:gaussian-annulus-calibration. Existence of an original calibrated CIR weak solution: new relationship with thm:calibrated-lattice-existence.",
+          "reviewer": "Codex with fresh-context medium correctness review and follow-up",
+          "note": "New claim; relationships recorded. Calibration from one Gaussian bandwidth interval: new relationship with lem:gaussian-annulus-calibration. Existence of an original calibrated CIR weak solution: new relationship with thm:calibrated-lattice-existence. Physical-time control of Gaussian regression at two bandwidths: new relationship with lem:gaussian-initial-bandwidth-loss, lem:physical-gaussian-score-balance.",
           "next_action": null,
           "claim_sha256": "331fd1f406ff100668a032c324863f8f3c7b4a2e2234f49aa3cd733c134dc2eb",
-          "value_sha256": "60e3a3a5f06f0b0b322af5666bef4183d824028f02f6b8be76f5385d8361e1b0",
+          "value_sha256": "61d44578be1515a9f2a59e9decc9657fd63767aaf8cf84536df9d58bece23fc7",
           "evidence": [
             {
               "target": "branches/cir-heston-calibration/notebook.html#entry-2026-11-26-projected-equality-self-consistency",
@@ -677667,9 +677667,9 @@
       "reviews": {
         "mathematical_status": {
           "state": "reviewed",
-          "revision": "ad487d1db7cbb14c5fca278820d9b6ba284ad42b",
+          "revision": "26ead7403acf28e7e0a3d581e2e0c45c8fe77ea1",
           "date": "2026-11-26",
-          "reviewer": "Codex with fresh-context medium correctness review",
+          "reviewer": "Codex with fresh-context medium correctness review and follow-up",
           "note": "Status checked against the entry and its verification gate.",
           "next_action": null,
           "claim_sha256": "a7d0eb9bb0f0917839582a9b432070ebbcf9f0b84d9d656b640cbbbdcc5eab8d",
@@ -677684,9 +677684,9 @@
         },
         "formalization": {
           "state": "reviewed",
-          "revision": "ad487d1db7cbb14c5fca278820d9b6ba284ad42b",
+          "revision": "26ead7403acf28e7e0a3d581e2e0c45c8fe77ea1",
           "date": "2026-11-26",
-          "reviewer": "Codex with fresh-context medium correctness review",
+          "reviewer": "Codex with fresh-context medium correctness review and follow-up",
           "note": "No Lean artifact.",
           "next_action": null,
           "claim_sha256": "a7d0eb9bb0f0917839582a9b432070ebbcf9f0b84d9d656b640cbbbdcc5eab8d",
@@ -677701,9 +677701,9 @@
         },
         "topics": {
           "state": "reviewed",
-          "revision": "ad487d1db7cbb14c5fca278820d9b6ba284ad42b",
+          "revision": "26ead7403acf28e7e0a3d581e2e0c45c8fe77ea1",
           "date": "2026-11-26",
-          "reviewer": "Codex with fresh-context medium correctness review",
+          "reviewer": "Codex with fresh-context medium correctness review and follow-up",
           "note": "Topics checked against the entry.",
           "next_action": null,
           "claim_sha256": "a7d0eb9bb0f0917839582a9b432070ebbcf9f0b84d9d656b640cbbbdcc5eab8d",
@@ -677718,9 +677718,9 @@
         },
         "significance": {
           "state": "reviewed",
-          "revision": "ad487d1db7cbb14c5fca278820d9b6ba284ad42b",
+          "revision": "26ead7403acf28e7e0a3d581e2e0c45c8fe77ea1",
           "date": "2026-11-26",
-          "reviewer": "Codex with fresh-context medium correctness review",
+          "reviewer": "Codex with fresh-context medium correctness review and follow-up",
           "note": "Significance assessed at this checkpoint.",
           "next_action": null,
           "claim_sha256": "a7d0eb9bb0f0917839582a9b432070ebbcf9f0b84d9d656b640cbbbdcc5eab8d",
@@ -677735,13 +677735,13 @@
         },
         "relationships": {
           "state": "reviewed",
-          "revision": "ad487d1db7cbb14c5fca278820d9b6ba284ad42b",
+          "revision": "26ead7403acf28e7e0a3d581e2e0c45c8fe77ea1",
           "date": "2026-11-26",
-          "reviewer": "Codex with fresh-context medium correctness review",
-          "note": "New claim; relationships recorded.",
+          "reviewer": "Codex with fresh-context medium correctness review and follow-up",
+          "note": "New claim; relationships recorded. Physical-time control of Gaussian regression at two bandwidths: new relationship with lem:gaussian-initial-bandwidth-loss, lem:physical-gaussian-score-balance, lem:raw-noisy-regression-interpolation.",
           "next_action": null,
           "claim_sha256": "a7d0eb9bb0f0917839582a9b432070ebbcf9f0b84d9d656b640cbbbdcc5eab8d",
-          "value_sha256": "affaef7cbeae8fc04a542aa55c02c8909443b3e734a10efde286c435bd77b661",
+          "value_sha256": "cf3db712da6c0361aa3aa2ba74c6a9c04c5a76aff3403ce8bff7a39975bae181",
           "evidence": [
             {
               "target": "branches/cir-heston-calibration/notebook.html#entry-2026-11-26-gaussian-annulus-calibration",
@@ -677861,6 +677861,351 @@
             {
               "target": "branches/cir-heston-calibration/notebook.html#entry-2026-11-26-calibrated-lattice-existence",
               "sha256": "92e2404d39a2f19015e535d4e39761d03d0265cec43c670b3b72b65ce4e2c703",
+              "normalization": "notebook-article-v1"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "lem:physical-gaussian-score-balance",
+      "summary": "In each prescribed Gaussian-regularized CIR law with deterministic x_0 in R and v_0>0 and the stated model inputs, take independent standard G, Z=X_t+hG, N=-G, A=a(t,X_t)^2 V_t/M(t,X_t), U_f=E[f(V_t)|Z], S_f=E[(f(V_t)-U_f)N|Z], and T_f=E[A(f(V_t)-U_f)N|Z]. For f(v)=v or smooth f compactly supported in (0,infinity), every smooth compactly supported space-time test phi on the open strip satisfies |integral_0^T E[phi(t,Z) S_f T_f] dt| <= C_{phi,f} h for 0<h<=1, uniformly over the regularization parameters. For 0<lambda<Lambda and I_t(h)=E[(E[V_t|X_t+hG])^2], the limsup along every vanishing parameter sequence of the integral of I_t(lambda b)-I_t(Lambda b) from 0 to tau is at most C log(Lambda^2/lambda^2) tau^3 for 0<tau<=min(T,1), where C depends only on the model inputs. For each finite m>0 the same limsup is at most C_{m,lambda,Lambda} tau^m on this interval. First send the regularization parameters to zero at fixed tau. The constants may depend on m and the model inputs.",
+      "assessment": "Working proof. A fresh-context medium reviewer passed the physical score balance, spatial cutoff terms and cubic estimate including accessible zero. Follow-up passed the unmarked entropy endpoints, scaled polynomial induction, exceptional-set estimate and dyadic summation. The estimates concern actual prescribed Gaussian laws for the full stated CIR parameter range. They control the initial part of the loss and leave the loss at positive times and uniqueness of the original joint law open.",
+      "record": "[Physical-time control of Gaussian regression at two bandwidths](https://kbr.is-a.dev/math-research/branches/cir-heston-calibration/#entry-2026-11-26-physical-gaussian-score)",
+      "mathematical_status": "working_proof",
+      "formalization": {
+        "status": "not_started",
+        "scope": "Informal proof or computation; no Lean verification.",
+        "references": [
+          "branches/cir-heston-calibration/notebook.html#entry-2026-11-26-physical-gaussian-score"
+        ],
+        "artifacts": []
+      },
+      "topics": [
+        "local-stochastic-volatility"
+      ],
+      "significance": {
+        "category": "route_specific",
+        "rationale": "Differentiating the Gaussian regression energy in physical time yields a signed balance for its conditional scores. The deterministic initial variance gives the explicit cubic bound. On fixed dyadic time intervals, Gaussian comparison between observation widths and the spot entropy equation allow iteration to every finite power after the regularization limit.",
+        "novelty": "not_claimed",
+        "publication_status": "not_applicable",
+        "references": [
+          "branches/cir-heston-calibration/notebook.html#entry-2026-11-26-physical-gaussian-score"
+        ],
+        "next_action": "Determine whether an estimate on positive-time intervals forces the full Gaussian regression loss to vanish along at least one parameter sequence."
+      },
+      "reviews": {
+        "mathematical_status": {
+          "state": "reviewed",
+          "revision": "26ead7403acf28e7e0a3d581e2e0c45c8fe77ea1",
+          "date": "2026-11-26",
+          "reviewer": "Codex with fresh-context medium correctness review and follow-up",
+          "note": "Status checked against the entry and its verification gate.",
+          "next_action": null,
+          "claim_sha256": "07e96ac3a3ac44b4e3d21f436671aa4a05b197c952bf814eaed761930a4d7afc",
+          "value_sha256": "758341548df3c608ddb89413e84e3bc8a6fa42d9577d3737bd5ec501464f7285",
+          "evidence": [
+            {
+              "target": "branches/cir-heston-calibration/notebook.html#entry-2026-11-26-physical-gaussian-score",
+              "sha256": "53840c42e69a1d0291c6f4f914e0a0a33034c0211789ab122ca0ea8dcee7087e",
+              "normalization": "notebook-article-v1"
+            }
+          ]
+        },
+        "formalization": {
+          "state": "reviewed",
+          "revision": "26ead7403acf28e7e0a3d581e2e0c45c8fe77ea1",
+          "date": "2026-11-26",
+          "reviewer": "Codex with fresh-context medium correctness review and follow-up",
+          "note": "No Lean artifact.",
+          "next_action": null,
+          "claim_sha256": "07e96ac3a3ac44b4e3d21f436671aa4a05b197c952bf814eaed761930a4d7afc",
+          "value_sha256": "d9abba406db66cfb2ce51b1336667f946d4f1932a3766a1b5133c0e962cef064",
+          "evidence": [
+            {
+              "target": "branches/cir-heston-calibration/notebook.html#entry-2026-11-26-physical-gaussian-score",
+              "sha256": "53840c42e69a1d0291c6f4f914e0a0a33034c0211789ab122ca0ea8dcee7087e",
+              "normalization": "notebook-article-v1"
+            }
+          ]
+        },
+        "topics": {
+          "state": "reviewed",
+          "revision": "26ead7403acf28e7e0a3d581e2e0c45c8fe77ea1",
+          "date": "2026-11-26",
+          "reviewer": "Codex with fresh-context medium correctness review and follow-up",
+          "note": "Topics checked against the entry.",
+          "next_action": null,
+          "claim_sha256": "07e96ac3a3ac44b4e3d21f436671aa4a05b197c952bf814eaed761930a4d7afc",
+          "value_sha256": "3c261e2b8878c99f4be1e44c7ee5ba7411c478b498977d889ebdce80a0d47ee0",
+          "evidence": [
+            {
+              "target": "branches/cir-heston-calibration/notebook.html#entry-2026-11-26-physical-gaussian-score",
+              "sha256": "53840c42e69a1d0291c6f4f914e0a0a33034c0211789ab122ca0ea8dcee7087e",
+              "normalization": "notebook-article-v1"
+            }
+          ]
+        },
+        "significance": {
+          "state": "reviewed",
+          "revision": "26ead7403acf28e7e0a3d581e2e0c45c8fe77ea1",
+          "date": "2026-11-26",
+          "reviewer": "Codex with fresh-context medium correctness review and follow-up",
+          "note": "Significance assessed at this checkpoint.",
+          "next_action": null,
+          "claim_sha256": "07e96ac3a3ac44b4e3d21f436671aa4a05b197c952bf814eaed761930a4d7afc",
+          "value_sha256": "9695c28ff87a5efda0a9f4c433b461db3a31347431d95f3fec1d2a7306b59db3",
+          "evidence": [
+            {
+              "target": "branches/cir-heston-calibration/notebook.html#entry-2026-11-26-physical-gaussian-score",
+              "sha256": "53840c42e69a1d0291c6f4f914e0a0a33034c0211789ab122ca0ea8dcee7087e",
+              "normalization": "notebook-article-v1"
+            }
+          ]
+        },
+        "relationships": {
+          "state": "reviewed",
+          "revision": "26ead7403acf28e7e0a3d581e2e0c45c8fe77ea1",
+          "date": "2026-11-26",
+          "reviewer": "Codex with fresh-context medium correctness review and follow-up",
+          "note": "New claim; relationships recorded.",
+          "next_action": null,
+          "claim_sha256": "07e96ac3a3ac44b4e3d21f436671aa4a05b197c952bf814eaed761930a4d7afc",
+          "value_sha256": "cfcbaa71cda11eecb786378caf68f6e5fb9f345ecd5c97d1b8784e49cec51efd",
+          "evidence": [
+            {
+              "target": "branches/cir-heston-calibration/notebook.html#entry-2026-11-26-physical-gaussian-score",
+              "sha256": "53840c42e69a1d0291c6f4f914e0a0a33034c0211789ab122ca0ea8dcee7087e",
+              "normalization": "notebook-article-v1"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "lem:gaussian-initial-bandwidth-loss",
+      "summary": "Fix any allowed CIR model input, with deterministic x_0 in R and v_0>0, B>0, and 0<lambda<Lambda. Along every b_n,delta_n decreasing to zero, use its prescribed Gaussian-regularized joint law, an independent standard G, and I_{n,t}(h)=E[(E[V_t|X_t+hG])^2]. Writing a_0=a(0,x_0), b_n^(-4) times the integral of I_{n,t}(lambda b_n)-I_{n,t}(Lambda b_n) from 0 to B b_n^2 tends to (rho a_0 nu)^2 v_0 times integral_0^B u^2 [(a_0^2 u+lambda^2)^(-1)-(a_0^2 u+Lambda^2)^(-1)] du. The coefficient is positive for rho nonzero and vanishes for rho=0.",
+      "assessment": "Working proof. A fresh-context medium reviewer passed the coupled initial scaling and exact coefficient for every allowed CIR parameter range. The coefficient concerns every path of shrinking bandwidth and anchor parameters on a time interval of length B b_n^2 at deterministic initialization, including accessible CIR zero.",
+      "record": "[Physical-time control of Gaussian regression at two bandwidths](https://kbr.is-a.dev/math-research/branches/cir-heston-calibration/#entry-2026-11-26-physical-gaussian-score)",
+      "mathematical_status": "working_proof",
+      "formalization": {
+        "status": "not_started",
+        "scope": "Informal proof or computation; no Lean verification.",
+        "references": [
+          "branches/cir-heston-calibration/notebook.html#entry-2026-11-26-physical-gaussian-score"
+        ],
+        "artifacts": []
+      },
+      "topics": [
+        "local-stochastic-volatility"
+      ],
+      "significance": {
+        "category": "route_specific",
+        "rationale": "The coupled spot and variance converge after initial parabolic rescaling to correlated Brownian coordinates. Conditioning on a fixed positive noisy observation width in the rescaled variables recovers the leading regression-energy difference.",
+        "novelty": "not_claimed",
+        "publication_status": "not_applicable",
+        "references": [
+          "branches/cir-heston-calibration/notebook.html#entry-2026-11-26-physical-gaussian-score"
+        ],
+        "next_action": "Identify conditions on the conditional variance law at positive times that could replace deterministic initialization in a local bandwidth-loss estimate."
+      },
+      "reviews": {
+        "mathematical_status": {
+          "state": "reviewed",
+          "revision": "26ead7403acf28e7e0a3d581e2e0c45c8fe77ea1",
+          "date": "2026-11-26",
+          "reviewer": "Codex with fresh-context medium correctness review and follow-up",
+          "note": "Status checked against the entry and its verification gate.",
+          "next_action": null,
+          "claim_sha256": "0bcb027cdbdeeaae049daa459ced6c33c06eab779461d86a10c7dad8f445586b",
+          "value_sha256": "758341548df3c608ddb89413e84e3bc8a6fa42d9577d3737bd5ec501464f7285",
+          "evidence": [
+            {
+              "target": "branches/cir-heston-calibration/notebook.html#entry-2026-11-26-physical-gaussian-score",
+              "sha256": "53840c42e69a1d0291c6f4f914e0a0a33034c0211789ab122ca0ea8dcee7087e",
+              "normalization": "notebook-article-v1"
+            }
+          ]
+        },
+        "formalization": {
+          "state": "reviewed",
+          "revision": "26ead7403acf28e7e0a3d581e2e0c45c8fe77ea1",
+          "date": "2026-11-26",
+          "reviewer": "Codex with fresh-context medium correctness review and follow-up",
+          "note": "No Lean artifact.",
+          "next_action": null,
+          "claim_sha256": "0bcb027cdbdeeaae049daa459ced6c33c06eab779461d86a10c7dad8f445586b",
+          "value_sha256": "d9abba406db66cfb2ce51b1336667f946d4f1932a3766a1b5133c0e962cef064",
+          "evidence": [
+            {
+              "target": "branches/cir-heston-calibration/notebook.html#entry-2026-11-26-physical-gaussian-score",
+              "sha256": "53840c42e69a1d0291c6f4f914e0a0a33034c0211789ab122ca0ea8dcee7087e",
+              "normalization": "notebook-article-v1"
+            }
+          ]
+        },
+        "topics": {
+          "state": "reviewed",
+          "revision": "26ead7403acf28e7e0a3d581e2e0c45c8fe77ea1",
+          "date": "2026-11-26",
+          "reviewer": "Codex with fresh-context medium correctness review and follow-up",
+          "note": "Topics checked against the entry.",
+          "next_action": null,
+          "claim_sha256": "0bcb027cdbdeeaae049daa459ced6c33c06eab779461d86a10c7dad8f445586b",
+          "value_sha256": "3c261e2b8878c99f4be1e44c7ee5ba7411c478b498977d889ebdce80a0d47ee0",
+          "evidence": [
+            {
+              "target": "branches/cir-heston-calibration/notebook.html#entry-2026-11-26-physical-gaussian-score",
+              "sha256": "53840c42e69a1d0291c6f4f914e0a0a33034c0211789ab122ca0ea8dcee7087e",
+              "normalization": "notebook-article-v1"
+            }
+          ]
+        },
+        "significance": {
+          "state": "reviewed",
+          "revision": "26ead7403acf28e7e0a3d581e2e0c45c8fe77ea1",
+          "date": "2026-11-26",
+          "reviewer": "Codex with fresh-context medium correctness review and follow-up",
+          "note": "Significance assessed at this checkpoint.",
+          "next_action": null,
+          "claim_sha256": "0bcb027cdbdeeaae049daa459ced6c33c06eab779461d86a10c7dad8f445586b",
+          "value_sha256": "ee2a5f9aadb2de067b7bfee321b6b1b57d31bd787180acbf7eef3812b90a7949",
+          "evidence": [
+            {
+              "target": "branches/cir-heston-calibration/notebook.html#entry-2026-11-26-physical-gaussian-score",
+              "sha256": "53840c42e69a1d0291c6f4f914e0a0a33034c0211789ab122ca0ea8dcee7087e",
+              "normalization": "notebook-article-v1"
+            }
+          ]
+        },
+        "relationships": {
+          "state": "reviewed",
+          "revision": "26ead7403acf28e7e0a3d581e2e0c45c8fe77ea1",
+          "date": "2026-11-26",
+          "reviewer": "Codex with fresh-context medium correctness review and follow-up",
+          "note": "New claim; relationships recorded.",
+          "next_action": null,
+          "claim_sha256": "0bcb027cdbdeeaae049daa459ced6c33c06eab779461d86a10c7dad8f445586b",
+          "value_sha256": "b10efc0d4df5ddaf8801093470547f111d884df2fae4683de85113a5899a252d",
+          "evidence": [
+            {
+              "target": "branches/cir-heston-calibration/notebook.html#entry-2026-11-26-physical-gaussian-score",
+              "sha256": "53840c42e69a1d0291c6f4f914e0a0a33034c0211789ab122ca0ea8dcee7087e",
+              "normalization": "notebook-article-v1"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "lem:raw-noisy-regression-interpolation",
+      "summary": "Consider arbitrary jointly distributed real X and mark xi, with a common optional observed time H and uniform bounds on E|xi|^p for every finite p>0 over the input family. For b>0 and a standard normal G independent of (H,X,xi), use the canonical Gaussian convolution ratio u_s(H,z)=E[xi K_{sb}(z-X)|H]/E[K_{sb}(z-X)|H] and set I_s=E[u_s(H,X+sbG)^2]. For every 0<l<=L<infinity and 0<sigma<1 there exist 0<r<min(l,1), d>=max(L,1) and C, depending only on the scale range, sigma and finitely many uniform moment bounds, such that for every b>0 and every l<=c<=L, E|u_1(H,X)-u_c(H,X+cbG)|^2 <= C (I_r-I_d)^sigma. All expectations retain the same time information. The estimate requires no dynamics for the inputs.",
+      "assessment": "Working proof. The fresh-context medium follow-up review passed the Gaussian change of measure, higher-order extrapolation and strict power range. The interpolation is uniform over all bandwidths and input laws obeying the moment bounds. The two comparison widths and constant may change with the exponent.",
+      "record": "[Physical-time control of Gaussian regression at two bandwidths](https://kbr.is-a.dev/math-research/branches/cir-heston-calibration/#entry-2026-11-26-physical-gaussian-score)",
+      "mathematical_status": "working_proof",
+      "formalization": {
+        "status": "not_started",
+        "scope": "Informal proof or computation; no Lean verification.",
+        "references": [
+          "branches/cir-heston-calibration/notebook.html#entry-2026-11-26-physical-gaussian-score"
+        ],
+        "artifacts": []
+      },
+      "topics": [
+        "local-stochastic-volatility"
+      ],
+      "significance": {
+        "category": "route_specific",
+        "rationale": "Changing the Gaussian coupling transfers an energy difference between two noisy observations to queries of the regression field. Higher-order finite differences recover its value at the raw position, including when the law of that position has atoms.",
+        "novelty": "not_claimed",
+        "publication_status": "not_applicable",
+        "references": [
+          "branches/cir-heston-calibration/notebook.html#entry-2026-11-26-physical-gaussian-score"
+        ],
+        "next_action": "Test whether stronger moment or density assumptions yield sharper comparison constants as the exponent approaches one."
+      },
+      "reviews": {
+        "mathematical_status": {
+          "state": "reviewed",
+          "revision": "26ead7403acf28e7e0a3d581e2e0c45c8fe77ea1",
+          "date": "2026-11-26",
+          "reviewer": "Codex with fresh-context medium correctness review and follow-up",
+          "note": "Status checked against the entry and its verification gate.",
+          "next_action": null,
+          "claim_sha256": "ebfee49640926a0de0933ef2383c265975a15d08ade958cb4dc10bf8000ff0e3",
+          "value_sha256": "758341548df3c608ddb89413e84e3bc8a6fa42d9577d3737bd5ec501464f7285",
+          "evidence": [
+            {
+              "target": "branches/cir-heston-calibration/notebook.html#entry-2026-11-26-physical-gaussian-score",
+              "sha256": "53840c42e69a1d0291c6f4f914e0a0a33034c0211789ab122ca0ea8dcee7087e",
+              "normalization": "notebook-article-v1"
+            }
+          ]
+        },
+        "formalization": {
+          "state": "reviewed",
+          "revision": "26ead7403acf28e7e0a3d581e2e0c45c8fe77ea1",
+          "date": "2026-11-26",
+          "reviewer": "Codex with fresh-context medium correctness review and follow-up",
+          "note": "No Lean artifact.",
+          "next_action": null,
+          "claim_sha256": "ebfee49640926a0de0933ef2383c265975a15d08ade958cb4dc10bf8000ff0e3",
+          "value_sha256": "d9abba406db66cfb2ce51b1336667f946d4f1932a3766a1b5133c0e962cef064",
+          "evidence": [
+            {
+              "target": "branches/cir-heston-calibration/notebook.html#entry-2026-11-26-physical-gaussian-score",
+              "sha256": "53840c42e69a1d0291c6f4f914e0a0a33034c0211789ab122ca0ea8dcee7087e",
+              "normalization": "notebook-article-v1"
+            }
+          ]
+        },
+        "topics": {
+          "state": "reviewed",
+          "revision": "26ead7403acf28e7e0a3d581e2e0c45c8fe77ea1",
+          "date": "2026-11-26",
+          "reviewer": "Codex with fresh-context medium correctness review and follow-up",
+          "note": "Topics checked against the entry.",
+          "next_action": null,
+          "claim_sha256": "ebfee49640926a0de0933ef2383c265975a15d08ade958cb4dc10bf8000ff0e3",
+          "value_sha256": "3c261e2b8878c99f4be1e44c7ee5ba7411c478b498977d889ebdce80a0d47ee0",
+          "evidence": [
+            {
+              "target": "branches/cir-heston-calibration/notebook.html#entry-2026-11-26-physical-gaussian-score",
+              "sha256": "53840c42e69a1d0291c6f4f914e0a0a33034c0211789ab122ca0ea8dcee7087e",
+              "normalization": "notebook-article-v1"
+            }
+          ]
+        },
+        "significance": {
+          "state": "reviewed",
+          "revision": "26ead7403acf28e7e0a3d581e2e0c45c8fe77ea1",
+          "date": "2026-11-26",
+          "reviewer": "Codex with fresh-context medium correctness review and follow-up",
+          "note": "Significance assessed at this checkpoint.",
+          "next_action": null,
+          "claim_sha256": "ebfee49640926a0de0933ef2383c265975a15d08ade958cb4dc10bf8000ff0e3",
+          "value_sha256": "7738b6c07bc8d0036de76cb9e30dcf6a79f4db44d923c8e0d4115e69d4e3e89b",
+          "evidence": [
+            {
+              "target": "branches/cir-heston-calibration/notebook.html#entry-2026-11-26-physical-gaussian-score",
+              "sha256": "53840c42e69a1d0291c6f4f914e0a0a33034c0211789ab122ca0ea8dcee7087e",
+              "normalization": "notebook-article-v1"
+            }
+          ]
+        },
+        "relationships": {
+          "state": "reviewed",
+          "revision": "26ead7403acf28e7e0a3d581e2e0c45c8fe77ea1",
+          "date": "2026-11-26",
+          "reviewer": "Codex with fresh-context medium correctness review and follow-up",
+          "note": "New claim; relationships recorded.",
+          "next_action": null,
+          "claim_sha256": "ebfee49640926a0de0933ef2383c265975a15d08ade958cb4dc10bf8000ff0e3",
+          "value_sha256": "39d32321e07dc227ab6f321d9c321b726727ec96ff8dbd14d3dc565965812ff4",
+          "evidence": [
+            {
+              "target": "branches/cir-heston-calibration/notebook.html#entry-2026-11-26-physical-gaussian-score",
+              "sha256": "53840c42e69a1d0291c6f4f914e0a0a33034c0211789ab122ca0ea8dcee7087e",
               "normalization": "notebook-article-v1"
             }
           ]
@@ -1035678,6 +1036023,281 @@
         "date": "2026-11-26",
         "reviewer": "Codex with fresh-context medium correctness review and scope follow-up",
         "note": "The uniform regression corollary uses the inverse-moment estimate against the variance-weighted measure and the CIR moment bounds from this proof to obtain uniform integrability of the two sampled rates."
+      }
+    },
+    {
+      "id": "lem:physical-gaussian-score-balance::depends_on::lem:projected-clock-domination",
+      "type": "depends_on",
+      "source": {
+        "namespace": "current",
+        "id": "lem:physical-gaussian-score-balance",
+        "locator": null
+      },
+      "target": {
+        "namespace": "current",
+        "id": "lem:projected-clock-domination",
+        "locator": null
+      },
+      "scope": "The proof uses the uniform moment above one for the spot clock V/M and its fixed-factor moment consequences to control the physical-time source, drift and tail terms.",
+      "evidence": [
+        "branches/cir-heston-calibration/notebook.html#entry-2026-11-26-physical-gaussian-score"
+      ],
+      "review_status": "reviewed",
+      "review": {
+        "revision": "26ead7403acf28e7e0a3d581e2e0c45c8fe77ea1",
+        "date": "2026-11-26",
+        "reviewer": "Codex with fresh-context medium correctness review and follow-up",
+        "note": "The proof uses the uniform moment above one for the spot clock V/M and its fixed-factor moment consequences to control the physical-time source, drift and tail terms."
+      }
+    },
+    {
+      "id": "lem:physical-gaussian-score-balance::depends_on::lem:gaussian-clock-energy",
+      "type": "depends_on",
+      "source": {
+        "namespace": "current",
+        "id": "lem:physical-gaussian-score-balance",
+        "locator": null
+      },
+      "target": {
+        "namespace": "current",
+        "id": "lem:gaussian-clock-energy",
+        "locator": null
+      },
+      "scope": "The short-time estimate uses the Gaussian cell bound to transfer CIR increments about the deterministic initial variance to the sampled anchored estimator.",
+      "evidence": [
+        "branches/cir-heston-calibration/notebook.html#entry-2026-11-26-physical-gaussian-score"
+      ],
+      "review_status": "reviewed",
+      "review": {
+        "revision": "26ead7403acf28e7e0a3d581e2e0c45c8fe77ea1",
+        "date": "2026-11-26",
+        "reviewer": "Codex with fresh-context medium correctness review and follow-up",
+        "note": "The short-time estimate uses the Gaussian cell bound to transfer CIR increments about the deterministic initial variance to the sampled anchored estimator."
+      }
+    },
+    {
+      "id": "lem:physical-gaussian-score-balance::cites::lem:gaussian-annulus-calibration",
+      "type": "cites",
+      "source": {
+        "namespace": "current",
+        "id": "lem:physical-gaussian-score-balance",
+        "locator": null
+      },
+      "target": {
+        "namespace": "current",
+        "id": "lem:gaussian-annulus-calibration",
+        "locator": null
+      },
+      "scope": "The two-bandwidth diagnostic identifies the full-time loss whose initial segment the physical-time estimate controls.",
+      "evidence": [
+        "branches/cir-heston-calibration/notebook.html#entry-2026-11-26-physical-gaussian-score"
+      ],
+      "review_status": "reviewed",
+      "review": {
+        "revision": "26ead7403acf28e7e0a3d581e2e0c45c8fe77ea1",
+        "date": "2026-11-26",
+        "reviewer": "Codex with fresh-context medium correctness review and follow-up",
+        "note": "The two-bandwidth diagnostic identifies the full-time loss whose initial segment the physical-time estimate controls."
+      }
+    },
+    {
+      "id": "lem:physical-gaussian-score-balance::cites::lem:projected-equality-self-consistency",
+      "type": "cites",
+      "source": {
+        "namespace": "current",
+        "id": "lem:physical-gaussian-score-balance",
+        "locator": null
+      },
+      "target": {
+        "namespace": "current",
+        "id": "lem:projected-equality-self-consistency",
+        "locator": null
+      },
+      "scope": "The equality criterion links zero projected variance deficit to joint self-consistency. The score estimate measures part of the regression loss entering that comparison.",
+      "evidence": [
+        "branches/cir-heston-calibration/notebook.html#entry-2026-11-26-physical-gaussian-score"
+      ],
+      "review_status": "reviewed",
+      "review": {
+        "revision": "26ead7403acf28e7e0a3d581e2e0c45c8fe77ea1",
+        "date": "2026-11-26",
+        "reviewer": "Codex with fresh-context medium correctness review and follow-up",
+        "note": "The equality criterion links zero projected variance deficit to joint self-consistency. The score estimate measures part of the regression loss entering that comparison."
+      }
+    },
+    {
+      "id": "lem:gaussian-initial-bandwidth-loss::cites::lem:projected-equality-self-consistency",
+      "type": "cites",
+      "source": {
+        "namespace": "current",
+        "id": "lem:gaussian-initial-bandwidth-loss",
+        "locator": null
+      },
+      "target": {
+        "namespace": "current",
+        "id": "lem:projected-equality-self-consistency",
+        "locator": null
+      },
+      "scope": "This earlier criterion identifies a self-consistent cluster through a full-time variance deficit. The initial rescaling computes one component of a corresponding diagnostic before a joint cluster is chosen.",
+      "evidence": [
+        "branches/cir-heston-calibration/notebook.html#entry-2026-11-26-physical-gaussian-score"
+      ],
+      "review_status": "reviewed",
+      "review": {
+        "revision": "26ead7403acf28e7e0a3d581e2e0c45c8fe77ea1",
+        "date": "2026-11-26",
+        "reviewer": "Codex with fresh-context medium correctness review and follow-up",
+        "note": "This earlier criterion identifies a self-consistent cluster through a full-time variance deficit. The initial rescaling computes one component of a corresponding diagnostic before a joint cluster is chosen."
+      }
+    },
+    {
+      "id": "lem:gaussian-initial-bandwidth-loss::depends_on::lem:projected-clock-domination",
+      "type": "depends_on",
+      "source": {
+        "namespace": "current",
+        "id": "lem:gaussian-initial-bandwidth-loss",
+        "locator": null
+      },
+      "target": {
+        "namespace": "current",
+        "id": "lem:projected-clock-domination",
+        "locator": null
+      },
+      "scope": "The uniform clock moments for exponents below one plus the CIR shape control rare small-estimator events in the Brownian initial rescaling.",
+      "evidence": [
+        "branches/cir-heston-calibration/notebook.html#entry-2026-11-26-physical-gaussian-score"
+      ],
+      "review_status": "reviewed",
+      "review": {
+        "revision": "26ead7403acf28e7e0a3d581e2e0c45c8fe77ea1",
+        "date": "2026-11-26",
+        "reviewer": "Codex with fresh-context medium correctness review and follow-up",
+        "note": "The uniform clock moments for exponents below one plus the CIR shape control rare small-estimator events in the Brownian initial rescaling."
+      }
+    },
+    {
+      "id": "lem:gaussian-initial-bandwidth-loss::depends_on::lem:gaussian-clock-energy",
+      "type": "depends_on",
+      "source": {
+        "namespace": "current",
+        "id": "lem:gaussian-initial-bandwidth-loss",
+        "locator": null
+      },
+      "target": {
+        "namespace": "current",
+        "id": "lem:gaussian-clock-energy",
+        "locator": null
+      },
+      "scope": "The normalized Gaussian cell bound controls moments of the anchored estimator about its deterministic initial value.",
+      "evidence": [
+        "branches/cir-heston-calibration/notebook.html#entry-2026-11-26-physical-gaussian-score"
+      ],
+      "review_status": "reviewed",
+      "review": {
+        "revision": "26ead7403acf28e7e0a3d581e2e0c45c8fe77ea1",
+        "date": "2026-11-26",
+        "reviewer": "Codex with fresh-context medium correctness review and follow-up",
+        "note": "The normalized Gaussian cell bound controls moments of the anchored estimator about its deterministic initial value."
+      }
+    },
+    {
+      "id": "lem:gaussian-initial-bandwidth-loss::cites::lem:gaussian-annulus-calibration",
+      "type": "cites",
+      "source": {
+        "namespace": "current",
+        "id": "lem:gaussian-initial-bandwidth-loss",
+        "locator": null
+      },
+      "target": {
+        "namespace": "current",
+        "id": "lem:gaussian-annulus-calibration",
+        "locator": null
+      },
+      "scope": "The coefficient quantifies the earlier Gaussian regression diagnostic on the shrinking initial time interval.",
+      "evidence": [
+        "branches/cir-heston-calibration/notebook.html#entry-2026-11-26-physical-gaussian-score"
+      ],
+      "review_status": "reviewed",
+      "review": {
+        "revision": "26ead7403acf28e7e0a3d581e2e0c45c8fe77ea1",
+        "date": "2026-11-26",
+        "reviewer": "Codex with fresh-context medium correctness review and follow-up",
+        "note": "The coefficient quantifies the earlier Gaussian regression diagnostic on the shrinking initial time interval."
+      }
+    },
+    {
+      "id": "lem:physical-gaussian-score-balance::depends_on::lem:raw-noisy-regression-interpolation",
+      "type": "depends_on",
+      "source": {
+        "namespace": "current",
+        "id": "lem:physical-gaussian-score-balance",
+        "locator": null
+      },
+      "target": {
+        "namespace": "current",
+        "id": "lem:raw-noisy-regression-interpolation",
+        "locator": null
+      },
+      "scope": "The initial all-orders induction uses this quantitative comparison to transfer small variance loss across noisy widths to the leverage estimator evaluated at the raw spot.",
+      "evidence": [
+        "branches/cir-heston-calibration/notebook.html#entry-2026-11-26-physical-gaussian-score"
+      ],
+      "review_status": "reviewed",
+      "review": {
+        "revision": "26ead7403acf28e7e0a3d581e2e0c45c8fe77ea1",
+        "date": "2026-11-26",
+        "reviewer": "Codex with fresh-context medium correctness review and follow-up",
+        "note": "The initial all-orders induction uses this quantitative comparison to transfer small variance loss across noisy widths to the leverage estimator evaluated at the raw spot."
+      }
+    },
+    {
+      "id": "lem:raw-noisy-regression-interpolation::depends_on::lem:gaussian-clock-energy",
+      "type": "depends_on",
+      "source": {
+        "namespace": "current",
+        "id": "lem:raw-noisy-regression-interpolation",
+        "locator": null
+      },
+      "target": {
+        "namespace": "current",
+        "id": "lem:gaussian-clock-energy",
+        "locator": null
+      },
+      "scope": "The Gaussian cell bound controls moments of the smoothed mark regression when evaluated at the raw position, uniformly over the spot measure and the bandwidth.",
+      "evidence": [
+        "branches/cir-heston-calibration/notebook.html#entry-2026-11-26-physical-gaussian-score"
+      ],
+      "review_status": "reviewed",
+      "review": {
+        "revision": "26ead7403acf28e7e0a3d581e2e0c45c8fe77ea1",
+        "date": "2026-11-26",
+        "reviewer": "Codex with fresh-context medium correctness review and follow-up",
+        "note": "The Gaussian cell bound controls moments of the smoothed mark regression when evaluated at the raw position, uniformly over the spot measure and the bandwidth."
+      }
+    },
+    {
+      "id": "lem:raw-noisy-regression-interpolation::cites::lem:gaussian-annulus-calibration",
+      "type": "cites",
+      "source": {
+        "namespace": "current",
+        "id": "lem:raw-noisy-regression-interpolation",
+        "locator": null
+      },
+      "target": {
+        "namespace": "current",
+        "id": "lem:gaussian-annulus-calibration",
+        "locator": null
+      },
+      "scope": "The earlier strong criterion for Gaussian CIR path limits uses nested observations. The present estimate gives a quantitative comparison for arbitrary raw position and mark laws.",
+      "evidence": [
+        "branches/cir-heston-calibration/notebook.html#entry-2026-11-26-physical-gaussian-score"
+      ],
+      "review_status": "reviewed",
+      "review": {
+        "revision": "26ead7403acf28e7e0a3d581e2e0c45c8fe77ea1",
+        "date": "2026-11-26",
+        "reviewer": "Codex with fresh-context medium correctness review and follow-up",
+        "note": "The earlier strong criterion for Gaussian CIR path limits uses nested observations. The present estimate gives a quantitative comparison for arbitrary raw position and mark laws."
       }
     }
   ],

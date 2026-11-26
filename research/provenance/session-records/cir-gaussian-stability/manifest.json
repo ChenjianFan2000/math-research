@@ -1,0 +1,12 @@
+[
+  {
+    "original_path": "logs/cir-gaussian-stability.jsonl",
+    "archived_path": "session.jsonl.zst",
+    "sha256": "ad1a4885da0abba507a621d9260ee726a0765589de591e118867f6b0e2b1568c"
+  },
+  {
+    "original_path": "logs/cir-gaussian-stability.summary.json",
+    "archived_path": "summary.json",
+    "sha256": "9938877f08d4d31590d3cf5b36b61f4f3036c31ae2ea0180ea345edc5e75d67a"
+  }
+]
