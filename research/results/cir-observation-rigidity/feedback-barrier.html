@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A minimum feedback excursion for stationary Gaussian calibration profiles</title>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+<style>body{max-width:54rem;margin:2rem auto;padding:0 1rem;font:1.05rem/1.55 Georgia,serif}h1,h2{line-height:1.2}</style>
+</head><body><main>
+<h1>A minimum feedback excursion for stationary Gaussian calibration profiles</h1>
+<p>Consider an ergodic component of a jointly space-time stationary frozen profile on the line.
+Its macroscopic coefficient is fixed. Write its finite mean intensity per unit space and time
+as \(c\beta(dv)\) with \(c&gt;0\), where \(\beta\) is a probability on positive velocities of
+finite mean \(m\). Divide the whole profile by \(c\). Its spot and first velocity projections
+are \(p_s,q_s\). The coefficient constant \(a_*&gt;0\) and the spatial unit Gaussian \(K\) give</p>
+\[
+ H=m\frac{K*p_s}{K*q_s},\qquad
+ \partial_s\nu_s=\frac{a_*^2}{2m}\partial_{zz}(vH\nu_s).
+\]
+<p>Use \(H=1\) on empty slices. We assume the local weak equation and vague time continuity
+of the frozen profile. Put \(\beta^*(dv)=(v/m)\beta(dv)\),
+\(d=\tfrac12\int|1-v/m|\,\beta(dv)&lt;1\). Strictness follows from
+\(1-d=\int\min(1,v/m)\,\beta(dv)&gt;0\).</p>
+<p><strong>Theorem.</strong> If \(\|H-1\|_{\infty}&lt;(1-d)/(2+d)\), then almost surely
+\(\nu_s(dz,dv)=dz\,\beta(dv)\) at every time. The norm is the essential supremum on the
+stationary component under ordinary space-time sampling. On nonempty good slices Gaussian convolution makes the feedback spatially continuous, so the same bounds hold on the support of the raw mass at almost every time. In
+particular any nonflat component has an excursion at least this large. If the normalized
+velocities lie in \([3/4,5/4]\), every such profile is flat. Indeed the regression bounds give
+\(3/4\le H^{-1}\le5/4\), hence \(\|H-1\|_\infty\le1/3\), while
+\(d\le1/8\) gives \((1-d)/(2+d)\ge7/17\).</p>
+
+<h2>Square integrability from the frozen dynamics</h2>
+<p>We first give the one-dimensional local estimate used for possibly singular velocity
+populations. Let a nonnegative measure flow solve \(\partial_s u=\partial_{zz}w\) with
+\(\lambda u\le w\le\Lambda u\), for fixed \(0&lt;\lambda\le\Lambda&lt;\infty\), in a neighborhood
+of \(Q_{4R}\), where \(Q_R=[-R^2,R^2]\times[-R,R]\). Then \(u\) has a space-time density
+and</p>
+\[
+ \fint_{Q_R}u^2\le C_{\lambda,\Lambda}
+      \left(\frac{u(Q_{4R})}{|Q_{4R}|}\right)^2 .
+\]
+<p>For the proof take a smooth spatial cutoff equal to one on \([-2R,2R]\), supported on
+\([-4R,4R]\), with second derivative bounded by \(C/R^2\).
+Start from a time in \([-4R^2,-2R^2]\) at which the cutoff mass is at most
+\(C R^{-2}u(Q_{4R})\). Integrating its derivative gives
+\(M_R=\sup_{|s|\le R^2}u_s([-2R,2R])\le C(1+\Lambda)R^{-2}u(Q_{4R})\).
+For a second nonnegative cutoff \(\chi\) equal to one on \([-R,R]\), supported on
+\([-2R,2R]\), take first and second derivative bounds \(C/R,C/R^2\).
+Set \(\psi_l=K_l*|\cdot|\) for a Gaussian of standard deviation \(0&lt;l\le R\).
+Pair \(u_s\otimes u_s\) with \(\chi(x)\chi(y)\psi_l(x-y)\). Its magnitude is at most
+\(C R M_R^2\). The weak product rule follows first for sums of separated smooth
+tests and then by uniform approximation of the test and its derivatives up to order two
+on a compact set. The two terms where both derivatives hit \(\psi_l\) sum to</p>
+\[
+ 4\iint\chi(x)\chi(y)K_l(x-y)w_s(dx)u_s(dy)
+ \ \ge\ 4\lambda\|K_{l/\sqrt2}*(\chi u_s)\|_2^2 .
+\]
+<p>All remaining terms in the derivative have total absolute value at most
+\(C\Lambda M_R^2/R\), since \(|\psi'_l|\le1\) and \(|\psi_l(x-y)|\le CR\) on the
+cutoff supports. Integration over \([-R^2,R^2]\) bounds the time integral of the
+squared norm by \(C_{\lambda,\Lambda}R M_R^2\). Weak compactness in space-time
+\(L^2\) as \(l\downarrow0\) gives the density and the asserted estimate after division
+by \(|Q_R|=4R^3\). Translation gives the local statement everywhere.</p>
+<p>On an ergodic stationary component this implies
+\(\mathbb E u(0,0)^2\le C_{\lambda,\Lambda}(\mathbb E u(0,0))^2\) for each scalar flow
+of finite mean intensity. Here and below a stationary density at the origin may be
+chosen by Lebesgue differentiation. In detail, the box average of any stationary
+integrable field converges in probability to its mean as both side lengths grow.
+For bounded fields use the mean ergodic theorem successively for the commuting space
+and time translation groups (their invariant projections commute), then truncate
+for \(L^1\). Apply this to \(u\) on the larger box and to \(u^2\wedge N\) on the smaller
+box, use the local inequality, then send \(N\uparrow\infty\). Finite first intensity of
+the density follows by stationarity and the finite mean mass. Constant rescaling of time
+in this argument preserves ergodicity and the marginal distribution of the density.</p>
+<p>We detail the passage to individual velocities. A componentwise bound
+\(0&lt;c_-\le H\le c_+\) follows from the theorem's hypothesis.
+For a velocity interval \(B\subset[l,2l]\), let \(u=\int_B\nu\) and change time by
+\(s'=a_*^2 l s/(2m)\). Its flux becomes \(w=H\int_B(v/l)\nu\), so the estimate applies
+with \(\lambda=c_-,\Lambda=2c_+\), independently of \(B\) and \(l&gt;0\).
+If \(\beta(B)&gt;0\) it gives \(\|u/\beta(B)\|_{L^2(\Omega)}\le C\). These bin equations
+and their locally continuous traces follow by approximating bounded velocity indicators
+on compact positive velocity intervals in the weak equation. Equivalently integrate
+the mark-disintegrated space-time equation and take its continuous weak representative.
+Zero-intensity bins carry zero mass almost surely.</p>
+<p>Partition \((0,\infty)\) into dyadic intervals \([2^j,2^{j+1})\), and refine each dyadic
+interval successively by bisection, taking all intervals half-open. At each level the
+function of \((\omega,v)\) equal to \(u_B(0,0)/\beta(B)\) on each nonnull bin \(B\) is
+a martingale in the velocity partition on \(\Omega\times((0,\infty),\beta)\), with the
+environment sigma-algebra retained. Its squared norm is at most \(C^2\). Its limit
+\(U_v\) thus represents the joint measure as \(U_v(s,z)\,ds\,dz\,\beta(dv)\): integration
+over every partition bin recovers its stationary density, and the bins determine finite
+measures on bounded subsets. The same squared-norm bound on every bin of every fixed
+partition passes to its refinements and the limit, giving
+\(\|U_v\|_{L^2(\Omega)}\le C\) almost everywhere in \(\beta\). Also
+\(\mathbb E U_v=1\) almost everywhere, by the definition of \(\beta\).
+Testing in the mark now gives the scalar equation
+\(\partial_s U_v=D_v\partial_{zz}(H U_v)\), \(D_v=a_*^2v/(2m)\), for almost every
+\(v\). A countable determining family of space-time tests suffices.</p>
+
+<h2>The feedback estimate</h2>
+<p>Write \(e=H-1\), \(g_v=U_v-1\), \(\epsilon=\|e\|_\infty\). On the stationary
+\(L^2(\Omega)\) representation of time and space translations let \(T_v\) have the
+joint spectral multiplier</p>
+\[
+ t_v(\omega,k)=\frac{D_vk^2}{i\omega+D_vk^2}\quad(k\ne0),\qquad
+ t_v(\omega,0)=0 .
+\]
+<p>Work on the canonical field space with its translation action. Translations are
+strongly continuous on \(L^2\) by density of bounded continuous cylinder functions of
+smoothed measure tests. Convolution of the weak equation in its two variables gives
+the same equation for translation generators on every bounded spectral window, or
+equivalently in distribution against smooth time-space tests. At \(k=0\) the equation
+forces the spatially invariant projection of \(U_v\) to be invariant in time, hence to
+equal its ordinary mean by joint ergodicity. Dividing the equation away from \(k=0\)
+and exhausting the spectrum there gives</p>
+\[
+ g_v=-T_v(e+eg_v),\qquad
+ \|g_v\|_2\le\frac{\|e\|_2}{1-\epsilon} .
+\]
+<p>The division uses only bounded multipliers after exhausting away from \(k=0\),
+and \(|t_v|\le1\). The Gaussian \(K\) acts by contraction.
+For \(k\ne0\), \(|t_v-1/2|=1/2\). Thus cancellation of the total mass of
+\(\beta-\beta^*\) gives
+\(\|\int T_v(\beta-\beta^*)(dv)\|_{2\to2}\le d\), also at \(k=0\). All velocity integrals
+are justified by the uniform \(L^2\) bounds, the finite first velocity moment and
+measurability of the multipliers.</p>
+<p>The defining regression, in normalized coordinates, is exactly</p>
+\[
+ e=K*\int g_v(\beta-\beta^*)(dv)-e\,K*\int g_v\,\beta^*(dv).
+\]
+<p>Substitute the response formula for \(g_v\) in the first term.
+The part linear in \(e\) has norm at most \(d\|e\|_2\). Multiplication by \(e\)
+has operator norm at most \(\epsilon\), and the total variation mass of the signed
+measure is \(2d\). The two remaining terms together have norm bounded by
+\((2d+1)\epsilon\|e\|_2/(1-\epsilon)\). Therefore</p>
+\[
+ \|e\|_2\le\left(d+\frac{(2d+1)\epsilon}{1-\epsilon}\right)\|e\|_2 .
+\]
+<p>The coefficient is strictly below one under the stated threshold. Hence \(e=0\)
+and \(g_v=0\) for almost every velocity. Stationarity and Fubini give the constant
+measure at almost every time almost surely. Vague continuity extends it to every time.</p>
+
+<h2 id="short-period">Short spatial periods at arbitrary velocity contrast</h2>
+<p>For a space-time periodic frozen solution with spatial period \(L\le\pi\) at unit
+Gaussian bandwidth, every velocity population is constant. This includes a periodic
+traveling wave of any speed. Use normalized Haar measure on each circle, and normalize
+each conditional population to have spatial mass one at every time. Assume positive
+velocities of finite mean and square-integrable conditional densities with uniformly
+bounded norms, as in the periodic weighted resolvent estimate. This includes smooth
+periodic profiles with these integrability properties. The bin argument above also
+gives the square integrability for finite periodic measure profiles: randomize the
+two phase shifts by Haar measure to obtain a jointly stationary ergodic component.
+The upper and lower coefficient bounds needed for that argument follow here directly
+from the periodized kernel bounds below, before applying the resolvent.</p>
+<p>Let \(w=v/m\), \(f=q/m-p\), \(P=K*p\), \(h=P/(K*(q/m))\), \(M=1/h\). The spatial
+mean of \(f\) is zero at each time, and \(K*f=P(M-1)\). The unit Gaussian has spatial
+Fourier multipliers \(\eta^{j^2}\), \(\eta=\exp(-2\pi^2/L^2)\), for integers \(j\).
+Its kernel relative to Haar measure lies between \(k_-=1-2\eta/(1-\eta)\) and
+\(k_+=1+2\eta/(1-\eta)\), by summing the absolute values of the nonconstant terms.
+Both \(P\) and \(K*(q/m)\) lie in the same interval since their input measures are
+probabilities. Consequently \(k_-/k_+\le h\le k_+/k_-\). In the norm
+\(\|g\|_h^2=\int h|g|^2\) on both circles, the nonconstant Fourier modes and the
+bounds on \(h\) give</p>
+\[
+ k_-\|M-1\|_h\le\|K*f\|_h
+ \le\eta\frac{k_+}{k_-}\|f\|_h .
+\]
+<p>After the constant rescaling of time that gives
+\(\partial_s U_v=w\partial_{zz}(hU_v)\), the periodic weighted resolvent estimate gives
+\(\|f\|_h\le r_\beta\|M-1\|_h\), where
+\(r_\beta=\sup_{\tau\in\mathbb R}|\int(w-1)w/(w+i\tau)\,d\beta|\le d&lt;1\).
+For \(L\le\pi\), \(\eta\le e^{-2}&lt;1/7\), so \(k_-&gt;2/3\), \(k_+&lt;4/3\), and
+\(\eta k_+r_\beta/k_-^2&lt;3/7&lt;1\). Thus \(M=1\). Each population solves a
+constant-coefficient heat equation on both circles, whose Fourier modes vanish away
+from the constant mode. The prescribed mass makes that constant one. The calculation
+uses no temporal-period bound. A wave with nonzero speed \(c\) has temporal period
+\(L/|c|\), and a standing wave is periodic in time with any period.
+<a href="../cir-calibration-route-review/region-estimates.html#passivity">Periodic weighted resolvent
+estimate and its velocity-distribution factor</a>.</p>
+
+<h2>Scope</h2>
+<p>The earlier periodic calculation gives rigidity from a weighted resolvent and an
+essential supremum involving the inverse square of the smoothed price density.
+The argument here obtains its sufficient condition from the relative feedback alone and
+derives the marked square integrability on the stationary full line. A defective CIR
+cluster requires a nonflat component, on which this bound must fail. The admissible CIR
+input gives positive and some inverse moments of the velocities. Those moments give no
+essential-supremum bound of the stated size on the stationary reciprocal feedback, so
+the general Gaussian-cluster question remains open.
+<a href="../cir-calibration-route-review/region-estimates.html#passivity">Periodic resolvent
+estimate</a> · <a href="../cir-calibrated-cell-evolution/window-entropy.html#ancient">Stationary
+profiles extracted from the CIR laws</a>.</p>
+</main></body></html>

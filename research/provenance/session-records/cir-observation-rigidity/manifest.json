@@ -1,0 +1,12 @@
+[
+  {
+    "original_path": "logs/cir-observation-rigidity.jsonl",
+    "archived_path": "session.jsonl.zst",
+    "sha256": "aaf7d9d27ea00ca4ff09c3f5bdf032e40c9a0dfc2e5f3979901a3e3f5a41de55"
+  },
+  {
+    "original_path": "logs/cir-observation-rigidity.summary.json",
+    "archived_path": "summary.json",
+    "sha256": "2d286fd20b5b76c98053557cc7d54031082bf547932a3c16d20e349b66c3a923"
+  }
+]

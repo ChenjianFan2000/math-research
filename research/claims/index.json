@@ -677552,9 +677552,9 @@
       "reviews": {
         "mathematical_status": {
           "state": "reviewed",
-          "revision": "4310efd70e32b845957da2e4ff9b776b2e219d19",
+          "revision": "1793507c0fe240e51cfea04655aeedf599428d94",
           "date": "2026-11-26",
-          "reviewer": "Codex with fresh-context medium correctness review",
+          "reviewer": "Codex and independent fresh-context medium reviewer",
           "note": "Status checked against the entry and its verification gate.",
           "next_action": null,
           "claim_sha256": "331fd1f406ff100668a032c324863f8f3c7b4a2e2234f49aa3cd733c134dc2eb",
@@ -677569,9 +677569,9 @@
         },
         "formalization": {
           "state": "reviewed",
-          "revision": "4310efd70e32b845957da2e4ff9b776b2e219d19",
+          "revision": "1793507c0fe240e51cfea04655aeedf599428d94",
           "date": "2026-11-26",
-          "reviewer": "Codex with fresh-context medium correctness review",
+          "reviewer": "Codex and independent fresh-context medium reviewer",
           "note": "No Lean artifact.",
           "next_action": null,
           "claim_sha256": "331fd1f406ff100668a032c324863f8f3c7b4a2e2234f49aa3cd733c134dc2eb",
@@ -677586,9 +677586,9 @@
         },
         "topics": {
           "state": "reviewed",
-          "revision": "4310efd70e32b845957da2e4ff9b776b2e219d19",
+          "revision": "1793507c0fe240e51cfea04655aeedf599428d94",
           "date": "2026-11-26",
-          "reviewer": "Codex with fresh-context medium correctness review",
+          "reviewer": "Codex and independent fresh-context medium reviewer",
           "note": "Topics checked against the entry.",
           "next_action": null,
           "claim_sha256": "331fd1f406ff100668a032c324863f8f3c7b4a2e2234f49aa3cd733c134dc2eb",
@@ -677603,9 +677603,9 @@
         },
         "significance": {
           "state": "reviewed",
-          "revision": "4310efd70e32b845957da2e4ff9b776b2e219d19",
+          "revision": "1793507c0fe240e51cfea04655aeedf599428d94",
           "date": "2026-11-26",
-          "reviewer": "Codex with fresh-context medium correctness review",
+          "reviewer": "Codex and independent fresh-context medium reviewer",
           "note": "Significance assessed at this checkpoint.",
           "next_action": null,
           "claim_sha256": "331fd1f406ff100668a032c324863f8f3c7b4a2e2234f49aa3cd733c134dc2eb",
@@ -677620,13 +677620,13 @@
         },
         "relationships": {
           "state": "reviewed",
-          "revision": "4310efd70e32b845957da2e4ff9b776b2e219d19",
+          "revision": "1793507c0fe240e51cfea04655aeedf599428d94",
           "date": "2026-11-26",
-          "reviewer": "Codex with fresh-context medium correctness review",
-          "note": "New claim; relationships recorded. Calibration from one Gaussian bandwidth interval: new relationship with lem:gaussian-annulus-calibration. Existence of an original calibrated CIR weak solution: new relationship with thm:calibrated-lattice-existence. Physical-time control of Gaussian regression at two bandwidths: new relationship with lem:gaussian-initial-bandwidth-loss, lem:physical-gaussian-score-balance. Subband regularity and regional regression for Gaussian CIR calibration: new relationship with thm:gaussian-subband-spatial-regularity. Frozen variance and entropy in Gaussian CIR calibration: new relationship with thm:singular-gaussian-calibrations.",
+          "reviewer": "Codex and independent fresh-context medium reviewer",
+          "note": "New claim; relationships recorded. Calibration from one Gaussian bandwidth interval: new relationship with lem:gaussian-annulus-calibration. Existence of an original calibrated CIR weak solution: new relationship with thm:calibrated-lattice-existence. Physical-time control of Gaussian regression at two bandwidths: new relationship with lem:gaussian-initial-bandwidth-loss, lem:physical-gaussian-score-balance. Subband regularity and regional regression for Gaussian CIR calibration: new relationship with thm:gaussian-subband-spatial-regularity. Frozen variance and entropy in Gaussian CIR calibration: new relationship with thm:singular-gaussian-calibrations. CIR path-law comparison and stationary feedback excursion: new relationship with thm:spot-path-law-reconstruction.",
           "next_action": null,
           "claim_sha256": "331fd1f406ff100668a032c324863f8f3c7b4a2e2234f49aa3cd733c134dc2eb",
-          "value_sha256": "305394f555e2d681669fc812928663adffbe287a9b999783d1c3ce07379e0a88",
+          "value_sha256": "41e3b16d5aa192fbb2b7b966d446dee294cc273e61e51cc642aa746c1fb12a8d",
           "evidence": [
             {
               "target": "branches/cir-heston-calibration/notebook.html#entry-2026-11-26-projected-equality-self-consistency",
@@ -677782,9 +677782,9 @@
       "reviews": {
         "mathematical_status": {
           "state": "reviewed",
-          "revision": "4310efd70e32b845957da2e4ff9b776b2e219d19",
+          "revision": "1793507c0fe240e51cfea04655aeedf599428d94",
           "date": "2026-11-26",
-          "reviewer": "Codex with fresh-context medium correctness review",
+          "reviewer": "Codex and independent fresh-context medium reviewer",
           "note": "Status checked against the entry and its verification gate.",
           "next_action": null,
           "claim_sha256": "de7b189d3b7c33613e612875bfc01531772c3a2899631383fc576240c8823a00",
@@ -677799,9 +677799,9 @@
         },
         "formalization": {
           "state": "reviewed",
-          "revision": "4310efd70e32b845957da2e4ff9b776b2e219d19",
+          "revision": "1793507c0fe240e51cfea04655aeedf599428d94",
           "date": "2026-11-26",
-          "reviewer": "Codex with fresh-context medium correctness review",
+          "reviewer": "Codex and independent fresh-context medium reviewer",
           "note": "No Lean artifact.",
           "next_action": null,
           "claim_sha256": "de7b189d3b7c33613e612875bfc01531772c3a2899631383fc576240c8823a00",
@@ -677816,9 +677816,9 @@
         },
         "topics": {
           "state": "reviewed",
-          "revision": "4310efd70e32b845957da2e4ff9b776b2e219d19",
+          "revision": "1793507c0fe240e51cfea04655aeedf599428d94",
           "date": "2026-11-26",
-          "reviewer": "Codex with fresh-context medium correctness review",
+          "reviewer": "Codex and independent fresh-context medium reviewer",
           "note": "Topics checked against the entry.",
           "next_action": null,
           "claim_sha256": "de7b189d3b7c33613e612875bfc01531772c3a2899631383fc576240c8823a00",
@@ -677833,9 +677833,9 @@
         },
         "significance": {
           "state": "reviewed",
-          "revision": "4310efd70e32b845957da2e4ff9b776b2e219d19",
+          "revision": "1793507c0fe240e51cfea04655aeedf599428d94",
           "date": "2026-11-26",
-          "reviewer": "Codex with fresh-context medium correctness review",
+          "reviewer": "Codex and independent fresh-context medium reviewer",
           "note": "Significance assessed at this checkpoint.",
           "next_action": null,
           "claim_sha256": "de7b189d3b7c33613e612875bfc01531772c3a2899631383fc576240c8823a00",
@@ -677850,13 +677850,13 @@
         },
         "relationships": {
           "state": "reviewed",
-          "revision": "4310efd70e32b845957da2e4ff9b776b2e219d19",
+          "revision": "1793507c0fe240e51cfea04655aeedf599428d94",
           "date": "2026-11-26",
-          "reviewer": "Codex with fresh-context medium correctness review",
-          "note": "New claim; relationships recorded. Frozen variance and entropy in Gaussian CIR calibration: new relationship with thm:singular-gaussian-calibrations.",
+          "reviewer": "Codex and independent fresh-context medium reviewer",
+          "note": "New claim; relationships recorded. Frozen variance and entropy in Gaussian CIR calibration: new relationship with thm:singular-gaussian-calibrations. CIR path-law comparison and stationary feedback excursion: new relationship with thm:spot-path-law-reconstruction.",
           "next_action": null,
           "claim_sha256": "de7b189d3b7c33613e612875bfc01531772c3a2899631383fc576240c8823a00",
-          "value_sha256": "cb39ea33cf84717ace7c25f5c49c8445df00ef5756bd959b2ba174b9b03530f6",
+          "value_sha256": "ec0d0c810c63a8c0a65ff2f00ade9b274a1da5a0eb392593c4d87f468a0794b3",
           "evidence": [
             {
               "target": "branches/cir-heston-calibration/notebook.html#entry-2026-11-26-calibrated-lattice-existence",
@@ -678792,9 +678792,9 @@
       "reviews": {
         "mathematical_status": {
           "state": "reviewed",
-          "revision": "4310efd70e32b845957da2e4ff9b776b2e219d19",
+          "revision": "1793507c0fe240e51cfea04655aeedf599428d94",
           "date": "2026-11-26",
-          "reviewer": "Codex with fresh-context medium correctness review",
+          "reviewer": "Codex and independent fresh-context medium reviewer",
           "note": "Status checked against the entry and its verification gate.",
           "next_action": null,
           "claim_sha256": "ea608a7ebe2ef072f6a3fd533c312c6ed5e74bcfaf5cc55cfb65b3dd1876ca4f",
@@ -678813,9 +678813,9 @@
         },
         "formalization": {
           "state": "reviewed",
-          "revision": "4310efd70e32b845957da2e4ff9b776b2e219d19",
+          "revision": "1793507c0fe240e51cfea04655aeedf599428d94",
           "date": "2026-11-26",
-          "reviewer": "Codex with fresh-context medium correctness review",
+          "reviewer": "Codex and independent fresh-context medium reviewer",
           "note": "No Lean artifact.",
           "next_action": null,
           "claim_sha256": "ea608a7ebe2ef072f6a3fd533c312c6ed5e74bcfaf5cc55cfb65b3dd1876ca4f",
@@ -678834,9 +678834,9 @@
         },
         "topics": {
           "state": "reviewed",
-          "revision": "4310efd70e32b845957da2e4ff9b776b2e219d19",
+          "revision": "1793507c0fe240e51cfea04655aeedf599428d94",
           "date": "2026-11-26",
-          "reviewer": "Codex with fresh-context medium correctness review",
+          "reviewer": "Codex and independent fresh-context medium reviewer",
           "note": "Topics checked against the entry.",
           "next_action": null,
           "claim_sha256": "ea608a7ebe2ef072f6a3fd533c312c6ed5e74bcfaf5cc55cfb65b3dd1876ca4f",
@@ -678855,9 +678855,9 @@
         },
         "significance": {
           "state": "reviewed",
-          "revision": "4310efd70e32b845957da2e4ff9b776b2e219d19",
+          "revision": "1793507c0fe240e51cfea04655aeedf599428d94",
           "date": "2026-11-26",
-          "reviewer": "Codex with fresh-context medium correctness review",
+          "reviewer": "Codex and independent fresh-context medium reviewer",
           "note": "Significance assessed at this checkpoint.",
           "next_action": null,
           "claim_sha256": "ea608a7ebe2ef072f6a3fd533c312c6ed5e74bcfaf5cc55cfb65b3dd1876ca4f",
@@ -678876,13 +678876,13 @@
         },
         "relationships": {
           "state": "reviewed",
-          "revision": "4310efd70e32b845957da2e4ff9b776b2e219d19",
+          "revision": "1793507c0fe240e51cfea04655aeedf599428d94",
           "date": "2026-11-26",
-          "reviewer": "Codex with fresh-context medium correctness review",
-          "note": "New claim; relationships recorded.",
+          "reviewer": "Codex and independent fresh-context medium reviewer",
+          "note": "New claim; relationships recorded. CIR path-law comparison and stationary feedback excursion: new relationship with thm:spot-path-law-reconstruction.",
           "next_action": null,
           "claim_sha256": "ea608a7ebe2ef072f6a3fd533c312c6ed5e74bcfaf5cc55cfb65b3dd1876ca4f",
-          "value_sha256": "91600f4ae10a81fd82c811dbae7c2ff05829332c903a04612e387993e3b3f353",
+          "value_sha256": "c545c95657514575a94805dd44d3a31715d67f9605318be99e1420595d11033f",
           "evidence": [
             {
               "target": "branches/cir-heston-calibration/notebook.html#entry-2026-11-26-gaussian-window-tracers",
@@ -678929,9 +678929,9 @@
       "reviews": {
         "mathematical_status": {
           "state": "reviewed",
-          "revision": "4310efd70e32b845957da2e4ff9b776b2e219d19",
+          "revision": "1793507c0fe240e51cfea04655aeedf599428d94",
           "date": "2026-11-26",
-          "reviewer": "Codex with fresh-context medium correctness review",
+          "reviewer": "Codex and independent fresh-context medium reviewer",
           "note": "Status checked against the entry and its verification gate.",
           "next_action": null,
           "claim_sha256": "a69cbcbcd59172340b07fcb8925486f8183caa4d5de569f99bbc70cf398c6d0a",
@@ -678950,9 +678950,9 @@
         },
         "formalization": {
           "state": "reviewed",
-          "revision": "4310efd70e32b845957da2e4ff9b776b2e219d19",
+          "revision": "1793507c0fe240e51cfea04655aeedf599428d94",
           "date": "2026-11-26",
-          "reviewer": "Codex with fresh-context medium correctness review",
+          "reviewer": "Codex and independent fresh-context medium reviewer",
           "note": "No Lean artifact.",
           "next_action": null,
           "claim_sha256": "a69cbcbcd59172340b07fcb8925486f8183caa4d5de569f99bbc70cf398c6d0a",
@@ -678971,9 +678971,9 @@
         },
         "topics": {
           "state": "reviewed",
-          "revision": "4310efd70e32b845957da2e4ff9b776b2e219d19",
+          "revision": "1793507c0fe240e51cfea04655aeedf599428d94",
           "date": "2026-11-26",
-          "reviewer": "Codex with fresh-context medium correctness review",
+          "reviewer": "Codex and independent fresh-context medium reviewer",
           "note": "Topics checked against the entry.",
           "next_action": null,
           "claim_sha256": "a69cbcbcd59172340b07fcb8925486f8183caa4d5de569f99bbc70cf398c6d0a",
@@ -678992,9 +678992,9 @@
         },
         "significance": {
           "state": "reviewed",
-          "revision": "4310efd70e32b845957da2e4ff9b776b2e219d19",
+          "revision": "1793507c0fe240e51cfea04655aeedf599428d94",
           "date": "2026-11-26",
-          "reviewer": "Codex with fresh-context medium correctness review",
+          "reviewer": "Codex and independent fresh-context medium reviewer",
           "note": "Significance assessed at this checkpoint.",
           "next_action": null,
           "claim_sha256": "a69cbcbcd59172340b07fcb8925486f8183caa4d5de569f99bbc70cf398c6d0a",
@@ -679013,13 +679013,13 @@
         },
         "relationships": {
           "state": "reviewed",
-          "revision": "4310efd70e32b845957da2e4ff9b776b2e219d19",
+          "revision": "1793507c0fe240e51cfea04655aeedf599428d94",
           "date": "2026-11-26",
-          "reviewer": "Codex with fresh-context medium correctness review",
-          "note": "New claim; relationships recorded.",
+          "reviewer": "Codex and independent fresh-context medium reviewer",
+          "note": "New claim; relationships recorded. CIR path-law comparison and stationary feedback excursion: new relationship with lem:gaussian-feedback-barrier.",
           "next_action": null,
           "claim_sha256": "a69cbcbcd59172340b07fcb8925486f8183caa4d5de569f99bbc70cf398c6d0a",
-          "value_sha256": "7e71171249b568843dcb7ce419abe6063def8b0f5244dd79ccbae5c5197e0b3a",
+          "value_sha256": "d26350f2225f2c841561f7f46489d91db36767cf2c3b85a29ba0b5c1f3e3298b",
           "evidence": [
             {
               "target": "branches/cir-heston-calibration/notebook.html#entry-2026-11-26-gaussian-window-tracers",
@@ -679029,6 +679029,236 @@
             {
               "target": "results/cir-calibrated-cell-evolution/window-entropy.html",
               "sha256": "affc7468e3653ef15527b80f1cca66fc5b5da3dc3c523abda85910abdbc8c641"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "thm:spot-path-law-reconstruction",
+      "summary": "For any common admissible CIR input and horizon 0<s<=T, any two laws each either original or a fixed positive Gaussian regularization admit one pair-dependent Borel lift of their continuous spot paths to the joint paths. Total variation and each relative entropy are preserved. Each such spot law is non-Markovian in its own filtration and singular to every scalar continuous semimartingale with deterministic time-and-state bracket rate. On the full horizon the compact original solution set projects homeomorphically onto its spot image; convergence of the spot laws of a vanishing-parameter Gaussian sequence to the spot law of an original implies joint convergence to it. The prescribed scalar Dupire spot path law is excluded as the projection of any Gaussian cluster.",
+      "assessment": "Working proof. The fresh-context reviewer checked the common submeasure, adapted variance lifts, time-space occupation of a Borel graph, the orthogonal bracket computation and the weak-limit step, including the deterministic initial point of the Krylov estimate. The corrected proof and both sources, the non-Markovian conclusion and the Dupire exclusion received a final pass.",
+      "record": "[CIR law reconstruction from price paths and a feedback excursion bound](https://kbr.is-a.dev/math-research/branches/cir-heston-calibration/#entry-2026-11-26-cir-price-reconstruction)",
+      "mathematical_status": "working_proof",
+      "formalization": {
+        "status": "not_started",
+        "scope": "Informal proof or computation; no Lean verification.",
+        "references": [
+          "https://kbr.is-a.dev/math-research/branches/cir-heston-calibration/#entry-2026-11-26-cir-price-reconstruction"
+        ],
+        "artifacts": []
+      },
+      "topics": [
+        "local-stochastic-volatility"
+      ],
+      "significance": {
+        "category": "route_specific",
+        "rationale": "Reduces joint uniqueness and convergence to a specified original law to questions about continuous spot paths. One-time spot marginals alone and the scalar Markov path law do not perform these comparisons.",
+        "novelty": "not_claimed",
+        "publication_status": "not_applicable",
+        "references": [
+          "https://kbr.is-a.dev/math-research/branches/cir-heston-calibration/#entry-2026-11-26-cir-price-reconstruction"
+        ],
+        "next_action": "Test whether conditioning on an earlier price cylinder determines the conditional future price distribution across original laws."
+      },
+      "reviews": {
+        "mathematical_status": {
+          "state": "reviewed",
+          "revision": "1793507c0fe240e51cfea04655aeedf599428d94",
+          "date": "2026-11-26",
+          "reviewer": "Codex and independent fresh-context medium reviewer",
+          "note": "Status checked against the entry and its verification gate.",
+          "next_action": null,
+          "claim_sha256": "83145bfc0ba278c898a63ca8cad6904a8f414bd43fc42abf58f6c2188cc303d1",
+          "value_sha256": "758341548df3c608ddb89413e84e3bc8a6fa42d9577d3737bd5ec501464f7285",
+          "evidence": [
+            {
+              "target": "https://kbr.is-a.dev/math-research/branches/cir-heston-calibration/#entry-2026-11-26-cir-price-reconstruction",
+              "sha256": "0bf701a69851afc5ab8f81a2932f2f140d5387d74416a469c06cd660c83913b5",
+              "normalization": "notebook-article-v1"
+            }
+          ]
+        },
+        "formalization": {
+          "state": "reviewed",
+          "revision": "1793507c0fe240e51cfea04655aeedf599428d94",
+          "date": "2026-11-26",
+          "reviewer": "Codex and independent fresh-context medium reviewer",
+          "note": "No Lean artifact.",
+          "next_action": null,
+          "claim_sha256": "83145bfc0ba278c898a63ca8cad6904a8f414bd43fc42abf58f6c2188cc303d1",
+          "value_sha256": "2f6acb337ce816afd0f1daea2649c2d59ebe137a54e58fbbf04b3e8afd9523df",
+          "evidence": [
+            {
+              "target": "https://kbr.is-a.dev/math-research/branches/cir-heston-calibration/#entry-2026-11-26-cir-price-reconstruction",
+              "sha256": "0bf701a69851afc5ab8f81a2932f2f140d5387d74416a469c06cd660c83913b5",
+              "normalization": "notebook-article-v1"
+            }
+          ]
+        },
+        "topics": {
+          "state": "reviewed",
+          "revision": "1793507c0fe240e51cfea04655aeedf599428d94",
+          "date": "2026-11-26",
+          "reviewer": "Codex and independent fresh-context medium reviewer",
+          "note": "Topics checked against the entry.",
+          "next_action": null,
+          "claim_sha256": "83145bfc0ba278c898a63ca8cad6904a8f414bd43fc42abf58f6c2188cc303d1",
+          "value_sha256": "3c261e2b8878c99f4be1e44c7ee5ba7411c478b498977d889ebdce80a0d47ee0",
+          "evidence": [
+            {
+              "target": "https://kbr.is-a.dev/math-research/branches/cir-heston-calibration/#entry-2026-11-26-cir-price-reconstruction",
+              "sha256": "0bf701a69851afc5ab8f81a2932f2f140d5387d74416a469c06cd660c83913b5",
+              "normalization": "notebook-article-v1"
+            }
+          ]
+        },
+        "significance": {
+          "state": "reviewed",
+          "revision": "1793507c0fe240e51cfea04655aeedf599428d94",
+          "date": "2026-11-26",
+          "reviewer": "Codex and independent fresh-context medium reviewer",
+          "note": "Significance assessed at this checkpoint.",
+          "next_action": null,
+          "claim_sha256": "83145bfc0ba278c898a63ca8cad6904a8f414bd43fc42abf58f6c2188cc303d1",
+          "value_sha256": "ec731aea89805d9860b2c11753b71595f44d6ac2c76ce909f01824541f3f8f91",
+          "evidence": [
+            {
+              "target": "https://kbr.is-a.dev/math-research/branches/cir-heston-calibration/#entry-2026-11-26-cir-price-reconstruction",
+              "sha256": "0bf701a69851afc5ab8f81a2932f2f140d5387d74416a469c06cd660c83913b5",
+              "normalization": "notebook-article-v1"
+            }
+          ]
+        },
+        "relationships": {
+          "state": "reviewed",
+          "revision": "1793507c0fe240e51cfea04655aeedf599428d94",
+          "date": "2026-11-26",
+          "reviewer": "Codex and independent fresh-context medium reviewer",
+          "note": "New claim; relationships recorded.",
+          "next_action": null,
+          "claim_sha256": "83145bfc0ba278c898a63ca8cad6904a8f414bd43fc42abf58f6c2188cc303d1",
+          "value_sha256": "516680b6142c115199dfa14bd38545805a21ebb6593e185c5538fd6b88d2b90c",
+          "evidence": [
+            {
+              "target": "https://kbr.is-a.dev/math-research/branches/cir-heston-calibration/#entry-2026-11-26-cir-price-reconstruction",
+              "sha256": "0bf701a69851afc5ab8f81a2932f2f140d5387d74416a469c06cd660c83913b5",
+              "normalization": "notebook-article-v1"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "lem:gaussian-feedback-barrier",
+      "summary": "On a nonempty ergodic component of a jointly space-time stationary, vaguely time-continuous frozen unit-Gaussian CIR profile, normalize finite positive intensity to one and let beta be its positive velocity distribution of finite mean m. With p,q its spot and first velocity projections, H=m(K*p)/(K*q) and d=(1/2) integral |1-v/m| d beta(v), the strict condition ||H-1||_infinity < (1-d)/(2+d) implies the normalized measure is dz beta(dv) at every time almost surely. In particular support v/m in [3/4,5/4] suffices. On a space-time periodic frozen profile of finite intensity with positive velocities of finite mean and a spatial period L<=pi at unit Gaussian bandwidth, every velocity population is constant, at arbitrary velocity contrast and every temporal period.",
+      "assessment": "Working proof. The fresh-context reviewer checked the local collision estimate, marked L2 densities, joint ergodicity, stationary response operator and strict contraction, including the distinction between Lebesgue sampling and mass-weighted sampling. The follow-up review verified the periodized kernel, conditional densities, normalization and the strict contraction at all L<=pi.",
+      "record": "[CIR law reconstruction from price paths and a feedback excursion bound](https://kbr.is-a.dev/math-research/branches/cir-heston-calibration/#entry-2026-11-26-cir-price-reconstruction)",
+      "mathematical_status": "working_proof",
+      "formalization": {
+        "status": "not_started",
+        "scope": "Informal proof or computation; no Lean verification.",
+        "references": [
+          "https://kbr.is-a.dev/math-research/branches/cir-heston-calibration/#entry-2026-11-26-cir-price-reconstruction"
+        ],
+        "artifacts": []
+      },
+      "topics": [
+        "local-stochastic-volatility"
+      ],
+      "significance": {
+        "category": "route_specific",
+        "rationale": "For all admissible CIR inputs a defective Gaussian cluster requires a stationary component outside this feedback neighborhood. The original dynamics have no proved uniform excursion bound of the required size.",
+        "novelty": "not_claimed",
+        "publication_status": "not_applicable",
+        "references": [
+          "https://kbr.is-a.dev/math-research/branches/cir-heston-calibration/#entry-2026-11-26-cir-price-reconstruction"
+        ],
+        "next_action": "Test actual reachability of large relative-feedback excursions at the Gaussian scale."
+      },
+      "reviews": {
+        "mathematical_status": {
+          "state": "reviewed",
+          "revision": "1793507c0fe240e51cfea04655aeedf599428d94",
+          "date": "2026-11-26",
+          "reviewer": "Codex and independent fresh-context medium reviewer",
+          "note": "Status checked against the entry and its verification gate.",
+          "next_action": null,
+          "claim_sha256": "6da945f7a5dabc4a064846dc4bcf5f2815212f77cce103fd508e95c4cd215fc6",
+          "value_sha256": "758341548df3c608ddb89413e84e3bc8a6fa42d9577d3737bd5ec501464f7285",
+          "evidence": [
+            {
+              "target": "https://kbr.is-a.dev/math-research/branches/cir-heston-calibration/#entry-2026-11-26-cir-price-reconstruction",
+              "sha256": "0bf701a69851afc5ab8f81a2932f2f140d5387d74416a469c06cd660c83913b5",
+              "normalization": "notebook-article-v1"
+            }
+          ]
+        },
+        "formalization": {
+          "state": "reviewed",
+          "revision": "1793507c0fe240e51cfea04655aeedf599428d94",
+          "date": "2026-11-26",
+          "reviewer": "Codex and independent fresh-context medium reviewer",
+          "note": "No Lean artifact.",
+          "next_action": null,
+          "claim_sha256": "6da945f7a5dabc4a064846dc4bcf5f2815212f77cce103fd508e95c4cd215fc6",
+          "value_sha256": "2f6acb337ce816afd0f1daea2649c2d59ebe137a54e58fbbf04b3e8afd9523df",
+          "evidence": [
+            {
+              "target": "https://kbr.is-a.dev/math-research/branches/cir-heston-calibration/#entry-2026-11-26-cir-price-reconstruction",
+              "sha256": "0bf701a69851afc5ab8f81a2932f2f140d5387d74416a469c06cd660c83913b5",
+              "normalization": "notebook-article-v1"
+            }
+          ]
+        },
+        "topics": {
+          "state": "reviewed",
+          "revision": "1793507c0fe240e51cfea04655aeedf599428d94",
+          "date": "2026-11-26",
+          "reviewer": "Codex and independent fresh-context medium reviewer",
+          "note": "Topics checked against the entry.",
+          "next_action": null,
+          "claim_sha256": "6da945f7a5dabc4a064846dc4bcf5f2815212f77cce103fd508e95c4cd215fc6",
+          "value_sha256": "3c261e2b8878c99f4be1e44c7ee5ba7411c478b498977d889ebdce80a0d47ee0",
+          "evidence": [
+            {
+              "target": "https://kbr.is-a.dev/math-research/branches/cir-heston-calibration/#entry-2026-11-26-cir-price-reconstruction",
+              "sha256": "0bf701a69851afc5ab8f81a2932f2f140d5387d74416a469c06cd660c83913b5",
+              "normalization": "notebook-article-v1"
+            }
+          ]
+        },
+        "significance": {
+          "state": "reviewed",
+          "revision": "1793507c0fe240e51cfea04655aeedf599428d94",
+          "date": "2026-11-26",
+          "reviewer": "Codex and independent fresh-context medium reviewer",
+          "note": "Significance assessed at this checkpoint.",
+          "next_action": null,
+          "claim_sha256": "6da945f7a5dabc4a064846dc4bcf5f2815212f77cce103fd508e95c4cd215fc6",
+          "value_sha256": "66210ac1c89cbf105a2ac96393d10092b94fd2005022a649ba30f9267228b050",
+          "evidence": [
+            {
+              "target": "https://kbr.is-a.dev/math-research/branches/cir-heston-calibration/#entry-2026-11-26-cir-price-reconstruction",
+              "sha256": "0bf701a69851afc5ab8f81a2932f2f140d5387d74416a469c06cd660c83913b5",
+              "normalization": "notebook-article-v1"
+            }
+          ]
+        },
+        "relationships": {
+          "state": "reviewed",
+          "revision": "1793507c0fe240e51cfea04655aeedf599428d94",
+          "date": "2026-11-26",
+          "reviewer": "Codex and independent fresh-context medium reviewer",
+          "note": "New claim; relationships recorded.",
+          "next_action": null,
+          "claim_sha256": "6da945f7a5dabc4a064846dc4bcf5f2815212f77cce103fd508e95c4cd215fc6",
+          "value_sha256": "bbcc48d68e7730c871bc88d43b47705c58aaa1b0c52c6bcb43faad35235e90ae",
+          "evidence": [
+            {
+              "target": "https://kbr.is-a.dev/math-research/branches/cir-heston-calibration/#entry-2026-11-26-cir-price-reconstruction",
+              "sha256": "0bf701a69851afc5ab8f81a2932f2f140d5387d74416a469c06cd660c83913b5",
+              "normalization": "notebook-article-v1"
             }
           ]
         }
@@ -1037770,6 +1038000,106 @@
         "date": "2026-11-26",
         "reviewer": "Codex with fresh-context medium correctness review",
         "note": "Regional detection measures the defect of a given time marginal; the dilation also follows the surrounding times and recovers a stationary equation."
+      }
+    },
+    {
+      "id": "thm:spot-path-law-reconstruction::depends_on::thm:calibrated-lattice-existence",
+      "type": "depends_on",
+      "source": {
+        "namespace": "current",
+        "id": "thm:spot-path-law-reconstruction",
+        "locator": null
+      },
+      "target": {
+        "namespace": "current",
+        "id": "thm:calibrated-lattice-existence",
+        "locator": null
+      },
+      "scope": "Compactness of the original set is used specifically for continuity of the inverse projection in the weak topology.",
+      "evidence": [
+        "https://kbr.is-a.dev/math-research/branches/cir-heston-calibration/#entry-2026-11-26-cir-price-reconstruction"
+      ],
+      "review_status": "reviewed",
+      "review": {
+        "revision": "1793507c0fe240e51cfea04655aeedf599428d94",
+        "date": "2026-11-26",
+        "reviewer": "Codex and independent fresh-context medium reviewer",
+        "note": "Compactness of the original set is used specifically for continuity of the inverse projection in the weak topology."
+      }
+    },
+    {
+      "id": "thm:spot-path-law-reconstruction::depends_on::lem:projected-equality-self-consistency",
+      "type": "depends_on",
+      "source": {
+        "namespace": "current",
+        "id": "thm:spot-path-law-reconstruction",
+        "locator": null
+      },
+      "target": {
+        "namespace": "current",
+        "id": "lem:projected-equality-self-consistency",
+        "locator": null
+      },
+      "scope": "A Gaussian cluster with the spot law of an original has zero scalar deficit; the equality criterion places it among the original solutions before joint identification.",
+      "evidence": [
+        "https://kbr.is-a.dev/math-research/branches/cir-heston-calibration/#entry-2026-11-26-cir-price-reconstruction"
+      ],
+      "review_status": "reviewed",
+      "review": {
+        "revision": "1793507c0fe240e51cfea04655aeedf599428d94",
+        "date": "2026-11-26",
+        "reviewer": "Codex and independent fresh-context medium reviewer",
+        "note": "A Gaussian cluster with the spot law of an original has zero scalar deficit; the equality criterion places it among the original solutions before joint identification."
+      }
+    },
+    {
+      "id": "thm:spot-path-law-reconstruction::cites::thm:singular-gaussian-calibrations",
+      "type": "cites",
+      "source": {
+        "namespace": "current",
+        "id": "thm:spot-path-law-reconstruction",
+        "locator": null
+      },
+      "target": {
+        "namespace": "current",
+        "id": "thm:singular-gaussian-calibrations",
+        "locator": null
+      },
+      "scope": "The previous fixed Gaussian comparisons distinguish parameters and give both infinite joint-law relative entropies against an original. The common lift transfers those entropy conclusions to spot paths.",
+      "evidence": [
+        "https://kbr.is-a.dev/math-research/branches/cir-heston-calibration/#entry-2026-11-26-cir-price-reconstruction"
+      ],
+      "review_status": "reviewed",
+      "review": {
+        "revision": "1793507c0fe240e51cfea04655aeedf599428d94",
+        "date": "2026-11-26",
+        "reviewer": "Codex and independent fresh-context medium reviewer",
+        "note": "The previous fixed Gaussian comparisons distinguish parameters and give both infinite joint-law relative entropies against an original. The common lift transfers those entropy conclusions to spot paths."
+      }
+    },
+    {
+      "id": "lem:gaussian-feedback-barrier::cites::thm:ancient-gaussian-calibration-profile",
+      "type": "cites",
+      "source": {
+        "namespace": "current",
+        "id": "lem:gaussian-feedback-barrier",
+        "locator": null
+      },
+      "target": {
+        "namespace": "current",
+        "id": "thm:ancient-gaussian-calibration-profile",
+        "locator": null
+      },
+      "scope": "The strict excursion threshold applies to stationary components of the frozen flow extracted from a defective cluster; the analytic rigidity argument concerns the wider frozen class.",
+      "evidence": [
+        "https://kbr.is-a.dev/math-research/branches/cir-heston-calibration/#entry-2026-11-26-cir-price-reconstruction"
+      ],
+      "review_status": "reviewed",
+      "review": {
+        "revision": "1793507c0fe240e51cfea04655aeedf599428d94",
+        "date": "2026-11-26",
+        "reviewer": "Codex and independent fresh-context medium reviewer",
+        "note": "The strict excursion threshold applies to stationary components of the frozen flow extracted from a defective cluster; the analytic rigidity argument concerns the wider frozen class."
       }
     }
   ],

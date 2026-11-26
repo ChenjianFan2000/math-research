@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Recovering the joint CIR law from the spot path law</title>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+<style>body{max-width:54rem;margin:2rem auto;padding:0 1rem;font:1.05rem/1.55 Georgia,serif}h1,h2{line-height:1.2}</style>
+</head><body><main>
+<h1>Recovering the joint CIR law from the spot path law</h1>
+<p>Fix all CIR calibration inputs, including \(|\rho|&lt;1\), and an observation horizon \(0&lt;s\le T\).
+Let \(P_1,P_2\) be joint laws on this horizon, each either an original solution or a specified
+positive-bandwidth, positive-anchor Gaussian solution. Write \(\mu_i=\mathcal L_{P_i}(X)\)
+on continuous spot paths. There is a Borel map \(L\) on spot paths, depending on the pair, such
+that \(P_i=L_\#\mu_i\) for both \(i\), and the first coordinate of \(L(x)\) is \(x\).
+In particular,
+\[
+  \sup_E|P_1(E)-P_2(E)|=\sup_F|\mu_1(F)-\mu_2(F)|,\qquad
+  H(P_1\mid P_2)=H(\mu_1\mid\mu_2).
+\]
+The suprema are over Borel events on the respective path spaces. The entropy equality
+includes the value \(+\infty\) and also applies with the two laws exchanged.</p>
+
+<h2>A separate variance reconstruction under each law</h2>
+<p>Write \(m_i(t,x)\) for the ordinary regression or the fixed Gaussian regression in
+the corresponding equation. Choose a jointly Borel version and give it finite positive
+values off the set where the original definition is finite and positive. This preserves
+each law's equation. Under \(P_i\), the spot bracket density satisfies
+\[
+   A(t)=\frac{d[X]_t}{dt}=\frac{a(t,X_t)^2 V_t}{m_i(t,X_t)}
+   \quad dt\otimes P_i\text{-almost everywhere}.
+\]
+The same adapted bracket construction can be used under both laws. The running sums of
+squared spot increments along dyadic partitions, including the final partial increment,
+converge uniformly in probability to the bracket under each law. A common deterministic
+subsequence converges uniformly almost surely under each. Backward difference quotients
+of this bracket have limit \(A\) at almost every time. Set the density to zero wherever
+the finite nonnegative limit fails to exist. All these operations admit progressive
+Borel versions on spot paths.</p>
+<p>Under \(\mu_i\), the function \(m_i(t,X_t) A(t)/a(t,X_t)^2\) agrees almost everywhere
+in time with a continuous function \(V_i\). Averages over shrinking intervals ending
+at \(t\) recover \(V_i(t)\) for every \(t&gt;0\), and \(V_i(0)=v_0\).
+These left averages give an adapted version in the completed spot filtration.
+Taking values at rational times and the endpoint and extending continuously when
+possible yields a Borel map into continuous paths, with the constant \(v_0\) as a
+default on the exceptional set. Thus \((X,V_i)\) on canonical spot space has law
+\(P_i\). Both coordinates are continuous semimartingales in its spot filtration:
+the joint equation gives the local martingales, their drift and brackets, and both
+coordinates and characteristics are adapted there. Equivalently the completed
+canonical joint and spot filtrations coincide under each individual law.</p>
+
+<h2>A graph occupation bound</h2>
+<p>For a continuous two-dimensional semimartingale \(Z\) from a deterministic point
+with absolutely continuous bracket, write \(C_t=d[Z]_t/dt\) for its covariance matrix. For every deterministic
+Borel Lebesgue-null set \(N\subset[0,s]\times\mathbb R^2\),
+\[
+    \mathbf 1_N(t,Z_t)\,(\det C_t)^{1/3}=0
+       \quad dt\otimes\Pr\text{-almost everywhere}.
+\]
+To see the statement directly from Krylov's estimate, subtract the starting point and translate the test set.
+Denote the local martingale part by \(M\) and choose the dominating clock
+\(dD_t=dt+d\operatorname{tr}[M]_t\), \(r_t=dt/dD_t\), \(c_t=0\),
+and \(a_t=\tfrac12d[M]_t/dD_t\) in that estimate. Then
+\((r_t\det a_t)^{1/3}dD_t=4^{-1/3}(\det C_t)^{1/3}dt\).
+Stop on bounded position, bracket trace and total drift variation to make the
+right-hand constant finite. With \(p=d=2\), the indicator of the translated null
+set has zero \(L^3\) norm. Removing the stops proves the assertion. The estimate
+allows arbitrary continuous finite-variation drift, as needed under changes of measure.
+The source is N. V. Krylov, “On estimates of the maximum of a solution of a parabolic
+equation and estimates of the distribution of a semimartingale,” <i>Math. USSR-Sb.</i>
+58 (1987), §5, pp. 216–217, Lemma 5.1, formula (5.1).
+<a href="https://doi.org/10.1070/SM1987v058n01ABEH003100">DOI</a> ·
+<a href="https://www.mathnet.ru/links/39dffe24381b839c7b80dba1be817c60/sm1865_eng.pdf#page=11">English source, printed p. 217</a>.
+Krylov also gives the semimartingale estimate in “On time inhomogeneous
+stochastic Itô equations with drift in \(L_{d+1}\)” (2020), §4, Lemma 4.1,
+equation (4.1), printed p. 1237.
+<a href="https://umj.imath.kiev.ua/index.php/umj/article/download/6280/8753/11427">Ukrainian Mathematical Journal source</a>.</p>
+
+<h2>The reconstructions agree on the common part</h2>
+<p>Put \(\lambda=\mu_1+\mu_2\), \(f_i=d\mu_i/d\lambda\) and
+\(d\eta=\min(f_1,f_2)d\lambda\). If \(\eta\) has positive mass, work on canonical
+spot space with probability \(\eta/\eta(1)\), where \(\eta(1)\) denotes its total
+mass. This measure is absolutely continuous with respect to each \(\mu_i\).
+Both reconstructions and \(X\) are therefore continuous semimartingales in the same
+spot filtration: absolute continuity preserves the semimartingale property and
+brackets, and one may use the common right-continuous canonical filtration with the
+completion for the new probability. The individual CIR and spot drift identities
+need not persist. The original bracket identities do persist, since they are
+equalities of path functionals. Also \(V_1,V_2&gt;0\) almost everywhere in time and
+probability, by the CIR marginal at each deterministic positive time under the two
+dominating laws.</p>
+<p>On positive velocities put \(Y_i=\sqrt{V_i}\) and \(R=Y_2/Y_1\). Here \(A&gt;0\)
+almost everywhere and
+\[
+   R=g(t,X_t),\qquad g(t,x)=\sqrt{m_2(t,x)/m_1(t,x)}
+\]
+almost everywhere in time and probability. The Borel graph of \(g\) has zero
+three-dimensional Lebesgue measure by Fubini. To apply the occupation estimate
+across repeated visits to zero, choose for each integer \(k\ge2\) a smooth
+function \(F_k(v_1,v_2)\) on \(\mathbb R^2\) equal to
+\(\sqrt{v_2/v_1}\) on a neighborhood of \([1/k,k]^2\) and supported in
+\((0,\infty)^2\). Apply the bound to \(Z=(X,F_k(V_1,V_2))\) on the entire
+time interval with this graph as \(N\). Its covariance determinant vanishes
+almost everywhere on the event \((V_1,V_2)\in[1/k,k]^2\). On this event
+Itô's formula gives the usual local bracket of \(R\).</p>
+<p>For a local semimartingale \(Y\), its martingale component orthogonal to the
+spot martingale has instantaneous bracket density
+\(d[Y]/dt-(d[Y,X]/dt)^2/A\). This follows by subtracting the projection
+with integrand \((d[Y,X]/dt)/A\). The determinant just obtained is \(A\) times
+that residual density for \(R\); consequently the orthogonal part of \(R\)
+has zero bracket there. On the same event write \(c=\nu/2\).
+The individual CIR and cross brackets give
+\[
+    d[Y_i]/dt=c^2,\qquad d[Y_i,X]/dt=c\rho\sqrt A,\qquad
+    d[Y_i^\perp]/dt=c^2(1-\rho^2).
+\]
+The differential of the quotient, followed by the linear projection off the
+spot martingale, has orthogonal martingale part
+\((dY_2^\perp-R\,dY_1^\perp)/Y_1\). Its vanishing bracket forces the
+bracket densities of \(Y_2^\perp\) and of \(\int R\,dY_1^\perp\) to agree
+there (apply covariation Cauchy–Schwarz to their difference).
+Thus \(c^2(1-\rho^2)=R^2c^2(1-\rho^2)\). Positivity of \(R\), \(\nu\)
+and \(1-\rho^2\) gives \(V_1=V_2\). Taking the union of the compact velocity
+ranges proves equality almost everywhere in time and probability. Continuity
+of both paths proves \(\eta\)-almost sure equality throughout \([0,s]\).</p>
+<p>Choose the lift \((X,V_1)\) on \(\{f_1&gt;0\}\) and \((X,V_2)\) elsewhere.
+On \(\{f_1f_2&gt;0\}\), the restriction of \(\lambda\) is absolutely continuous
+with respect to \(\eta\), so both lifts agree there almost everywhere.
+The same construction works for mutually singular spot laws, with an empty
+common part up to null sets. This gives the pairwise Borel map \(L\) in the
+statement. Applying data processing first to spot projection and then to \(L\)
+proves both equalities. In particular the two infinite joint relative entropies
+between a fixed Gaussian law and an original law transfer to their spot paths
+on any horizon where the joint result applies.
+<a href="../../branches/cir-heston-calibration/notebook.html#entry-2026-11-26-gaussian-window-tracers">Joint relative entropy result</a>.</p>
+
+<h2>The spot clock has a nonatomic law at a given state</h2>
+<p>Under each original or fixed Gaussian law, apply the graph occupation bound
+(in its stated form for arbitrary null sets) directly to \((X,V)\). Its covariance
+determinant is \(A(t)\nu^2 V_t(1-\rho^2)&gt;0\) almost everywhere in time and
+probability. Consequently the finite measure \(dt\,\mathcal L(X_t,V_t)\) is
+absolutely continuous on time and the two state variables. Disintegration of
+this density gives an absolutely continuous conditional velocity law given
+\((t,X_t)\) for almost every sampled time and spot. The bracket density
+\(A(t)=a(t,X_t)^2 V_t/m_i(t,X_t)\) multiplies this velocity by a finite
+strictly positive number fixed at the conditioning state. Its conditional law
+therefore has a density as well.</p>
+<p>For any deterministic Borel scalar bracket rate \(\alpha(t,x)\), it follows
+that \(A(t)\ne\alpha(t,X_t)\) almost everywhere in time and probability.
+Compare the spot law with any continuous scalar semimartingale law having
+bracket \(\int_0^\cdot\alpha(t,X_t)dt\). Choose a common bracket version for
+these two path laws by the dyadic subsequence construction above. The Borel
+event that the two continuous cumulative brackets agree for the entire
+interval has probability zero under the CIR spot and one under the scalar
+law. Thus their spot path laws are mutually singular, including when
+\(\alpha=a^2\) is the prescribed scalar local-volatility rate. This argument
+applies on every interval \([0,s]\) of positive length.</p>
+<p>In fact the original and fixed Gaussian spot processes all fail the
+time-inhomogeneous Markov property in their own filtrations. By pathwise
+Lebesgue differentiation and Fubini, for almost every deterministic interior
+time \(t\) the one-sided bracket slopes from the left and from the right both
+equal \(A(t)\) almost surely, and the conditional law of \(A(t)\) given
+\(X_t\) is nonatomic. Fix such a time. For every sufficiently large integer
+\(n\), the bracket increment on \([t,t+2^{-n}]\) is measurable in the
+completed sigma-field of the spot path on that interval: sums of its squared
+increments on deterministic partitions of that very interval converge in
+probability to the increment. The countably many increments recover the
+right slope in the completed future sigma-field. The left increments recover
+the same slope in the completed past sigma-field. For a Markov process the
+past and future path sigma-fields are conditionally independent given \(X_t\);
+this follows first for cylinder events and then for full path events by a
+monotone class argument. Each event \(\{A(t)\le r\}\), \(r\) rational, would
+then have a conditional probability equal to its square, since it belongs to
+both sigma-fields up to null sets. That forces a point mass as the conditional
+law of the finite random variable \(A(t)\), contradicting its conditional
+density. The statement concerns the spot coordinate by itself.</p>
+
+<h2>Weak path limits</h2>
+<p>The original law set \(\mathscr S\) on \([0,T]\) is weakly compact by the
+lattice existence theorem. Its spot projection is continuous and injective by
+the preceding result, hence has a continuous inverse on its image by compactness
+and the Hausdorff property of the weak topology. In particular the original
+joint law is unique exactly when the full spot path law is unique among originals.
+<a href="../../branches/cir-heston-calibration/notebook.html#entry-2026-11-26-calibrated-lattice-existence">Original existence and compactness</a>.</p>
+<p>Suppose \(b_n,\delta_n\downarrow0\) and the spot path laws of the stated
+Gaussian regularizations converge weakly to the spot path law of an original
+\(P\). The given joint path tightness supplies joint sublimits. Every such
+sublimit \(Q\) has exactly the spot path law of \(P\), hence
+\[
+   D(Q)=E_Q\int_0^T a(t,X_t)^2dt+2(E_QX_T-x_0)=D(P)=0 .
+\]
+For \(P\), the identity follows by conditional expectation in its equation;
+the expectations for \(Q\) are identical since the spot laws agree. The
+projected-equality criterion makes \(Q\) an original solution, and injectivity
+then gives \(Q=P\). Tightness and uniqueness of the subsequential limit prove
+joint convergence along the entire sequence. This establishes an implication
+from convergence of full spot path laws. Existence of such a Gaussian sequence
+and equality of the spot path laws of arbitrary original solutions remain open.
+<a href="../../branches/cir-heston-calibration/notebook.html#entry-2026-11-26-projected-equality-self-consistency">Projected-equality criterion</a>.</p>
+<p>No vanishing-parameter Gaussian spot subsequence can converge to the path
+law of the prescribed scalar local-volatility (Dupire) diffusion. If it did,
+joint tightness would give a sublimit \(Q\) with precisely that spot path law.
+The scalar diffusion has drift \(-a^2/2\) and bounded diffusion coefficient
+\(a\), so the deficit displayed above is zero. Projected equality would make
+\(Q\) an original solution, whose spot path law is mutually singular to the
+scalar law by the preceding graph argument. More generally, a Gaussian spot
+path cluster with all the original one-time spot marginals already has zero
+deficit, since its defining formula uses only those marginals. Its joint
+sublimit is therefore original and its spot process cannot be Markov.</p>
+</main></body></html>
