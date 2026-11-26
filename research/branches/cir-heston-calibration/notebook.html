@@ -6,19 +6,19 @@
 </section>
 <section id="where-we-stand">
 <h2>Where we stand</h2>
-<p>For each Gaussian path cluster the <a href="#entry-2026-11-26-projected-clock-domination">limiting projected clock</a> equals the spot occupation measure times a factor in \((0,1]\). Its equality to spot occupation is equivalent to a scalar terminal-mean identity. Whether any cluster attains that identity and has the required joint generator is open. Uniqueness among all original weak solutions remains open.</p>
+<p>A Gaussian path cluster is a self-consistent joint weak solution exactly when its <a href="#entry-2026-11-26-projected-equality-self-consistency">scalar variance deficit vanishes</a>. This deficit has a nonnegative minimum over all clusters. Its value and uniqueness among all original weak solution laws remain open.</p>
 </section>
 <section id="open-statements">
 <h2>Open statements</h2>
-<ol><li id="self-consistent-cluster">For every admissible input, some joint path cluster point of the stated Gaussian equations solves the equation with its own conditional mean. For every cluster the projected clock is dominated by and equivalent to spot occupation. Projected equality and the joint coefficients still need identification.</li><li id="joint-law-uniqueness">For every admissible input, any two original weak solutions have identical joint laws on continuous path space. This remains open.</li></ol>
+<ol><li id="self-consistent-cluster">For every admissible input, some joint path cluster point of the stated Gaussian equations solves the equation with its own conditional mean. The remaining existence question is whether the minimum scalar variance deficit over the cluster set is zero. The <a href="#entry-2026-11-26-projected-equality-self-consistency">equality criterion</a> recovers both joint characteristics whenever it is zero.</li><li id="joint-law-uniqueness">For every admissible input, any two original weak solutions have identical joint laws on continuous path space. This remains open.</li></ol>
 </section>
 <section id="remaining-route">
 <h2>The remaining route</h2>
-<ol><li data-route-item="identify-cluster">Identify the quadratic variation and the mixed quadratic variation along at least one vanishing-parameter subsequence, using the regularized dynamics to control oscillation.</li><li data-route-item="compare-laws">Compare arbitrary solutions with the same initial point and the same prescribed one-time spot marginals.</li></ol>
+<ol><li data-route-item="identify-cluster">Show that the lower limit of the regularized expected integrated variance deficit is zero, using the dynamics to control oscillations of the Gaussian regression.</li><li data-route-item="compare-laws">Compare arbitrary solutions with the same initial point and the same prescribed one-time spot marginals.</li></ol>
 </section>
 <section id="proposed-next-step">
 <h2>Proposed next step</h2>
-<p>On the identify-cluster route, use the collision comparison for two distinct velocity weights and the Gaussian calibration identity to test whether the positive projected clock deficit must vanish. Check which products have a variance flux in one factor before removing velocity cutoffs. Determine whether equality in the projected bound also controls the regression oscillation needed for the joint generator.</p>
+<p>Test whether the evolution of the Gaussian numerator and denominator forces the lower limit of the regularized variance deficit to vanish. Start with the quadratic form of the spatial diffusion around a homogeneous conditional velocity law and determine which terms retain a sign for a spatially varying law.</p>
 </section>
 <section id="working-context">
 <h2>Working mathematical context</h2>
@@ -158,5 +158,116 @@ is nonnegative and independent of the choice of clock sublimit along the path-co
 <tr><td>Individually measured conversion, checks, and local processing</td><td class="elapsed">0.02 s</td></tr>
 </tbody></table>
 <p class="timing-note">Through final snapshot; overlapping time counted once. Failed/timed-out commands: 1.</p>
+</div>
+</article>
+<article id="entry-2026-11-26-projected-equality-self-consistency" data-kind="research" data-route="identify-cluster" data-obligation="self-consistent-cluster" data-goal-progress="narrowed" data-check="entry-2026-11-26-gaussian-clock-energy:s1" data-claims="lem:projected-equality-self-consistency">
+<h3>Self-consistency from equality of the projected variance</h3>
+<p class="entry-meta">Working proof. A Gaussian path cluster solves the original equation exactly when its projected variance deficit vanishes. <span data-generated="finish-turn-producer-v1">Produced by Codex (GPT-6, reasoning setting unknown).</span></p>
+<p><strong>General statement.</strong> The characterization of the self-consistent members of the cluster set is lem:projected-equality-self-consistency.</p>
+<p><strong>Owed attempt.</strong> The <a href="#entry-2026-11-26-projected-clock-domination">preceding entry</a> asks to “Test the opposite comparison by introducing a second velocity weight in the collision formula”. We tested two independent weights at the Gaussian bandwidth. Their symmetric products determine the velocity law seen at a Gaussian midpoint once the scalar inequality is saturated. The resulting equality case still leaves attainment open.</p>
+<p><strong>Shortest route.</strong> Derive convergence of the regression at the sampled spots from a condition involving only the limiting spot. Use the Gaussian semigroup to return from a noisy observation to those sampled spots.</p>
+<p><strong>Record comparison.</strong> lem:projected-clock-domination gives “This test covers the spot projection.” The <a href="#entry-2026-11-26-gaussian-clock-energy">Gaussian clock energy</a> proof, lem:gaussian-clock-energy, also gives a positive square which measures differences of nearby values of the estimator. Neither result supplies convergence of the velocity-weighted collision products by itself.</p>
+<p><strong>New mathematics.</strong> At equality the smoothed clock converges strongly, the diagonal identity holds for pairs of velocity tests, and a positive symmetric kernel on pairs of velocities forces their normalized conditional law at the midpoint to have no oscillation.</p>
+<p><strong>Goal progress.</strong> Narrowed by lem:projected-equality-self-consistency. <strong>Removed part.</strong> The joint martingale characteristics follow from projected equality for any particular Gaussian cluster. <strong>Remaining part.</strong> Prove that some cluster attains equality and compare arbitrary original weak solution laws.</p>
+<p><strong>Hypotheses, each with its step.</strong> Use precisely the user’s Gaussian regularization, path tightness, deterministic positive initial variance, positive CIR parameters, smooth bounded uniformly positive local volatility and correlation in the given interval. Gaussian half-variance convolution realizes collision products as midpoint products. The CIR and regression moment bounds from the projected bound furnish uniform integrability. The bounded smooth spot coefficient and the CIR dynamics justify localized two-copy Itô tests.</p>
+<p><strong>Degenerate cases.</strong> Small positive CIR inverse-moment orders suffice even at an accessible zero boundary. Both velocity measures give the endpoints zero mass. The two-copy argument holds at zero correlation. The equality is a condition on the limit, with no lower bound or smoothness assumed for its conditional mean.</p>
+<p><strong>Nonvacuity.</strong> At \(T=a=v_0=\kappa=\theta=1,\ x_0=0\), both \((\nu,\rho)=(1,0)\) and \((2,1/2)\) have path clusters by the given tightness. The biconditional classifies each such cluster. Attainment of the zero side is open even for these examples. For the second pair the CIR negative-moment threshold is \(1/2\); for the first it is \(2\). The proof uses any strictly smaller positive order in each. <strong>Plainest bound.</strong> On both examples lem:gaussian-clock-energy gives only a uniform square bound for the smoothed spot clock.</p>
+<p><strong>Plainest bound.</strong> The defining conditional expectation of an original solution gives the necessity of zero deficit immediately.</p>
+<p><strong>Baseline.</strong> On unit-interval spots split each length-\(1/n\) cell into equally long halves, carrying velocity 1 and 3 respectively under uniform spot measure. The spot-projected conditional variance ratio equals one identically. At the weak independent limit, the velocity-3 contribution to the normalized clock is \(3/4\), while along the example it equals \(1/2\). <strong>Composed.</strong> Apply lem:gaussian-clock-energy at each bandwidth to obtain the common square bound on the smoothed clock. Apply lem:projected-clock-domination separately to each limit of those clocks along the fixed convergent path sequence. At zero deficit these give \(p=r\in L^2\) conditional on zero deficit, allowing uncut collision products at fixed width to approach \(\int p^2\). A joint conclusion additionally uses the moving width and velocity tests. The static example satisfies no asserted regularized dynamics.</p>
+<h4>Statement and proof</h4>
+<p><strong>Statement.</strong> For any admissible input and any Gaussian path cluster \(P\), put \(D(P)=E_P\int_0^T a^2(t,X_t)\,dt+2(E_P X_T-x_0)\). Then \(P\in\mathscr S\) if and only if \(D(P)=0\). In particular the first of the two open obligations is equivalent to the existence of a Gaussian path cluster with \(D(P)=0\).</p>
+<p>For necessity \(E_P[V_t/m_P(t,X_t)\mid X_t]=1\) for almost every time. The spot martingale is square integrable since \(a\) is bounded. Taking expectations in its equation gives the identity. For sufficiency fix a convergent regularized path sequence with \(D(P)=0\). Take a further subsequence to obtain a limit of the full marked clock as in lem:projected-clock-domination. Denote the regularized joint time marginals by \(\mu_n\), the marked clocks by \(\gamma_n=(v/M_n)\mu_n\), and their spot projections by \(p_n,r_n\); the time variable is integrated with \(dt\). The occupation and marked-clock limits are denoted \(\mu,\gamma\). Their spot projections now have the same density \(p=r\in L^2(dt\,dx)\). For a velocity test \(f\), denote the projected densities of \(f\mu,f\gamma\) by \(p_f,r_f\); for bounded \(f\) both are bounded in absolute value by \(\|f\|_\infty p\). Put \(s=b_n/\sqrt2,\ R= v/M_n\), and set
+\[
+ F_n(f)=K_s*(f\mu_n),\qquad G_n(f)=K_s*(f\gamma_n),
+\]
+where integration includes the velocity variable. Their distributional limits are \(p_f,r_f\) for bounded continuous \(f\). All uniform moment and cell estimates cited below are proved in the two preceding entries.</p>
+<p><strong>Uncut and marked collisions.</strong> For real \(f\) smooth with compact support in \((0,\infty)\), also for \(f=1\) and linear combinations, the two-copy identity gives, against every smooth compactly supported \(\eta(t,z)\) on the open strip,
+\[
+ \int\eta F_n(f)G_n(f)\longrightarrow\int\eta p_f r_f. \tag{1}
+\]
+Here are the details for the uncut test and for moving the observation point. At fixed kernel width \(e\), spot convolution of the \(f\)-weighted occupation converges uniformly by coupling the continuous paths uniformly in time and using bounded Lipschitz \(f,K_e\). Integrate this against the weak marked clock for the other copy with test \(\eta\). The resulting pairing tends to the displayed limit as \(e\downarrow0\) by \(L^2\) convolution of \(p_f\) and the \(L^2\) bound on \(r_f\). To replace \(e\) by \(b_n\), apply Itô in two independent copies to
+\[
+ (\eta/a^2)(t,(X+X')/2) f(V)f(V')[(K_{b_n}-K_e)*|\cdot|](X-X').
+\]
+The second difference derivative supplies \(2(K_{b_n}-K_e)\), weighted by the sum of the two spot variance rates; exchange symmetry gives twice the term with the first copy's rate. The other terms have either the function itself, uniformly \(O(b_n+e)\), or its uniformly bounded first derivative, which tends uniformly to zero off \(|X-X'|\le h\). Their coefficients have a uniform moment above one by the preceding proof's bounds on \(R,V\) and the mixed rate, since the tests here have bounded derivatives and are constant outside a compact velocity set. The integrated probability of this strip tends to zero as \(h\downarrow0\) after the path limit because \(p\) has a density. Replacing a bounded Lipschitz spatial factor at either endpoint by its midpoint value costs \(O(h)\) times the unweighted collision bound on this strip and \(o(1)\) off it by the Gaussian tail at both widths. Finally \(K_s(z-x)K_s(z-y)=K_{b_n}(x-y)K_{b_n/2}(z-(x+y)/2)\); replacing \(\eta\) by its last convolution changes the pairing by \(o(1)\) by the same unweighted bound. This proves (1). Polarization gives the sum for \(f,g\) interchanged.</p>
+<p><strong>Equality in the Gaussian square.</strong> Write \(G_n=G_n(1)\). For smooth real compactly supported \(\phi(t,x)\), the square bound of lem:projected-clock-domination is
+\[
+ \int |K_s*(\phi r_n)|^2\le\int\phi^2(K_{b_n}*p_n+\delta_n)\,dr_n\,dt.
+\]
+The right side tends to \(\int\phi^2p^2\) by (1) with unit weight and the endpoint replacement just proved. The left-hand function converges weakly in \(L^2\) to \(\phi p\); hence it converges strongly and the nonnegative gap tends to zero. Moving \(\phi\) outside the convolution is valid in \(L^2\): the error is bounded pointwise by \(C s(K_{2s}*r_n)\), whose \(L^2\) norm without \(s\) is bounded by the clock estimate and Gaussian contraction. This yields \(G_n\to p\) locally strongly in \(L^2\). Taking \(\phi=1\) on a space-time cylinder, the exact square-gap formula bounds on pairs of points inside that cylinder half the integral of
+\[
+ K_{b_n}(x-y)\frac{(M_n(x)-M_n(y))^2}{M_n(x)M_n(y)}\,dr_n(x)dr_n(y)\,dt .
+\]
+Consequently this localized integral tends to zero.</p>
+<p><strong>At a Gaussian midpoint.</strong> Conditional on \((t,z)\), draw \(x\) with weights \(K_s(z-x)\,dr_n(x)/G_n(z)\), and call the mean of \(M_n(t,x)\) in this distribution \(A_n(t,z)\). For \(M^L=M_n\wedge L\), the pair bound yields on every compact interior cylinder
+\[
+ \int G_n^2\operatorname{Var}_{z}(M^L)\,dt\,dz\longrightarrow0 .
+\]
+Indeed \(|M^L(x)-M^L(y)|\le L|\log(M_n(x)/M_n(y))|\le L|M_n(x)-M_n(y)|/\sqrt{M_n(x)M_n(y)}\). Outside a fixed enlargement of the spatial cylinder, one Gaussian leg from the compact set is exponentially small, the other is \(O(s^{-1})\), and \(\sup_{n,t}r_n(\mathbb R)<\infty\). Splitting at \(G_n=\varepsilon\) replaces \(G_n^2\) by \(G_n\) in the variance estimate, with an error at most \(\varepsilon L^2\) times the volume. Remove truncation by \(\int M_n^k\,dr_n\,dt=E_n\int V M_n^{k-1}\,dt\le C_k\) for every \(k\ge2\), using Hölder and the positive moment bounds; use \(k>2\). This gives \(\int G_n\operatorname{Var}_z(M_n)\to0\) locally. Conditional Cauchy–Schwarz then gives
+\[
+ F_n(vf)-A_nG_n(f)\longrightarrow0\quad\hbox{in local }L^1 \tag{2}
+\]
+for every bounded \(f\), because \(v\mu_n=M_n\gamma_n\) and \(\int G_n\) stays bounded.</p>
+<p><strong>Velocity measures in the limit.</strong> The fields \(F_n(1)\) are uniformly integrable on compact cylinders. For a measurable set \(H\) there, introduce the independent Gaussian displacement \(Z=X+sN\). Hölder applied to the measure \(R\,dt\,dP_n\,dP_N\) gives
+\[
+ \int_H F_n(1)\le C\left(\int_H G_n\right)^{k/(1+k)}
+\]
+for \(0<k<2\kappa\theta/\nu^2\), using the bound on \(E_n R^{-k}\). The uniform \(L^2\) bound on \(G_n\) proves the assertion. For compactly supported \(f\) in \((0,\infty)\), \(F_n(f)\) is locally bounded in \(L^2\): dominate \(|f|\) by a constant times a smooth nonnegative velocity cutoff and use the cutoff square bound in lem:projected-clock-domination. Consequently \(F_n(f)G_n(g)\) is locally uniformly integrable for such \(f\) and bounded \(g\): on a set \(H\) bound its \(L^1\) norm by \(C\|1_HG_n\|_2\) and use the local strong convergence of \(G_n\).</p>
+<p>On each finite cylinder take a joint Young limit of \(F_n(dv),G_n(dv),A_n\). Explicitly one may compactify the velocity line to \([0,\infty]\), normalize the finite measures by one plus their mass, and use compactified scalar mass and \(A_n\) coordinates. Extract a weak limit of Lebesgue measure on the cylinder marked with these coordinates and disintegrate over \((t,z)\); bounded continuous tests in the marks and bounded measurable tests in the base pass by approximation of the base tests in \(L^1\). Exhaust by cylinders and diagonalize. Uniform integrability identifies the barycentres of the first two marks \(F,G\) as \(p_f,r_f\) and prevents infinite mass. Neither barycentre charges velocity 0 or infinity: for \(F\) use the fixed CIR law with its positive-time zero-atom and tail estimates, and for \(G\) apply Hölder with \(E_n R^{1+\epsilon}\) to the same cutoff estimates. Thus the marks have no endpoint masses almost surely. We use \(E\) for expectation over the disintegrated Young law at a base point. The strong convergence gives \(G(1)=p\) almost surely. Base points with \(p=0\) have \(F=G=0\) almost surely.</p>
+<p>At almost every point with \(p>0\), the limiting mark \(A\) is finite and positive. Conditional Jensen gives \(\int G_n A_n^2\le\int M_n^2\,dr_n\,dt\) and \(\int G_n A_n^{-k}\le\int M_n^{-k}\,dr_n\,dt=\int M_n^{-1-k}v\,d\mu_n\,dt\le C_k\) for \(0<k<2\kappa\theta/\nu^2\) by the recorded inverse estimate against \(v\mu_n\). Test bounded truncations and use local \(G_n\to p\) in \(L^1\). Passing (2) for a countable determining family of smooth compactly supported velocity tests gives \(vF=A G\) almost surely on this base set. In particular, in the variable \(y=1/v\),
+\[
+ G=p Q,\qquad F=p A y Q
+\]
+for a random probability \(Q\) on \((0,\infty)\). Here and below identities are at almost every base point. Local integrability of \(p E A\) follows from the second-moment estimate just given.</p>
+<p><strong>Rigidity of the marked collision identity.</strong> Put \(\sigma=E Q\), and let \(c=dE[AQ]/d\sigma\); absolute continuity follows immediately from positivity. By the uniform integrability of the compactly marked products, (1) and polarization identify their Young expectations with the symmetrized products of their barycentres. For countably many pairs of smooth velocity tests and hence as measures on pairs \((y,w)\in(0,\infty)^2\) this reads
+\[
+ (y+w) E[AQ(dy)Q(dw)]=(yc(y)+wc(w))\,\sigma(dy)\sigma(dw).
+\]
+We have \(\int yc(y)\,d\sigma=E F(1)/p=1\), and \(\int c\,d\sigma=EA<\infty\). Divide by \(y+w\) and integrate in \(w\); the left side gives \(c(y)\) as a density, and thus \(\int w(c(y)-c(w))/(y+w)\,\sigma(dw)=0\). Multiply by \(y h(c(y))\), with \(h(t)=t/(1+t)\), integrate and symmetrize. Absolute integrability follows from \(yw/(y+w)\le\min(y,w)\) and \(\int yc(y)\,d\sigma=1\). We obtain the zero integral of
+\[
+ \frac{yw}{2(y+w)}(c(y)-c(w))(h(c(y))-h(c(w))).
+\]
+Strict increase gives \(c=c_0\) almost surely. The pair measure now gives \(E[A Q\otimes Q]=c_0\,\sigma\otimes\sigma\). Together with \(E[AQ]=c_0\sigma\) and \(EA=c_0\), this forces \(E[A(Q(f)-\sigma(f))^2]=0\) for every bounded continuous \(f\). As \(A>0\), a countable determining family gives \(Q=\sigma\) almost surely. Thus \(F(f)=F(1)\pi(f)\) for all bounded continuous \(f\), where the deterministic probability \(\pi(dy)=y\sigma(dy)/\int y\,d\sigma\) equals the conditional velocity law of \(\mu\) (written in \(y\)-coordinates) by taking barycentres. Finiteness and positivity of the denominator also follow from \(c_0\int y\,d\sigma=1\) and \(0<c_0<\infty\).</p>
+<p><strong>From the midpoint to actual paths.</strong> Write \(u_n=F_n(v)/F_n(1)\) and \(m(t,x)=E_P[V_t\mid X_t=x]\). For bounded smooth compactly supported \(h(t,x)\),
+\[
+ \int F_n(1)|u_n-h|\,dt\,dz\ \longrightarrow\ \int p\,|m-h|\,dt\,dx. \tag{3}
+\]
+For \(v\wedge L\) in place of \(v\), on each compact cylinder this is the expectation of \(|F_n(v\wedge L)-hF_n(1)|\). Uniform integrability of \(F_n(1)\) permits passage to the Young limit; its expectation is \(p|\pi(v\wedge L)-h|\), including the set \(p=0\). Remove the velocity cutoff using \(\sup_t E(V_t-L)_+\to0\). Spatial tails are uniform by spot path tightness, vanishing Gaussian displacement and uniform positive CIR moments by Hölder. Temporal endpoint strips vanish by uniform first moments. This proves (3) along the extracted subsequence.</p>
+<p>Since \(K_s*K_s=K_{b_n}\), the numerator of \(M_n\) equals \(K_s*(F_n(1)u_n)+\delta_n v_0\), with denominator \(H_n+\delta_n\), \(H_n=K_{b_n}*p_n\). After integration against \(dp_n\,dt\), the error \(u_n(z)-h(t,z)\) costs at most \(C\int F_n(1)|u_n-h|\): use \(K_s\le\sqrt2 K_{b_n}\) and the Gaussian cell bound \(\sup_z\int K_{b_n}(x-z)\,dp_n(x)/H_n(x)\le C\). Moving \(h(t,z)\) to \(h(t,x)\) costs \(C b_n T\|\partial_xh\|_\infty\), by \(|x-z|K_s(x-z)\le Cb_nK_{b_n}(x-z)\) and the same bound. The anchor error tends to zero: on \(|x|\le L\), the length-\(b_n\) cell bound gives \(\int\delta_n/(H_n+\delta_n)\,dp_n\le C\delta_n(L+b_n)\); outside use spot tightness and boundedness of \(h,v_0\). Hence
+\[
+ \limsup_n E_n\int_0^T |M_n(t,X^n_t)-h(t,X^n_t)|\,dt
+ \le C\int p |m-h|. \tag{4}
+\]
+Take a uniform-path Skorokhod coupling. Smooth compactly supported functions are dense in \(L^1(p\,dt\,dx)\); for each fixed approximant \(h(t,X^n_t)\to h(t,X_t)\) in \(L^1(dt\,dP)\). By (4), \(M_n(t,X^n_t)\to m(t,X_t)\) in that space. Finiteness and positivity of \(m\) almost everywhere at the observed spot follow from the CIR marginal, since \(V_t>0\) almost surely for every \(t>0\). Thus \(V^n/M_n\) and \(V^n/\sqrt{M_n}\) converge in measure to \(V/m\) and \(V/\sqrt m\) respectively. The moment bounds on \(R\) and on \(\sqrt{VR}\) upgrade both to \(L^1(dt\,dP)\).</p>
+<p>Apply the regularized joint Itô martingale identities for smooth compactly supported tests of both coordinates and bounded continuous functions of finitely many past evaluations. Uniform path convergence and the last two \(L^1\) convergences pass the drift, variance and mixed terms to the identities for \(P\); the monotone class theorem gives the canonical martingale problem. Localized coordinate and quadratic tests yield continuous local martingales with the prescribed brackets. Dividing the spot and variance martingales by \(a\sqrt{V/m}\) and \(\nu\sqrt V\) on \(V>0\) produces two continuous local martingales with brackets \(t,t,\rho t\), since \(\{V=0\}\) has zero time measure almost surely. The multivariate Lévy characterization gives the required Brownian pair and re-integration recovers the equations. This establishes the sufficiency.</p>
+<p><strong>Attainment as a two-parameter lower limit.</strong> The preceding criterion also gives a test on the regularized laws themselves:
+\[
+ \mathscr C_0\cap\mathscr S\ne\varnothing
+ \quad\Longleftrightarrow\quad
+ \lim_{\epsilon\downarrow0}\inf_{0<b,\delta<\epsilon}
+ E_{b,\delta}\int_0^T a(t,X_t)^2\bigl(1-V_t/M_{b,\delta}(t,X_t)\bigr)\,dt=0 .
+\]
+Indeed the displayed expectation is \(D(P_{b,\delta})\) by the regularized spot equation. It stays bounded uniformly for small parameters by the clock moment bound. For any convergent vanishing-parameter sequence, uniform integrability of the terminal spot (the previously proved moment above one) gives convergence to \(D(P)\), since the integral of the bounded continuous \(a^2\) along a path is a bounded continuous functional. Each such limit is at least the two-parameter lower limit. Conversely choose a near-minimizing pair within \(1/n\) of the infimum at a scale smaller than \(1/n\) and half of both preceding parameters. The scales go to zero, and the given path tightness provides a convergent subsequence. Its \(D(P)\) equals that lower limit. Thus the lower limit is attained on the cluster set and is nonnegative. This diagonal argument does not assume a sign for the prelimit expectations.</p>
+<p><strong>Follow-up.</strong> Continuing. The equality case resolves the recovery of both joint characteristics. For attainment, the symmetrized products alone constrain a sum of two fluxes. Test the sign of the evolution of the Gaussian conditional-mean oscillation when its denominator and numerator vary on the same spatial scale. <strong>Smallest case.</strong> A static alternating 1/3 velocity pair has weighted clock masses \(1/2\) and \(3/4\) in the comparison above. <strong>Plainest bound.</strong> The projected-mass identity assigns one to both static clocks and leaves these two numbers distinct. <strong>Own statements.</strong> lem:projected-clock-domination yields \(D(P)\ge0\) for each cluster; lem:gaussian-clock-energy bounds the positive square with no conclusion that some limit attains zero. The finite-field weighted code of cor:weighted-shared-core has no velocity variable or Gaussian averaging operator.</p>
+<p><strong>Record search.</strong> The Gaussian regression, projected clock and conditional mean queries give the two preceding CIR results. Fixed-dimensional electrical flow and Boolean finite-field degree comparisons do not concern probability kernels at a Gaussian midpoint.</p>
+<h4>Reviewer's suggestions, unverified at first review</h4>
+<ul>
+<li>The reviewer suggested testing whether the minimum of the deficit over all cluster points is attained. The diagonal proof above identifies that minimum with a two-parameter lower limit; the same reviewer passed this addition. <strong>Record.</strong> lem:projected-clock-domination supplies continuity along regularized convergent sequences through its moment estimate; the given path tightness supplies a cluster of a near-minimizing sequence.</li>
+<li>The reviewer suggested tracking the space-time integral of \(r(p-r)\) as a possible way to establish zero deficit. No evolution estimate forcing it to zero was obtained. <strong>Record.</strong> lem:projected-clock-domination bounds the localized pairing and gives strict positivity relative to spot occupation; its proof does not supply a time evolution sign.</li>
+</ul>
+<p><strong>Verification gate.</strong> The fresh-context medium reviewer reread lem:gaussian-clock-energy and lem:projected-clock-domination, checked the uncut and marked collision comparison, Gaussian equality, Young disintegration and rigidity, midpoint transfer, accessible boundary and Brownian representation. Verdict: pass with no required changes. The follow-up checked the lower-limit corollary and allowed signed regularized expectations. <strong>Process audit.</strong> The reviewer found the title and statement consistent with the proved characterization and the open attainment and uniqueness questions. Strength count zero.</p>
+<p><strong>Process assessment.</strong> The preceding working session had finished its archival checkpoint when the current timer started. Restoration and idle time between requests were not pure mathematical work. <strong>Meta.</strong> The updated research/branches/cir-heston-calibration/notebook.html separates scalar attainment from the equality-case implication. <strong>Prevention.</strong> The reviewer found no mathematical error. The open statements in research/branches/cir-heston-calibration/notebook.html explicitly preserve both open obligations after the equivalence.</p>
+<div data-generated="finish-turn-timing-v1" class="timing-report" data-session="cir-projected-equality">
+<table class="timing-table">
+<caption>Measured timing</caption>
+<thead><tr><th scope="col">Measured category</th><th scope="col">Elapsed</th></tr></thead>
+<tbody>
+<tr><th scope="row">Total instrumented interval</th><td class="elapsed"><strong>39 min 36.56 s</strong></td></tr>
+<tr><td>Context restoration</td><td class="elapsed">11.64 s</td></tr>
+<tr><td>Marked reading and review windows</td><td class="elapsed">11.42 s</td></tr>
+<tr><td>Mathematical reasoning and proof writing</td><td class="elapsed">7 min 10.61 s</td></tr>
+<tr><td>Preparation and checkpoint work</td><td class="elapsed">32 min 2.89 s</td></tr>
+</tbody></table>
+<p class="timing-note">Through final snapshot; overlapping time counted once.</p>
 </div>
 </article></section>

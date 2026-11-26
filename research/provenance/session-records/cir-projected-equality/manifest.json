@@ -1,0 +1,12 @@
+[
+  {
+    "original_path": "logs/cir-projected-equality.jsonl",
+    "archived_path": "session.jsonl.zst",
+    "sha256": "94f6be0b510041cba61eaa2b87ae96f048f3d81ed9dcdeded01b2f024afbe9f6"
+  },
+  {
+    "original_path": "logs/cir-projected-equality.summary.json",
+    "archived_path": "summary.json",
+    "sha256": "fa006c774c023eb7dcc9107a5abe239c3170689180e6c10348d0647aa703f26a"
+  }
+]

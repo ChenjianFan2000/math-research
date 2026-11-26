@@ -677322,7 +677322,7 @@
       "reviews": {
         "mathematical_status": {
           "state": "reviewed",
-          "revision": "71f91670948d9a58e86be6725c6c0ce11ec779f3",
+          "revision": "931b36827b91a26112859fd7f35e81b1e106a8d0",
           "date": "2026-11-26",
           "reviewer": "Codex with fresh-context medium correctness review and follow-up",
           "note": "Status checked against the entry and its verification gate.",
@@ -677339,7 +677339,7 @@
         },
         "formalization": {
           "state": "reviewed",
-          "revision": "71f91670948d9a58e86be6725c6c0ce11ec779f3",
+          "revision": "931b36827b91a26112859fd7f35e81b1e106a8d0",
           "date": "2026-11-26",
           "reviewer": "Codex with fresh-context medium correctness review and follow-up",
           "note": "No Lean artifact.",
@@ -677356,7 +677356,7 @@
         },
         "topics": {
           "state": "reviewed",
-          "revision": "71f91670948d9a58e86be6725c6c0ce11ec779f3",
+          "revision": "931b36827b91a26112859fd7f35e81b1e106a8d0",
           "date": "2026-11-26",
           "reviewer": "Codex with fresh-context medium correctness review and follow-up",
           "note": "Topics checked against the entry.",
@@ -677373,7 +677373,7 @@
         },
         "significance": {
           "state": "reviewed",
-          "revision": "71f91670948d9a58e86be6725c6c0ce11ec779f3",
+          "revision": "931b36827b91a26112859fd7f35e81b1e106a8d0",
           "date": "2026-11-26",
           "reviewer": "Codex with fresh-context medium correctness review and follow-up",
           "note": "Significance assessed at this checkpoint.",
@@ -677390,13 +677390,13 @@
         },
         "relationships": {
           "state": "reviewed",
-          "revision": "71f91670948d9a58e86be6725c6c0ce11ec779f3",
+          "revision": "931b36827b91a26112859fd7f35e81b1e106a8d0",
           "date": "2026-11-26",
           "reviewer": "Codex with fresh-context medium correctness review and follow-up",
-          "note": "New claim; relationships recorded. Projected clock domination: new relationship with lem:projected-clock-domination.",
+          "note": "New claim; relationships recorded. Projected clock domination: new relationship with lem:projected-clock-domination. Self-consistency from equality of the projected variance: new relationship with lem:projected-equality-self-consistency.",
           "next_action": null,
           "claim_sha256": "2f0b02b8ea409d3ecb594109d5ba07d3e1863ea7c8a453e45836c9365d2183f1",
-          "value_sha256": "6c04a0077b5d06aa3d0aeed51dd08e9efd87e33f4ab11ae83537eb3531fe5653",
+          "value_sha256": "22859605a1cac95e184625e4b9fd49c90155be64392b841204778ead1e47c49c",
           "evidence": [
             {
               "target": "branches/cir-heston-calibration/notebook.html#entry-2026-11-26-gaussian-clock-energy",
@@ -677437,7 +677437,7 @@
       "reviews": {
         "mathematical_status": {
           "state": "reviewed",
-          "revision": "71f91670948d9a58e86be6725c6c0ce11ec779f3",
+          "revision": "931b36827b91a26112859fd7f35e81b1e106a8d0",
           "date": "2026-11-26",
           "reviewer": "Codex with fresh-context medium correctness review and follow-up",
           "note": "Status checked against the entry and its verification gate.",
@@ -677454,7 +677454,7 @@
         },
         "formalization": {
           "state": "reviewed",
-          "revision": "71f91670948d9a58e86be6725c6c0ce11ec779f3",
+          "revision": "931b36827b91a26112859fd7f35e81b1e106a8d0",
           "date": "2026-11-26",
           "reviewer": "Codex with fresh-context medium correctness review and follow-up",
           "note": "No Lean artifact.",
@@ -677471,7 +677471,7 @@
         },
         "topics": {
           "state": "reviewed",
-          "revision": "71f91670948d9a58e86be6725c6c0ce11ec779f3",
+          "revision": "931b36827b91a26112859fd7f35e81b1e106a8d0",
           "date": "2026-11-26",
           "reviewer": "Codex with fresh-context medium correctness review and follow-up",
           "note": "Topics checked against the entry.",
@@ -677488,7 +677488,7 @@
         },
         "significance": {
           "state": "reviewed",
-          "revision": "71f91670948d9a58e86be6725c6c0ce11ec779f3",
+          "revision": "931b36827b91a26112859fd7f35e81b1e106a8d0",
           "date": "2026-11-26",
           "reviewer": "Codex with fresh-context medium correctness review and follow-up",
           "note": "Significance assessed at this checkpoint.",
@@ -677505,17 +677505,132 @@
         },
         "relationships": {
           "state": "reviewed",
-          "revision": "71f91670948d9a58e86be6725c6c0ce11ec779f3",
+          "revision": "931b36827b91a26112859fd7f35e81b1e106a8d0",
           "date": "2026-11-26",
           "reviewer": "Codex with fresh-context medium correctness review and follow-up",
-          "note": "New claim; relationships recorded.",
+          "note": "New claim; relationships recorded. Self-consistency from equality of the projected variance: new relationship with lem:projected-equality-self-consistency.",
           "next_action": null,
           "claim_sha256": "09869c7fbc1615f0f2f73aa8faccc9660a02ddf6d0965c08ca6fa809c0893281",
-          "value_sha256": "6c04a0077b5d06aa3d0aeed51dd08e9efd87e33f4ab11ae83537eb3531fe5653",
+          "value_sha256": "e762abc70ae1e645733ae8b0b75f4b3d0b3c44ee7df95057324bf7a5b33bcba6",
           "evidence": [
             {
               "target": "branches/cir-heston-calibration/notebook.html#entry-2026-11-26-projected-clock-domination",
               "sha256": "7405c3ef4b41e2527311d5257d0c8623d7faf42ad9ae064664cb0e9b9f3d89fc",
+              "normalization": "notebook-article-v1"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "lem:projected-equality-self-consistency",
+      "summary": "For every joint path cluster P of the Gaussian-regularized CIR calibration equation with the stated deterministic initial data, positive parameters, |rho|<1 and smooth bounded uniformly positive local volatility a, P is a weak solution law of the original equation with its own conditional mean E_P[V_t|X_t] if and only if D(P)=E_P[integral_0^T a(t,X_t)^2 dt]+2(E_P[X_T]-x_0)=0.",
+      "assessment": "Working proof. A fresh-context medium reviewer passed the marked-collision identity, midpoint rigidity and convergence to the joint martingale problem. Follow-up review passed the corollary equating the minimum of D on the cluster set with the two-parameter lower limit of the regularized defects. Whether this minimum is zero and whether all original weak solution laws agree remain open.",
+      "record": "[Self-consistency from equality of the projected variance](https://kbr.is-a.dev/math-research/branches/cir-heston-calibration/#entry-2026-11-26-projected-equality-self-consistency)",
+      "mathematical_status": "working_proof",
+      "formalization": {
+        "status": "not_started",
+        "scope": "Informal proof or computation; no Lean verification.",
+        "references": [
+          "branches/cir-heston-calibration/notebook.html#entry-2026-11-26-projected-equality-self-consistency"
+        ],
+        "artifacts": []
+      },
+      "topics": [
+        "local-stochastic-volatility"
+      ],
+      "significance": {
+        "category": "route_specific",
+        "rationale": "The preceding domination result detects equality of the spot flux through D(P). The equivalence identifies joint self-consistency at projected equality and reduces the existence question to attainment of the scalar condition on the path-cluster set.",
+        "novelty": "not_claimed",
+        "publication_status": "not_applicable",
+        "references": [
+          "branches/cir-heston-calibration/notebook.html#entry-2026-11-26-projected-equality-self-consistency"
+        ],
+        "next_action": "Determine whether some Gaussian path cluster attains D(P)=0 and whether every original self-consistent weak solution has the same joint path law."
+      },
+      "reviews": {
+        "mathematical_status": {
+          "state": "reviewed",
+          "revision": "931b36827b91a26112859fd7f35e81b1e106a8d0",
+          "date": "2026-11-26",
+          "reviewer": "Codex with fresh-context medium correctness review and follow-up",
+          "note": "Status checked against the entry and its verification gate.",
+          "next_action": null,
+          "claim_sha256": "331fd1f406ff100668a032c324863f8f3c7b4a2e2234f49aa3cd733c134dc2eb",
+          "value_sha256": "758341548df3c608ddb89413e84e3bc8a6fa42d9577d3737bd5ec501464f7285",
+          "evidence": [
+            {
+              "target": "branches/cir-heston-calibration/notebook.html#entry-2026-11-26-projected-equality-self-consistency",
+              "sha256": "fcd30503da82de2b019306d55cd34ef6fe6c6379cf18edcc07bd37d49db77b32",
+              "normalization": "notebook-article-v1"
+            }
+          ]
+        },
+        "formalization": {
+          "state": "reviewed",
+          "revision": "931b36827b91a26112859fd7f35e81b1e106a8d0",
+          "date": "2026-11-26",
+          "reviewer": "Codex with fresh-context medium correctness review and follow-up",
+          "note": "No Lean artifact.",
+          "next_action": null,
+          "claim_sha256": "331fd1f406ff100668a032c324863f8f3c7b4a2e2234f49aa3cd733c134dc2eb",
+          "value_sha256": "efd9b7a58563caa064d9248690ca828de0021f7a91a068449468655eaf7d9e5b",
+          "evidence": [
+            {
+              "target": "branches/cir-heston-calibration/notebook.html#entry-2026-11-26-projected-equality-self-consistency",
+              "sha256": "fcd30503da82de2b019306d55cd34ef6fe6c6379cf18edcc07bd37d49db77b32",
+              "normalization": "notebook-article-v1"
+            }
+          ]
+        },
+        "topics": {
+          "state": "reviewed",
+          "revision": "931b36827b91a26112859fd7f35e81b1e106a8d0",
+          "date": "2026-11-26",
+          "reviewer": "Codex with fresh-context medium correctness review and follow-up",
+          "note": "Topics checked against the entry.",
+          "next_action": null,
+          "claim_sha256": "331fd1f406ff100668a032c324863f8f3c7b4a2e2234f49aa3cd733c134dc2eb",
+          "value_sha256": "3c261e2b8878c99f4be1e44c7ee5ba7411c478b498977d889ebdce80a0d47ee0",
+          "evidence": [
+            {
+              "target": "branches/cir-heston-calibration/notebook.html#entry-2026-11-26-projected-equality-self-consistency",
+              "sha256": "fcd30503da82de2b019306d55cd34ef6fe6c6379cf18edcc07bd37d49db77b32",
+              "normalization": "notebook-article-v1"
+            }
+          ]
+        },
+        "significance": {
+          "state": "reviewed",
+          "revision": "931b36827b91a26112859fd7f35e81b1e106a8d0",
+          "date": "2026-11-26",
+          "reviewer": "Codex with fresh-context medium correctness review and follow-up",
+          "note": "Significance assessed at this checkpoint.",
+          "next_action": null,
+          "claim_sha256": "331fd1f406ff100668a032c324863f8f3c7b4a2e2234f49aa3cd733c134dc2eb",
+          "value_sha256": "0bedc428311227c5699fff71c31190e1b982079738b5ea23969b6528d2373c08",
+          "evidence": [
+            {
+              "target": "branches/cir-heston-calibration/notebook.html#entry-2026-11-26-projected-equality-self-consistency",
+              "sha256": "fcd30503da82de2b019306d55cd34ef6fe6c6379cf18edcc07bd37d49db77b32",
+              "normalization": "notebook-article-v1"
+            }
+          ]
+        },
+        "relationships": {
+          "state": "reviewed",
+          "revision": "931b36827b91a26112859fd7f35e81b1e106a8d0",
+          "date": "2026-11-26",
+          "reviewer": "Codex with fresh-context medium correctness review and follow-up",
+          "note": "New claim; relationships recorded.",
+          "next_action": null,
+          "claim_sha256": "331fd1f406ff100668a032c324863f8f3c7b4a2e2234f49aa3cd733c134dc2eb",
+          "value_sha256": "2c294912a23fd4529b80d0ef91f75e6613623addb02e0b7a6aa2d8191b5bfa78",
+          "evidence": [
+            {
+              "target": "branches/cir-heston-calibration/notebook.html#entry-2026-11-26-projected-equality-self-consistency",
+              "sha256": "fcd30503da82de2b019306d55cd34ef6fe6c6379cf18edcc07bd37d49db77b32",
               "normalization": "notebook-article-v1"
             }
           ]
@@ -1035133,6 +1035248,56 @@
         "date": "2026-11-26",
         "reviewer": "Codex with fresh-context medium correctness review and follow-up",
         "note": "The Gaussian clock energy estimate supplies the L2 density of the limiting projected normalized variance on the open time strip."
+      }
+    },
+    {
+      "id": "lem:projected-equality-self-consistency::depends_on::lem:projected-clock-domination",
+      "type": "depends_on",
+      "source": {
+        "namespace": "current",
+        "id": "lem:projected-equality-self-consistency",
+        "locator": null
+      },
+      "target": {
+        "namespace": "current",
+        "id": "lem:projected-clock-domination",
+        "locator": null
+      },
+      "scope": "The domination lemma identifies the vanishing scalar defect D(P) with equality of the limiting projected normalized variance and the spot occupation measure.",
+      "evidence": [
+        "branches/cir-heston-calibration/notebook.html#entry-2026-11-26-projected-equality-self-consistency"
+      ],
+      "review_status": "reviewed",
+      "review": {
+        "revision": "931b36827b91a26112859fd7f35e81b1e106a8d0",
+        "date": "2026-11-26",
+        "reviewer": "Codex with fresh-context medium correctness review and follow-up",
+        "note": "The domination lemma identifies the vanishing scalar defect D(P) with equality of the limiting projected normalized variance and the spot occupation measure."
+      }
+    },
+    {
+      "id": "lem:projected-equality-self-consistency::depends_on::lem:gaussian-clock-energy",
+      "type": "depends_on",
+      "source": {
+        "namespace": "current",
+        "id": "lem:projected-equality-self-consistency",
+        "locator": null
+      },
+      "target": {
+        "namespace": "current",
+        "id": "lem:gaussian-clock-energy",
+        "locator": null
+      },
+      "scope": "The Gaussian energy estimate controls the smoothed projected variance in space-time L2. Its positive square-gap identity controls oscillations of the estimator between the two endpoints at a Gaussian midpoint.",
+      "evidence": [
+        "branches/cir-heston-calibration/notebook.html#entry-2026-11-26-projected-equality-self-consistency"
+      ],
+      "review_status": "reviewed",
+      "review": {
+        "revision": "931b36827b91a26112859fd7f35e81b1e106a8d0",
+        "date": "2026-11-26",
+        "reviewer": "Codex with fresh-context medium correctness review and follow-up",
+        "note": "The Gaussian energy estimate controls the smoothed projected variance in space-time L2. Its positive square-gap identity controls oscillations of the estimator between the two endpoints at a Gaussian midpoint."
       }
     }
   ],
