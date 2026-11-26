@@ -1353,7 +1353,7 @@ def main():
                         recorded = None
                     # A finished cycle keeps the model use measured at its first export: a later report, or
                     # an export rerun from another session, would read a session that didn't do the cycle.
-                    if stop and recorded is not None and (recorded.get('measured') or not args.html_out):
+                    if stop and recorded is not None:
                         data['model_use'] = recorded
                     elif args.html_out:
                         data['model_use'] = cycle_model_use(events)

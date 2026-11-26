@@ -1,8 +1,12 @@
 import importlib.util
+from contextlib import redirect_stdout
+import io
 import json
 from pathlib import Path
+import shutil
 import tempfile
 import unittest
+from unittest import mock
 import sys
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from evidence_io import read_bytes, compress_file
@@ -156,6 +160,130 @@ class ArchiveReportsTests(unittest.TestCase):
         (target / 'manifest.json').write_text(json.dumps(manifest, indent=2) + '\n')
         with self.assertRaisesRegex(RuntimeError, 'Unsafe archived'):
             self.archive()
+
+    def run_cli(self, *args):
+        output = io.StringIO()
+        with mock.patch.object(sys, 'argv', [str(SOURCE), *args]), redirect_stdout(output):
+            self.assertEqual(self.module.main(), 0)
+        return output.getvalue()
+
+    def test_verify_needs_only_archived_evidence_and_reports_omissions(self):
+        original = 'logs/turn-output.txt'
+        exclusions = self.module.RESEARCH / 'provenance/archive-exclusions.json'
+        exclusions.parent.mkdir(parents=True)
+        exclusions.write_text(json.dumps({original: 'private source diagnostic'}))
+        self.archive()
+        exclusions.unlink()
+        self.assertTrue(self.archive()['omitted'])
+        shutil.rmtree(self.module.LOGS)
+        message = self.run_cli('--verify', 'turn')
+        self.assertIn('verified 2 evidence records; 1 omitted', message)
+        self.assertIn(original, message)
+        self.assertIn('private source diagnostic', message)
+        self.assertFalse(self.module.LOGS.exists())
+
+    def test_verify_detects_missing_corrupt_and_unlisted_evidence(self):
+        entry = self.archive()
+        shutil.rmtree(self.module.LOGS)
+        target = self.module.DEST / 'turn'
+        index = target / 'manifest.json'
+        manifest = json.loads(index.read_text())
+        saved = target / entry['archived_path']
+        self.run_cli('--verify', 'turn')
+        packed = saved.read_bytes()
+        saved.write_bytes(b'damaged')
+        with self.assertRaises((RuntimeError, OSError)):
+            self.run_cli('--verify', 'turn')
+        saved.unlink()
+        with self.assertRaisesRegex(RuntimeError, 'Missing archived evidence'):
+            self.run_cli('--verify', 'turn')
+        saved.write_bytes(packed)
+        for rows in ([], manifest[:-1], manifest[:1] + manifest[2:]):
+            with self.subTest(rows=len(rows)):
+                index.write_text(json.dumps(rows))
+                with self.assertRaises(RuntimeError):
+                    self.run_cli('--verify', 'turn')
+
+    def test_new_exclusion_flags_previously_archived_bytes(self):
+        entry = self.archive()
+        exclusions = self.module.RESEARCH / 'provenance/archive-exclusions.json'
+        exclusions.write_text(json.dumps({entry['original_path']: 'private diagnostic'}))
+        with self.assertRaisesRegex(RuntimeError, 'includes an excluded output'):
+            self.run_cli('--verify', 'turn')
+        with self.assertRaisesRegex(RuntimeError, 'includes an excluded output'):
+            self.archive()
+
+    def test_verify_confines_canonical_reports_and_parts_to_their_owners(self):
+        self.report.write_bytes(self.output.read_bytes())
+        self.archive()
+        target = self.module.DEST / 'turn'
+        index = target / 'manifest.json'
+        manifest = json.loads(index.read_text())
+        self.report.unlink()
+        self.report.symlink_to(self.output)
+        with self.assertRaisesRegex(RuntimeError, 'Unsafe canonical'):
+            self.run_cli('--verify', 'turn')
+        manifest[-1].pop('canonical_path')
+        manifest[-1]['archived_parts'] = [{'archived_path': str(self.output),
+                                           'sha256': manifest[-1]['sha256'], 'bytes': self.output.stat().st_size}]
+        index.write_text(json.dumps(manifest))
+        with self.assertRaisesRegex(RuntimeError, 'Unsafe archived output part'):
+            self.run_cli('--verify', 'turn')
+
+    def test_failed_new_archive_can_retry_without_partial_evidence(self):
+        real_compress = self.module.evidence_io.compress_file
+
+        def interrupt(source, destination):
+            real_compress(source, destination)
+            raise OSError('interrupted')
+
+        with mock.patch.object(self.module.evidence_io, 'compress_file', interrupt):
+            with self.assertRaisesRegex(OSError, 'interrupted'):
+                self.archive()
+        self.assertEqual(list(self.module.DEST.iterdir()), [])
+        self.archive()
+        self.run_cli('--verify', 'turn')
+
+    def test_concurrent_publication_verifies_winner_and_rejects_differences(self):
+        real_rename = Path.rename
+        target = self.module.DEST / 'turn'
+        for mismatch in (False, True):
+            with self.subTest(mismatch=mismatch):
+                def competing_publish(staged, destination):
+                    shutil.copytree(staged, destination)
+                    if mismatch:
+                        summary = destination / 'summary.json'
+                        summary.write_text('{"different": true}')
+                        index = destination / 'manifest.json'
+                        rows = json.loads(index.read_text())
+                        rows[1]['sha256'] = self.module.digest(summary)
+                        index.write_text(json.dumps(rows))
+                    return real_rename(staged, destination)
+
+                with mock.patch.object(Path, 'rename', competing_publish):
+                    if mismatch:
+                        with self.assertRaisesRegex(RuntimeError, 'Concurrent archive differs'):
+                            self.archive()
+                    else:
+                        self.archive()
+                self.run_cli('--verify', 'turn')
+                self.assertEqual(list(self.module.DEST.iterdir()), [target])
+                shutil.rmtree(target)
+
+    def test_only_batch_archiving_skips_unfinished_and_non_session_logs(self):
+        self.journal.write_text('{"event":"start"}\n')
+        (self.module.LOGS / 'claim-reads.jsonl').write_text('{"claims":[]}\n')
+        with self.assertRaisesRegex(RuntimeError, 'Unfinished'):
+            self.run_cli('turn')
+        self.assertIn('Preserved 0', self.run_cli('--all-completed'))
+        self.journal.write_text('{"event":"start"}\n{"event":"run_start","id":"x"}\n{"event":"stop"}\n')
+        with self.assertRaisesRegex(RuntimeError, 'Unfinished'):
+            self.run_cli('turn')
+        self.archive()
+        self.assertIn('Preserved 1', self.run_cli('--all-completed'))
+        self.journal.write_text('{"event":"start"}\n{"invalid":true}\n')
+        with self.assertRaises(KeyError):
+            self.run_cli('--all-completed')
 
 
 if __name__ == '__main__':

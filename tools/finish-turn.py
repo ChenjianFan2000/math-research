@@ -2967,14 +2967,7 @@ def finish(root, turn, next_turn=None, notebook_name=None):
                         f'Finalize checkpoint {turn}, then begin the next research cycle'],
                        cwd=root, check=True)
 
-    # Archival may copy large outputs, so keep it inside the shared resource limits.
-    archive = [compute]
-    if next_turn:
-        archive += ['--session', next_turn]
-    archive += ['--threads', '1', '--category', 'local_processing',
-                '--tail-bytes', '1000', sys.executable,
-                str(root / 'tools/archive-session.py'), turn]
-    subprocess.run(archive, cwd=root, check=True)
+    subprocess.run([sys.executable, str(root / 'tools/archive-session.py'), turn], cwd=root, check=True)
 
     # Re-read after commands so unrelated edits made meanwhile are retained.
     current = notebook.read_text()

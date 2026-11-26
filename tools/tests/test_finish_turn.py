@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Real finalizer/timing/archive integration with a fixture-only job launcher."""
+"""Finalizer, timing and archive integration in an isolated checkout."""
 import json
 import importlib.util
 import os
@@ -360,26 +360,7 @@ class FinalizationTest(unittest.TestCase):
         shutil.copy2(ROOT / 'tools/bearing_ledger.py', self.root / 'tools/bearing_ledger.py')
         for name in ('tools/framework_queue.py', 'tools/notebooks.py', 'tools/codex_state.py', 'tools/finish-turn.py', 'tools/lead_queue.py', 'tools/branch_extension.py','tools/result_names.py', 'tools/archive-session.py', 'tools/evidence_io.py', 'tools/claim_registry.py', 'tools/claim_notices.py', 'tools/claim_maintenance.py', 'tools/claim_reviews.py', 'tools/claim_evidence.py', 'tools/notebook-excerpt.py', 'tools/claim_registration.py', 'tools/claim_reads.py', 'tools/resemblance_coverage.py', 'tools/claim_authoring.py', 'tools/claim_resemblance.py', 'tools/notebook_math.py'):
             shutil.copy2(ROOT / name, self.root / name)
-        # Exercise real metadata, report generation and archival without requiring
-        # this laptop's systemd slice on CI. Only the tiny fixture archiver may
-        # use this test double; production compute.sh is never changed.
-        shutil.copy2(ROOT / 'compute.sh', self.root / 'compute_fixture.py')
-        launcher = self.root / 'compute.sh'
-        launcher.write_text(f'#!{sys.executable}\n' + '''
-import sys
-from pathlib import Path
-import compute_fixture as compute
-
-def archive_invocation(command, threads, timeout, unit):
-    expected = Path(__file__).parent / 'tools/archive-session.py'
-    if len(command) != 3 or command[:2] != [sys.executable, str(expected)]:
-        raise AssertionError('Unexpected fixture workload: ' + repr(command))
-    return command
-
-compute.invocation = archive_invocation
-sys.exit(compute.main())
-''')
-        launcher.chmod(0o755)
+        shutil.copy2(ROOT / 'compute.sh', self.root / 'compute.sh')
         # Make accidental host-service access fail even on a configured laptop.
         bin_dir = self.root / 'bin'
         bin_dir.mkdir()
@@ -443,6 +424,35 @@ sys.exit(compute.main())
         repeated = self.command('tools/finish-turn.py', 'test_turn', check=False)
         self.assertNotEqual(repeated.returncode, 0)
         self.assertEqual(notebook.read_text(), expected)
+
+    def test_retry_after_archive_failure(self):
+        notebook = self.root / 'notebook.html'
+        marker = '<!-- TIMING test_turn -->'
+        notebook.write_text('<section id="research-record"><article id="new-entry">'
+                            f'<p class="entry-meta">Status: test.</p>{marker}</article></section>')
+        compressor = self.root / 'bin/zstd'
+        compressor.write_text('#!/bin/sh\nexit 1\n')
+        compressor.chmod(0o755)
+        failed = self.command('tools/finish-turn.py', 'test_turn', '--next', 'next_turn', check=False)
+        self.assertNotEqual(failed.returncode, 0)
+        self.assertIn(marker, notebook.read_text())
+        archive = self.root / 'research/provenance/session-records/test_turn'
+        self.assertFalse(archive.exists())
+
+        summary = self.root / 'research/logs/test_turn.summary.json'
+        fragment = self.root / 'research/results/test_turn/timing.html'
+        snapshot = summary.read_bytes(), fragment.read_bytes()
+        self.assertFalse(json.loads(snapshot[0])['model_use']['measured'])
+        # A retrying process might have access to a different harness transcript.
+        (self.root / 'tools/model_usage.py').write_text(
+            'def cycle(events, root):\n    raise ValueError("wrong session")\n')
+        compressor.unlink()
+        self.command('tools/finish-turn.py', 'test_turn')
+        self.assertEqual((summary.read_bytes(), fragment.read_bytes()), snapshot)
+        self.assertEqual((archive / 'summary.json').read_bytes(), snapshot[0])
+        self.assertNotIn(marker, notebook.read_text())
+        self.assertEqual(sum(e['event'] == 'stop' for e in self.events('test_turn')), 1)
+        self.assertEqual(sum(e['event'] == 'start' for e in self.events('next_turn')), 1)
 
     def test_an_unanswered_stand_in_review_is_answered_in_the_entry_being_finished(self):
         (self.root / 'tools/hooks').mkdir()

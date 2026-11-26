@@ -268,8 +268,11 @@ python3 resource-controls/setup.py      # after reboot or login; installs no pac
 systems. `run` saves the full output and prints only its path; a run that may take over a minute
 goes to the background under a [watcher](tools/watch_run.py) that reports at five minutes and at the
 end. The finisher runs the entry's checks, exports the timing table, archives the evidence and runs
-the second reviewer. Substantial results belong in `research/results/` with their commands;
-completed sessions are archived in `research/provenance/`.
+the second reviewer. Substantial results belong in `research/results/` with their commands. Session
+archives live in `research/provenance/session-records/TURN/`. Run `./tools/archive-session.py
+--verify TURN` to check an archive in a fresh clone. The archive step uses local files, Python and
+zstd. See the [archive and retry
+instructions](COMPUTATION_RULES.md#timing-export-and-evidence-archival).
 
 ## Tools
 

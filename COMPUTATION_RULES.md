@@ -25,8 +25,10 @@ notebook editing, source audits, and Git/publication rules belong in [AGENTS.md]
 
 ## Enforced execution
 
-The launcher requires Linux, cgroup v2, and a working user systemd manager; setup also needs the
-existing C compiler. Unsupported controls must fail closed.
+The computation launcher requires Linux, cgroup v2, and a working user systemd manager; setup also
+needs the existing C compiler. Unsupported controls must fail closed. Session archiving and its
+fixed, serial fixture check are local checkpoint operations described under [timing export and
+evidence archival](#timing-export-and-evidence-archival).
 
 Run computations, numerical checks, builds, test runs and other local workloads through the
 protected launcher, small ones and other repositories' test suites included (user, 8 October 2026):
@@ -569,12 +571,27 @@ preserves the finished cases.
 
 ## Timing export and evidence archival
 
-Export a completed session as an HTML timing table:
+For a notebook checkpoint, run `./tools/finish-turn.py TURN` from the repository root. It exports
+the timing table and calls the local archiver directly. Python and the `zstd` executable suffice for
+archiving and verification, including on a host without a user systemd manager. After a failure,
+retry the same finisher command and omit `--next` if the next clock already exists. Repeated exports
+preserve the original model-use record, including an unavailable measurement.
+
+To export and archive a standalone timing session, then verify the stored evidence:
 
 ```bash
 ./compute.sh report turn001 --stop --html-out research/results/turn001/timing.html
 ./tools/archive-session.py turn001
+./tools/archive-session.py --verify turn001
 ```
+
+Verification reads the manifest, the archived files and any referenced reports under
+`research/results/`. It works from a clone without the operational logs. Keep referenced reports
+with the archive when transferring it. Declared exclusions have a recorded hash and reason. For
+changes confined to the archive workflow on a host without the computation launcher, run
+`./tools/archive-session.py --self-test` and verify a completed session before committing. The
+self-test runs the archive fixtures serially in temporary checkouts and exercises the finisher's
+failure and retry paths.
 
 The export gives a **Measured category / Elapsed** table with the total instrumented interval first.
 It verifies that exclusive categories sum to the total and omits zero-duration categories. A stopped
