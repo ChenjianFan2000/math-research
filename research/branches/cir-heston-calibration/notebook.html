@@ -1,0 +1,33 @@
+<h1>Gaussian calibration of a CIR local stochastic volatility model</h1>
+<p class="intro">For every input specified below, prove that exactly one joint weak solution law exists and that at least one deterministic sequence of Gaussian regularizations converges to that law, or give an input falsifying one of these conclusions.</p>
+<section id="before-this-notebook">
+<h2>Starting point</h2>
+<p>The problem and the assumed path tightness were supplied by the user. The earlier conversation developed a sufficient scalar criterion for identifying a cluster point. Its reverse inequality is an open task. No project claim is imported from that conversation as a reviewed theorem.</p>
+</section>
+<section id="where-we-stand">
+<h2>Where we stand</h2>
+<p>The user supplies existence and uniqueness of each fixed regularization and tightness as both parameters vanish. Tightness yields a path cluster point. The conditional mean in the limiting generator and uniqueness over all original weak solutions both remain open.</p>
+</section>
+<section id="open-statements">
+<h2>Open statements</h2>
+<ol><li id="self-consistent-cluster">For every admissible input, some joint path cluster point of the stated Gaussian equations solves the equation with its own conditional mean.</li><li id="joint-law-uniqueness">For every admissible input, any two original weak solutions have identical joint laws on continuous path space.</li></ol>
+</section>
+<section id="remaining-route">
+<h2>The remaining route</h2>
+<ol><li data-route-item="identify-cluster">Identify the quadratic variation and the mixed quadratic variation along at least one vanishing-parameter subsequence, using the regularized dynamics to control oscillation.</li><li data-route-item="compare-laws">Compare arbitrary solutions with the same initial point and the same prescribed one-time spot marginals.</li></ol>
+</section>
+<section id="proposed-next-step">
+<h2>Proposed next step</h2>
+<p>Test whether the joint forward equations give a coercive estimate on the conditional variance flux. Compare the two quadratic variations for a candidate cluster point. For a proposed contraction test its sign on positive conditional distributions with common spot marginal.</p>
+</section>
+<section id="working-context">
+<h2>Working mathematical context</h2>
+<p>Fix \(T>0,\ x_0\in\mathbb R,\ v_0,\kappa,\theta,\nu>0,\ |\rho|<1\) and a smooth bounded \(a(t,x)\) with bounded derivatives and \(0<\underline a\le a\le\overline a\). Let \(dV=\kappa(\theta-V)dt+\nu\sqrt V\,dB\), \(dX=-a^2V/(2m)\,dt+a\sqrt{V/m}\,dW\), \(d\langle W,B\rangle=\rho\,dt\), with the stated deterministic initial point. For an original law \(m(t,x)=E[V_t\mid X_t=x]\) takes finite positive values at the observed state for almost all times and paths.</p><p>For a fixed regularization define \(\lambda_t(A)=P(X_t\in A)\), \(\gamma_t(A)=E[V_t1_{\{X_t\in A\}}]\). Replace \(m\) by \((K_b*\gamma_t+\delta v_0)/(K_b*\lambda_t+\delta)\), where \(K_b\) has Gaussian standard deviation \(b\). Limits are weak limits of laws on \(C([0,T];\mathbb R\times[0,\infty))\) under the uniform topology along deterministic \(b,\delta\downarrow0\). No spatial regularity, uniform lower bound for \(m\), or Feller restriction is part of the conjecture.</p>
+</section>
+<section id="formalization-gaps">
+<h2>Gaps identified by formalization</h2>
+<p>No formalization was assigned. No formal certificate of either open statement is recorded.</p>
+</section>
+<section id="research-record">
+<h2>Research record</h2>
+</section>
