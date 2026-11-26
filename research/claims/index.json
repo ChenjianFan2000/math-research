@@ -677322,9 +677322,9 @@
       "reviews": {
         "mathematical_status": {
           "state": "reviewed",
-          "revision": "931b36827b91a26112859fd7f35e81b1e106a8d0",
+          "revision": "ad487d1db7cbb14c5fca278820d9b6ba284ad42b",
           "date": "2026-11-26",
-          "reviewer": "Codex with fresh-context medium correctness review and follow-up",
+          "reviewer": "Codex with fresh-context medium correctness review",
           "note": "Status checked against the entry and its verification gate.",
           "next_action": null,
           "claim_sha256": "2f0b02b8ea409d3ecb594109d5ba07d3e1863ea7c8a453e45836c9365d2183f1",
@@ -677339,9 +677339,9 @@
         },
         "formalization": {
           "state": "reviewed",
-          "revision": "931b36827b91a26112859fd7f35e81b1e106a8d0",
+          "revision": "ad487d1db7cbb14c5fca278820d9b6ba284ad42b",
           "date": "2026-11-26",
-          "reviewer": "Codex with fresh-context medium correctness review and follow-up",
+          "reviewer": "Codex with fresh-context medium correctness review",
           "note": "No Lean artifact.",
           "next_action": null,
           "claim_sha256": "2f0b02b8ea409d3ecb594109d5ba07d3e1863ea7c8a453e45836c9365d2183f1",
@@ -677356,9 +677356,9 @@
         },
         "topics": {
           "state": "reviewed",
-          "revision": "931b36827b91a26112859fd7f35e81b1e106a8d0",
+          "revision": "ad487d1db7cbb14c5fca278820d9b6ba284ad42b",
           "date": "2026-11-26",
-          "reviewer": "Codex with fresh-context medium correctness review and follow-up",
+          "reviewer": "Codex with fresh-context medium correctness review",
           "note": "Topics checked against the entry.",
           "next_action": null,
           "claim_sha256": "2f0b02b8ea409d3ecb594109d5ba07d3e1863ea7c8a453e45836c9365d2183f1",
@@ -677373,9 +677373,9 @@
         },
         "significance": {
           "state": "reviewed",
-          "revision": "931b36827b91a26112859fd7f35e81b1e106a8d0",
+          "revision": "ad487d1db7cbb14c5fca278820d9b6ba284ad42b",
           "date": "2026-11-26",
-          "reviewer": "Codex with fresh-context medium correctness review and follow-up",
+          "reviewer": "Codex with fresh-context medium correctness review",
           "note": "Significance assessed at this checkpoint.",
           "next_action": null,
           "claim_sha256": "2f0b02b8ea409d3ecb594109d5ba07d3e1863ea7c8a453e45836c9365d2183f1",
@@ -677390,13 +677390,13 @@
         },
         "relationships": {
           "state": "reviewed",
-          "revision": "931b36827b91a26112859fd7f35e81b1e106a8d0",
+          "revision": "ad487d1db7cbb14c5fca278820d9b6ba284ad42b",
           "date": "2026-11-26",
-          "reviewer": "Codex with fresh-context medium correctness review and follow-up",
-          "note": "New claim; relationships recorded. Projected clock domination: new relationship with lem:projected-clock-domination. Self-consistency from equality of the projected variance: new relationship with lem:projected-equality-self-consistency.",
+          "reviewer": "Codex with fresh-context medium correctness review",
+          "note": "New claim; relationships recorded. Projected clock domination: new relationship with lem:projected-clock-domination. Self-consistency from equality of the projected variance: new relationship with lem:projected-equality-self-consistency. Calibration from one Gaussian bandwidth interval: new relationship with lem:gaussian-annulus-calibration.",
           "next_action": null,
           "claim_sha256": "2f0b02b8ea409d3ecb594109d5ba07d3e1863ea7c8a453e45836c9365d2183f1",
-          "value_sha256": "22859605a1cac95e184625e4b9fd49c90155be64392b841204778ead1e47c49c",
+          "value_sha256": "b44134daef111272e86387cbd3684f2240ac02573a691329e63654ab825b8122",
           "evidence": [
             {
               "target": "branches/cir-heston-calibration/notebook.html#entry-2026-11-26-gaussian-clock-energy",
@@ -677437,9 +677437,9 @@
       "reviews": {
         "mathematical_status": {
           "state": "reviewed",
-          "revision": "931b36827b91a26112859fd7f35e81b1e106a8d0",
+          "revision": "ad487d1db7cbb14c5fca278820d9b6ba284ad42b",
           "date": "2026-11-26",
-          "reviewer": "Codex with fresh-context medium correctness review and follow-up",
+          "reviewer": "Codex with fresh-context medium correctness review",
           "note": "Status checked against the entry and its verification gate.",
           "next_action": null,
           "claim_sha256": "09869c7fbc1615f0f2f73aa8faccc9660a02ddf6d0965c08ca6fa809c0893281",
@@ -677454,9 +677454,9 @@
         },
         "formalization": {
           "state": "reviewed",
-          "revision": "931b36827b91a26112859fd7f35e81b1e106a8d0",
+          "revision": "ad487d1db7cbb14c5fca278820d9b6ba284ad42b",
           "date": "2026-11-26",
-          "reviewer": "Codex with fresh-context medium correctness review and follow-up",
+          "reviewer": "Codex with fresh-context medium correctness review",
           "note": "No Lean artifact.",
           "next_action": null,
           "claim_sha256": "09869c7fbc1615f0f2f73aa8faccc9660a02ddf6d0965c08ca6fa809c0893281",
@@ -677471,9 +677471,9 @@
         },
         "topics": {
           "state": "reviewed",
-          "revision": "931b36827b91a26112859fd7f35e81b1e106a8d0",
+          "revision": "ad487d1db7cbb14c5fca278820d9b6ba284ad42b",
           "date": "2026-11-26",
-          "reviewer": "Codex with fresh-context medium correctness review and follow-up",
+          "reviewer": "Codex with fresh-context medium correctness review",
           "note": "Topics checked against the entry.",
           "next_action": null,
           "claim_sha256": "09869c7fbc1615f0f2f73aa8faccc9660a02ddf6d0965c08ca6fa809c0893281",
@@ -677488,9 +677488,9 @@
         },
         "significance": {
           "state": "reviewed",
-          "revision": "931b36827b91a26112859fd7f35e81b1e106a8d0",
+          "revision": "ad487d1db7cbb14c5fca278820d9b6ba284ad42b",
           "date": "2026-11-26",
-          "reviewer": "Codex with fresh-context medium correctness review and follow-up",
+          "reviewer": "Codex with fresh-context medium correctness review",
           "note": "Significance assessed at this checkpoint.",
           "next_action": null,
           "claim_sha256": "09869c7fbc1615f0f2f73aa8faccc9660a02ddf6d0965c08ca6fa809c0893281",
@@ -677505,13 +677505,13 @@
         },
         "relationships": {
           "state": "reviewed",
-          "revision": "931b36827b91a26112859fd7f35e81b1e106a8d0",
+          "revision": "ad487d1db7cbb14c5fca278820d9b6ba284ad42b",
           "date": "2026-11-26",
-          "reviewer": "Codex with fresh-context medium correctness review and follow-up",
-          "note": "New claim; relationships recorded. Self-consistency from equality of the projected variance: new relationship with lem:projected-equality-self-consistency.",
+          "reviewer": "Codex with fresh-context medium correctness review",
+          "note": "New claim; relationships recorded. Self-consistency from equality of the projected variance: new relationship with lem:projected-equality-self-consistency. Calibration from one Gaussian bandwidth interval: new relationship with lem:gaussian-annulus-calibration.",
           "next_action": null,
           "claim_sha256": "09869c7fbc1615f0f2f73aa8faccc9660a02ddf6d0965c08ca6fa809c0893281",
-          "value_sha256": "e762abc70ae1e645733ae8b0b75f4b3d0b3c44ee7df95057324bf7a5b33bcba6",
+          "value_sha256": "97b61e90d0d0b076ae5090ae4a12fe88bd06778b19735cf775d056cafa368b9f",
           "evidence": [
             {
               "target": "branches/cir-heston-calibration/notebook.html#entry-2026-11-26-projected-clock-domination",
@@ -677552,9 +677552,9 @@
       "reviews": {
         "mathematical_status": {
           "state": "reviewed",
-          "revision": "931b36827b91a26112859fd7f35e81b1e106a8d0",
+          "revision": "ad487d1db7cbb14c5fca278820d9b6ba284ad42b",
           "date": "2026-11-26",
-          "reviewer": "Codex with fresh-context medium correctness review and follow-up",
+          "reviewer": "Codex with fresh-context medium correctness review",
           "note": "Status checked against the entry and its verification gate.",
           "next_action": null,
           "claim_sha256": "331fd1f406ff100668a032c324863f8f3c7b4a2e2234f49aa3cd733c134dc2eb",
@@ -677569,9 +677569,9 @@
         },
         "formalization": {
           "state": "reviewed",
-          "revision": "931b36827b91a26112859fd7f35e81b1e106a8d0",
+          "revision": "ad487d1db7cbb14c5fca278820d9b6ba284ad42b",
           "date": "2026-11-26",
-          "reviewer": "Codex with fresh-context medium correctness review and follow-up",
+          "reviewer": "Codex with fresh-context medium correctness review",
           "note": "No Lean artifact.",
           "next_action": null,
           "claim_sha256": "331fd1f406ff100668a032c324863f8f3c7b4a2e2234f49aa3cd733c134dc2eb",
@@ -677586,9 +677586,9 @@
         },
         "topics": {
           "state": "reviewed",
-          "revision": "931b36827b91a26112859fd7f35e81b1e106a8d0",
+          "revision": "ad487d1db7cbb14c5fca278820d9b6ba284ad42b",
           "date": "2026-11-26",
-          "reviewer": "Codex with fresh-context medium correctness review and follow-up",
+          "reviewer": "Codex with fresh-context medium correctness review",
           "note": "Topics checked against the entry.",
           "next_action": null,
           "claim_sha256": "331fd1f406ff100668a032c324863f8f3c7b4a2e2234f49aa3cd733c134dc2eb",
@@ -677603,9 +677603,9 @@
         },
         "significance": {
           "state": "reviewed",
-          "revision": "931b36827b91a26112859fd7f35e81b1e106a8d0",
+          "revision": "ad487d1db7cbb14c5fca278820d9b6ba284ad42b",
           "date": "2026-11-26",
-          "reviewer": "Codex with fresh-context medium correctness review and follow-up",
+          "reviewer": "Codex with fresh-context medium correctness review",
           "note": "Significance assessed at this checkpoint.",
           "next_action": null,
           "claim_sha256": "331fd1f406ff100668a032c324863f8f3c7b4a2e2234f49aa3cd733c134dc2eb",
@@ -677620,17 +677620,132 @@
         },
         "relationships": {
           "state": "reviewed",
-          "revision": "931b36827b91a26112859fd7f35e81b1e106a8d0",
+          "revision": "ad487d1db7cbb14c5fca278820d9b6ba284ad42b",
           "date": "2026-11-26",
-          "reviewer": "Codex with fresh-context medium correctness review and follow-up",
-          "note": "New claim; relationships recorded.",
+          "reviewer": "Codex with fresh-context medium correctness review",
+          "note": "New claim; relationships recorded. Calibration from one Gaussian bandwidth interval: new relationship with lem:gaussian-annulus-calibration.",
           "next_action": null,
           "claim_sha256": "331fd1f406ff100668a032c324863f8f3c7b4a2e2234f49aa3cd733c134dc2eb",
-          "value_sha256": "2c294912a23fd4529b80d0ef91f75e6613623addb02e0b7a6aa2d8191b5bfa78",
+          "value_sha256": "19d9e4c5e6c7b2466c852ef76130ab0855d69e17feba5f9b4f0212224d958ad8",
           "evidence": [
             {
               "target": "branches/cir-heston-calibration/notebook.html#entry-2026-11-26-projected-equality-self-consistency",
               "sha256": "fcd30503da82de2b019306d55cd34ef6fe6c6379cf18edcc07bd37d49db77b32",
+              "normalization": "notebook-article-v1"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "lem:gaussian-annulus-calibration",
+      "summary": "Along any vanishing-parameter sequence of Gaussian-regularized CIR laws converging to a joint path law P, fix 0<lambda<Lambda, let Y=X_t+lambda b N1, Z=Y+b sqrt(Lambda^2-lambda^2) N2 with fresh independent standard Gaussians, and set u_w(t,x)=E[V_t|X_t+wN=x] under the same regularized law. P is self-consistent, equivalently D(P)=0, if and only if the loss integral_0^T E[|u_{lambda b}(t,Y)-u_{Lambda b}(t,Z)|^2] dt tends to zero. Vanishing for one fixed pair is equivalent to vanishing for all fixed pairs. The loss equals the difference of the integrated squared regression means at those widths; for any fixed pair its two-parameter lower limit is zero exactly when a self-consistent Gaussian cluster exists.",
+      "assessment": "Working proof. A fresh-context medium reviewer passed the equivalence for arbitrary fixed positive scale pairs, checking nested Gaussian regression, tightness and injectivity after local rescaling, recovery at half variance, anchor removal and clock uniform integrability. Whether the lower limit vanishes for all inputs and whether all original weak solution laws agree remain open.",
+      "record": "[Calibration from one Gaussian bandwidth interval](https://kbr.is-a.dev/math-research/branches/cir-heston-calibration/#entry-2026-11-26-gaussian-annulus-calibration)",
+      "mathematical_status": "working_proof",
+      "formalization": {
+        "status": "not_started",
+        "scope": "Informal proof or computation; no Lean verification.",
+        "references": [
+          "branches/cir-heston-calibration/notebook.html#entry-2026-11-26-gaussian-annulus-calibration"
+        ],
+        "artifacts": []
+      },
+      "topics": [
+        "local-stochastic-volatility"
+      ],
+      "significance": {
+        "category": "route_specific",
+        "rationale": "The loss is nonnegative for every regularization and measures the regression energy lost on adding a second independent Gaussian perturbation. Each fixed pair of relative widths detects the same joint calibration condition on a convergent sequence.",
+        "novelty": "not_claimed",
+        "publication_status": "not_applicable",
+        "references": [
+          "branches/cir-heston-calibration/notebook.html#entry-2026-11-26-gaussian-annulus-calibration"
+        ],
+        "next_action": "Decide whether the lower limit of the bandwidth loss is zero for all inputs, and address uniqueness over all original weak solution laws."
+      },
+      "reviews": {
+        "mathematical_status": {
+          "state": "reviewed",
+          "revision": "ad487d1db7cbb14c5fca278820d9b6ba284ad42b",
+          "date": "2026-11-26",
+          "reviewer": "Codex with fresh-context medium correctness review",
+          "note": "Status checked against the entry and its verification gate.",
+          "next_action": null,
+          "claim_sha256": "a7d0eb9bb0f0917839582a9b432070ebbcf9f0b84d9d656b640cbbbdcc5eab8d",
+          "value_sha256": "758341548df3c608ddb89413e84e3bc8a6fa42d9577d3737bd5ec501464f7285",
+          "evidence": [
+            {
+              "target": "branches/cir-heston-calibration/notebook.html#entry-2026-11-26-gaussian-annulus-calibration",
+              "sha256": "293db733e7f9cc43fcc782f0fce734af184047a45f3d37898875e7115c529381",
+              "normalization": "notebook-article-v1"
+            }
+          ]
+        },
+        "formalization": {
+          "state": "reviewed",
+          "revision": "ad487d1db7cbb14c5fca278820d9b6ba284ad42b",
+          "date": "2026-11-26",
+          "reviewer": "Codex with fresh-context medium correctness review",
+          "note": "No Lean artifact.",
+          "next_action": null,
+          "claim_sha256": "a7d0eb9bb0f0917839582a9b432070ebbcf9f0b84d9d656b640cbbbdcc5eab8d",
+          "value_sha256": "5cc7e0c30efa4aa7dd4363d82d6d8ee155e0fe6aa64de1edb1acde51b327d76a",
+          "evidence": [
+            {
+              "target": "branches/cir-heston-calibration/notebook.html#entry-2026-11-26-gaussian-annulus-calibration",
+              "sha256": "293db733e7f9cc43fcc782f0fce734af184047a45f3d37898875e7115c529381",
+              "normalization": "notebook-article-v1"
+            }
+          ]
+        },
+        "topics": {
+          "state": "reviewed",
+          "revision": "ad487d1db7cbb14c5fca278820d9b6ba284ad42b",
+          "date": "2026-11-26",
+          "reviewer": "Codex with fresh-context medium correctness review",
+          "note": "Topics checked against the entry.",
+          "next_action": null,
+          "claim_sha256": "a7d0eb9bb0f0917839582a9b432070ebbcf9f0b84d9d656b640cbbbdcc5eab8d",
+          "value_sha256": "3c261e2b8878c99f4be1e44c7ee5ba7411c478b498977d889ebdce80a0d47ee0",
+          "evidence": [
+            {
+              "target": "branches/cir-heston-calibration/notebook.html#entry-2026-11-26-gaussian-annulus-calibration",
+              "sha256": "293db733e7f9cc43fcc782f0fce734af184047a45f3d37898875e7115c529381",
+              "normalization": "notebook-article-v1"
+            }
+          ]
+        },
+        "significance": {
+          "state": "reviewed",
+          "revision": "ad487d1db7cbb14c5fca278820d9b6ba284ad42b",
+          "date": "2026-11-26",
+          "reviewer": "Codex with fresh-context medium correctness review",
+          "note": "Significance assessed at this checkpoint.",
+          "next_action": null,
+          "claim_sha256": "a7d0eb9bb0f0917839582a9b432070ebbcf9f0b84d9d656b640cbbbdcc5eab8d",
+          "value_sha256": "46c95c32fe91eb79bb671b5451f877fe464e79b998c9b38eaff67e709db2a23b",
+          "evidence": [
+            {
+              "target": "branches/cir-heston-calibration/notebook.html#entry-2026-11-26-gaussian-annulus-calibration",
+              "sha256": "293db733e7f9cc43fcc782f0fce734af184047a45f3d37898875e7115c529381",
+              "normalization": "notebook-article-v1"
+            }
+          ]
+        },
+        "relationships": {
+          "state": "reviewed",
+          "revision": "ad487d1db7cbb14c5fca278820d9b6ba284ad42b",
+          "date": "2026-11-26",
+          "reviewer": "Codex with fresh-context medium correctness review",
+          "note": "New claim; relationships recorded.",
+          "next_action": null,
+          "claim_sha256": "a7d0eb9bb0f0917839582a9b432070ebbcf9f0b84d9d656b640cbbbdcc5eab8d",
+          "value_sha256": "affaef7cbeae8fc04a542aa55c02c8909443b3e734a10efde286c435bd77b661",
+          "evidence": [
+            {
+              "target": "branches/cir-heston-calibration/notebook.html#entry-2026-11-26-gaussian-annulus-calibration",
+              "sha256": "293db733e7f9cc43fcc782f0fce734af184047a45f3d37898875e7115c529381",
               "normalization": "notebook-article-v1"
             }
           ]
@@ -1035298,6 +1035413,81 @@
         "date": "2026-11-26",
         "reviewer": "Codex with fresh-context medium correctness review and follow-up",
         "note": "The Gaussian energy estimate controls the smoothed projected variance in space-time L2. Its positive square-gap identity controls oscillations of the estimator between the two endpoints at a Gaussian midpoint."
+      }
+    },
+    {
+      "id": "lem:gaussian-annulus-calibration::depends_on::lem:projected-equality-self-consistency",
+      "type": "depends_on",
+      "source": {
+        "namespace": "current",
+        "id": "lem:gaussian-annulus-calibration",
+        "locator": null
+      },
+      "target": {
+        "namespace": "current",
+        "id": "lem:projected-equality-self-consistency",
+        "locator": null
+      },
+      "scope": "This equality-case result relates the limiting projected variance deficit to the original joint martingale problem and analyzes the regression at a Gaussian midpoint.",
+      "evidence": [
+        "branches/cir-heston-calibration/notebook.html#entry-2026-11-26-gaussian-annulus-calibration"
+      ],
+      "review_status": "reviewed",
+      "review": {
+        "revision": "ad487d1db7cbb14c5fca278820d9b6ba284ad42b",
+        "date": "2026-11-26",
+        "reviewer": "Codex with fresh-context medium correctness review",
+        "note": "This equality-case result relates the limiting projected variance deficit to the original joint martingale problem and analyzes the regression at a Gaussian midpoint."
+      }
+    },
+    {
+      "id": "lem:gaussian-annulus-calibration::depends_on::lem:projected-clock-domination",
+      "type": "depends_on",
+      "source": {
+        "namespace": "current",
+        "id": "lem:gaussian-annulus-calibration",
+        "locator": null
+      },
+      "target": {
+        "namespace": "current",
+        "id": "lem:projected-clock-domination",
+        "locator": null
+      },
+      "scope": "The projected-clock comparison supplies the one-sided limiting inequality, the scalar deficit characterization of projected equality, and uniform integrability under the regularized laws.",
+      "evidence": [
+        "branches/cir-heston-calibration/notebook.html#entry-2026-11-26-gaussian-annulus-calibration"
+      ],
+      "review_status": "reviewed",
+      "review": {
+        "revision": "ad487d1db7cbb14c5fca278820d9b6ba284ad42b",
+        "date": "2026-11-26",
+        "reviewer": "Codex with fresh-context medium correctness review",
+        "note": "The projected-clock comparison supplies the one-sided limiting inequality, the scalar deficit characterization of projected equality, and uniform integrability under the regularized laws."
+      }
+    },
+    {
+      "id": "lem:gaussian-annulus-calibration::depends_on::lem:gaussian-clock-energy",
+      "type": "depends_on",
+      "source": {
+        "namespace": "current",
+        "id": "lem:gaussian-annulus-calibration",
+        "locator": null
+      },
+      "target": {
+        "namespace": "current",
+        "id": "lem:gaussian-clock-energy",
+        "locator": null
+      },
+      "scope": "The Gaussian cell and energy bounds control averages of the normalized clock at the smoothing widths used in the comparison.",
+      "evidence": [
+        "branches/cir-heston-calibration/notebook.html#entry-2026-11-26-gaussian-annulus-calibration"
+      ],
+      "review_status": "reviewed",
+      "review": {
+        "revision": "ad487d1db7cbb14c5fca278820d9b6ba284ad42b",
+        "date": "2026-11-26",
+        "reviewer": "Codex with fresh-context medium correctness review",
+        "note": "The Gaussian cell and energy bounds control averages of the normalized clock at the smoothing widths used in the comparison."
       }
     }
   ],

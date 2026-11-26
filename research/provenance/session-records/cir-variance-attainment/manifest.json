@@ -1,0 +1,12 @@
+[
+  {
+    "original_path": "logs/cir-variance-attainment.jsonl",
+    "archived_path": "session.jsonl.zst",
+    "sha256": "45dbc2ba0d0392bae50b053cd48a04d0eb023ebe6a045976b523a4895418ba76"
+  },
+  {
+    "original_path": "logs/cir-variance-attainment.summary.json",
+    "archived_path": "summary.json",
+    "sha256": "a1f22666875322158e297932fb2b712d1584d1287bb0db540f0d00aa0af2d52f"
+  }
+]
