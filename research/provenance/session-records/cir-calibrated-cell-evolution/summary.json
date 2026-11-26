@@ -1,0 +1,77 @@
+{
+  "agent": "Codex",
+  "model": "GPT-6, reasoning setting unknown",
+  "total_instrumented_s": 3955.1304512880015,
+  "exclusive_categories_s": {
+    "preparation": 2109.0552749249982,
+    "restoration": 178.14937395400193,
+    "mathematics": 1557.7149803009997,
+    "network_tool": 20.73830821100273,
+    "reading": 89.47251389699886
+  },
+  "command_runs": 0,
+  "failed_or_timed_out_commands": 0,
+  "unfinished_commands": 0,
+  "scope": "Phases label observed work windows, not internal cognition or pure latency. Unexpected interruptions may remain mixed with the active phase. Tool windows include service overhead; overlapping intervals count once. Work after the final snapshot is excluded.",
+  "recovery_proxy": {
+    "version": 1,
+    "snapshot_unix_s": 1795682239.1838236,
+    "collection": "available",
+    "episodes": [
+      {
+        "episode": "c9de37fb275940cdbd115c8dea43b01c",
+        "timing_session": "cir-calibrated-cell-evolution",
+        "started_unix_s": 1795679830.9828103,
+        "outcome": "work_phase:mathematics",
+        "elapsed_to_work_s": 178.14064447299825,
+        "largest_observation_gap_s": 160.60445642471313,
+        "emitted_reads": 3,
+        "emitted_bytes": 63803,
+        "unchanged_repeat_reads": 2,
+        "reads_seen_before_resume": 2,
+        "saved_only_operations": 0,
+        "read_observations": [
+          {
+            "at_unix_s": 1795679830.9865816,
+            "tool": "resume-part",
+            "selector_fingerprint": "a4f8ceab850c984079e82907dac7542ecc61d911f101d4f3c895213db4be6f10",
+            "content_fingerprint": "b4a0fceb4619ca9a2d0a0ebeac828a4a7e63476b4c163b53a6634171fdbc5eff",
+            "bytes": 27910,
+            "emitted": true,
+            "unchanged_repeat": true,
+            "seen_before_resume": true
+          },
+          {
+            "at_unix_s": 1795679839.909596,
+            "tool": "resume-part",
+            "selector_fingerprint": "a4c567bae21274b6b85b6b86292c9e53cb4fbdb5f12426b0f453222743888c14",
+            "content_fingerprint": "1e5570eb7784e7b278672963d176032640c7ac8a25dc7c3a20c76ddd6f0ac8f1",
+            "bytes": 27990,
+            "emitted": true,
+            "unchanged_repeat": true,
+            "seen_before_resume": true
+          },
+          {
+            "at_unix_s": 1795679848.518999,
+            "tool": "resume-part",
+            "selector_fingerprint": "d769df529c28c4d02ff06673386d258a4eab9e56ac54f13829065d85bccbffc4",
+            "content_fingerprint": "adabf1cfcbacfe51f0bb37705cd15760dd168a2257106b881055832c47b300aa",
+            "bytes": 7903,
+            "emitted": true,
+            "unchanged_repeat": false,
+            "seen_before_resume": false
+          }
+        ],
+        "jobs_after_resume": []
+      }
+    ],
+    "session_tracked": true,
+    "unattributed_reads": 0,
+    "known_collection_failures": 0,
+    "scope": "An explicit resume command marks restoration, not necessarily compaction. Elapsed time includes idle time and excludes reading before the trigger. Repeat reads/commands are proxies, not wasted work or proof of lost reasoning. Shell reads, internal reconstruction and actual token usage are unobserved. Emitted payload bytes may be captured or truncated downstream. Unidentified streams have no attributed recovery duration."
+  },
+  "model_use": {
+    "measured": false,
+    "reason": "no rollout of the Codex thread was found"
+  }
+}

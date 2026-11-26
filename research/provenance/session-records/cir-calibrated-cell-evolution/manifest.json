@@ -1,0 +1,12 @@
+[
+  {
+    "original_path": "logs/cir-calibrated-cell-evolution.jsonl",
+    "archived_path": "session.jsonl.zst",
+    "sha256": "24670b47ec8ea679e1de1c9d59c12594c63caabcf20fcce7baf9c98f88b9a28e"
+  },
+  {
+    "original_path": "logs/cir-calibrated-cell-evolution.summary.json",
+    "archived_path": "summary.json",
+    "sha256": "8d175cd89e315594a6a8ed09f70b2c60d769073d3e0ec132933c02a73376d210"
+  }
+]
