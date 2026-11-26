@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Subband regularity and regional regression for Gaussian CIR calibration</title>
+<style>body{margin:2em auto;padding:0 1.2em;max-width:56em;font:1.07em/1.55 "STIX Two Text",Georgia,serif;color:#222}h1,h2,h3,h4{line-height:1.22}h2{margin-top:2.1em}a{color:#185393}mjx-container[display="true"]{overflow-x:auto;overflow-y:hidden;padding:.25em 0}</style>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+</head><body><main>
+<h1>Subband regularity and regional regression for Gaussian CIR calibration</h1>
+
+<p>The first two sections give bounds for the prescribed Gaussian regularizations of the calibrated CIR equation. The remaining sections test auxiliary models and explain the role of the local-equilibrium and Gaussian observation assumptions in the proofs.</p>
+
+<article id="subband">
+<h2>Spatial continuity below the Gaussian bandwidth</h2>
+<p><strong>Record comparison.</strong> The Gaussian clock domination estimate bounds a positive moment above one of the instantaneous variance and the physical score balance estimates the loss at strictly positive observation widths near the deterministic start. The recorded raw evaluation of a smoothed regression at the raw spot still uses a smoothed numerator and denominator. Here the zero-width regression is the actual conditional expectation of the regularized law at its raw spot. The following argument also estimates translations of the entire marked measure at interior times.</p>
+<p><strong>Statement.</strong> Fix \(T>0,\ x_0\in\mathbb R,\ v_0,\kappa,\theta,\nu>0,\ |\rho|&lt;1\), and \(a\in C_b^\infty([0,T]\times\mathbb R)\) with all derivatives bounded and \(0&lt;\underline a\le a\le\overline a&lt;\infty\). Put \(d=2\kappa\theta/\nu^2\), \(e_*=2d/(1+2d)\). Let \(0&lt;b\le1,\ \delta>0\), let \(\mu_t\) be the joint one-time law of the prescribed Gaussian equation, and let \(\tau_z\) translate the spot alone by \(z\). Use total variation norm with maximum value two for differences of probabilities. With an independent standard Gaussian \(G\) put \(J(h)=\int_0^T E[E(V_t\mid X_t+hG)^2]dt\), including \(h=0\). For every \(0&lt;\xi&lt;e_*\) there is a finite constant depending only on the fixed data and \(\xi\) such that</p>
+\[
+\int_0^T\|\tau_z\mu_t-\mu_t\|_{\rm TV}dt\le C_\xi\min\{1,(|z|/b)^\xi\},\qquad
+0\le J(0)-J(cb)\le C_\xi c^\xi\quad(0&lt;c\le1).
+\]
+<p>For any path-convergent sequence in the question its limit is self-consistent exactly when \(J_n(0)-J_n(b_n)\to0\). Neither bound asserts a small quantity for fixed \(c=1\).</p>
+<p><strong>Weight and derivative estimates.</strong> Fix time and write \(p=\mu_X,\ q(dx)=E[V;X\in dx],\ H=K_b*p,\ Q=K_b*q\), \(M=(Q+\delta v_0)/(H+\delta)\). For any nonzero finite positive \(\eta\) and any \(j\ge0\),</p>
+\[
+\sup_y\int (1+|(x-y)/b|)^j K_b(x-y)(K_b*\eta)(x)^{-1}\eta(dx)\le C_j.
+\]
+<p>Partition into intervals of length \(b\) anchored at \(y\). On each such interval containing \(x\), the denominator is at least \(K_b(b)\) times its mass. The remaining sum is a polynomial times a summable Gaussian sequence in the interval index. For \(j\ge1\), the absolute normalized score \(b|\partial_x\log(K_b*\eta)|\) is bounded by the kernel-weighted conditional mean of \(|x-y|/b\). Jensen followed by the preceding bound shows its \(j\)-th integral against \(\eta\) is bounded by \(C_j\eta(\mathbb R)\). A nonnegative constant added to the convolution only decreases the absolute score. For the numerator score, transfer from \(q\) to \(p\): write \(m=dq/dp\), and for any \(0&lt;r&lt;d\) use \(\int m^{-(1+r)}dq=\int m^{-r}dp\le E V^{-r}\). Hölder and the arbitrarily high score moments under \(q\) give all finite score moments under \(p\). The CIR Laplace formula bounds \(\sup_{t\le T}EV_t^{-r}\); all positive moments are uniform. Also \(M\le v_0+Q/H\), so the same cell inequality for \(p\) and conditional Jensen give \(\sup_t EM(t,X_t)^j\le C_j\) for \(j\ge1\).</p>
+<p>Put \(A(t,x)=V_t a(t,x)^2/M(t,x)\), and interpret \(\partial_x\log A\) through the derivative of \(\log(a^2/M)\). The recorded clock bound gives \(\sup_t E[A(t,X_t)^u]\le C_u\) for \(1&lt;u&lt;1+d\). Indeed \(1/M\le H/Q+1/v_0\); \(H/Q\) is the Gaussian average of \(1/V\) under the marked law weighted by \(V\). Integrating the Jensen bound for its \(j\)-th power against \(q\) uses the preceding cell inequality and \(EV^{1-j}\), finite for \(1&lt;j&lt;1+d\). Hölder applied to \(V^{u-1}M^{-u}\) under \(VdP\) gives the asserted interval. A final Hölder estimate with the score moments yields</p>
+\[
+\sup_t E[A(t,X_t)(1+|\partial_x\log A(t,X_t)|^2)]\le C(1+b^{-2}).
+\]
+<p><strong>Entropy conditional on the factor noise.</strong> At fixed regularization \(M(t,x)\) is deterministic, bounded above and below by positive constants depending on \(b,\delta\); all its spatial derivatives are bounded, by the Gaussian convolution formula and the anchor. Write \(W=\rho B+\sqrt{1-\rho^2}\,U\) with \(U\) independent of \(B\). The factor is the strong CIR solution driven by \(B\). First use a circle, clip \(V\) in the spot coefficients to \(z_t=(V_t\vee k^{-1})\wedge k\), and start the spot with a smooth strictly positive density independent of the noises. The regularization for this proof keeps the original deterministic coefficient field. Denote by \(f\) the conditional density of the spot given the factor Brownian path up to \(t\), by \(E_B\) the expectation over that path, by \(s=\partial_x\log f\), and by \(D_B=\int A s^2 f dx\), now using the clipped coefficient. Projection of Itô's formula against a spatial test gives</p>
+\[
+ df=\tfrac12(\partial_{xx}+\partial_x)(Af)dt-\rho\partial_x(\sqrt A f)dB.
+\]
+<p>The Itô formula for \(H(t)=E_B\int f\log f\) gives, writing \(\langle g\rangle=E_B\int gf\),</p>
+\[
+H'=-\tfrac12\langle A s^2+(A_x+A)s\rangle
+       +\tfrac{\rho^2}{2}\langle(\sqrt A\,s+\partial_x\sqrt A)^2\rangle
+\le -c_\rho E_B D_B+C_\rho\langle A(1+|\partial_x\log A|^2)\rangle .
+\]
+<p>The coefficient of \(A s^2\) before absorbing the linear term is \(-(1-\rho^2)/2\); any \(|\rho|&lt;1\) suffices.</p>
+<p>Here are details justifying this computation. On a fixed circle and at fixed clip the lifted spot equation has bounded adapted coefficients with bounded spatial derivatives of every order. Its derivative in the initial position is the stochastic exponential solving the differentiated linear equation, with bounded drift and Brownian integrands. It is positive and the Jacobian and its reciprocal have every finite moment. The higher spatial derivatives satisfy linear equations with lower derivative products in the inhomogeneous terms. Differentiating the Picard equations in finite moments, applying the martingale maximal inequality, and using one more spatial derivative and the one-dimensional Sobolev inequality gives these moment bounds also for spatial suprema (for the reciprocal differentiate its exponential equation). The resulting solution map is a degree-one increasing diffeomorphism of the circle. For each noise realization, transporting the smooth initial density by this map bounds the density and its first two derivatives in every finite expected sup norm. The reciprocal density is bounded by the Jacobian supremum divided by the positive initial minimum. Averaging over the independent spot noise conditional on the factor preserves these bounds by Jensen. In the projected equation the independent integral projects to zero and the common integral to the integral of its conditional integrand, first for simple integrands then in square mean. Convolving the equation on the circle with a smooth approximate identity gives scalar Itô formulas; the preceding bounds, including the reciprocal by Jensen, allow their space integrals and both entropy terms to converge. These arguments require spatial differentiation only.</p>
+<p><strong>Control of the initial singularity.</strong> On a circle of length at least one, some point has density at most one. Thus \(\|f\|_\infty\le1+\int|f_x|\le1+\sqrt{D_B\int A^{-1} f}\). Using \(1+\sqrt{uv}\le\sqrt{(1+u)(1+v)}\), conditional expectation, and \(\int A^{-1}f\le (\underline a^2 z_t)^{-1}\int M f\), we obtain</p>
+\[
+ H(t)\le C+\tfrac12\log(1+E_B D_B(t)).
+\]
+<p>The other logarithms are bounded by Jensen from \(E_B\int M f\) and \(E\log(1+1/z_t)\). The latter follows even for \(d\le1\) from any inverse moment of order \(r\in(0,d)\); take \(k\ge1\). For the lower bound use relative entropy against the periodization of the normalized density \(e^{-|x-x_0|}/2\). The log of this reference is at least \(-\log 2-|x-x_0|\) for any lift. Hence \(H(t)\ge-C\) whenever the lifted spot has bounded expected absolute displacement, which follows from the first moment of the clock, the martingale isometry and the initial first moment.</p>
+<p>For clarity about uniform constants, approximate at each fixed \(b,\delta\) by circles of length tending to infinity with smooth periodic extensions of \(a,M\) agreeing on expanding central intervals. Interpolate smoothly to positive constants near the seam so their upper/lower bounds and derivative bounds are uniform in circle size at fixed parameters. Take clip levels \(k\to\infty\), and initial densities concentrating at \(x_0\) in first moment on the principal lift, for instance shrinking bumps plus a uniform mass of inverse squared period. Couple the lifted solutions with the original spot using the same \(V,B,U\). Before exiting a compact spatial interval and before \(V\) exceeds a fixed level, the coefficients are spatially Lipschitz with fixed constants and the lower clip perturbs their diffusion coefficients by at most \(C_{b,\delta}/\sqrt k\). The maximal inequality and localization give uniform-in-time convergence in probability; fixed-parameter first clock moments and the initial tail bound remove the spatial and velocity stops. The variables \(M\), \(a^2/M\) and their first spatial derivatives are bounded and uniformly Lipschitz at fixed parameters. Consequently the approximating expectations of \(M, A, A(1+|\partial_x\log A|^2)\) differ from their original values by quantities tending to zero uniformly in time, using uniform integrability of \(1+\sup_{t\le T}V_t\). Thus the preceding bounds with constants independent of \(b,\delta\) hold on the approximations once their index is sufficiently large for those parameters. The same reasoning bounds the expected lifted displacements.</p>
+<p>Writing \(D=E_BD_B\), the two entropy bounds imply \(H'\le C(1+b^{-2})-c e^{2H}\). Applied to \(e^{-2H}\) and integrated, this gives \(e^{2H(s)}\le C(1+b^{-2}+s^{-1})\) for \(0&lt;s&lt;T\), uniformly in the initial entropy. Integrate the original entropy inequality from \(s\) to \(T\), using the lower bound at \(T\). Since \(b^2\log(1+b^{-2})\) is bounded,</p>
+\[
+ b^2\int_s^T D(t)dt\le C_T(1+b^2\log^+(1/s)).
+\]
+<p><strong>Translations of the joint law.</strong> Conditional on \(B\) the velocity is fixed. Restrict to \(V_t\ge\ell\), with \(0&lt;\ell\le1\), before translating the conditional spot density. The fundamental theorem of calculus and Cauchy–Schwarz bound the integrated norm on that event by \(|z|(\int_s^T D)^{1/2}(\int_s^T E[1_{V_t\ge\ell}\int A^{-1} f])^{1/2}\). The last squared factor is at most \(C_T/\ell\) since the clipped velocity is at least \(\ell\) there and the expected denominator is bounded. The discarded measure and its translate together have integrated mass at most \(C_{r,T}\ell^r\) for \(0&lt;r&lt;d\). Pass to real space by testing the time-space-velocity signed measures against continuous compact tests bounded by one, periodizing the tests on sufficiently large circles. Lift convergence and tightness give the original joint measures. The norm of a measure disintegrated over time is the integral of its fiber norms, by measurable Radon–Nikodym differentiation against the sum of the two measures. We have proved</p>
+\[
+\int_s^T\|\tau_z\mu_t-\mu_t\|_{\rm TV}dt
+\le C_{r,T}\ell^r+C_T(|z|/b)\ell^{-1/2}\sqrt{1+b^2\log^+(1/s)}.
+\]
+<p>For \(u=|z|/b\in(0,1)\) use \(s=\min(T/2,u)\), \(\ell=u^{1/(r+1/2)}\), and add \(2s\) for the initial interval. This gives every exponent strictly below \(2r/(2r+1)\). Take \(r\) arbitrarily close to \(d\). For \(u\ge1\) the bound \(2T\) suffices.</p>
+<p><strong>Regression and the order of limits.</strong> Averaging the translation estimate against \(z=cbG\) bounds the variation distance between \(dt\,\mu_t\) and its spot convolution by \(C_\gamma c^\gamma\) for every \(\gamma&lt;e_*\), \(\gamma>0\). Clip the response at \(L\ge1\). Its regression energy on a joint time-space-velocity measure is the supremum of \(\int[2(v\wedge L)g(t,x)-g(t,x)^2]\) over measurable \(0\le g\le L\). Changing that measure therefore changes the energy by at most \(3L^2 C_\gamma c^\gamma\). Removing the clip costs at most \(C_j L^{-j}\) at either endpoint for any fixed \(j\), by conditional projection contraction in square mean, Cauchy–Schwarz and the positive CIR moments. With \(\xi&lt;\gamma&lt;e_*\), choose \(L=c^{-(\gamma-\xi)/2}\) and then large \(j\). Nonnegativity of the loss follows from adding independent Gaussian noise. If the path limit is self-consistent, the recorded two-bandwidth theorem gives \(J_n(cb_n)-J_n(b_n)\to0\) at each fixed \(0&lt;c&lt;1\). First take the sequence limit, then send \(c\) to zero. Conversely a vanishing loss from zero to \(b_n\) dominates the loss from \(b_n/2\) to \(b_n\), so the same two-bandwidth theorem identifies the limit. This yields the stated raw criterion.</p>
+</article>
+
+<article id="regional">
+<h2>A fixed randomized grid detects the annular loss</h2>
+<p>Fix \(0&lt;\lambda&lt;\Lambda\), \(R&gt;0\), and \(b&gt;0\), and let \(c=(\Lambda^2-\lambda^2)^{1/2}\). For a law of \((X,V)\) with \(V\ge0\) and \(\mathbb E V^2&lt;\infty\), take independent standard normals \(N_1,N_2\), independent of \((X,V)\). Put \(Y=X+\lambda b N_1\), \(Z=Y+cbN_2\), and \(u(y)=\mathbb E[V\mid Y=y]\). The annular loss is \(A=\mathbb E[\operatorname{Var}(u(Y)\mid Z)]\), since \(\mathbb E[u(Y)\mid Z]=\mathbb E[V\mid Z]\). Independently sample a shift \(s\) uniformly on \([0,H)\) with \(H=Rb\). Write \(C_s(y)\) for the index of the half-open interval \(s+[kH,(k+1)H)\) containing \(y\), and set
+\[
+Q_R=\mathbb E[\operatorname{Var}(u(Y)\mid s,C_s(Y))].
+\]
+Equivalently \(Q_R=\mathbb E[u(Y)^2]-\mathbb E_s\sum_k \mathbb E[V1_{\{C_s(Y)=k\}}]^2/\mathbb P(C_s(Y)=k)\), with the inner expectations taken at fixed shift and zero-mass terms interpreted as zero.</p>
+<p><strong>Claim.</strong> For moving laws with uniformly integrable squared responses, \(A\to0\) if and only if \(Q_R\to0\), for any one fixed \(R&gt;0\). The constants below depend on the indicated scales, independently of the law of \(X\). The claim also holds for time-integrated losses on a finite interval when the response squares are uniformly integrable with respect to normalized time and probability.</p>
+<p><i>From Gaussian loss to grid loss.</i> Fix a cell of width \(H\) in a fixed grid. The Gaussian densities of \(Z\) given \(Y=y\) for points \(y\) in this cell have pointwise infimum of mass \(\alpha_R=2\Phi(-R/(2c))&gt;0\), obtained by integrating the smaller of the densities from the two endpoints. Conditional on the cell, the output channel therefore admits a mixture with a Bernoulli flag of probability \(\alpha_R\) independent of the input and, on that flag, a common output law independent of \(Y\). Revealing the shift, cell and flag can only lower the minimum squared prediction error. The flagged component contributes the full within-cell variance. Averaging gives \(\alpha_R Q_R\le A\).</p>
+<p><strong>Randomized quantization.</strong> Agustsson and Theis realize the additive uniform-noise channel by rounding with a shared independent uniform displacement. Their integer label and displacement determine the decoder output. Rescaling that construction to width \(Rb\) gives the random cell center used here. The comparison with Gaussian conditional regression below also uses the overlap of translated intervals and the positive first Gaussian observation width. <a href="https://proceedings.neurips.cc/paper_files/paper/2020/file/92049debbe566ca5782a3045cf300a3c-Paper.pdf">E. Agustsson and L. Theis, <em>Universally Quantized Neural Compression</em>, NeurIPS 2020, §3.2, (5)–(6)</a>.</p>
+<p><i>From grid loss to Gaussian loss.</i> The center \(W\) of the random cell containing \(Y\) determines \((s,C_s(Y))\) and is determined by it up to null boundaries. Given \(Y=y\), \(W-y\) is uniform on \([-H/2,H/2)\). Thus \(W=Y+D\) with uniform \(D\) independent of \(Y\). Let \(u_L=u\wedge L\), \(g(w)=\mathbb E[u_L(Y)\mid W=w]\), and \(e(y)=\mathbb E_D[(u_L(y)-g(y+D))^2]\). Then \(0\le e\le L^2\) and \(\mathbb E e(Y)\le Q_R\), by contraction of conditional variance under a 1-Lipschitz transformation. The uniform intervals centered at \(y,y+d\) overlap in at least half their length for \(|d|\le H/2\). Integrating the squared triangle inequality on their overlap gives
+\[
+ |u_L(y)-u_L(y+d)|^2\le4(e(y)+e(y+d)).
+\]
+Measurable versions may be used since \(Y\) and \(W\) have everywhere positive densities and full-measure versions suffice under all translations.</p>
+<p>Let \(p\) denote the density of \(Y\). Applying Cauchy–Schwarz to the Gaussian mixture, or contracting the squared likelihood ratio under projection from \((X,Y)\) to \(Y\), gives
+\[
+ \int \frac{p(y-d)^2}{p(y)}\,dy\ \le\ \exp\!\left(\frac{d^2}{\lambda^2b^2}\right).
+\]
+Indeed the same integral at each fixed \(X\) equals the right side. It follows that \(\mathbb E e(Y+d)\le e^{M^2/(2\lambda^2)} L\sqrt{Q_R}\) for every \(|d|\le Mb\). With \(k=\max(1,\lceil2M/R\rceil)\), divide any such \(d\) into \(k\) equal increments and apply Cauchy–Schwarz to their sum. The overlap and likelihood bounds yield
+\[
+ \mathbb E|u_L(Y)-u_L(Y+d)|^2\le8k^2e^{M^2/(2\lambda^2)}L\sqrt{Q_R}.
+\]
+Use \(u_L(Z)\) as a candidate predictor of \(u(Y)\), splitting the independent increment at \(Mb\). Writing \(N\) for a standard normal gives
+\[
+ \sqrt A\ \le\ \|u(Y)-u_L(Y)\|_2+
+ \left(8k^2e^{M^2/(2\lambda^2)}L\sqrt{Q_R}
+       +L^2\mathbb P(|N|&gt;M/c)\right)^{1/2}.
+\]
+By conditional Jensen, \(\|u-u_L\|_2\le\|(V-L)_+\|_2\). For time integrals one can sample \(t\) uniformly on \([0,T]\), reveal \(t\) to every predictor and apply the proof conditionally. The final square-root bound holds with \(A,Q_R\) replaced by their normalized time integrals and the truncation norm taken in time and probability, by Minkowski and Jensen. First send the sequence index to infinity with \(L,M\) fixed, then \(M\) to infinity, and finally \(L\) to infinity. CIR supplies the required uniform integrability through its fixed marginal moments.</p>
+<h3>Independent replicas and the cost of cutting at a boundary</h3>
+<p>Condition on \(Z\), and draw independently \(Y_1,Y_2\) from the law of \(Y\mid Z\). For each \(i\), draw two independent pairs \((X_{ij},V_{ij})\) from the law of \((X,V)\mid Y_i\), with all four conditionally independent given \(Z,Y_1,Y_2\). Define \(G=(V_{11}-V_{21})(V_{12}-V_{22})\). Then
+\[
+ \mathbb E G=\mathbb E[(u(Y_1)-u(Y_2))^2]=2A.
+\]
+Let \(B_s\) be the event that \(Z\), both \(Y_i\) and all four \(X_{ij}\) lie in the same shifted cell of width \(Rb\), with a fresh uniform shift independent of the tree. For fixed coordinates, the chance of a boundary on any segment connecting adjacent generations is at most its length divided by \(Rb\). The tree spans all coordinates. Each parent–child displacement has marginal second moment \(c^2b^2\) or \(\lambda^2b^2\) by construction. If \(V\) has finite fourth moment, \(\|G\|_2\le4\|V\|_4^2\) by Hölder. Cauchy–Schwarz therefore gives
+\[
+ |\mathbb E[1_{B_s}G]-2A|
+ \le \frac{4(2c+4\lambda)}{R}\|V\|_4^2 .
+\]
+This bound holds for every moving input law, including each regularized CIR marginal. It allows \(R\to\infty\) while \(Rb\to0\) along a sequence, so the tested coordinates occupy a vanishing spatial interval. The score \(1_{B_s}G\) is signed. Its mean approximates the nonnegative annular loss with the stated additive error.</p>
+<p>For a convergent regularized path sequence, the previously established Gaussian-annulus characterization makes vanishing integrated \(Q_R\) equivalent to self-consistency of that cluster. These estimates leave open whether the regularized dynamics force \(Q_R\) to vanish along any sequence. They give no comparison between two arbitrary self-consistent joint path laws.</p>
+</article>
+
+<article id="spin">
+<h2>Spin-glass results at the source</h2>
+<p>OpenAI’s <i>A typical-start upper bound for low-temperature SK Glauber dynamics</i> (24 September 2026) treats the zero-field Gaussian Sherrington–Kirkpatrick model with fixed inverse temperature \(\beta&gt;1\) and continuous-time heat-bath updates at rate one per spin. Theorem 1 bounds the mixing time at total-variation threshold \(1/4\) by \(\exp(n^{1-c_\beta})\) with probability tending to one under the joint disorder and equilibrium-start law. The starting configuration is sampled, then held fixed when testing the transition law. Section 6, Proposition 7 considers every cut with both Gibbs masses at least \(n^{-d}\), with \(d=10^{-4}\) and \(b_0=d/100\). Edge flow at most \(\exp(-n^{1-b_0/20})\) would force the \(\lceil n^{1-b_0/4}\rceil\)-neighborhood of its vertex boundary to have mass at most \(\exp(-n^{1-b_0/20}/2)\) on the operator-norm event. Part of its proof disintegrates a good-output subprobability as \(q_{\rm good}(dx\mid g)\le\exp(n^{1-b_0/2})\pi_g(dx)\). Conditional independence of the auxiliary inputs preserves this inequality upon revealing the target and the base. This allows the proof to test a boundary selected from the target disorder. A sequence of small Hamming steps could not cross this cut while avoiding the enlarged boundary.
+<a href="https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/A-typical-start-upper-bound-for-low-temperature-SK-Glauber-dynamics-September-24-2026/paper.pdf">Theorem 1 and §6, (11)–(12), pp. 15–17</a>.</p>
+<p>OpenAI’s <i>Stretched-exponential barriers for typical SK initial states</i> (24 September 2026) gives the complementary typical-start lower bound \(\exp(n^{1/10000})\) in the same regime. Section 7 treats three independent Gibbs samples \(v,x,y\) conditional on the disorder. Write \(q=R(x,y)\), and let \(r,\Delta\) be the average and half-difference of \(R(v,x)\) and \(R(v,y)\). Let \(\mu\) denote a minimizing Parisi measure. For \(3t_0&lt;q_*\) and \(\Gamma(s)=s\) throughout \(t_0/2&lt;s&lt;3t_0\), take \(\rho_n=n^{-1/10000}\), \(h=\rho_n^8\), \(\varepsilon=\rho_n^{20}\). Lemma 7.1 gives disorder-averaged probability at most \(\exp(-n^{4/5})\) for the simultaneous conditions \(t_0/2&lt;r&lt;3t_0\), \(\mu([r-h,r+h])\le\rho_n^4\), \(q\ge r+\rho_n\), and \(\varepsilon\le|\Delta|\le2\varepsilon\). The mixed susceptibility bound \(\beta^2\mathbb E[\chi_q\chi_r]\le1-c(q-r)\) contributes a strictly negative term to the constrained pressure. Equation (7.32) gives a deficit at least \(c\rho_n^{43}\) on the retained matrices. The finite-size probability estimate and counting the matrices finish the proof. Both this pressure comparison and the previous edge-flow bound are specific to the SK model.
+<a href="https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/Stretched-exponential-barriers-for-typical-SK-initial-states-September-24-2026/paper.pdf">Theorem 1.1 and §7, Lemma 7.1, (7.31)–(7.32)</a>.</p>
+<p>OpenAI’s <i>The Mézard–Parisi formula for diluted spin glasses</i> (23 September 2026) concerns Poisson-diluted even-arity Ising models with factorization, positivity, and first-moment assumptions. Its Lemma 3.6 concerns the finite hierarchical trial tree with \(m_d=d/L\). For a fixed number \(k\) of leaves, its probability of a branch depth within normalized distance \(\eta\) of an endpoint, or two distinct branch vertices within \(\eta\) of each other, is at most \(C_k(\eta+L^{-1})\). Each new leaf has total probability at most \(|B|/L\) to create a branching vertex in a prescribed set of depths \(B\). This counting argument concerns tree depths. OpenAI’s official repository supplied all three PDFs at the same revision, with the article dates taken from the manuscripts.
+<a href="https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/The-Mezard-Parisi-formula-for-diluted-spin-glasses-September-23-2026/paper.pdf">§3.4, Lemma 3.6</a> · <a href="https://github.com/openai/math/commit/3344da59991ed94f9ba711217b29c1d760badfa6">Retrieved revision of the public collection</a>.</p>
+</article>
+
+<article id="hydrodynamics">
+<h2>Local equilibrium, invariant densities and boundary currents</h2>
+<p><strong>One-block and two-block proof.</strong> Guo, Papanicolaou and Varadhan study a nearest-neighbor conservative lattice diffusion relative to a product Gibbs measure \(\Phi_N dx\). In §4, (4.2) requires a uniform spatially averaged coercive moment. Equation (4.3) requires \(\sum_{i=1}^N I_{i,i+1}(f)\le C_2/N\), where \(I_{i,i+1}\) is the neighbor-exchange Dirichlet term. Their Theorem 4.2 replaces local averages of bounded continuous observables by the equilibrium expectation at the measured block charge. Its proof takes a limit on a fixed block. Zero exchange cost gives an invariant mixture of canonical Gibbs laws on hyperplanes of fixed block average. Theorem 4.3 uses two disjoint blocks and additionally charges exchange between them, as in (4.16). Strict convexity identifies their limiting charges. Theorems 4.6–4.7 then pass to averages on blocks of macroscopic length tending to zero. Source hypotheses (4.2)–(4.3) and the final invariant-mixture step are on printed pp. 43 and 45. <a href="https://math.stanford.edu/~papanico/pubftp/pubs_old/Guo_pap_vara_CMP_88.pdf">M. Z. Guo, G. C. Papanicolaou and S. R. S. Varadhan, <em>Nonlinear diffusion limit for a system with nearest neighbor interactions</em>, Communications in Mathematical Physics 118 (1988)</a>.</p>
+<p><strong>Meaning for the Gaussian laws.</strong> At each physical time let \(Y=X_t+\lambda bG\) and \(f(y)=E[V_t\mid Y=y]\). Given a price box \(I\), draw two independent noisy queries conditional on \(Y\in I\). Half the expectation of the square of the difference between their values of \(f\) is the within-box variance. The average across boxes uses their actual probabilities \(P(Y\in I)\). This measures the quantity for which a block replacement estimate is needed. For \(Z=Y+\sqrt{\Lambda^2-\lambda^2}\,bG'\), the annular loss is the least-squares risk of predicting \(f(Y)\) from \(Z\). The restricted Gaussian transition likelihood on one box of width \(\ell b\) bounds that risk from below by \(\ell(2\pi(\Lambda^2-\lambda^2))^{-1/2}\exp[-\ell^2/(2(\Lambda^2-\lambda^2))]\) times the mean within-box variance. The CIR factors associated with two queried particles have no exchange operation that preserves their regional sum. The spot drift and diffusion also move particles across the regional boundaries. A hydrodynamic replacement proof would therefore require an estimate on the evolving mark composition, including these boundary currents.</p>
+<p><strong>Adjoint normalization in random environments.</strong> For a continuous-time nearest-neighbor walk on \(\mathbb Z^d\), \(d\ge2\), Deuschel and Guo assume space-time ergodicity, balance and uniform ellipticity of the environment. Their Theorem 4 proves the quenched local limit theorem for the transition probability divided by the positive invariant environment density \(\rho_\omega(y,t)\), defined in their (4). Their Theorem 5 obtains a parabolic Harnack inequality for the corresponding adjoint equation using, in particular, the invariant-density volume doubling of Theorem 9. In the Heston reduction a frozen variance mark multiplies the spot generator. An adjoint corrector can depend on the mark even when the environment is common to all marks. <a href="https://arxiv.org/pdf/1710.05508">J.-D. Deuschel and X. Guo, <em>Quenched local central limit theorem for random walks in a time-dependent balanced random environment</em>, pp. 2–5</a>.</p>
+<p><strong>Traveling example.</strong> Take the unit space and time torus, \(k=\omega=2\pi\), \(c=\omega/k\), and prescribe \(D(t,x)=1+\epsilon\cos(kx+\omega t)\), \(0&lt;\epsilon&lt;1/2\). A uniform random phase gives a stationary ergodic environment under the full continuous space-time translation action, since spatial translations alone act transitively on its circle of phases. All following calculations are conditional on the realized environment. For each mark \(v&gt;0\) the fixed-environment parabolic tracer solves \(\partial_tf_v=v\partial_{xx}(D f_v)\) with unit spatial mean at each time. Write \(y=x+ct\), \(D_0(y)=1+\epsilon\cos(ky)\) and \(f_v(t,x)=F_v(y)\). The equation reduces to
+\[
+ v(D_0F_v)'=c(F_v-1),\qquad
+ D_0(y)F_v(y)=\frac{c}{v}\int_0^\infty
+ \exp\!\left[-\frac{c}{v}\int_0^s D_0(y+u)^{-1}du\right]ds .
+\]
+Differentiation verifies the equation. Integration over one period gives the stated normalization. The expression is positive and periodic. The homogeneous first-order problem has a period multiplier \(\exp[(c/v)\int_0^1D_0^{-1}]&gt;1\), so the periodic traveling solution is unique. The uniformly elliptic diffusion on the circle has a positive smooth transition kernel over one period, hence a unique invariant initial density for periodic evolution as well. Differentiating the displayed integral twice in \(\epsilon\) is valid locally about zero by exponential domination. It gives, equivalently by solving the differentiated equation,
+\[
+ f_v(t,x)=1+\epsilon\operatorname{Re}(A_v e^{i(kx+\omega t)})+O(\epsilon^2),
+ \qquad A_v=-\frac{v k^2}{v k^2+i\omega}.
+\]
+The probability current through a fixed physical boundary is \(j_v=-v\partial_x(D f_v)=-c(f_v-1)\). Thus it varies in phase and with the frozen mark. A reflecting-block model would remove this current and change the invariant cell equations.</p>
+<p>Assign two distinct positive marks \(v_1,v_2\) weights \(\pi,1-\pi\), \(0&lt;\pi&lt;1\). The quenched raw price density is \(p=\pi f_{v_1}+(1-\pi)f_{v_2}\) and the signed first-moment density is \(q=\pi v_1 f_{v_1}+(1-\pi)v_2f_{v_2}\). For an independent wrapped Gaussian observation at width \(h\), its posterior regression \(u_h=(K_h*q)/(K_h*p)\) has mean \(m=\pi v_1+(1-\pi)v_2\). Its first harmonic is
+\[
+ u_h=m+\epsilon e^{-k^2 h^2/2}
+ \pi(1-\pi)(v_1-v_2)\operatorname{Re}((A_{v_1}-A_{v_2})e^{i(kx+\omega t)})
+ +O(\epsilon^2).
+\]
+Squaring its centered first-order term against the observation density \(K_h*p=1+O(\epsilon)\) yields, uniformly over the period,
+\[
+ I(\lambda)-I(\Lambda)=
+ \frac{\epsilon^2}{2}\pi^2(1-\pi)^2(v_1-v_2)^2|A_{v_1}-A_{v_2}|^2
+ (e^{-k^2\lambda^2}-e^{-k^2\Lambda^2})+O(\epsilon^3).
+\]
+Both widths are in microscopic coordinates. The coefficient is strictly positive for \(0&lt;\lambda&lt;\Lambda\) since \(\omega\ne0\) and \(v_1\ne v_2\). Spatially varying invariant tracer densities therefore yield positive Gaussian loss even in a smooth uniformly elliptic ergodic environment. Averaging unobserved phases prior to conditioning would define a different observation model.</p>
+<p><strong>Calibration test for the example.</strong> For concreteness take \(\pi=1/2\), \(v_1=1/2\), \(v_2=3/2\), so \(m=1\). Exact microscopic calibration would require \(D=(K_1*p)/(K_1*q)=1/u_1\). Its required first-order amplitude is at most \(e^{-k^2/2}(1/4)|A_{v_1}-A_{v_2}|\le e^{-k^2/2}/2&lt;1\), whereas the prescribed first-order amplitude equals one. The mismatch persists at small nonzero \(\epsilon\). This calculation refutes the inference from separate invariant tracer densities in a common ergodic environment to vanishing regression loss. The Gaussian self-consistency equation and the full CIR dynamics still have to be used to decide the original conjecture.</p>
+</article>
+
+<article id="passivity">
+<h2>Time-periodic kinetic cells with a common nonconstant medium</h2>
+<p>Use normalized Haar measure in space and time on a product of circles. Let a probability \(\pi\) on static velocities satisfy \(w>0\), \(\langle w\rangle_\pi=1\). Write \(U_w\ge0\) for the relative velocity density with spatial mean one for each time and \(\pi\)-almost every mark. Assume \(U_w\in L^2(dt\,dx)\) for almost every \(w\), the moment integrals below are defined, and
+\[
+ \partial_tU_w=w\partial_{xx}(hU_w),\qquad
+ 0&lt;h_-\le h(t,x)\le h_+&lt;\infty .
+\]
+For example bounded densities and bounded velocities bounded away from zero satisfy the integrability assumptions. Set \(p=\langle U_w\rangle\), \(q=\langle wU_w\rangle\) and \(M=1/h\). Write \(\|f\|_h^2=\int h|f|^2\,dt\,dx\).</p>
+<p>In the space \(\mathcal H\) of space-time \(L^2\) functions with zero spatial mean at almost every time, let \(P_0\) denote spatial centering and \(A=P_0hP_0\) restricted to \(\mathcal H\). The self-adjoint multiplication-compression \(A\) satisfies \(h_-I\le A\le h_+I\). Define \(J=\partial_t(-\partial_{xx})^{-1}\) on the maximal Fourier-multiplier domain. Its symbol \(i\tau/|\xi|^2\) for \(\xi\ne0\) is purely imaginary, so \(J^*=-J\). The distributional equation implies
+\[
+ Jg_w=-wP_0(hU_w)\in\mathcal H,\qquad
+ (J+wA)g_w=-wP_0h,\qquad g_w=U_w-1 .
+\]
+Thus \(g_w\) belongs to the multiplier domain. With \(B=A^{-1/2}\), \(L=BJB\) on \(\{f:Bf\in D(J)\}\) is skew-adjoint: bounded invertibility and self-adjointness of \(B\) in the adjoint definition give \(L^*=BJ^*B\) on the same domain. Set \(a=BP_0h\); then
+\[
+ A^{1/2}g_w=-w(w+L)^{-1}a .
+\]
+The resolvent factor has norm at most one. In particular the formula itself bounds \(\|g_w\|_h\) uniformly in \(w\), justifying integration against the finite first moment of \(\pi\). Its right side is strongly measurable in \(w>0\).</p>
+<p>Define
+\[
+ r_\pi=\sup_{\tau\in\mathbb R}
+ \left|\int(w-1)\frac{w}{w+i\tau}\,\pi(dw)\right| .
+\]
+Since \(|w/(w+i\tau)-1/2|=1/2\) and \(\langle w-1\rangle=0\), \(r_\pi\le\frac12\langle|w-1|\rangle=1-\langle\min(w,1)\rangle&lt;1\). The spectral theorem for \(L\) applied to the preceding resolvent representation gives
+\[
+ \|q-p\|_h=\left\|\int(w-1)A^{1/2}g_w\,d\pi\right\|_2
+       \le r_\pi\|a\|_2\le r_\pi\|M-1\|_h .
+\]
+For the final inequality, \(\|a\|_2=\sup_{g\in\mathcal H,\,\|g\|_h=1}|\int h\overline g|\). The spatial mean of \(g\) vanishes and \(hM=1\), hence \(\int h\overline g=-\int h(M-1)\overline g\). For binary marks \(w_1&lt;w_2\) of probabilities \(\pi_1,\pi_2\), direct subtraction gives \(r_\pi=\pi_1\pi_2(w_2-w_1)^2/(w_1+w_2)\): the modulus is maximized at \(|\tau|=\sqrt{w_1w_2}\).</p>
+<p>Now impose Gaussian calibration \(M=(K*q)/(K*p)\), with \(K\) the periodized even probability kernel, and assume \(K*p>0\). Then
+\[
+ \|M-1\|_h^2\le
+ \int|q-p|^2 K*\!\left(\frac{h}{(K*p)^2}\right)dt\,dx
+ \le B_0\|q-p\|_h^2,\qquad
+ B_0=\mathop{\rm ess\,sup}_{t,x}\frac{K*(h/(K*p)^2)}h .
+\]
+The two inequalities are Jensen under the kernel and symmetry of spatial convolution. Thus \(r_\pi^2 B_0&lt;1\) forces \(M=1\) and \(q=p\). The resolvent representation gives \(U_w=1\) since \(P_0h=0\). The bound depends on two scalar fields and allows arbitrary amplitudes of the individual \(U_w\). In one spatial dimension it applies equally to any choice of the periods, since the proof uses only the purely imaginary multiplier for \(J\).</p>
+<p>The bound on \(B_0\) does not follow from the regression formula alone. On the unit circle, set \(p=\epsilon\) on the first half and \(p=2-\epsilon\) elsewhere. Give \(q/p\) the respective values \(3/2\) and \((2-3\epsilon/2)/(2-\epsilon)\), so that \(\int p=\int q=1\). These profiles come from binary \(w_1=1/2,w_2=3/2\) with equal mark masses, because \(U_1=3p-2q,\ U_2=2q-p\) are nonnegative and each has spatial mean one. For the identity kernel \(h=p/q\), the squared norm \(\|M-1\|_h^2\) is at least \(1/12\) from the first half, whereas \(\|q-p\|_h^2=O(\epsilon^2)\). For each fixed \(\epsilon>0\), as a positive Gaussian bandwidth decreases to zero its \(M,h\) converge to these values almost everywhere, with uniform upper and lower bounds; the same discrepancy therefore persists along positive bandwidths. These are static test profiles for the convolution inequality. They do not solve the kinetic equations. Whether the dynamics exclude all large-contrast recurrent profiles for which the sufficient threshold fails remains open here.</p>
+</article>
+
+<h3 id="calibrated-sign">The annular energy can initially increase under calibrated feedback</h3>
+<p>Test the claim that the instantaneous Gaussian calibration and the CIR generator give a dissipative sign for the physical derivative of the two-width loss at every joint state. Use the circle of length \(2\pi\) with normalized Haar measure, periodic Gaussian convolution, \(a=1,\rho=0,v_0=\theta=m>0\). Take \(\pi\) to be the deterministic-time CIR marginal at any positive time from that variance start, of mean \(m\) and variance \(s^2>0\). The tested joint density, relative to Haar measure times \(\pi\), is \(1+\epsilon h(v)\cos(kx)\), with integer \(k\), \(E_\pi h=0\), \(c=E_\pi[(v-m)h]>0\), and \(D=E_\pi[(v-m)v h]&lt;0\). A bounded \(h\) exists: constants on three disjoint small intervals about distinct positive support points give an invertible three-moment matrix, since the evaluations of \(1,v-m,(v-m)v\) form a Vandermonde matrix up to a fixed invertible triangular change. Use small \(\epsilon>0\) for positivity. The original positive-time CIR marginal is preserved in this test.</p>
+<p>The spot density is \(p=1\), its first mark density is \(q=m+\epsilon c\cos(kx)\), and the actual anchored Gaussian formula under this normalization gives \(M=m+\epsilon\chi c\cos(kx)\) with \(\chi=e^{-b^2k^2/2}/(1+\delta)\). Put \(u=q-mp\). Under the joint forward generator its horizontal flux before applying \((\partial_{xx}+\partial_x)/2\) is</p>
+\[
+ \frac{s^2+\epsilon D\cos(kx)}{m+\epsilon\chi c\cos(kx)}
+ =\frac{s^2}{m}+\epsilon\left(\frac Dm-\frac{\chi c s^2}{m^2}\right)\cos(kx)+O(\epsilon^2).
+\]
+<p>The factor drift adds \(-\kappa u\), and correlation is zero. At the test instant, \(I(l)-m^2=\int (K_l*u)^2/(K_l*p)\) where \(I(l)\) is the squared regression energy. Its derivative from differentiating the denominator is \(O(\epsilon^3(1+k^2))\) since the homogeneous spot has zero generator derivative. The first spatial derivative in the flux is odd against the cosine. Integrating the cosine square gives \(1/2\), and the two Gaussian convolutions contribute \(e^{-l^2k^2}\). Therefore for the time derivative prescribed by this generator,</p>
+\[
+ \frac d{dt}[I(\lambda b)-I(\Lambda b)]
+ =\epsilon^2 c(e^{-\lambda^2 b^2k^2}-e^{-\Lambda^2 b^2k^2})
+ \left[-\frac{k^2}{2m}\left(D-\frac{\chi c s^2}{m}\right)-\kappa c\right]+O(\epsilon^3(1+k^2)).
+\]
+<p>The remainder is uniform in \(k,b,\delta\): the smooth rational flux on the circle as a function of \(kx\) has a Taylor remainder with its first two phase derivatives bounded by \(C\epsilon^2\), since the denominator is at least \(m/2\). At \(bk=1\), for fixed sufficiently small positive \(\epsilon\) and large \(k\), the derivative is strictly positive. Thus a proof using instantaneous monotone decay at every calibrated joint state fails even with the price and factor drifts retained. This periodic state has a prescribed spatial composition. Reachability from the deterministic price and variance starts in the question is a separate dynamical condition. A positive instantaneous derivative at this state does not settle the integrated loss along the prescribed family.</p>
+
+</main></body></html>

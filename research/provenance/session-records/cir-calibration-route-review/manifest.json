@@ -1,0 +1,12 @@
+[
+  {
+    "original_path": "logs/cir-calibration-route-review.jsonl",
+    "archived_path": "session.jsonl.zst",
+    "sha256": "6ca250d192c58f0e8d55a6d83a62306d0c56d5dcbadfdc60964c8b0691478e8b"
+  },
+  {
+    "original_path": "logs/cir-calibration-route-review.summary.json",
+    "archived_path": "summary.json",
+    "sha256": "775677883d584a80b5a421a698800b5eddab7a5f0a5ca56858aa36aa14dce206"
+  }
+]

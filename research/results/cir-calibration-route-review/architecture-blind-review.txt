@@ -1,0 +1,18 @@
+BLIND STAGE
+Consider all deterministic starts x0 and v0>0, all positive CIR coefficients, |rho|<1, and bounded smooth uniformly positive local volatility a. dX has drift -a²V/(2m) and variance rate a²V/m; dV is the usual CIR SDE; Brownian correlation is rho. In original laws m=E[V_t|X_t=x] without uniform lower bounds or regularity. In prescribed Gaussian laws m=(K_b*(v mu)+delta v0)/(K_b*mu_X+delta) at time t. The conjecture asks for exactly one original continuous joint path law, and for that law to be a weak limit of some Gaussian sequence b,delta tending to zero. Gaussian path tightness is given. Original solutions exist. CIR marginals and the scalar forward law for each original solution are known; positive moments and some small negative moment exist for the factor at each time.
+What independent architecture might settle either necessary implication or help falsify it, and what is its cheapest genuinely discriminating test? Give a concrete calculation with hypotheses or explain if none survives. No preferred technique or answer form.
+
+Independent proposal received before the routes or their ranking were disclosed
+Native fresh-context medium reviewer, 26 November 2026
+
+The reviewer proposed closing the marked flux v mu_n/m_n before attempting uniqueness. For a smooth positive price density p with cdf F and a positive-time CIR law pi, set M=integral v dpi. Take bounded h of pi-mean zero with c=integral v h dpi nonzero. A density relative to p dx pi proportional to 1+epsilon h(v) cos(2 pi n F(x)) (already normalized for epsilon ||h||_infty<1) has the two prescribed marginals exactly and converges weakly to their product. Yet the limiting marked clock has density relative to p dx v pi equal to
+
+ h(v)/c + (1-M h(v)/c)/sqrt(M^2-epsilon^2 c^2).
+
+This differs from 1/M in general. The conditional means can stay uniformly positive. Thus closure needs dynamical information on changes of the conditional composition in space. The proposed positive-time test asks whether the regularized evolution supplies such compactness, with estimates surviving both small parameters. The example has only one-time laws. No dynamic counterexample or uniqueness result follows from it.
+
+The reviewer confirmed that only the authorized blind-stage brief and reviewer instructions were inspected, and that no computations were run. There was no correctness verdict at the blind stage. Strength count 0.
+
+Revealed stage and disposition
+
+The same reviewer read the source comparisons, both proposed claims, the auxiliary periodic equations, the conditional stochastic entropy proof, the marked Gaussian regression argument, and the proposed regional closure test. They requested that the statement explicitly repeat the user's bounded-derivative hypothesis, that the title specify the subband scale, and that the record supply the completed test before marking it checked. The actual calibrated generator at a periodic test density can increase the annular energy at first order in time. The reviewer checked the expansion and its restriction to a separately prescribed instantaneous state. The corrected title is “Subband regularity and regional regression for Gaussian CIR calibration”. After inspecting the corrections, the reviewer returned pass, with zero remaining findings. Neither open statement received a proof or a counterexample.

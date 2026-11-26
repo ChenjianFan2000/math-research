@@ -677322,9 +677322,9 @@
       "reviews": {
         "mathematical_status": {
           "state": "reviewed",
-          "revision": "26ead7403acf28e7e0a3d581e2e0c45c8fe77ea1",
+          "revision": "c0afd192cc55a64b1efda030f29265f39274f36d",
           "date": "2026-11-26",
-          "reviewer": "Codex with fresh-context medium correctness review and follow-up",
+          "reviewer": "Codex with fresh-context medium correctness review and final scope check",
           "note": "Status checked against the entry and its verification gate.",
           "next_action": null,
           "claim_sha256": "2f0b02b8ea409d3ecb594109d5ba07d3e1863ea7c8a453e45836c9365d2183f1",
@@ -677339,9 +677339,9 @@
         },
         "formalization": {
           "state": "reviewed",
-          "revision": "26ead7403acf28e7e0a3d581e2e0c45c8fe77ea1",
+          "revision": "c0afd192cc55a64b1efda030f29265f39274f36d",
           "date": "2026-11-26",
-          "reviewer": "Codex with fresh-context medium correctness review and follow-up",
+          "reviewer": "Codex with fresh-context medium correctness review and final scope check",
           "note": "No Lean artifact.",
           "next_action": null,
           "claim_sha256": "2f0b02b8ea409d3ecb594109d5ba07d3e1863ea7c8a453e45836c9365d2183f1",
@@ -677356,9 +677356,9 @@
         },
         "topics": {
           "state": "reviewed",
-          "revision": "26ead7403acf28e7e0a3d581e2e0c45c8fe77ea1",
+          "revision": "c0afd192cc55a64b1efda030f29265f39274f36d",
           "date": "2026-11-26",
-          "reviewer": "Codex with fresh-context medium correctness review and follow-up",
+          "reviewer": "Codex with fresh-context medium correctness review and final scope check",
           "note": "Topics checked against the entry.",
           "next_action": null,
           "claim_sha256": "2f0b02b8ea409d3ecb594109d5ba07d3e1863ea7c8a453e45836c9365d2183f1",
@@ -677373,9 +677373,9 @@
         },
         "significance": {
           "state": "reviewed",
-          "revision": "26ead7403acf28e7e0a3d581e2e0c45c8fe77ea1",
+          "revision": "c0afd192cc55a64b1efda030f29265f39274f36d",
           "date": "2026-11-26",
-          "reviewer": "Codex with fresh-context medium correctness review and follow-up",
+          "reviewer": "Codex with fresh-context medium correctness review and final scope check",
           "note": "Significance assessed at this checkpoint.",
           "next_action": null,
           "claim_sha256": "2f0b02b8ea409d3ecb594109d5ba07d3e1863ea7c8a453e45836c9365d2183f1",
@@ -677390,13 +677390,13 @@
         },
         "relationships": {
           "state": "reviewed",
-          "revision": "26ead7403acf28e7e0a3d581e2e0c45c8fe77ea1",
+          "revision": "c0afd192cc55a64b1efda030f29265f39274f36d",
           "date": "2026-11-26",
-          "reviewer": "Codex with fresh-context medium correctness review and follow-up",
-          "note": "New claim; relationships recorded. Projected clock domination: new relationship with lem:projected-clock-domination. Self-consistency from equality of the projected variance: new relationship with lem:projected-equality-self-consistency. Calibration from one Gaussian bandwidth interval: new relationship with lem:gaussian-annulus-calibration. Existence of an original calibrated CIR weak solution: new relationship with thm:calibrated-lattice-existence. Physical-time control of Gaussian regression at two bandwidths: new relationship with lem:gaussian-initial-bandwidth-loss, lem:physical-gaussian-score-balance, lem:raw-noisy-regression-interpolation.",
+          "reviewer": "Codex with fresh-context medium correctness review and final scope check",
+          "note": "New claim; relationships recorded. Projected clock domination: new relationship with lem:projected-clock-domination. Self-consistency from equality of the projected variance: new relationship with lem:projected-equality-self-consistency. Calibration from one Gaussian bandwidth interval: new relationship with lem:gaussian-annulus-calibration. Existence of an original calibrated CIR weak solution: new relationship with thm:calibrated-lattice-existence. Physical-time control of Gaussian regression at two bandwidths: new relationship with lem:gaussian-initial-bandwidth-loss, lem:physical-gaussian-score-balance, lem:raw-noisy-regression-interpolation. Subband regularity and regional regression for Gaussian CIR calibration: new relationship with thm:gaussian-subband-spatial-regularity.",
           "next_action": null,
           "claim_sha256": "2f0b02b8ea409d3ecb594109d5ba07d3e1863ea7c8a453e45836c9365d2183f1",
-          "value_sha256": "5d22801abd1ea7983ccdc14f4bea74ecb456af5ac46a7a6e5ee823ec97f07d4a",
+          "value_sha256": "c510c5ed272d93857198a4b049d7cfe168763e5190a47a81be43607be32e6dd0",
           "evidence": [
             {
               "target": "branches/cir-heston-calibration/notebook.html#entry-2026-11-26-gaussian-clock-energy",
@@ -677437,9 +677437,9 @@
       "reviews": {
         "mathematical_status": {
           "state": "reviewed",
-          "revision": "26ead7403acf28e7e0a3d581e2e0c45c8fe77ea1",
+          "revision": "c0afd192cc55a64b1efda030f29265f39274f36d",
           "date": "2026-11-26",
-          "reviewer": "Codex with fresh-context medium correctness review and follow-up",
+          "reviewer": "Codex with fresh-context medium correctness review and final scope check",
           "note": "Status checked against the entry and its verification gate.",
           "next_action": null,
           "claim_sha256": "09869c7fbc1615f0f2f73aa8faccc9660a02ddf6d0965c08ca6fa809c0893281",
@@ -677454,9 +677454,9 @@
         },
         "formalization": {
           "state": "reviewed",
-          "revision": "26ead7403acf28e7e0a3d581e2e0c45c8fe77ea1",
+          "revision": "c0afd192cc55a64b1efda030f29265f39274f36d",
           "date": "2026-11-26",
-          "reviewer": "Codex with fresh-context medium correctness review and follow-up",
+          "reviewer": "Codex with fresh-context medium correctness review and final scope check",
           "note": "No Lean artifact.",
           "next_action": null,
           "claim_sha256": "09869c7fbc1615f0f2f73aa8faccc9660a02ddf6d0965c08ca6fa809c0893281",
@@ -677471,9 +677471,9 @@
         },
         "topics": {
           "state": "reviewed",
-          "revision": "26ead7403acf28e7e0a3d581e2e0c45c8fe77ea1",
+          "revision": "c0afd192cc55a64b1efda030f29265f39274f36d",
           "date": "2026-11-26",
-          "reviewer": "Codex with fresh-context medium correctness review and follow-up",
+          "reviewer": "Codex with fresh-context medium correctness review and final scope check",
           "note": "Topics checked against the entry.",
           "next_action": null,
           "claim_sha256": "09869c7fbc1615f0f2f73aa8faccc9660a02ddf6d0965c08ca6fa809c0893281",
@@ -677488,9 +677488,9 @@
         },
         "significance": {
           "state": "reviewed",
-          "revision": "26ead7403acf28e7e0a3d581e2e0c45c8fe77ea1",
+          "revision": "c0afd192cc55a64b1efda030f29265f39274f36d",
           "date": "2026-11-26",
-          "reviewer": "Codex with fresh-context medium correctness review and follow-up",
+          "reviewer": "Codex with fresh-context medium correctness review and final scope check",
           "note": "Significance assessed at this checkpoint.",
           "next_action": null,
           "claim_sha256": "09869c7fbc1615f0f2f73aa8faccc9660a02ddf6d0965c08ca6fa809c0893281",
@@ -677505,13 +677505,13 @@
         },
         "relationships": {
           "state": "reviewed",
-          "revision": "26ead7403acf28e7e0a3d581e2e0c45c8fe77ea1",
+          "revision": "c0afd192cc55a64b1efda030f29265f39274f36d",
           "date": "2026-11-26",
-          "reviewer": "Codex with fresh-context medium correctness review and follow-up",
-          "note": "New claim; relationships recorded. Self-consistency from equality of the projected variance: new relationship with lem:projected-equality-self-consistency. Calibration from one Gaussian bandwidth interval: new relationship with lem:gaussian-annulus-calibration. Existence of an original calibrated CIR weak solution: new relationship with thm:calibrated-lattice-existence. Physical-time control of Gaussian regression at two bandwidths: new relationship with lem:gaussian-initial-bandwidth-loss, lem:physical-gaussian-score-balance.",
+          "reviewer": "Codex with fresh-context medium correctness review and final scope check",
+          "note": "New claim; relationships recorded. Self-consistency from equality of the projected variance: new relationship with lem:projected-equality-self-consistency. Calibration from one Gaussian bandwidth interval: new relationship with lem:gaussian-annulus-calibration. Existence of an original calibrated CIR weak solution: new relationship with thm:calibrated-lattice-existence. Physical-time control of Gaussian regression at two bandwidths: new relationship with lem:gaussian-initial-bandwidth-loss, lem:physical-gaussian-score-balance. Subband regularity and regional regression for Gaussian CIR calibration: new relationship with thm:gaussian-subband-spatial-regularity.",
           "next_action": null,
           "claim_sha256": "09869c7fbc1615f0f2f73aa8faccc9660a02ddf6d0965c08ca6fa809c0893281",
-          "value_sha256": "4304ed7a4f93def4661b84cd8bdce029d174a2ebbe02e2221e7ad39f60c6e0f1",
+          "value_sha256": "33a77b413f5bdc60f642bb5b201baad3bbd1660e384c4474436c34d5e66219d3",
           "evidence": [
             {
               "target": "branches/cir-heston-calibration/notebook.html#entry-2026-11-26-projected-clock-domination",
@@ -677552,9 +677552,9 @@
       "reviews": {
         "mathematical_status": {
           "state": "reviewed",
-          "revision": "26ead7403acf28e7e0a3d581e2e0c45c8fe77ea1",
+          "revision": "c0afd192cc55a64b1efda030f29265f39274f36d",
           "date": "2026-11-26",
-          "reviewer": "Codex with fresh-context medium correctness review and follow-up",
+          "reviewer": "Codex with fresh-context medium correctness review and final scope check",
           "note": "Status checked against the entry and its verification gate.",
           "next_action": null,
           "claim_sha256": "331fd1f406ff100668a032c324863f8f3c7b4a2e2234f49aa3cd733c134dc2eb",
@@ -677569,9 +677569,9 @@
         },
         "formalization": {
           "state": "reviewed",
-          "revision": "26ead7403acf28e7e0a3d581e2e0c45c8fe77ea1",
+          "revision": "c0afd192cc55a64b1efda030f29265f39274f36d",
           "date": "2026-11-26",
-          "reviewer": "Codex with fresh-context medium correctness review and follow-up",
+          "reviewer": "Codex with fresh-context medium correctness review and final scope check",
           "note": "No Lean artifact.",
           "next_action": null,
           "claim_sha256": "331fd1f406ff100668a032c324863f8f3c7b4a2e2234f49aa3cd733c134dc2eb",
@@ -677586,9 +677586,9 @@
         },
         "topics": {
           "state": "reviewed",
-          "revision": "26ead7403acf28e7e0a3d581e2e0c45c8fe77ea1",
+          "revision": "c0afd192cc55a64b1efda030f29265f39274f36d",
           "date": "2026-11-26",
-          "reviewer": "Codex with fresh-context medium correctness review and follow-up",
+          "reviewer": "Codex with fresh-context medium correctness review and final scope check",
           "note": "Topics checked against the entry.",
           "next_action": null,
           "claim_sha256": "331fd1f406ff100668a032c324863f8f3c7b4a2e2234f49aa3cd733c134dc2eb",
@@ -677603,9 +677603,9 @@
         },
         "significance": {
           "state": "reviewed",
-          "revision": "26ead7403acf28e7e0a3d581e2e0c45c8fe77ea1",
+          "revision": "c0afd192cc55a64b1efda030f29265f39274f36d",
           "date": "2026-11-26",
-          "reviewer": "Codex with fresh-context medium correctness review and follow-up",
+          "reviewer": "Codex with fresh-context medium correctness review and final scope check",
           "note": "Significance assessed at this checkpoint.",
           "next_action": null,
           "claim_sha256": "331fd1f406ff100668a032c324863f8f3c7b4a2e2234f49aa3cd733c134dc2eb",
@@ -677620,13 +677620,13 @@
         },
         "relationships": {
           "state": "reviewed",
-          "revision": "26ead7403acf28e7e0a3d581e2e0c45c8fe77ea1",
+          "revision": "c0afd192cc55a64b1efda030f29265f39274f36d",
           "date": "2026-11-26",
-          "reviewer": "Codex with fresh-context medium correctness review and follow-up",
-          "note": "New claim; relationships recorded. Calibration from one Gaussian bandwidth interval: new relationship with lem:gaussian-annulus-calibration. Existence of an original calibrated CIR weak solution: new relationship with thm:calibrated-lattice-existence. Physical-time control of Gaussian regression at two bandwidths: new relationship with lem:gaussian-initial-bandwidth-loss, lem:physical-gaussian-score-balance.",
+          "reviewer": "Codex with fresh-context medium correctness review and final scope check",
+          "note": "New claim; relationships recorded. Calibration from one Gaussian bandwidth interval: new relationship with lem:gaussian-annulus-calibration. Existence of an original calibrated CIR weak solution: new relationship with thm:calibrated-lattice-existence. Physical-time control of Gaussian regression at two bandwidths: new relationship with lem:gaussian-initial-bandwidth-loss, lem:physical-gaussian-score-balance. Subband regularity and regional regression for Gaussian CIR calibration: new relationship with thm:gaussian-subband-spatial-regularity.",
           "next_action": null,
           "claim_sha256": "331fd1f406ff100668a032c324863f8f3c7b4a2e2234f49aa3cd733c134dc2eb",
-          "value_sha256": "61d44578be1515a9f2a59e9decc9657fd63767aaf8cf84536df9d58bece23fc7",
+          "value_sha256": "43b50392b38bb9870b72de25eda6fea76431f6a57cdd2ec28603882d2f237fe2",
           "evidence": [
             {
               "target": "branches/cir-heston-calibration/notebook.html#entry-2026-11-26-projected-equality-self-consistency",
@@ -677667,9 +677667,9 @@
       "reviews": {
         "mathematical_status": {
           "state": "reviewed",
-          "revision": "26ead7403acf28e7e0a3d581e2e0c45c8fe77ea1",
+          "revision": "c0afd192cc55a64b1efda030f29265f39274f36d",
           "date": "2026-11-26",
-          "reviewer": "Codex with fresh-context medium correctness review and follow-up",
+          "reviewer": "Codex with fresh-context medium correctness review and final scope check",
           "note": "Status checked against the entry and its verification gate.",
           "next_action": null,
           "claim_sha256": "a7d0eb9bb0f0917839582a9b432070ebbcf9f0b84d9d656b640cbbbdcc5eab8d",
@@ -677684,9 +677684,9 @@
         },
         "formalization": {
           "state": "reviewed",
-          "revision": "26ead7403acf28e7e0a3d581e2e0c45c8fe77ea1",
+          "revision": "c0afd192cc55a64b1efda030f29265f39274f36d",
           "date": "2026-11-26",
-          "reviewer": "Codex with fresh-context medium correctness review and follow-up",
+          "reviewer": "Codex with fresh-context medium correctness review and final scope check",
           "note": "No Lean artifact.",
           "next_action": null,
           "claim_sha256": "a7d0eb9bb0f0917839582a9b432070ebbcf9f0b84d9d656b640cbbbdcc5eab8d",
@@ -677701,9 +677701,9 @@
         },
         "topics": {
           "state": "reviewed",
-          "revision": "26ead7403acf28e7e0a3d581e2e0c45c8fe77ea1",
+          "revision": "c0afd192cc55a64b1efda030f29265f39274f36d",
           "date": "2026-11-26",
-          "reviewer": "Codex with fresh-context medium correctness review and follow-up",
+          "reviewer": "Codex with fresh-context medium correctness review and final scope check",
           "note": "Topics checked against the entry.",
           "next_action": null,
           "claim_sha256": "a7d0eb9bb0f0917839582a9b432070ebbcf9f0b84d9d656b640cbbbdcc5eab8d",
@@ -677718,9 +677718,9 @@
         },
         "significance": {
           "state": "reviewed",
-          "revision": "26ead7403acf28e7e0a3d581e2e0c45c8fe77ea1",
+          "revision": "c0afd192cc55a64b1efda030f29265f39274f36d",
           "date": "2026-11-26",
-          "reviewer": "Codex with fresh-context medium correctness review and follow-up",
+          "reviewer": "Codex with fresh-context medium correctness review and final scope check",
           "note": "Significance assessed at this checkpoint.",
           "next_action": null,
           "claim_sha256": "a7d0eb9bb0f0917839582a9b432070ebbcf9f0b84d9d656b640cbbbdcc5eab8d",
@@ -677735,13 +677735,13 @@
         },
         "relationships": {
           "state": "reviewed",
-          "revision": "26ead7403acf28e7e0a3d581e2e0c45c8fe77ea1",
+          "revision": "c0afd192cc55a64b1efda030f29265f39274f36d",
           "date": "2026-11-26",
-          "reviewer": "Codex with fresh-context medium correctness review and follow-up",
-          "note": "New claim; relationships recorded. Physical-time control of Gaussian regression at two bandwidths: new relationship with lem:gaussian-initial-bandwidth-loss, lem:physical-gaussian-score-balance, lem:raw-noisy-regression-interpolation.",
+          "reviewer": "Codex with fresh-context medium correctness review and final scope check",
+          "note": "New claim; relationships recorded. Physical-time control of Gaussian regression at two bandwidths: new relationship with lem:gaussian-initial-bandwidth-loss, lem:physical-gaussian-score-balance, lem:raw-noisy-regression-interpolation. Subband regularity and regional regression for Gaussian CIR calibration: new relationship with lem:gaussian-regional-regression, thm:gaussian-subband-spatial-regularity.",
           "next_action": null,
           "claim_sha256": "a7d0eb9bb0f0917839582a9b432070ebbcf9f0b84d9d656b640cbbbdcc5eab8d",
-          "value_sha256": "cf3db712da6c0361aa3aa2ba74c6a9c04c5a76aff3403ce8bff7a39975bae181",
+          "value_sha256": "4d13e682d76427b1edae36dbcd0f28bc1658a16164acc149be96343514d49394",
           "evidence": [
             {
               "target": "branches/cir-heston-calibration/notebook.html#entry-2026-11-26-gaussian-annulus-calibration",
@@ -677897,9 +677897,9 @@
       "reviews": {
         "mathematical_status": {
           "state": "reviewed",
-          "revision": "26ead7403acf28e7e0a3d581e2e0c45c8fe77ea1",
+          "revision": "c0afd192cc55a64b1efda030f29265f39274f36d",
           "date": "2026-11-26",
-          "reviewer": "Codex with fresh-context medium correctness review and follow-up",
+          "reviewer": "Codex with fresh-context medium correctness review and final scope check",
           "note": "Status checked against the entry and its verification gate.",
           "next_action": null,
           "claim_sha256": "07e96ac3a3ac44b4e3d21f436671aa4a05b197c952bf814eaed761930a4d7afc",
@@ -677914,9 +677914,9 @@
         },
         "formalization": {
           "state": "reviewed",
-          "revision": "26ead7403acf28e7e0a3d581e2e0c45c8fe77ea1",
+          "revision": "c0afd192cc55a64b1efda030f29265f39274f36d",
           "date": "2026-11-26",
-          "reviewer": "Codex with fresh-context medium correctness review and follow-up",
+          "reviewer": "Codex with fresh-context medium correctness review and final scope check",
           "note": "No Lean artifact.",
           "next_action": null,
           "claim_sha256": "07e96ac3a3ac44b4e3d21f436671aa4a05b197c952bf814eaed761930a4d7afc",
@@ -677931,9 +677931,9 @@
         },
         "topics": {
           "state": "reviewed",
-          "revision": "26ead7403acf28e7e0a3d581e2e0c45c8fe77ea1",
+          "revision": "c0afd192cc55a64b1efda030f29265f39274f36d",
           "date": "2026-11-26",
-          "reviewer": "Codex with fresh-context medium correctness review and follow-up",
+          "reviewer": "Codex with fresh-context medium correctness review and final scope check",
           "note": "Topics checked against the entry.",
           "next_action": null,
           "claim_sha256": "07e96ac3a3ac44b4e3d21f436671aa4a05b197c952bf814eaed761930a4d7afc",
@@ -677948,9 +677948,9 @@
         },
         "significance": {
           "state": "reviewed",
-          "revision": "26ead7403acf28e7e0a3d581e2e0c45c8fe77ea1",
+          "revision": "c0afd192cc55a64b1efda030f29265f39274f36d",
           "date": "2026-11-26",
-          "reviewer": "Codex with fresh-context medium correctness review and follow-up",
+          "reviewer": "Codex with fresh-context medium correctness review and final scope check",
           "note": "Significance assessed at this checkpoint.",
           "next_action": null,
           "claim_sha256": "07e96ac3a3ac44b4e3d21f436671aa4a05b197c952bf814eaed761930a4d7afc",
@@ -677965,13 +677965,13 @@
         },
         "relationships": {
           "state": "reviewed",
-          "revision": "26ead7403acf28e7e0a3d581e2e0c45c8fe77ea1",
+          "revision": "c0afd192cc55a64b1efda030f29265f39274f36d",
           "date": "2026-11-26",
-          "reviewer": "Codex with fresh-context medium correctness review and follow-up",
-          "note": "New claim; relationships recorded.",
+          "reviewer": "Codex with fresh-context medium correctness review and final scope check",
+          "note": "New claim; relationships recorded. Subband regularity and regional regression for Gaussian CIR calibration: new relationship with thm:gaussian-subband-spatial-regularity.",
           "next_action": null,
           "claim_sha256": "07e96ac3a3ac44b4e3d21f436671aa4a05b197c952bf814eaed761930a4d7afc",
-          "value_sha256": "cfcbaa71cda11eecb786378caf68f6e5fb9f345ecd5c97d1b8784e49cec51efd",
+          "value_sha256": "7524ac68c12a41a8c55478500e78251efa8693d17813d1c3e06877c89413b4a4",
           "evidence": [
             {
               "target": "branches/cir-heston-calibration/notebook.html#entry-2026-11-26-physical-gaussian-score",
@@ -678012,9 +678012,9 @@
       "reviews": {
         "mathematical_status": {
           "state": "reviewed",
-          "revision": "26ead7403acf28e7e0a3d581e2e0c45c8fe77ea1",
+          "revision": "c0afd192cc55a64b1efda030f29265f39274f36d",
           "date": "2026-11-26",
-          "reviewer": "Codex with fresh-context medium correctness review and follow-up",
+          "reviewer": "Codex with fresh-context medium correctness review and final scope check",
           "note": "Status checked against the entry and its verification gate.",
           "next_action": null,
           "claim_sha256": "0bcb027cdbdeeaae049daa459ced6c33c06eab779461d86a10c7dad8f445586b",
@@ -678029,9 +678029,9 @@
         },
         "formalization": {
           "state": "reviewed",
-          "revision": "26ead7403acf28e7e0a3d581e2e0c45c8fe77ea1",
+          "revision": "c0afd192cc55a64b1efda030f29265f39274f36d",
           "date": "2026-11-26",
-          "reviewer": "Codex with fresh-context medium correctness review and follow-up",
+          "reviewer": "Codex with fresh-context medium correctness review and final scope check",
           "note": "No Lean artifact.",
           "next_action": null,
           "claim_sha256": "0bcb027cdbdeeaae049daa459ced6c33c06eab779461d86a10c7dad8f445586b",
@@ -678046,9 +678046,9 @@
         },
         "topics": {
           "state": "reviewed",
-          "revision": "26ead7403acf28e7e0a3d581e2e0c45c8fe77ea1",
+          "revision": "c0afd192cc55a64b1efda030f29265f39274f36d",
           "date": "2026-11-26",
-          "reviewer": "Codex with fresh-context medium correctness review and follow-up",
+          "reviewer": "Codex with fresh-context medium correctness review and final scope check",
           "note": "Topics checked against the entry.",
           "next_action": null,
           "claim_sha256": "0bcb027cdbdeeaae049daa459ced6c33c06eab779461d86a10c7dad8f445586b",
@@ -678063,9 +678063,9 @@
         },
         "significance": {
           "state": "reviewed",
-          "revision": "26ead7403acf28e7e0a3d581e2e0c45c8fe77ea1",
+          "revision": "c0afd192cc55a64b1efda030f29265f39274f36d",
           "date": "2026-11-26",
-          "reviewer": "Codex with fresh-context medium correctness review and follow-up",
+          "reviewer": "Codex with fresh-context medium correctness review and final scope check",
           "note": "Significance assessed at this checkpoint.",
           "next_action": null,
           "claim_sha256": "0bcb027cdbdeeaae049daa459ced6c33c06eab779461d86a10c7dad8f445586b",
@@ -678080,13 +678080,13 @@
         },
         "relationships": {
           "state": "reviewed",
-          "revision": "26ead7403acf28e7e0a3d581e2e0c45c8fe77ea1",
+          "revision": "c0afd192cc55a64b1efda030f29265f39274f36d",
           "date": "2026-11-26",
-          "reviewer": "Codex with fresh-context medium correctness review and follow-up",
-          "note": "New claim; relationships recorded.",
+          "reviewer": "Codex with fresh-context medium correctness review and final scope check",
+          "note": "New claim; relationships recorded. Subband regularity and regional regression for Gaussian CIR calibration: new relationship with thm:gaussian-subband-spatial-regularity.",
           "next_action": null,
           "claim_sha256": "0bcb027cdbdeeaae049daa459ced6c33c06eab779461d86a10c7dad8f445586b",
-          "value_sha256": "b10efc0d4df5ddaf8801093470547f111d884df2fae4683de85113a5899a252d",
+          "value_sha256": "f61806c8a1100da4a8c8375381613782e39c87dac391fa07621a244e40439575",
           "evidence": [
             {
               "target": "branches/cir-heston-calibration/notebook.html#entry-2026-11-26-physical-gaussian-score",
@@ -678127,9 +678127,9 @@
       "reviews": {
         "mathematical_status": {
           "state": "reviewed",
-          "revision": "26ead7403acf28e7e0a3d581e2e0c45c8fe77ea1",
+          "revision": "c0afd192cc55a64b1efda030f29265f39274f36d",
           "date": "2026-11-26",
-          "reviewer": "Codex with fresh-context medium correctness review and follow-up",
+          "reviewer": "Codex with fresh-context medium correctness review and final scope check",
           "note": "Status checked against the entry and its verification gate.",
           "next_action": null,
           "claim_sha256": "ebfee49640926a0de0933ef2383c265975a15d08ade958cb4dc10bf8000ff0e3",
@@ -678144,9 +678144,9 @@
         },
         "formalization": {
           "state": "reviewed",
-          "revision": "26ead7403acf28e7e0a3d581e2e0c45c8fe77ea1",
+          "revision": "c0afd192cc55a64b1efda030f29265f39274f36d",
           "date": "2026-11-26",
-          "reviewer": "Codex with fresh-context medium correctness review and follow-up",
+          "reviewer": "Codex with fresh-context medium correctness review and final scope check",
           "note": "No Lean artifact.",
           "next_action": null,
           "claim_sha256": "ebfee49640926a0de0933ef2383c265975a15d08ade958cb4dc10bf8000ff0e3",
@@ -678161,9 +678161,9 @@
         },
         "topics": {
           "state": "reviewed",
-          "revision": "26ead7403acf28e7e0a3d581e2e0c45c8fe77ea1",
+          "revision": "c0afd192cc55a64b1efda030f29265f39274f36d",
           "date": "2026-11-26",
-          "reviewer": "Codex with fresh-context medium correctness review and follow-up",
+          "reviewer": "Codex with fresh-context medium correctness review and final scope check",
           "note": "Topics checked against the entry.",
           "next_action": null,
           "claim_sha256": "ebfee49640926a0de0933ef2383c265975a15d08ade958cb4dc10bf8000ff0e3",
@@ -678178,9 +678178,9 @@
         },
         "significance": {
           "state": "reviewed",
-          "revision": "26ead7403acf28e7e0a3d581e2e0c45c8fe77ea1",
+          "revision": "c0afd192cc55a64b1efda030f29265f39274f36d",
           "date": "2026-11-26",
-          "reviewer": "Codex with fresh-context medium correctness review and follow-up",
+          "reviewer": "Codex with fresh-context medium correctness review and final scope check",
           "note": "Significance assessed at this checkpoint.",
           "next_action": null,
           "claim_sha256": "ebfee49640926a0de0933ef2383c265975a15d08ade958cb4dc10bf8000ff0e3",
@@ -678195,18 +678195,292 @@
         },
         "relationships": {
           "state": "reviewed",
-          "revision": "26ead7403acf28e7e0a3d581e2e0c45c8fe77ea1",
+          "revision": "c0afd192cc55a64b1efda030f29265f39274f36d",
           "date": "2026-11-26",
-          "reviewer": "Codex with fresh-context medium correctness review and follow-up",
-          "note": "New claim; relationships recorded.",
+          "reviewer": "Codex with fresh-context medium correctness review and final scope check",
+          "note": "New claim; relationships recorded. Subband regularity and regional regression for Gaussian CIR calibration: new relationship with lem:gaussian-regional-regression, thm:gaussian-subband-spatial-regularity.",
           "next_action": null,
           "claim_sha256": "ebfee49640926a0de0933ef2383c265975a15d08ade958cb4dc10bf8000ff0e3",
-          "value_sha256": "39d32321e07dc227ab6f321d9c321b726727ec96ff8dbd14d3dc565965812ff4",
+          "value_sha256": "cc4e24848f9273b7965aa8b94c815313c5cbc25ee82403d39fd7441823bd8710",
           "evidence": [
             {
               "target": "branches/cir-heston-calibration/notebook.html#entry-2026-11-26-physical-gaussian-score",
               "sha256": "53840c42e69a1d0291c6f4f914e0a0a33034c0211789ab122ca0ea8dcee7087e",
               "normalization": "notebook-article-v1"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "thm:gaussian-subband-spatial-regularity",
+      "summary": "For the prescribed Gaussian-regularized CIR equation with uniformly positive local volatility a in C_b^infinity([0,T] x R) having all derivatives bounded, deterministic x_0 in R and v_0>0, positive kappa,theta,nu and |rho|<1, put d=2 kappa theta/nu^2. Write mu_t=Law(X_t,V_t), let tau_z translate the spot coordinate by z, and set J(h)=integral_0^T E[(E[V_t|X_t+hG])^2] dt with independent standard normal G, including h=0. For every 0<xi<2d/(1+2d), uniformly over 0<b<=1 and delta>0, integral_0^T ||tau_z mu_t-mu_t||_TV dt <= C_xi min(1,(|z|/b)^xi) for all z, and 0<=J(0)-J(cb)<=C_xi c^xi for 0<c<=1. Total variation has maximum two on differences of probability measures. Along a path-convergent sequence b_n,delta_n decreasing to zero, its limit is self-consistent exactly when J_n(0)-J_n(b_n) tends to zero.",
+      "assessment": "Working proof. The reviewer checked conditional stochastic entropy, localization from the uniformly elliptic circle approximations, the accessible-zero cutoff, the strict exponent range, and the raw-energy criterion. Follow-up passed the explicit bounded-derivative assumption and the narrowed subband title. The estimates concern the raw joint one-time laws and the actual zero-width spot regression. The rates give decay for relative widths tending to zero and leave the loss at the coefficient bandwidth unresolved.",
+      "record": "[Subband regularity and regional regression for Gaussian CIR calibration](https://kbr.is-a.dev/math-research/branches/cir-heston-calibration/#entry-2026-11-26-regional-cir-compactness)",
+      "mathematical_status": "working_proof",
+      "formalization": {
+        "status": "not_started",
+        "scope": "Informal proof or computation; no Lean verification.",
+        "references": [
+          "branches/cir-heston-calibration/notebook.html#entry-2026-11-26-regional-cir-compactness",
+          "results/cir-calibration-route-review/region-estimates.html"
+        ],
+        "artifacts": []
+      },
+      "topics": [
+        "local-stochastic-volatility"
+      ],
+      "significance": {
+        "category": "route_specific",
+        "rationale": "Conditioning on the factor Brownian path preserves independent noise in the spot coordinate. An entropy estimate for this conditional spot law, together with control of small CIR variance, yields spatial regularity on scales below the coefficient bandwidth.",
+        "novelty": "not_claimed",
+        "publication_status": "not_applicable",
+        "references": [
+          "branches/cir-heston-calibration/notebook.html#entry-2026-11-26-regional-cir-compactness",
+          "results/cir-calibration-route-review/region-estimates.html"
+        ],
+        "next_action": "Determine whether the variance regression energy lost between a fixed fraction of the bandwidth and the full bandwidth vanishes along some sequence of prescribed laws."
+      },
+      "reviews": {
+        "mathematical_status": {
+          "state": "reviewed",
+          "revision": "c0afd192cc55a64b1efda030f29265f39274f36d",
+          "date": "2026-11-26",
+          "reviewer": "Codex with fresh-context medium correctness review and final scope check",
+          "note": "Status checked against the entry and its verification gate.",
+          "next_action": null,
+          "claim_sha256": "525b3418225f12b220208388a1ca8801d953bea47766be05cd870914703926fa",
+          "value_sha256": "758341548df3c608ddb89413e84e3bc8a6fa42d9577d3737bd5ec501464f7285",
+          "evidence": [
+            {
+              "target": "branches/cir-heston-calibration/notebook.html#entry-2026-11-26-regional-cir-compactness",
+              "sha256": "7d0dae7214dd9c02f9969e115d246b40202cd74c5b48438b2de254317308f7a9",
+              "normalization": "notebook-article-v1"
+            },
+            {
+              "target": "results/cir-calibration-route-review/region-estimates.html",
+              "sha256": "fe59c41dd9786d8a68afe78c2efb968a338ffb6d8f4a0047bb65e903bf3a0042"
+            }
+          ]
+        },
+        "formalization": {
+          "state": "reviewed",
+          "revision": "c0afd192cc55a64b1efda030f29265f39274f36d",
+          "date": "2026-11-26",
+          "reviewer": "Codex with fresh-context medium correctness review and final scope check",
+          "note": "No Lean artifact.",
+          "next_action": null,
+          "claim_sha256": "525b3418225f12b220208388a1ca8801d953bea47766be05cd870914703926fa",
+          "value_sha256": "b5e8de2ee9e7c6c723410e96ff2287b6e042844d97f41e29ea5341486d8ba849",
+          "evidence": [
+            {
+              "target": "branches/cir-heston-calibration/notebook.html#entry-2026-11-26-regional-cir-compactness",
+              "sha256": "7d0dae7214dd9c02f9969e115d246b40202cd74c5b48438b2de254317308f7a9",
+              "normalization": "notebook-article-v1"
+            },
+            {
+              "target": "results/cir-calibration-route-review/region-estimates.html",
+              "sha256": "fe59c41dd9786d8a68afe78c2efb968a338ffb6d8f4a0047bb65e903bf3a0042"
+            }
+          ]
+        },
+        "topics": {
+          "state": "reviewed",
+          "revision": "c0afd192cc55a64b1efda030f29265f39274f36d",
+          "date": "2026-11-26",
+          "reviewer": "Codex with fresh-context medium correctness review and final scope check",
+          "note": "Topics checked against the entry.",
+          "next_action": null,
+          "claim_sha256": "525b3418225f12b220208388a1ca8801d953bea47766be05cd870914703926fa",
+          "value_sha256": "3c261e2b8878c99f4be1e44c7ee5ba7411c478b498977d889ebdce80a0d47ee0",
+          "evidence": [
+            {
+              "target": "branches/cir-heston-calibration/notebook.html#entry-2026-11-26-regional-cir-compactness",
+              "sha256": "7d0dae7214dd9c02f9969e115d246b40202cd74c5b48438b2de254317308f7a9",
+              "normalization": "notebook-article-v1"
+            },
+            {
+              "target": "results/cir-calibration-route-review/region-estimates.html",
+              "sha256": "fe59c41dd9786d8a68afe78c2efb968a338ffb6d8f4a0047bb65e903bf3a0042"
+            }
+          ]
+        },
+        "significance": {
+          "state": "reviewed",
+          "revision": "c0afd192cc55a64b1efda030f29265f39274f36d",
+          "date": "2026-11-26",
+          "reviewer": "Codex with fresh-context medium correctness review and final scope check",
+          "note": "Significance assessed at this checkpoint.",
+          "next_action": null,
+          "claim_sha256": "525b3418225f12b220208388a1ca8801d953bea47766be05cd870914703926fa",
+          "value_sha256": "7fe0053a2e4839aac2ebf34bb3b021c41a0dc206bd6d1a2b671d93c5150d5067",
+          "evidence": [
+            {
+              "target": "branches/cir-heston-calibration/notebook.html#entry-2026-11-26-regional-cir-compactness",
+              "sha256": "7d0dae7214dd9c02f9969e115d246b40202cd74c5b48438b2de254317308f7a9",
+              "normalization": "notebook-article-v1"
+            },
+            {
+              "target": "results/cir-calibration-route-review/region-estimates.html",
+              "sha256": "fe59c41dd9786d8a68afe78c2efb968a338ffb6d8f4a0047bb65e903bf3a0042"
+            }
+          ]
+        },
+        "relationships": {
+          "state": "reviewed",
+          "revision": "c0afd192cc55a64b1efda030f29265f39274f36d",
+          "date": "2026-11-26",
+          "reviewer": "Codex with fresh-context medium correctness review and final scope check",
+          "note": "New claim; relationships recorded.",
+          "next_action": null,
+          "claim_sha256": "525b3418225f12b220208388a1ca8801d953bea47766be05cd870914703926fa",
+          "value_sha256": "689e10f00f615bd0d7845741d828297ddcecb80b0a815c09a73e2d01975507d1",
+          "evidence": [
+            {
+              "target": "branches/cir-heston-calibration/notebook.html#entry-2026-11-26-regional-cir-compactness",
+              "sha256": "7d0dae7214dd9c02f9969e115d246b40202cd74c5b48438b2de254317308f7a9",
+              "normalization": "notebook-article-v1"
+            },
+            {
+              "target": "results/cir-calibration-route-review/region-estimates.html",
+              "sha256": "fe59c41dd9786d8a68afe78c2efb968a338ffb6d8f4a0047bb65e903bf3a0042"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "lem:gaussian-regional-regression",
+      "summary": "Take 0<lambda<Lambda, R>0 and any sequence of positive b and joint laws of real X and nonnegative V with uniformly integrable V^2. With independent standard normals let Y=X+lambda b N_1, Z=Y+b sqrt(Lambda^2-lambda^2) N_2, and u(y)=E[V|Y=y]. Independently shift the grid of intervals of length Rb by S uniform on [0,Rb), write C_S(Y) for the containing cell, and put A=E Var(u(Y)|Z), Q_R=E Var(u(Y)|S,C_S(Y)). Then A tends to zero if and only if Q_R tends to zero. The equivalence holds for time-integrated quantities on a fixed finite interval when time is retained in all predictions and V^2 is uniformly integrable under normalized time and probability. For every path-convergent vanishing-parameter sequence of prescribed Gaussian CIR laws, its limit is self-consistent if and only if its integrated Q_R tends to zero for any one fixed R.",
+      "assessment": "Working proof. The reviewer checked cell minorization, common dither, the Gaussian translation likelihood, time-retained uniform integrability, and the cluster equivalence. The final review distinguished the established regional comparison from the unresolved dynamical estimate. The standardized cell width and both Gaussian observation widths have fixed positive multiples of the same b. The cell variance tests the conditional mean at the first noisy observation, weighted by the actual probability of the containing interval.",
+      "record": "[Subband regularity and regional regression for Gaussian CIR calibration](https://kbr.is-a.dev/math-research/branches/cir-heston-calibration/#entry-2026-11-26-regional-cir-compactness)",
+      "mathematical_status": "working_proof",
+      "formalization": {
+        "status": "not_started",
+        "scope": "Informal proof or computation; no Lean verification.",
+        "references": [
+          "branches/cir-heston-calibration/notebook.html#entry-2026-11-26-regional-cir-compactness",
+          "results/cir-calibration-route-review/region-estimates.html"
+        ],
+        "artifacts": []
+      },
+      "topics": [
+        "local-stochastic-volatility"
+      ],
+      "significance": {
+        "category": "route_specific",
+        "rationale": "A common-output component in the Gaussian channel controls the fluctuation of the posterior mean inside any cell. The random cell center is a uniformly perturbed observation, whose overlapping windows and a Gaussian translation likelihood bound yield the reverse implication.",
+        "novelty": "not_claimed",
+        "publication_status": "not_applicable",
+        "references": [
+          "branches/cir-heston-calibration/notebook.html#entry-2026-11-26-regional-cir-compactness",
+          "results/cir-calibration-route-review/region-estimates.html"
+        ],
+        "next_action": "Bound the within-cell regression variance on positive-time intervals by an estimate using the dynamics of the prescribed Gaussian law."
+      },
+      "reviews": {
+        "mathematical_status": {
+          "state": "reviewed",
+          "revision": "c0afd192cc55a64b1efda030f29265f39274f36d",
+          "date": "2026-11-26",
+          "reviewer": "Codex with fresh-context medium correctness review and final scope check",
+          "note": "Status checked against the entry and its verification gate.",
+          "next_action": null,
+          "claim_sha256": "30d89584b1522e65d3f06f22a17f40c0a6a8f92903a9fef47db41f9ae720cc98",
+          "value_sha256": "758341548df3c608ddb89413e84e3bc8a6fa42d9577d3737bd5ec501464f7285",
+          "evidence": [
+            {
+              "target": "branches/cir-heston-calibration/notebook.html#entry-2026-11-26-regional-cir-compactness",
+              "sha256": "7d0dae7214dd9c02f9969e115d246b40202cd74c5b48438b2de254317308f7a9",
+              "normalization": "notebook-article-v1"
+            },
+            {
+              "target": "results/cir-calibration-route-review/region-estimates.html",
+              "sha256": "fe59c41dd9786d8a68afe78c2efb968a338ffb6d8f4a0047bb65e903bf3a0042"
+            }
+          ]
+        },
+        "formalization": {
+          "state": "reviewed",
+          "revision": "c0afd192cc55a64b1efda030f29265f39274f36d",
+          "date": "2026-11-26",
+          "reviewer": "Codex with fresh-context medium correctness review and final scope check",
+          "note": "No Lean artifact.",
+          "next_action": null,
+          "claim_sha256": "30d89584b1522e65d3f06f22a17f40c0a6a8f92903a9fef47db41f9ae720cc98",
+          "value_sha256": "b5e8de2ee9e7c6c723410e96ff2287b6e042844d97f41e29ea5341486d8ba849",
+          "evidence": [
+            {
+              "target": "branches/cir-heston-calibration/notebook.html#entry-2026-11-26-regional-cir-compactness",
+              "sha256": "7d0dae7214dd9c02f9969e115d246b40202cd74c5b48438b2de254317308f7a9",
+              "normalization": "notebook-article-v1"
+            },
+            {
+              "target": "results/cir-calibration-route-review/region-estimates.html",
+              "sha256": "fe59c41dd9786d8a68afe78c2efb968a338ffb6d8f4a0047bb65e903bf3a0042"
+            }
+          ]
+        },
+        "topics": {
+          "state": "reviewed",
+          "revision": "c0afd192cc55a64b1efda030f29265f39274f36d",
+          "date": "2026-11-26",
+          "reviewer": "Codex with fresh-context medium correctness review and final scope check",
+          "note": "Topics checked against the entry.",
+          "next_action": null,
+          "claim_sha256": "30d89584b1522e65d3f06f22a17f40c0a6a8f92903a9fef47db41f9ae720cc98",
+          "value_sha256": "3c261e2b8878c99f4be1e44c7ee5ba7411c478b498977d889ebdce80a0d47ee0",
+          "evidence": [
+            {
+              "target": "branches/cir-heston-calibration/notebook.html#entry-2026-11-26-regional-cir-compactness",
+              "sha256": "7d0dae7214dd9c02f9969e115d246b40202cd74c5b48438b2de254317308f7a9",
+              "normalization": "notebook-article-v1"
+            },
+            {
+              "target": "results/cir-calibration-route-review/region-estimates.html",
+              "sha256": "fe59c41dd9786d8a68afe78c2efb968a338ffb6d8f4a0047bb65e903bf3a0042"
+            }
+          ]
+        },
+        "significance": {
+          "state": "reviewed",
+          "revision": "c0afd192cc55a64b1efda030f29265f39274f36d",
+          "date": "2026-11-26",
+          "reviewer": "Codex with fresh-context medium correctness review and final scope check",
+          "note": "Significance assessed at this checkpoint.",
+          "next_action": null,
+          "claim_sha256": "30d89584b1522e65d3f06f22a17f40c0a6a8f92903a9fef47db41f9ae720cc98",
+          "value_sha256": "85df9723bafc95ef115ac25d60ef4743431ba7fcec56dc3a549696aa293f60be",
+          "evidence": [
+            {
+              "target": "branches/cir-heston-calibration/notebook.html#entry-2026-11-26-regional-cir-compactness",
+              "sha256": "7d0dae7214dd9c02f9969e115d246b40202cd74c5b48438b2de254317308f7a9",
+              "normalization": "notebook-article-v1"
+            },
+            {
+              "target": "results/cir-calibration-route-review/region-estimates.html",
+              "sha256": "fe59c41dd9786d8a68afe78c2efb968a338ffb6d8f4a0047bb65e903bf3a0042"
+            }
+          ]
+        },
+        "relationships": {
+          "state": "reviewed",
+          "revision": "c0afd192cc55a64b1efda030f29265f39274f36d",
+          "date": "2026-11-26",
+          "reviewer": "Codex with fresh-context medium correctness review and final scope check",
+          "note": "New claim; relationships recorded.",
+          "next_action": null,
+          "claim_sha256": "30d89584b1522e65d3f06f22a17f40c0a6a8f92903a9fef47db41f9ae720cc98",
+          "value_sha256": "1f22ac672bd1ab290763a1c77cc1f0d7bf969a29a2085645a1c7113e016affbb",
+          "evidence": [
+            {
+              "target": "branches/cir-heston-calibration/notebook.html#entry-2026-11-26-regional-cir-compactness",
+              "sha256": "7d0dae7214dd9c02f9969e115d246b40202cd74c5b48438b2de254317308f7a9",
+              "normalization": "notebook-article-v1"
+            },
+            {
+              "target": "results/cir-calibration-route-review/region-estimates.html",
+              "sha256": "fe59c41dd9786d8a68afe78c2efb968a338ffb6d8f4a0047bb65e903bf3a0042"
             }
           ]
         }
@@ -1036298,6 +1036572,240 @@
         "date": "2026-11-26",
         "reviewer": "Codex with fresh-context medium correctness review and follow-up",
         "note": "The earlier strong criterion for Gaussian CIR path limits uses nested observations. The present estimate gives a quantitative comparison for arbitrary raw position and mark laws."
+      }
+    },
+    {
+      "id": "thm:gaussian-subband-spatial-regularity::depends_on::lem:gaussian-clock-energy",
+      "type": "depends_on",
+      "source": {
+        "namespace": "current",
+        "id": "thm:gaussian-subband-spatial-regularity",
+        "locator": null
+      },
+      "target": {
+        "namespace": "current",
+        "id": "lem:gaussian-clock-energy",
+        "locator": null
+      },
+      "scope": "The conditional entropy proof uses the normalized Gaussian cell estimate, strengthened by Gaussian distance moments, to control logarithmic spatial derivatives of the deterministic estimator along the observed spot.",
+      "evidence": [
+        "branches/cir-heston-calibration/notebook.html#entry-2026-11-26-regional-cir-compactness",
+        "results/cir-calibration-route-review/region-estimates.html"
+      ],
+      "review_status": "reviewed",
+      "review": {
+        "revision": "c0afd192cc55a64b1efda030f29265f39274f36d",
+        "date": "2026-11-26",
+        "reviewer": "Codex with fresh-context medium correctness review and final scope check",
+        "note": "The conditional entropy proof uses the normalized Gaussian cell estimate, strengthened by Gaussian distance moments, to control logarithmic spatial derivatives of the deterministic estimator along the observed spot."
+      }
+    },
+    {
+      "id": "thm:gaussian-subband-spatial-regularity::depends_on::lem:projected-clock-domination",
+      "type": "depends_on",
+      "source": {
+        "namespace": "current",
+        "id": "thm:gaussian-subband-spatial-regularity",
+        "locator": null
+      },
+      "target": {
+        "namespace": "current",
+        "id": "lem:projected-clock-domination",
+        "locator": null
+      },
+      "scope": "The uniform superlinear moment of the actual instantaneous variance and the CIR inverse-moment range control the derivative cost and the discarded small-variance event.",
+      "evidence": [
+        "branches/cir-heston-calibration/notebook.html#entry-2026-11-26-regional-cir-compactness",
+        "results/cir-calibration-route-review/region-estimates.html"
+      ],
+      "review_status": "reviewed",
+      "review": {
+        "revision": "c0afd192cc55a64b1efda030f29265f39274f36d",
+        "date": "2026-11-26",
+        "reviewer": "Codex with fresh-context medium correctness review and final scope check",
+        "note": "The uniform superlinear moment of the actual instantaneous variance and the CIR inverse-moment range control the derivative cost and the discarded small-variance event."
+      }
+    },
+    {
+      "id": "thm:gaussian-subband-spatial-regularity::depends_on::lem:gaussian-annulus-calibration",
+      "type": "depends_on",
+      "source": {
+        "namespace": "current",
+        "id": "thm:gaussian-subband-spatial-regularity",
+        "locator": null
+      },
+      "target": {
+        "namespace": "current",
+        "id": "lem:gaussian-annulus-calibration",
+        "locator": null
+      },
+      "scope": "The equivalence with self-consistency on a convergent path sequence combines the new zero-to-small-width energy estimate with the calibration characterization at two positive bandwidth multiples.",
+      "evidence": [
+        "branches/cir-heston-calibration/notebook.html#entry-2026-11-26-regional-cir-compactness",
+        "results/cir-calibration-route-review/region-estimates.html"
+      ],
+      "review_status": "reviewed",
+      "review": {
+        "revision": "c0afd192cc55a64b1efda030f29265f39274f36d",
+        "date": "2026-11-26",
+        "reviewer": "Codex with fresh-context medium correctness review and final scope check",
+        "note": "The equivalence with self-consistency on a convergent path sequence combines the new zero-to-small-width energy estimate with the calibration characterization at two positive bandwidth multiples."
+      }
+    },
+    {
+      "id": "thm:gaussian-subband-spatial-regularity::cites::lem:physical-gaussian-score-balance",
+      "type": "cites",
+      "source": {
+        "namespace": "current",
+        "id": "thm:gaussian-subband-spatial-regularity",
+        "locator": null
+      },
+      "target": {
+        "namespace": "current",
+        "id": "lem:physical-gaussian-score-balance",
+        "locator": null
+      },
+      "scope": "The earlier physical-time estimate applies at noisy observation widths and controls the initial time interval. The present translation estimate applies over the full horizon at a shrinking relative spatial width.",
+      "evidence": [
+        "branches/cir-heston-calibration/notebook.html#entry-2026-11-26-regional-cir-compactness",
+        "results/cir-calibration-route-review/region-estimates.html"
+      ],
+      "review_status": "reviewed",
+      "review": {
+        "revision": "c0afd192cc55a64b1efda030f29265f39274f36d",
+        "date": "2026-11-26",
+        "reviewer": "Codex with fresh-context medium correctness review and final scope check",
+        "note": "The earlier physical-time estimate applies at noisy observation widths and controls the initial time interval. The present translation estimate applies over the full horizon at a shrinking relative spatial width."
+      }
+    },
+    {
+      "id": "thm:gaussian-subband-spatial-regularity::cites::lem:raw-noisy-regression-interpolation",
+      "type": "cites",
+      "source": {
+        "namespace": "current",
+        "id": "thm:gaussian-subband-spatial-regularity",
+        "locator": null
+      },
+      "target": {
+        "namespace": "current",
+        "id": "lem:raw-noisy-regression-interpolation",
+        "locator": null
+      },
+      "scope": "The earlier interpolation samples a smoothed regression at a raw spot. The new zero-width energy uses the raw conditional mean under the prescribed Gaussian law.",
+      "evidence": [
+        "branches/cir-heston-calibration/notebook.html#entry-2026-11-26-regional-cir-compactness",
+        "results/cir-calibration-route-review/region-estimates.html"
+      ],
+      "review_status": "reviewed",
+      "review": {
+        "revision": "c0afd192cc55a64b1efda030f29265f39274f36d",
+        "date": "2026-11-26",
+        "reviewer": "Codex with fresh-context medium correctness review and final scope check",
+        "note": "The earlier interpolation samples a smoothed regression at a raw spot. The new zero-width energy uses the raw conditional mean under the prescribed Gaussian law."
+      }
+    },
+    {
+      "id": "thm:gaussian-subband-spatial-regularity::cites::lem:projected-equality-self-consistency",
+      "type": "cites",
+      "source": {
+        "namespace": "current",
+        "id": "thm:gaussian-subband-spatial-regularity",
+        "locator": null
+      },
+      "target": {
+        "namespace": "current",
+        "id": "lem:projected-equality-self-consistency",
+        "locator": null
+      },
+      "scope": "The zero-deficit criterion characterizes self-consistency of a convergent joint path sequence. The new bound controls the raw-to-small-width regression loss before the two-positive-width criterion is applied.",
+      "evidence": [
+        "branches/cir-heston-calibration/notebook.html#entry-2026-11-26-regional-cir-compactness",
+        "results/cir-calibration-route-review/region-estimates.html"
+      ],
+      "review_status": "reviewed",
+      "review": {
+        "revision": "c0afd192cc55a64b1efda030f29265f39274f36d",
+        "date": "2026-11-26",
+        "reviewer": "Codex with fresh-context medium correctness review and final scope check",
+        "note": "The zero-deficit criterion characterizes self-consistency of a convergent joint path sequence. The new bound controls the raw-to-small-width regression loss before the two-positive-width criterion is applied."
+      }
+    },
+    {
+      "id": "thm:gaussian-subband-spatial-regularity::cites::lem:gaussian-initial-bandwidth-loss",
+      "type": "cites",
+      "source": {
+        "namespace": "current",
+        "id": "thm:gaussian-subband-spatial-regularity",
+        "locator": null
+      },
+      "target": {
+        "namespace": "current",
+        "id": "lem:gaussian-initial-bandwidth-loss",
+        "locator": null
+      },
+      "scope": "The earlier initial-layer formula compares two positive observation widths on a time interval proportional to the squared bandwidth. The subband estimate here compares the raw and smoothed regression over the whole horizon.",
+      "evidence": [
+        "branches/cir-heston-calibration/notebook.html#entry-2026-11-26-regional-cir-compactness",
+        "results/cir-calibration-route-review/region-estimates.html"
+      ],
+      "review_status": "reviewed",
+      "review": {
+        "revision": "c0afd192cc55a64b1efda030f29265f39274f36d",
+        "date": "2026-11-26",
+        "reviewer": "Codex with fresh-context medium correctness review and final scope check",
+        "note": "The earlier initial-layer formula compares two positive observation widths on a time interval proportional to the squared bandwidth. The subband estimate here compares the raw and smoothed regression over the whole horizon."
+      }
+    },
+    {
+      "id": "lem:gaussian-regional-regression::depends_on::lem:gaussian-annulus-calibration",
+      "type": "depends_on",
+      "source": {
+        "namespace": "current",
+        "id": "lem:gaussian-regional-regression",
+        "locator": null
+      },
+      "target": {
+        "namespace": "current",
+        "id": "lem:gaussian-annulus-calibration",
+        "locator": null
+      },
+      "scope": "This earlier path-law criterion turns the region-to-annulus equivalence into the stated characterization of self-consistent Gaussian clusters.",
+      "evidence": [
+        "branches/cir-heston-calibration/notebook.html#entry-2026-11-26-regional-cir-compactness",
+        "results/cir-calibration-route-review/region-estimates.html"
+      ],
+      "review_status": "reviewed",
+      "review": {
+        "revision": "c0afd192cc55a64b1efda030f29265f39274f36d",
+        "date": "2026-11-26",
+        "reviewer": "Codex with fresh-context medium correctness review and final scope check",
+        "note": "This earlier path-law criterion turns the region-to-annulus equivalence into the stated characterization of self-consistent Gaussian clusters."
+      }
+    },
+    {
+      "id": "lem:gaussian-regional-regression::cites::lem:raw-noisy-regression-interpolation",
+      "type": "cites",
+      "source": {
+        "namespace": "current",
+        "id": "lem:gaussian-regional-regression",
+        "locator": null
+      },
+      "target": {
+        "namespace": "current",
+        "id": "lem:raw-noisy-regression-interpolation",
+        "locator": null
+      },
+      "scope": "Both compare regression errors at noisy queries, with the regional argument using the uniform distribution of a randomized interval center and retaining the first Gaussian perturbation of the raw spot.",
+      "evidence": [
+        "branches/cir-heston-calibration/notebook.html#entry-2026-11-26-regional-cir-compactness",
+        "results/cir-calibration-route-review/region-estimates.html"
+      ],
+      "review_status": "reviewed",
+      "review": {
+        "revision": "c0afd192cc55a64b1efda030f29265f39274f36d",
+        "date": "2026-11-26",
+        "reviewer": "Codex with fresh-context medium correctness review and final scope check",
+        "note": "Both compare regression errors at noisy queries, with the regional argument using the uniform distribution of a randomized interval center and retaining the first Gaussian perturbation of the raw spot."
       }
     }
   ],
