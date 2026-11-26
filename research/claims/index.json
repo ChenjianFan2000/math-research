@@ -677322,9 +677322,9 @@
       "reviews": {
         "mathematical_status": {
           "state": "reviewed",
-          "revision": "7c3800d9f23ae945ff9fe8a72bc1280fdf9b8b48",
+          "revision": "71f91670948d9a58e86be6725c6c0ce11ec779f3",
           "date": "2026-11-26",
-          "reviewer": "Codex with fresh-context medium correctness review",
+          "reviewer": "Codex with fresh-context medium correctness review and follow-up",
           "note": "Status checked against the entry and its verification gate.",
           "next_action": null,
           "claim_sha256": "2f0b02b8ea409d3ecb594109d5ba07d3e1863ea7c8a453e45836c9365d2183f1",
@@ -677339,9 +677339,9 @@
         },
         "formalization": {
           "state": "reviewed",
-          "revision": "7c3800d9f23ae945ff9fe8a72bc1280fdf9b8b48",
+          "revision": "71f91670948d9a58e86be6725c6c0ce11ec779f3",
           "date": "2026-11-26",
-          "reviewer": "Codex with fresh-context medium correctness review",
+          "reviewer": "Codex with fresh-context medium correctness review and follow-up",
           "note": "No Lean artifact.",
           "next_action": null,
           "claim_sha256": "2f0b02b8ea409d3ecb594109d5ba07d3e1863ea7c8a453e45836c9365d2183f1",
@@ -677356,9 +677356,9 @@
         },
         "topics": {
           "state": "reviewed",
-          "revision": "7c3800d9f23ae945ff9fe8a72bc1280fdf9b8b48",
+          "revision": "71f91670948d9a58e86be6725c6c0ce11ec779f3",
           "date": "2026-11-26",
-          "reviewer": "Codex with fresh-context medium correctness review",
+          "reviewer": "Codex with fresh-context medium correctness review and follow-up",
           "note": "Topics checked against the entry.",
           "next_action": null,
           "claim_sha256": "2f0b02b8ea409d3ecb594109d5ba07d3e1863ea7c8a453e45836c9365d2183f1",
@@ -677373,9 +677373,9 @@
         },
         "significance": {
           "state": "reviewed",
-          "revision": "7c3800d9f23ae945ff9fe8a72bc1280fdf9b8b48",
+          "revision": "71f91670948d9a58e86be6725c6c0ce11ec779f3",
           "date": "2026-11-26",
-          "reviewer": "Codex with fresh-context medium correctness review",
+          "reviewer": "Codex with fresh-context medium correctness review and follow-up",
           "note": "Significance assessed at this checkpoint.",
           "next_action": null,
           "claim_sha256": "2f0b02b8ea409d3ecb594109d5ba07d3e1863ea7c8a453e45836c9365d2183f1",
@@ -677390,17 +677390,132 @@
         },
         "relationships": {
           "state": "reviewed",
-          "revision": "7c3800d9f23ae945ff9fe8a72bc1280fdf9b8b48",
+          "revision": "71f91670948d9a58e86be6725c6c0ce11ec779f3",
           "date": "2026-11-26",
-          "reviewer": "Codex with fresh-context medium correctness review",
-          "note": "New claim; relationships recorded.",
+          "reviewer": "Codex with fresh-context medium correctness review and follow-up",
+          "note": "New claim; relationships recorded. Projected clock domination: new relationship with lem:projected-clock-domination.",
           "next_action": null,
           "claim_sha256": "2f0b02b8ea409d3ecb594109d5ba07d3e1863ea7c8a453e45836c9365d2183f1",
-          "value_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "value_sha256": "6c04a0077b5d06aa3d0aeed51dd08e9efd87e33f4ab11ae83537eb3531fe5653",
           "evidence": [
             {
               "target": "branches/cir-heston-calibration/notebook.html#entry-2026-11-26-gaussian-clock-energy",
               "sha256": "68025f47d5919636e89725688ef3e1c304bd642d614c698a9c8e27d8f1f11b26",
+              "normalization": "notebook-article-v1"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "lem:projected-clock-domination",
+      "summary": "For every joint path cluster P of the Gaussian-regularized CIR calibration equation, the spot occupation measure p(dt,dx)=dt Law_P(X_t)(dx) has a time-space density on (0,T) x R. Along the same sequence every vague subsequential limit r of dt E[(V_t/M_n(t,X_t))1_{X_t in dx}] has an L2 density, and r=alpha p with 0<alpha<=1 p-almost everywhere. The spot Fokker-Planck flux is a^2 r. The quantity E_P[integral_0^T a(t,X_t)^2 dt]+2(E_P[X_T]-x_0) equals integral a^2 d(p-r), is nonnegative and vanishes exactly when r=p.",
+      "assessment": "Working proof. A fresh-context medium reviewer checked reciprocal smoothing, localized two-copy collisions and removal of the cutoffs. A follow-up review passed inverse-moment duality, the terminal-time passage and the scalar criterion for projected calibration. Attainment of equality and joint self-consistency remain open.",
+      "record": "[Projected clock domination](https://kbr.is-a.dev/math-research/branches/cir-heston-calibration/#entry-2026-11-26-projected-clock-domination)",
+      "mathematical_status": "working_proof",
+      "formalization": {
+        "status": "not_started",
+        "scope": "Informal proof or computation; no Lean verification.",
+        "references": [
+          "branches/cir-heston-calibration/notebook.html#entry-2026-11-26-projected-clock-domination"
+        ],
+        "artifacts": []
+      },
+      "topics": [
+        "local-stochastic-volatility"
+      ],
+      "significance": {
+        "category": "route_specific",
+        "rationale": "Domination gives the sign of the projected variance discrepancy, while mutual absolute continuity ensures the limiting clock charges every set of positive spot occupation. The terminal mean and a spot occupation integral detect exactly whether a deficit remains.",
+        "novelty": "not_claimed",
+        "publication_status": "not_applicable",
+        "references": [
+          "branches/cir-heston-calibration/notebook.html#entry-2026-11-26-projected-clock-domination"
+        ],
+        "next_action": "Decide whether the positive difference p-r vanishes for a path cluster, and whether the joint generator can be identified with that cluster's conditional mean."
+      },
+      "reviews": {
+        "mathematical_status": {
+          "state": "reviewed",
+          "revision": "71f91670948d9a58e86be6725c6c0ce11ec779f3",
+          "date": "2026-11-26",
+          "reviewer": "Codex with fresh-context medium correctness review and follow-up",
+          "note": "Status checked against the entry and its verification gate.",
+          "next_action": null,
+          "claim_sha256": "09869c7fbc1615f0f2f73aa8faccc9660a02ddf6d0965c08ca6fa809c0893281",
+          "value_sha256": "758341548df3c608ddb89413e84e3bc8a6fa42d9577d3737bd5ec501464f7285",
+          "evidence": [
+            {
+              "target": "branches/cir-heston-calibration/notebook.html#entry-2026-11-26-projected-clock-domination",
+              "sha256": "7405c3ef4b41e2527311d5257d0c8623d7faf42ad9ae064664cb0e9b9f3d89fc",
+              "normalization": "notebook-article-v1"
+            }
+          ]
+        },
+        "formalization": {
+          "state": "reviewed",
+          "revision": "71f91670948d9a58e86be6725c6c0ce11ec779f3",
+          "date": "2026-11-26",
+          "reviewer": "Codex with fresh-context medium correctness review and follow-up",
+          "note": "No Lean artifact.",
+          "next_action": null,
+          "claim_sha256": "09869c7fbc1615f0f2f73aa8faccc9660a02ddf6d0965c08ca6fa809c0893281",
+          "value_sha256": "18872454fd8888603a8803b817b6d2b1b2801296a13a255ddae8e5e29ea19f90",
+          "evidence": [
+            {
+              "target": "branches/cir-heston-calibration/notebook.html#entry-2026-11-26-projected-clock-domination",
+              "sha256": "7405c3ef4b41e2527311d5257d0c8623d7faf42ad9ae064664cb0e9b9f3d89fc",
+              "normalization": "notebook-article-v1"
+            }
+          ]
+        },
+        "topics": {
+          "state": "reviewed",
+          "revision": "71f91670948d9a58e86be6725c6c0ce11ec779f3",
+          "date": "2026-11-26",
+          "reviewer": "Codex with fresh-context medium correctness review and follow-up",
+          "note": "Topics checked against the entry.",
+          "next_action": null,
+          "claim_sha256": "09869c7fbc1615f0f2f73aa8faccc9660a02ddf6d0965c08ca6fa809c0893281",
+          "value_sha256": "3c261e2b8878c99f4be1e44c7ee5ba7411c478b498977d889ebdce80a0d47ee0",
+          "evidence": [
+            {
+              "target": "branches/cir-heston-calibration/notebook.html#entry-2026-11-26-projected-clock-domination",
+              "sha256": "7405c3ef4b41e2527311d5257d0c8623d7faf42ad9ae064664cb0e9b9f3d89fc",
+              "normalization": "notebook-article-v1"
+            }
+          ]
+        },
+        "significance": {
+          "state": "reviewed",
+          "revision": "71f91670948d9a58e86be6725c6c0ce11ec779f3",
+          "date": "2026-11-26",
+          "reviewer": "Codex with fresh-context medium correctness review and follow-up",
+          "note": "Significance assessed at this checkpoint.",
+          "next_action": null,
+          "claim_sha256": "09869c7fbc1615f0f2f73aa8faccc9660a02ddf6d0965c08ca6fa809c0893281",
+          "value_sha256": "1dddb030a2ba4b898478e00b7892031948f1d1cc2fcd89aeef01d58c6c66b38b",
+          "evidence": [
+            {
+              "target": "branches/cir-heston-calibration/notebook.html#entry-2026-11-26-projected-clock-domination",
+              "sha256": "7405c3ef4b41e2527311d5257d0c8623d7faf42ad9ae064664cb0e9b9f3d89fc",
+              "normalization": "notebook-article-v1"
+            }
+          ]
+        },
+        "relationships": {
+          "state": "reviewed",
+          "revision": "71f91670948d9a58e86be6725c6c0ce11ec779f3",
+          "date": "2026-11-26",
+          "reviewer": "Codex with fresh-context medium correctness review and follow-up",
+          "note": "New claim; relationships recorded.",
+          "next_action": null,
+          "claim_sha256": "09869c7fbc1615f0f2f73aa8faccc9660a02ddf6d0965c08ca6fa809c0893281",
+          "value_sha256": "6c04a0077b5d06aa3d0aeed51dd08e9efd87e33f4ab11ae83537eb3531fe5653",
+          "evidence": [
+            {
+              "target": "branches/cir-heston-calibration/notebook.html#entry-2026-11-26-projected-clock-domination",
+              "sha256": "7405c3ef4b41e2527311d5257d0c8623d7faf42ad9ae064664cb0e9b9f3d89fc",
               "normalization": "notebook-article-v1"
             }
           ]
@@ -1034993,6 +1035108,31 @@
         "date": "2026-10-18",
         "reviewer": "Claude Code with sole fresh-context medium reviewer",
         "note": "y* >= e^19.28 >= 2e^16, for v >= 2e^16 in lem:fine-grid-leighton-shor (c)."
+      }
+    },
+    {
+      "id": "lem:projected-clock-domination::depends_on::lem:gaussian-clock-energy",
+      "type": "depends_on",
+      "source": {
+        "namespace": "current",
+        "id": "lem:projected-clock-domination",
+        "locator": null
+      },
+      "target": {
+        "namespace": "current",
+        "id": "lem:gaussian-clock-energy",
+        "locator": null
+      },
+      "scope": "The Gaussian clock energy estimate supplies the L2 density of the limiting projected normalized variance on the open time strip.",
+      "evidence": [
+        "branches/cir-heston-calibration/notebook.html#entry-2026-11-26-projected-clock-domination"
+      ],
+      "review_status": "reviewed",
+      "review": {
+        "revision": "71f91670948d9a58e86be6725c6c0ce11ec779f3",
+        "date": "2026-11-26",
+        "reviewer": "Codex with fresh-context medium correctness review and follow-up",
+        "note": "The Gaussian clock energy estimate supplies the L2 density of the limiting projected normalized variance on the open time strip."
       }
     }
   ],

@@ -1,0 +1,17 @@
+[
+  {
+    "original_path": "logs/cir-clock-domination.jsonl",
+    "archived_path": "session.jsonl.zst",
+    "sha256": "1e89419a6b117c6abf56eba59c3f575d9a91d8746685f28a3a3c28fe7c0ac5f5"
+  },
+  {
+    "original_path": "logs/cir-clock-domination.summary.json",
+    "archived_path": "summary.json",
+    "sha256": "326a9bf952961c423db6835bc0bc84101168af14583e45857d51c63631277332"
+  },
+  {
+    "original_path": "logs/cir-clock-domination-64c4fd9c5f.output.txt",
+    "archived_path": "outputs/cir-clock-domination-64c4fd9c5f.output.txt.zst",
+    "sha256": "f6972626bc96294c6ac31ac354430b0f3d5b47730c9c273427c6b92213a3881b"
+  }
+]
