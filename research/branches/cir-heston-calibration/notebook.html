@@ -6,11 +6,11 @@
 </section>
 <section id="where-we-stand">
 <h2>Where we stand</h2>
-<p>A Gaussian path cluster is a self-consistent joint weak solution exactly when its <a href="#entry-2026-11-26-projected-equality-self-consistency">scalar variance deficit vanishes</a>. Equivalently, for <a href="#entry-2026-11-26-gaussian-annulus-calibration">any fixed pair of relative Gaussian widths</a>, the mean-square difference between their nested regressions must vanish along the sequence. Attainment on some sequence and uniqueness over all original weak solutions remain open.</p>
+<p>The <a href="#entry-2026-11-26-calibrated-lattice-existence">original solution set is nonempty and weakly compact</a> for every admissible input. Gaussian coefficient substitution using each original law’s own marginals has uniformly vanishing error on this set. Whether an exact Gaussian path cluster belongs to it remains open; the <a href="#entry-2026-11-26-gaussian-annulus-calibration">two-bandwidth criterion</a> detects that membership. Uniqueness over all original weak solutions remains open.</p>
 </section>
 <section id="open-statements">
 <h2>Open statements</h2>
-<ol><li id="self-consistent-cluster">For every admissible input, some joint path cluster point of the stated Gaussian equations solves the equation with its own conditional mean. The remaining existence question is whether a parameter sequence has zero limiting loss between observations at bandwidths b and 2b. The <a href="#entry-2026-11-26-projected-equality-self-consistency">equality criterion</a> recovers both joint characteristics whenever it is zero.</li><li id="joint-law-uniqueness">For every admissible input, any two original weak solutions have identical joint laws on continuous path space. This remains open.</li></ol>
+<ol><li id="self-consistent-cluster">For every admissible input, some joint path cluster point of the stated Gaussian equations solves the equation with its own conditional mean. An original solution exists by the lattice construction. The membership question remains whether some actual Gaussian sequence has zero limiting loss between observations at bandwidths b and 2b. The <a href="#entry-2026-11-26-projected-equality-self-consistency">equality criterion</a> recovers both joint characteristics whenever it is zero.</li><li id="joint-law-uniqueness">For every admissible input, any two original weak solutions have identical joint laws on continuous path space. Their class is now known to be nonempty and weakly compact. Its cardinality remains open.</li></ol>
 </section>
 <section id="remaining-route">
 <h2>The remaining route</h2>
@@ -18,7 +18,7 @@
 </section>
 <section id="proposed-next-step">
 <h2>Proposed next step</h2>
-<p>Test whether the dynamics on space intervals of order b and time intervals of order b squared can sustain a spatially varying conditional velocity mean. Derive the fast-time velocity-marked equations and test their stationary and time-dependent solutions against the local-measure criterion.</p>
+<p>Compare a Gaussian martingale problem with coefficients evaluated on an original solution to the exact Gaussian fixed point. Derive the dependence of the comparison on b and the anchor, and test whether it controls the bandwidth loss before the first putative positive deficit.</p>
 </section>
 <section id="working-context">
 <h2>Working mathematical context</h2>
@@ -353,6 +353,266 @@ These are joint time marginals. The construction does not supply solutions of th
 <tr><td>Marked reading and review windows</td><td class="elapsed">7.08 s</td></tr>
 <tr><td>Mathematical reasoning and proof writing</td><td class="elapsed">10 min 30.84 s</td></tr>
 <tr><td>Preparation and checkpoint work</td><td class="elapsed">25 min 39.34 s</td></tr>
+</tbody></table>
+<p class="timing-note">Through final snapshot; overlapping time counted once.</p>
+</div>
+</article>
+<article id="entry-2026-11-26-calibrated-lattice-existence" data-kind="research" data-route="identify-cluster" data-obligation="self-consistent-cluster" data-goal-progress="narrowed" data-idea="fixed-marginal-entropy" data-claims="thm:calibrated-lattice-existence">
+<h3>Existence of an original calibrated CIR weak solution</h3>
+<p class="entry-meta">Working proof. An exactly calibrated lattice approximation has a subsequence whose joint path limit is an original weak solution, for every input in the question. <span data-generated="finish-turn-producer-v1">Produced by Codex (GPT-6, reasoning setting unknown).</span></p>
+<p><strong>General statement.</strong> thm:calibrated-lattice-existence proves \(\mathscr S\ne\varnothing\) for arbitrary admissible data, including an attainable CIR zero boundary. The original solution set is weakly compact. The two normalized variance rates have uniformly vanishing integrated error when the Gaussian regression is evaluated on each original law’s own one-time marginals.</p>
+<p><strong>Chosen.</strong> The fixed-marginal construction item targets the existence of an original solution. The preceding Gaussian comparison closes the conditional identification step, while actual control of the oscillation on a Gaussian sequence is open. Exact spot normalization on a lattice makes its spot density solve a known linear equation, so we can directly test whether a genuine original solution exists. This establishes a necessary part of cluster existence.</p>
+<p><strong>Owed attempt.</strong> The fixed-marginal item proposes a finite moment approximation with a positive measure. A bounded exponential tilt of a point-mass initial law stays supported at that point, so it cannot start diffusion by changing the tilt alone. The approximation below uses a positive jump generator from the initial point, preserves the exact price normalization on each occupied site and matches the CIR drift and variance before taking the limit. For the preceding <a href="#entry-2026-11-26-gaussian-annulus-calibration">Gaussian bandwidth attempt</a>, the stationary frozen equation on the real line would give a nonnegative affine flux and hence a constant flux for each nonnegative compact velocity test: its second spatial derivative is zero. Stationarity in law of a time-dependent spatial profile only gives this for its temporal mean. This calculation leaves the required proportionality at each sampled time open.</p>
+<p><strong>Shortest route.</strong> Enforce the price variance projection at every site, prove strong convergence of its scalar density, and use a marked two-copy collision identity to identify the conditional velocity measure. Use one diagonal mesh sequence for both small mesh and removal of the factor truncation.</p>
+<p><strong>Record comparison.</strong> lem:projected-equality-self-consistency assumes a Gaussian cluster with zero deficit to obtain a joint solution. lem:projected-clock-domination supplies only the one-sided projected inequality for such clusters. The auxiliary grid has exact projected equality at every mesh size. Its jump rates include the prescribed mixed covariance and its compactness proof starts from the deterministic initial law.</p>
+<p><strong>Own statements.</strong> In applying the lattice result to Gaussian cluster membership, lem:projected-clock-domination gives a nonnegative deficit for every cluster, and lem:projected-equality-self-consistency would give membership at a zero of that deficit. The lattice law satisfies the zero-deficit identity by its own spot equation. Transferring the identity to a Gaussian cluster still requires a comparison of the two dynamics.</p>
+<p><strong>New mathematics.</strong> A positive two-dimensional jump stencil achieves exact spot calibration and the prescribed factor characteristics at every mesh state. A diagonal lattice collision formula and the common strongly convergent scalar densities give convergence of the sampled conditional means without an inverse first moment assumption.</p>
+<p><strong>Goal progress.</strong> Narrowed by thm:calibrated-lattice-existence. <strong>Removed part.</strong> The original weak solution set is nonempty for every allowed input. <strong>Remaining part.</strong> Show that some original law is a cluster of the specific Gaussian equations, and show uniqueness among all original weak solutions.</p>
+<p><strong>Hypotheses, each with its step.</strong> The bounded smooth strictly positive \(a\) controls the scalar mesh energy and defines the normalized marked collision tests. Strict \(|\rho|<1\) leaves a positive factor variance after rounding the slope of a joint jump. The positive CIR parameters and initial variance identify the nonnegative limiting factor and ensure zero has zero occupation time. Deterministic initial conditions are used on both grids. The lattice existence argument is independent of any tightness assumption for the Gaussian regularizations.</p>
+<p><strong>Degenerate cases.</strong> At \(\rho=0\) each joint jump uses slope zero. As \(|\rho|\) approaches one, the factor mesh is chosen finer using its positive residual variance. Factors on the auxiliary grid may be negative; the limiting CIR path is nonnegative. Empty price sites contribute zero to every rate-weighted mass. Neither a uniform lower bound nor spatial regularity of the limiting regression is imposed.</p>
+<p><strong>Nonvacuity.</strong> For \(T=a=v_0=\kappa=\theta=1,\ x_0=0\), apply the construction at \((\nu,\rho)=(1,0)\) and \((2,1/2)\). The second input has CIR shape \(1/2\), an accessible zero boundary and a nonzero shared noise. <strong>Plainest bound.</strong> For each input lem:projected-equality-self-consistency would produce an original solution given a zero-deficit Gaussian cluster. Its premise is open in these examples. The auxiliary mesh supplies a solution on both.</p>
+<p><strong>Baseline.</strong> Independent paths of the scalar local-volatility diffusion and the CIR factor have the prescribed scalar marginals, but at positive time the velocity is random and independent of the spot so the actual spot variance \(a^2\) does not equal \(a^2 V/E V_t\). <strong>Composed.</strong> lem:projected-equality-self-consistency classifies each Gaussian limit separately; lem:projected-clock-domination bounds each such projected clock from above. Together they leave open whether even one such cluster has zero deficit. The lattice proof constructs an original law independently of that equality premise.</p>
+<h4>Statement and proof</h4>
+<p><strong>Statement.</strong> For the full parameter range in the question there exists a continuous nonexplosive weak solution of the original equation, in the class \(\mathscr S\) specified there. The set of all these laws is weakly compact. Uniformly over this set the Gaussian substitution made using each law’s own marginals converges in occupation \(L^1\) in both joint variance rates. The construction below supplies no Gaussian-path membership or uniqueness assertion.</p>
+<p><strong>Bounded coefficients and the joint lattice.</strong> Fix an integer \(k\ge2\). On the whole real factor axis use
+\[
+ F(y)=(y\vee k^{-1})\wedge k,\qquad
+ \beta(y)=\kappa(\theta-\operatorname{clip}(y,-k,k)),\qquad
+ \sigma(y)=\nu\sqrt{F(y)} .
+\]
+All three functions are bounded and Lipschitz, and \(F,\sigma\) are bounded away from zero. At a site \(x_j=x_0+jh\) let \(\mu_j\) be the finite factor measure of the particles there, \(p_j^{\rm mass}=\mu_j(1)\), and \(m_j=\mu_j(F)/p_j^{\rm mass}\) if this mass is positive. Set \(m_j=F(v_0)\) at an empty site. Write
+\[
+ A=a(t,x_j)^2 F(y)/m_j,\qquad l=\rho\sigma(y)/\sqrt A .
+\]
+Here \(0&lt;A_0\le A\le A_1\) uniformly at fixed \(k\); for example \(A_0=\underline a^2/k^2,\ A_1=\overline a^2 k^2\). Choose \(s_0>0\) so that \(A_1s_0^2/4\le (1-\rho^2)\inf_y\sigma(y)^2/2\). Take finitely many consecutive slopes \(s_i=i s_0\) covering the full range of \(l\), including an extra slope on each side. Let \(w_i(l)\) be the linear interpolation weights on the two slopes bracketing \(l\), with unit weight on a mesh point when \(l\) equals it. These weights are Lipschitz. Their mean is \(l\) and their variance is at most \(s_0^2/4\).</p>
+
+<p>On \((x_0+h\mathbb Z)\times(v_0+h s_0\mathbb Z)\), make the jump \((x_j,y)\mapsto(x_j\pm h,y\pm h s_i)\), using the same sign in both coordinates, at rate
+\[
+ \frac{A}{2h^2}(1\mp h/2)w_i(l).
+\]
+Also make the jumps \((x_j,y)\mapsto(x_j,y\pm h s_0)\) at rates
+\[
+ \frac{D}{2h^2s_0^2}\ \pm\ \frac{\beta'}{2h s_0},
+ \qquad D=\sigma(y)^2-A\sum_i w_i(l)s_i^2,\qquad
+ \beta'=\beta(y)+Al/2 .
+\]
+The choice of \(s_0\) gives \(D\ge (1-\rho^2)\inf\sigma^2/2>0\), and \(\beta'\) is bounded. Choose \(0&lt;h&lt;1\) with \(h s_0\sup|\beta'|\le\inf D\). All rates are nonnegative. Direct summation of displacements and their products against these rates gives the drift vector \((-A/2,\beta)\) and the instantaneous predictable covariance matrix
+\[
+ \begin{pmatrix} A & A l\\ A l & \sigma^2\end{pmatrix},
+ \qquad A l=\rho\sigma\sqrt A .
+\]
+The jump sizes are bounded by \(C_k h\), and the rates by \(C_k/h^2\) in total. In a diagonal construction choose the mesh \(h_k\downarrow0\) still smaller so that the largest jump in either coordinate is at most \(1/k\), the departure rates stay nonnegative, and any specified fixed-\(k\) Taylor error bound is met. In particular, for smooth compactly supported joint tests the second-order generator with these coefficients has Taylor error at most \(C_{k,\phi}h\), uniformly over states, times and admissible \(m_j\).</p>
+
+<p><strong>Law of the lattice process.</strong> For fixed \(k,h\), each jump rate \(\lambda_j(t,y,m)\) above is bounded and Lipschitz in \(m\in[k^{-1},k]\), uniformly in \(t,j,y\). The map on nonnegative site measures \(\mu\mapsto\lambda_j(t,\cdot,m(\mu))\mu\) is therefore globally Lipschitz in total variation. Indeed, for \(\mu(1)\ge\eta(1)>0\),
+\[
+ \eta(1)|m(\mu)-m(\eta)|
+ \le 2\|F\|_\infty\|\mu-\eta\|_{\rm TV};
+\]
+zero mass is handled by the rate bound. Splitting the difference of the two rate measures proves the assertion. Translating each such measure by its fixed lattice displacement preserves its norm. Summation over sites and over the finite stencil gives a globally Lipschitz master-equation vector field \(G_t\) on the positive cone of \(\ell^1\) for the joint lattice. Take \(C\) at least the uniform total departure rate. Then \(H_t(\mu)=G_t(\mu)+C\mu\) is positive and the integral map
+\[
+ \mu_t=e^{-Ct}\delta_{(x_0,v_0)}
+       +\int_0^t e^{-C(t-s)}H_s(\mu_s)\,ds
+\]
+preserves the positive cone. On sufficiently short intervals it is a contraction in the supremum total-variation norm; restarting gives a nonnegative solution on \([0,T]\). The incoming and outgoing rates cancel in the total mass, which is one. Freeze the resulting \(m_j(t)\) in the rates and thin a rate-\(C\) Poisson process to construct a nonexplosive time-dependent Markov chain. Its linear master equation has a unique \(\ell^1\) solution by the bounded rate estimate. Its time marginals are exactly \(\mu_t\).</p>
+
+<p><strong>The scalar density on the mesh.</strong> Let \(P_j(t)=\mu_{j,t}(1)/h\) and \(B_j(t)=a(t,x_j)^2\). Since \(\mu_j(A)=B_j\mu_j(1)\) also at empty sites, summing the master equation over the factor gives
+\[
+ \dot P=\tfrac12\Delta_h(BP)+\tfrac12 D_h^0(BP),\qquad
+ P_j(0)=h^{-1}\mathbf1_{\{j=0\}} .
+\]
+Here \(D_h^+ z_j=(z_{j+1}-z_j)/h\), \(D_h^0z_j=(z_{j+1}-z_{j-1})/(2h)\), and \(\Delta_h z_j=(z_{j+1}-2z_j+z_{j-1})/h^2\). Use the norms for counting measure with weight \(h\), written \(\|\cdot\|_{r,h}\). Multiplication by \(P\) and summation by parts give
+\[
+ \frac{d}{dt}\|P\|_{2,h}^2
+ \le -c\|D_h^+P\|_{2,h}^2+C\|P\|_{2,h}^2 .
+\]
+Indeed \(D_h^+(BP)_j=B_{j+1}D_h^+P_j+P_jD_h^+B_j\), \(B\ge\underline a^2\), and \(\|D_h^+B\|_\infty\) is uniformly bounded. The centered first difference is skew-adjoint and \(\|D_h^0P\|_{2,h}\le\|D_h^+P\|_{2,h}\), so its contribution has the same lower-order bound after Young's inequality. These identities on the infinite lattice hold by \(\ell^2\) summation by parts at each fixed \(h\).</p>
+
+<p>The mesh Nash inequality
+\[
+ \|z\|_{2,h}^{6}\le C\|z\|_{1,h}^{4}\|D_h^+z\|_{2,h}^{2}
+\]
+has a constant independent of \(h\). The continuous piecewise affine interpolant has squared \(L^2\) norm at least \(\|z\|_{2,h}^2/3\), \(L^1\) norm at most \(\|z\|_{1,h}\), and squared derivative norm exactly \(\|D_h^+z\|_{2,h}^2\). The one-dimensional continuous inequality follows by splitting the Fourier integral of the squared modulus at frequency \(L\) into bounds \(C L\|z_{\rm aff}\|_1^2\) and \(L^{-2}\|\partial_x z_{\rm aff}\|_2^2\), then optimizing. Since \(\|P\|_{1,h}=1\), \(Y=\|P\|_{2,h}^2\) satisfies \(Y'\le C Y-cY^3\). Integrating the inequality for \((e^{-Ct}Y)^{-2}\) shows \(\|P(t)\|_{2,h}^2\le C_T t^{-1/2}\). Integrating the energy estimate on \([\tau,T]\) gives a uniform bound on \(\int_\tau^T\|D_h^+ P(t)\|_{2,h}^2dt\) for every \(\tau>0\).</p>
+
+<p>Extend \(P\) as a piecewise constant density \(P_h(t,x)=P_j(t)\) on \([x_j,x_{j+1})\). In the dual of the discrete norm \(\|z\|_{1,2,h}^2=\|z\|_{2,h}^2+\|D_h^+z\|_{2,h}^2\), summation by parts in the scalar equation gives \(\|\dot P\|_{-1,h}\le C(\|P\|_{2,h}+\|D_h^+P\|_{2,h})\). Thus
+\[
+ \int_\tau^{T-s}\|P(t+s)-P(t)\|_{-1,h}^2dt\le C_\tau s^2 .
+\]
+Testing this dual norm against the same difference in the discrete \(\|\cdot\|_{1,2,h}\) norm and using Cauchy–Schwarz in time gives \(\int_\tau^{T-s}\|P(t+s)-P(t)\|_{2,h}^2dt\le C_\tau s\). For a space shift \(r\), summing adjacent differences over its integer number of mesh steps and using the exact squared norm \(dh\|D_h^+P\|_{2,h}^2\) for the residual shift \(0\le d&lt;h\) gives
+\[
+ \int_\tau^T \|P_h(t,\cdot+r)-P_h(t,\cdot)\|_2^2dt
+ \le C_\tau(r^2+h|r|).
+\]
+The two translation bounds give strong \(L^2_{\rm loc}\) precompactness on the open time strip by the Fréchet–Kolmogorov criterion, applied with compactly supported cutoffs.</p>
+
+<p>For identification take a separate scalar chain with the up and down rates \(B_j(1\mp h/2)/(2h^2)\). Its forward equation is the displayed scalar equation, so its time marginals have masses \(hP_j\) by uniqueness of this bounded-rate linear equation at fixed mesh. Its drift is \(-B_j/2\), its variance rate is \(B_j\), and its jumps have size \(h\). The bounded coefficients give tightness by the stopped-increment martingale estimate and give continuous subsequential limits. Taylor expansion on smooth compactly supported tests identifies each path limit with the one-dimensional martingale problem for drift \(-a^2/2\) and diffusion coefficient \(a\). This problem is well posed by the bounded spatial derivatives and strict positivity of \(a\). Replacing a lattice atom by its uniform cell changes a compact smooth occupation test by at most \(h\) times its spatial Lipschitz constant. Thus all strong local density limits coincide almost everywhere with the density \(p(t,x)\) of the scalar local-volatility diffusion started at \(x_0\), and \(P_h\to p\) strongly in \(L^2_{\rm loc}\) there. This use of the separate chain identifies the one-time spot marginals of the joint chain.</p>
+
+<p><strong>Removal of the factor truncation on a single diagonal.</strong>
+Choose the admissible spot mesh \(h_k\downarrow0\) in the lattice construction so that every jump in either coordinate has size at most \(1/k\). Write \(Y^k\) for the factor, \(Z_k=F_k(Y^k)\), \(m_k(t,X^k_t)=E[Z_k(t)\mid X^k_t]\), and \(R_k=Z_k/m_k(t,X^k_t)\). All estimates concerning occupation use \(dt\,dP_k\). The predictable characteristics use the left limits, which give the same occupation integrals. In the full joint filtration the factor drift is \(\beta_k(Y^k)\) and its predictable quadratic variation rate is \(c_k(Y^k)^2=\nu^2 F_k(Y^k)\). These identities hold even when its individual jump rates depend on the spot.</p>
+
+<p>For every \(q&gt;0\),
+\[
+ \sup_k E\sup_{t\le T}(1+|Y^k_t|)^q&lt;\infty .
+\]
+Indeed, \(|\beta_k(y)|\le\kappa(\theta+|y|)\) and \(c_k(y)^2\le\nu^2(1+|y|)\). For an even integer \(d&gt;\max(q,2)\), Taylor's formula for \(H(y)=(1+y^2)^{d/2}\) on each jump of size at most one bounds the joint generator on this one-coordinate test by \(C_d H(y)\), uniformly in \(k,x,t\). The localized nonnegative process \(e^{-C_dt}H(Y^k_t)\) is a local supermartingale and therefore a supermartingale after removing localization by Fatou. Stopping at first exit from \([-L,L]\) gives an exit probability at most \(C_{d,T}(1+L)^{-d}\). Integrating this tail proves the assertion. The same bounds give uniform integrability of \(\beta_k(Y^k)\), \(c_k(Y^k)^2\) and every fixed positive power of \(Z_k\) on the occupation spaces.</p>
+
+<p>The stopped drift increments of the factor over time intervals of length at most \(\ell\) have expected absolute value bounded by \(C\ell\). For its martingale part the expected squared increment is bounded by \(C\ell\), by the predictable bracket and the preceding supremum moments. Aldous' criterion gives tightness in the Skorokhod space, and the vanishing jumps make every limit continuous. For a compactly supported smooth factor test the jump generator differs from \(\beta_k f'+c_k^2 f''/2\) by at most \(C_f c_k^2/k\). Its expected integrated error tends to zero. On compact sets the limiting coefficients on the whole real line are \(\kappa(\theta-y)\) and \(\nu^2 y^+\). The moment bounds and the martingale identities against bounded continuous past tests identify every factor limit with this one-dimensional martingale problem. Its SDE has pathwise uniqueness by the one-dimensional Yamada–Watanabe criterion, since the drift is Lipschitz and \(|\sqrt{y^+}-\sqrt{z^+}|^2\le |y-z|\). The nonnegative CIR solution from \(v_0\) solves the same equation on the real line, so weak uniqueness identifies the entire limiting factor path law, including its behaviour upon hitting zero. For \(t&gt;0\), its Laplace transform is
+\[
+ (1+d_t\lambda)^{-\alpha}
+ \exp\!\left(-\frac{v_0e^{-\kappa t}\lambda}{1+d_t\lambda}\right),
+ \qquad d_t=\frac{\nu^2(1-e^{-\kappa t})}{2\kappa},\qquad
+ \alpha=\frac{2\kappa\theta}{\nu^2}.
+\]
+As \(\lambda\to\infty\) this tends to zero for every \(\alpha&gt;0\). Consequently \(V&gt;0\) almost everywhere in time and probability also in the accessible-boundary range. On a Skorokhod coupling \(Y^k\to V\) uniformly along a convergent subsequence; then \(F_k(Y^k)\to V\) uniformly as well, by local uniform convergence \(F_k(y)\to y^+\). In particular
+\[
+ \lim_{\eta\downarrow0}\limsup_{k\to\infty}
+ E\int_0^T{\bf1}_{\{Z_k(t)&lt;\eta\}}\,dt=0.
+\]</p>
+
+<p><strong>Uniform integrability of the clock.</strong>
+For \(0&lt;\eta&lt;1\), exact calibration gives
+\[
+ E[R_k{\bf1}_{\{m_k&lt;\eta\}}]=P_k(m_k&lt;\eta)
+ \le P_k(Z_k&lt;\sqrt\eta)+\sqrt\eta
+\]
+at each time. The last bound follows by conditional Markov inequality on \(\{m_k&lt;\eta\}\). On \(\{m_k\ge\eta,\ R_k&gt;L\}\) one has
+\[
+ R_k\le\eta^{-1}Z_k{\bf1}_{\{Z_k&gt;L\eta\}}.
+\]
+Integrate in time, first let \(L\to\infty\) for fixed \(\eta\), then let \(\eta\downarrow0\). The lower-tail and positive-moment bounds give uniform integrability of \(R_k\), with any finitely many early indices included since each fixed truncation has bounded clock. Also \(E[R_k\mid X^k_t]=1\) and \(E[m_k^d]\le E[Z_k^d]\) for \(d\ge1\). These estimates prove tightness of the regression marks away from zero in spot occupation and furnish the moment tails of their numerators. The mixed rate is bounded in absolute value by \(\overline a (c_k^2+R_k)/2\), so it too is uniformly integrable. In particular the velocity factors in the marked clock give asymptotically zero mass to \(Y^k\) near or below zero or above a growing upper cutoff: apply uniform integrability of \(R_k\) to the factor occupation probabilities from the CIR limit and the supremum moment bound. Bounded multipliers and passage to two independent copies preserve the uniform absolute continuity of these integrals. This permits removal of small-probability strips for lower-order terms in the collision tests. The leading collision product uses the separate lattice collision identity.</p>
+
+<p>The spot has drift \(-a^2R_k/2\), predictable quadratic variation rate \(a^2R_k\), and jumps of size at most \(1/k\). For every stopping time \(\tau_k\le T\) and \(\ell&gt;0\),
+\[
+ E\int_{\tau_k}^{(\tau_k+\ell)\wedge T}R_k\,dt
+ \le L\ell+E\int_0^T R_k{\bf1}_{\{R_k&gt;L\}}\,dt .
+\]
+This tends to zero uniformly as \(\ell\downarrow0\), taking \(L\) large first. It bounds the stopped drift increments in mean and the martingale increments in mean square up to fixed constants. The total variation of the spot drift and the expected terminal bracket are bounded in mean by \(\overline a^2T/2\) and \(\overline a^2T\) respectively, giving compact containment by Markov's and Doob's inequalities. Together with the factor bounds this proves joint tightness with continuous limits. For any \(C_c^3(\mathbb R^2)\) test, the expected integrated error of the joint second-order Taylor approximation is \(O(k^{-1})\): bound its pointwise remainder by \(C_f k^{-1}(a^2R_k+c_k^2)\) using the maximum jump size and the sum of the two diagonal quadratic rates.</p>
+
+<p><strong>Marked collisions on the lattice diagonal.</strong> Write \(h=h_k\), \(x_i=ih+x_0\),
+\(\mu_{k,t}=\mathcal L(X_t^k,Y_t^k)\), and \(\gamma_{k,t}=R_k\mu_{k,t}\), where \(a^2R_k=A_k\)
+is the instantaneous spot variance. Denote the marked site masses divided by \(h\) by
+\(p_{k,f}(t,i)=h^{-1}\int f(y)\mu_{k,t}(\{x_i\},dy)\) and \(r_{k,f}(t,i)\) defined with
+\(\gamma_{k,t}\). Exact calibration gives \(|p_{k,f}|,|r_{k,f}|\le\|f\|_\infty p_{k,1}\)
+on interior sites. Along the chosen path subsequence let \(\mu_t\) be the limiting time
+marginals and \(\gamma(dt,dx,dy)\) a weak limit of \(dt\,\gamma_{k,t}\). Write \(p_f,r_f\)
+for the densities of their projections with mark \(f\), with time measure \(dt\) in both.
+The scalar projections are \(p(t,x)\,dt\,dx\), so \(|p_f|,|r_f|\le\|f\|_\infty p\).
+For \(f,g\in C_c^\infty((0,\infty))\), also allowing the constant mark \(1\), and real
+\(\phi\in C_c^\infty((0,T)\times\mathbb R)\), we claim
+\[
+ \lim_{k\to\infty}\int_0^T h\sum_i\phi(t,x_i)
+ [r_{k,f}(t,i)p_{k,g}(t,i)+p_{k,f}(t,i)r_{k,g}(t,i)]\,dt
+ =\int\phi(r_f p_g+p_f r_g)\,dt\,dx .
+\]
+Piecewise constant interpolation gives the same limit because the local squared integrals of
+\(p_{k,1}\) are bounded by its strong local \(L^2\) convergence. The test fixes a positive
+distance from time zero.</p>
+
+<p>Use two independent copies, primes for the second, and set \(D=X-X'\).
+Choose a smooth compactly supported spatial cutoff \(\chi=1\) on a neighborhood of
+the spatial support of \(\phi\). Put
+\[
+ H=\chi(X)\chi(X')(\phi/a^2)(t,(X+X')/2)f(Y)g(Y'),\qquad
+ B_e(d)=|d|-(K_e*|\cdot|)(d).
+\]
+The lattice generator needs only the values of \(B_e\) at multiples of \(h\).
+With \(\Delta_h\) the centered second difference divided by \(h^2\) and
+\(\ell_h(z)=(h-|z|)_+/h^2\), we have exactly
+\[
+ \tfrac12\Delta_h B_e(d)=h^{-1}\mathbf1_{\{d=0\}}-(\ell_h*K_e)(d).
+\]
+Each stock jump moves one copy by \(+h\) or \(-h\). Independent continuous-time clocks
+give zero probability of both copies jumping together. Thus the second-difference term in
+the generator applied to \(H B_e(D)\) is \(H(A_k+A_k')\Delta_h B_e(D)/2\).
+The centered first difference is multiplied by \(H\) times the difference of the two spot
+drifts. The remaining terms are \(B_e(\partial_t+L_k)H\) and the sum of
+\(\Delta H\,\Delta B_e\) times the jump rates of the two-copy chain. This last sum includes
+the simultaneous spot and factor movements within each copy.</p>
+
+<p>Here \(\|B_e\|_\infty\le e\,E|G|\) for standard normal \(G\). Its difference quotients
+over a spot step have magnitude at most \(2\), and on \(|D|>u+h\) at most
+\(2P(|G|\ge u/e)\). Write \(b_k^Y,c_k^2\) for the factor drift and instantaneous
+quadratic variation rate. Taylor's formula for \(H\) bounds
+\(|(\partial_t+L_k)H|\) by a constant times
+\[
+ Z_k=1+A_k+A_k'+|b_k^Y|+|b_k^{Y\prime}|+c_k^2+(c_k')^2 .
+\]
+Cauchy–Schwarz in the jump rates bounds the absolute product-jump sum by \(C Z_k\)
+times the same bound on the difference quotients. Indeed the sum of the squared
+\(\Delta H\) times the rates is at most \(C(A_k+A_k'+c_k^2+(c_k')^2)\), while the squared
+spot displacements have total rate \(A_k+A_k'\). The preceding clock uniform integrability,
+linear growth and factor moment estimates give uniform integrability of \(Z_k\) under the
+two-copy law times \(dt\). On the compact spatial region needed by \(H\) and its increments,
+the integrated probability of \(|D|\le u+h\) tends to zero in the successive upper limits
+\(k\to\infty,\ u\downarrow0\). Indeed the independent-copy paths converge to independent
+continuous paths, and for almost every positive time their common spot marginal has density
+\(p\). The cutoffs may be enlarged by \(h\) to include a jump into their support.
+Together these estimates, first at fixed \(u\) and then with \(u\downarrow0\), give
+\[
+ \lim_{e\downarrow0}\limsup_{k\to\infty}
+ \left|E\int H(A_k+A_k')
+ [h^{-1}\mathbf1_{\{D=0\}}-(\ell_h*K_e)(D)]\,dt\right|=0 .
+\]
+Dynkin's endpoint terms vanish by the time support of \(\phi\). All generator bounds use
+only drift and quadratic variation rates, so they hold on the simultaneous
+\(k\to\infty,\ h_k\to0\) diagonal.</p>
+
+<p>At \(D=0\), independence gives precisely the lattice sum in the claim.
+At fixed \(e>0\), \(\ell_h*K_e\to K_e\) uniformly. Integrate the bounded smooth tests
+in one copy against its occupation law, then in the other against its marked clock.
+The first integration converges uniformly in the time and spot arguments by a path coupling
+with uniform convergence to the continuous limit and the bounded Lipschitz tests at fixed
+\(e\). The second integration converges by weak marked-clock convergence. Its total mass is
+uniformly bounded by calibration. The two limiting pairings consequently have kernels
+\(K_e(x-x')\chi(x)\chi(x')(\phi/a^2)(t,(x+x')/2)\), multiplying respectively
+\(a^2(t,x)r_f(t,x)p_g(t,x')\) and \(a^2(t,x')p_f(t,x)r_g(t,x')\).
+On this compact positive-time cylinder all four marked densities are bounded in absolute
+value by a constant times the smooth density \(p\).
+The Gaussian approximate identity in \(L^2\) therefore gives the asserted diagonal integrals
+as \(e\downarrow0\). Moving a smooth spatial test to the diagonal costs \(O(e)\) there
+by the Gaussian first absolute moment. Compact cutoffs exclude any remote endpoint masses
+at finite truncation. The argument permits \(f\) and \(g\) to have either sign.</p>
+
+<h4>Identification of the sampled conditional velocity law</h4>
+<p>Interpolate the spot by spreading each site uniformly on its cell. Write \(p_k(t,x)\) for the resulting density and \(\Pi_k(t,x,dy)\) for the cellwise ordinary conditional probability of the factor. Define \(m_k=\Pi_k(F_k)\) and \(W_k=F_k\Pi_k/m_k\); both \(\Pi_k,W_k\) are probabilities. Use arbitrary consistent values on empty cells. The reconstructed ordinary and clock measures are \(p_k\Pi_k\,dt\,dx,\ p_k W_k\,dt\,dx\). Their weak limits are \(\mu,\gamma\), as spreading moves the spot by at most \(h_k\). The clock family is tight in factor and spot by the uniform integrability of \(R_k\) and ordinary tightness. Its limits are absolutely continuous with respect to the ordinary limit: truncating \(R_k\) at \(L\) bounds its integral against a continuous test \(0\le f\le1\) by \(L\int f\,d\mu_k\) plus the uniform tail, and then one uses regularity of finite measures. Thus both limits give full mass to finite positive velocities. Both project to \(p\,dt\,dx\) by exact calibration. Write \(\mu=p\pi\,dt\,dx,\ \gamma=p\omega\,dt\,dx\) for their velocity disintegrations.</p>
+<p>On any compact interior time-space rectangle take a Young limit of \((\Pi_k,W_k,m_k)\) under Lebesgue measure. For clarity take the two probabilities on the compactified real line and \(m_k\) in \([0,\infty]\); extract a weak limit of base times marks and disintegrate over the base, then diagonalize over rectangles. For bounded continuous functions of the marks, base tests extend by \(L^1\) approximation from continuous to bounded measurable functions, since the base measure stays fixed. Write \(E\) for the expectation under the resulting kernel at a base point, and \(\Pi,W,M\) for its marks. Strong local \(L^2\) convergence permits replacement of \(p_k,p_k^2\) by \(p,p^2\) in all these bounded-mark tests, and truncation of the fixed base weights extends the passage to the integrable weights \(p,p^2\). On \(\{p>0\}\) we thus have \(E\Pi=\pi,\ EW=\omega\). Both random probabilities have no endpoint mass or nonpositive velocity mass almost surely. Also \(0<M<\infty\) and \(EM<\infty\) there: against \(p_k\,dt\,dx\), the \(m_k\) have a uniform second-moment bound by conditional Jensen and their probabilities below \(\eta\) vanish as \(\eta\downarrow0\) by the preceding small-mean estimate. Pass bounded continuous truncations at zero and infinity. For each \(f\in C_c^\infty((0,\infty))\), the identity \(\Pi_k(F_k f)=m_k W_k(f)\) passes to \(\Pi(vf)=M W(f)\). Indeed \(F_k f\to vf\) uniformly, and the product is continuous in the marks wherever \(M\) is finite; alternatively truncate \(m_k\) first. A countable determining family gives the measure identity simultaneously.</p>
+<p>On this base set write \(y=1/v\) and use the same letters for measures expressed in \(y\). We have \(\Pi=M y W\). The marked collision convergence, strong \(p_k^2\to p^2\) locally in \(L^1\), and countably many product tests give
+\[
+ E[\Pi(dy)W(dz)+W(dy)\Pi(dz)]=\pi(dy)\omega(dz)+\omega(dy)\pi(dz).
+\]
+All identities are at almost every base point with \(p>0\). Let \(c=dE[MW]/d\omega\), which exists since \(\omega=EW\) and \(EM<\infty\). Then \(\pi(dy)=yc(y)\omega(dy)\) and
+\[
+ (y+z) E[M W(dy)W(dz)]
+  =(yc(y)+zc(z))\,\omega(dy)\omega(dz).
+\]
+Divide by \(y+z\) and integrate in \(z\). This gives \(\int z(c(y)-c(z))/(y+z)\,\omega(dz)=0\). Multiply by \(y H(c(y))\), with \(H(t)=t/(1+t)\), integrate in \(y\), and symmetrize. Absolute integrability follows from \(yz/(y+z)\le\min(y,z)\) and \(\int y c(y)\,d\omega=1\). The resulting integrand is \(yz(c(y)-c(z))(H(c(y))-H(c(z)))/(2(y+z))\). Its integral is zero, and strict monotonicity forces \(c=c_0\) \(\omega\)-almost surely. Now \(E[M W\otimes W]=c_0\,\omega\otimes\omega\), \(E[MW]=c_0\omega\), and \(EM=c_0\). For each bounded continuous \(f\), \(E[M(W(f)-\omega(f))^2]=0\). Positivity gives \(W=\omega\) almost surely using a countable family. Since \(\Pi\) has mass one and \(\Pi=M y\omega\), it follows that \(M=(\int y\,d\omega)^{-1}\) almost surely and \(\Pi=\pi\). In velocity coordinates \(M=m(t,x)=\int v\,\pi(t,x,dv)\). This algebra is the symmetric-product argument used in the earlier Gaussian equality criterion; here exact normalization and strong scalar mesh convergence justify it in the lattice limit.</p>
+<p>In particular the local Young distribution of the regression under \(p\,dt\,dx\) is concentrated at the deterministic \(m(t,x)\). Thus \(m_k\to m\) in measure for that weight along the extraction. Explicitly use the bounded continuous metric on \([0,\infty]\) and approximate \(m\) there by simple base functions; testing the metric distance to the approximants proves convergence in probability, which gives ordinary convergence in probability since \(m\) is finite almost everywhere for the weight. The same holds locally with \(p_k\) in place of \(p\) by local \(L^1\) convergence. To evaluate on actual paths, take a Skorokhod coupling of the chains converging uniformly to the continuous limit and a separate uniform time. Move the sampled spot by an independent uniform displacement in its own cell. The displaced spot has density \(p_k\) and its \(m_k\) is unchanged. Approximate the measurable \(m\) in probability under \(p\,dt\,dx\) on a rectangle by bounded continuous functions; the same approximation works for \(p_k\) by total variation convergence there. The displaced spot and the limiting spot converge together on the coupling. Tightness removes spatial tails and the uniform time permits exclusion of thin endpoint strips. It follows that \(m_k(t,X_t^k)\to m(t,X_t)\) in occupation probability. Conditional Jensen and the second factor moments give uniform integrability and hence \(L^1\) convergence as well.</p>
+<p><strong>Identification after the marked collision step.</strong>
+Write \(p(t,x)\,dt\,dx\) for limiting spot occupation and \(m(t,x)=E[V_t\mid X_t=x]\) for the regression of the limiting joint path law. It is positive and finite \(p\,dt\,dx\)-almost everywhere by the CIR marginal. The regression conclusion needed from the marked collision argument may be written in the following continuous-test form: for bounded continuous compactly supported \(g\), the limiting integrated error \(E\int|m_k(t,X^k_t)-g(t,X^k_t)|\,dt\) is \(\int |m-g|p\,dt\,dx\). It suffices that the corresponding upper bound hold for a sequence of such \(g\) approximating \(m\) in \(L^1(p\,dt\,dx)\). A cell-density formulation gives the same bound on the actual sites, since replacing \(g(t,x_j)\) by its value anywhere on \([x_j,x_j+h_k)\) costs its uniform modulus of continuity at \(h_k\). In a Skorokhod coupling of the joint paths to their continuous limit, approximation by these \(g\) gives \(m_k(t,X^k_t)\to m(t,X_t)\) in occupation probability. Hence \(R_k\to V/m(t,X_t)\) in occupation \(L^1\) by its uniform integrability. Likewise \(\beta_k(Y^k)\to\kappa(\theta-V)\), \(c_k(Y^k)^2\to\nu^2 V\), and \(\rho a(t,X^k)c_k(Y^k)\sqrt{R_k}\to\rho\nu a(t,X)V/\sqrt{m(t,X)}\) in occupation \(L^1\). Thus the Taylor estimate and bounded continuous past tests pass the joint martingale problem to the limit.</p>
+
+<p>Let \(N^X,N^V\) denote the two coordinate local martingales obtained by compact localization. Integrate their differentials against \((a(t,X)\sqrt{V/m(t,X)})^{-1}\) and \((\nu\sqrt V)^{-1}\), respectively, on the set where the denominators are finite and positive, using zero elsewhere. The complementary set has zero \(dt\,dP\) measure. The two resulting continuous local martingales have brackets \(t,t\) and cross bracket \(\rho t\); applying Lévy's characterization after the deterministic whitening transformation gives a Brownian pair with the prescribed correlation. Stochastic integration back recovers \(N^X,N^V\), since the omitted set also has zero coordinate quadratic variation. The resulting law is an original weak solution.</p>
+
+<h4>Compactness of the whole original solution set</h4>
+<p>The original solution set is weakly compact in the continuous joint path space. To see this take any sequence \(P_n\in\mathscr S\). The CIR path marginal is fixed, so the small-mean bound above with \(Z_n=V_t\) yields uniform integrability of \(R_n=V_t/m_n(t,X_t)\) in occupation. Each spot marginal solves the same linear forward equation as the scalar local-volatility diffusion by conditional Itô testing. Uniqueness of that forward equation in probability measures follows by duality with the backward equation: for smooth compact terminal data its backward solution has bounded derivatives up to order two on the fixed time interval by the smooth bounded coefficients (also by differentiating the Lipschitz diffusion flow). Smooth spatial cutoffs and time approximation justify this test in the distributional identity; all coefficients of the scalar equation are bounded. Weakly continuous time marginals then agree at every time. Therefore all these spot marginals have the same density \(p\) for positive times. The preceding clock tightness argument applies with continuous martingales and gives continuous path subsequential limits. Along any such subsequence extract also \(R_n\,dt\,d\mu_{n,t}\Rightarrow\gamma\); both limiting measures have projection \(p\), and the same uniform integrability excludes zero and infinite marks.</p>
+<p>The marked collision identity holds for these continuous solutions as well. For fixed \(n\) define \(I_n(e)=E\int H(A_n+A'_n)K_e(X-X')\,dt\), using the bounded smooth weight \(H\) of the lattice calculation with the continuous-coordinate processes, \(A_n=a^2R_n\). As \(e\downarrow0\), the fixed-\(n\) pairing converges to \(\int \phi(r_{n,f}p_{n,g}+p_{n,f}r_{n,g})\) by local \(L^2\) approximate identity, since all its marked densities are dominated by a constant times the common \(p\). Choose \(e_n\downarrow0\) with error \(<1/n\) in this pairing for the given tests. Compare \(I_n(e_n)\) and \(I_n(e)\) by applying continuous Itô to \(H[(K_{e_n}-K_e)*|\cdot|](X-X')\). Its second derivative supplies exactly the kernel difference. The remaining terms with no derivative on the bracketed function are \(O(e_n+e)\) in expected integral; terms with one derivative have uniformly integrable coefficients controlled by the same \(Z_n\) as in the lattice argument. That derivative tends uniformly to zero off every fixed positive-width diagonal strip. The integrated strip probability tends uniformly to zero as its width shrinks since the two independent spots have the same diffuse marginals for all \(n\). The kernel term therefore has the same successive limits as at fixed \(e\), where path coupling and weak clock convergence apply. Sending \(e\downarrow0\) proves the stated marked collision identity. For a countable collection of tests the argument applies individually along the same path and clock subsequence.</p>
+<p>The proof for the conditional kernels now applies verbatim with \(p_n=p\) and \(F_n(v)=v\). In particular, after extraction the sampled \(m_n\) converge to the limiting \(m\) in occupation probability and in \(L^1\), the latter by conditional Jensen and the uniform second moment. The original continuous-path martingale identities pass to the limit by uniform integrability of the rates. The Brownian reconstruction gives a member of \(\mathscr S\). The continuous path space is Polish, so this sequential compactness proves compactness of \(\mathscr S\).</p>
+<h4>Relation to the specified Gaussian family</h4>
+<p>Fix a single original solution law \(P\), including the one just constructed. Write \(p_t,q_t\) for its spot law and its spot law weighted by \(V_t\), and \(m=dq_t/dp_t\). Compute \(M^P_{b,\delta}\) by the given anchored formula on these fixed marginals. Then \(M^P_{b,\delta}(t,X_t)\to m(t,X_t)\) in occupation \(L^1\). Indeed, for bounded smooth compactly supported \(g(t,x)\), writing \(H_b=K_b*p_t\), the term \(K_b*(p_t|m-g|)/(H_b+\delta)\) has integral at most \(C\int|m-g|\,dp_t\) by the Gaussian cell bound (partition into intervals of length \(b\)). For the shift \(g(t,y)-g(t,x)\), restrict \(|x-y|\le Lb\), costing \(Lb\|\partial_xg\|_\infty\); the complementary cost is bounded by \(2\|g\|_\infty\) times a summable Gaussian tail in the same cell calculation, tending to zero as \(L\to\infty\) uniformly in \(b\). The anchor fraction tends to zero in mean: on a fixed interval of radius \(A\) its integral is \(O(\delta(A+b))\) by the cell lower bound on \(H_b\), and outside use tightness. Approximate \(m\) in \(L^1(dt\,dp_t)\) by the indicated \(g\). The terms for the two ratios \(V/M^P_{b,\delta}\) and \(V/\sqrt{M^P_{b,\delta}}\) then converge in probability to the ones for \(m\). They are uniformly integrable by the conditional Gaussian moment argument in lem:projected-clock-domination: its estimate of \(E[(V/M)^u]\), \(1<u<1+2\kappa\theta/\nu^2\), uses only the Gaussian cell bound, CIR marginal moments and the algebra of \(M\), all true on this fixed law. For the mixed term use \(\sqrt{V(V/M)}\) and Cauchy–Schwarz on small events. Thus the expected time-integrated absolute errors of the two variance rates tend to zero. This compares the original path with coefficients estimated on its own marginals. At fixed \(b,\delta\), \(P_{b,\delta}\) uses the marginals of another law. No path-distance bound to that law follows here.</p>
+<p>In fact the preceding fixed-law consistency of the two normalized variance rates is uniform over \(P\in\mathscr S\). Otherwise take a contradicting sequence of original laws \(P_n\) and \(b_n,\delta_n\to0\). By the compactness argument, after extraction there is a path coupling on which the sampled exact \(m_n(t,X^n_t)\to m(t,X_t)\) in occupation \(L^1\). The Gaussian cell and smooth-shift estimates just used apply with the same constant at every \(n\); the spot marginal is even the same \(p_t\). For each bounded smooth compact \(g\), their bound on the Gaussian error relative to \(g\) is at most \(C E_n\int|m_n(t,X^n_t)-g(t,X^n_t)|dt+o(1)\), with the shift and the anchor tending to zero. Approximate \(m\) by such \(g\) in \(L^1(dt\,dp_t)\) to obtain convergence of the sampled anchored regressions to the same \(m(t,X_t)\) in \(L^1\). Positivity and uniform integrability now give convergence of the rate differences in \(L^1\): for anchored rates use the uniform CIR moment bound from the preceding paragraph and for exact rates the small-mean estimate and Cauchy–Schwarz. This contradicts the chosen sequence, proving uniformity. The comparison still uses only the original laws at which the Gaussian coefficients are evaluated.</p>
+<p><strong>Follow-up.</strong> Continuing. For Gaussian cluster membership, determine whether the vanishing integrated generator error on the constructed fixed law controls distance to an exact Gaussian fixed point along some parameter sequence. <strong>Smallest case.</strong> With \(a=1,\rho=0\) the stencil moves the factor through the factor-only jumps and the spot through its two nearest neighbors, and gives an original weak law at the limit. <strong>Plainest bound.</strong> The fixed-law Gaussian estimator converges at all vanishing bandwidths and anchors. The Lipschitz bound used in constructing the lattice flow is for each fixed stencil and does not supply a uniform stability estimate for the Gaussian equation. <strong>Own statements.</strong> lem:gaussian-annulus-calibration tests a loss on the exact Gaussian laws; it leaves the loss on those laws undetermined upon substitution of a lattice limit.</p>
+<p><strong>Record search.</strong> Checked exact calibration, finite grids, original weak solution, conditional velocity, and the local stochastic volatility topic. The Gaussian equality theorem assumes a cluster with the correct variance; the interpolation and finite-field lattice records concern polynomial relations.</p>
+<h4>Reviewer's suggestions, unverified</h4>
+<ul><li>Derive an error bound between an approximate Gaussian martingale problem and its exact fixed point, retaining its dependence on bandwidth and anchor. A diverging stability constant would require a sufficient residual decay rate along an attainable sequence. <strong>Record.</strong> lem:gaussian-annulus-calibration states a criterion on exact Gaussian laws. The present proof supplies a uniform consistency error on original laws and no such stability constant.</li></ul>
+<p><strong>Verification gate.</strong> The fresh-context medium reviewer checked the positive stencil for both correlation signs, master equation, untruncated scalar energy and translation bounds, diagonal removal of the factor truncation, clock integrability at zero, simultaneous-jump collision, conditional measure rigidity, sampled regression convergence, Brownian reconstruction, closure and uniform substitution. The first verdict passed with corrections to the registry scope. On follow-up, the reviewer checked the explicit bounded-derivative assumption and the expanded registry conclusions of compactness and uniformity, and passed the corrected scope. <strong>Process audit.</strong> The title states original existence. The proof and registry distinguish it from Gaussian cluster membership and uniqueness. Final strength count zero.</p>
+<p><strong>Process assessment.</strong> Construction, coefficient identification and the fixed-law comparison were considered separately. <strong>Meta.</strong> The open statements in research/branches/cir-heston-calibration/notebook.html distinguish existence within the original solution class from membership in the prescribed Gaussian cluster set. <strong>Prevention.</strong> The corrected description in research/claims/index.json specifies bounded derivatives, compactness and the uniform two-rate error on original laws; rereading it against the Statement resolved both scope findings.</p>
+<div data-generated="finish-turn-timing-v1" class="timing-report" data-session="cir-tangent-dynamics">
+<table class="timing-table">
+<caption>Measured timing</caption>
+<thead><tr><th scope="col">Measured category</th><th scope="col">Elapsed</th></tr></thead>
+<tbody>
+<tr><th scope="row">Total instrumented interval</th><td class="elapsed"><strong>15 min 31.34 s</strong></td></tr>
+<tr><td>Marked reading and review windows</td><td class="elapsed">2.46 s</td></tr>
+<tr><td>Mathematical reasoning and proof writing</td><td class="elapsed">11 min 35.50 s</td></tr>
+<tr><td>Preparation and checkpoint work</td><td class="elapsed">3 min 53.38 s</td></tr>
 </tbody></table>
 <p class="timing-note">Through final snapshot; overlapping time counted once.</p>
 </div>

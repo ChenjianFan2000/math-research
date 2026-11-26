@@ -677322,9 +677322,9 @@
       "reviews": {
         "mathematical_status": {
           "state": "reviewed",
-          "revision": "ad487d1db7cbb14c5fca278820d9b6ba284ad42b",
+          "revision": "a9e1c6e6d319fd5c3954c68e141d7d9c741c5a5f",
           "date": "2026-11-26",
-          "reviewer": "Codex with fresh-context medium correctness review",
+          "reviewer": "Codex with fresh-context medium correctness review and scope follow-up",
           "note": "Status checked against the entry and its verification gate.",
           "next_action": null,
           "claim_sha256": "2f0b02b8ea409d3ecb594109d5ba07d3e1863ea7c8a453e45836c9365d2183f1",
@@ -677339,9 +677339,9 @@
         },
         "formalization": {
           "state": "reviewed",
-          "revision": "ad487d1db7cbb14c5fca278820d9b6ba284ad42b",
+          "revision": "a9e1c6e6d319fd5c3954c68e141d7d9c741c5a5f",
           "date": "2026-11-26",
-          "reviewer": "Codex with fresh-context medium correctness review",
+          "reviewer": "Codex with fresh-context medium correctness review and scope follow-up",
           "note": "No Lean artifact.",
           "next_action": null,
           "claim_sha256": "2f0b02b8ea409d3ecb594109d5ba07d3e1863ea7c8a453e45836c9365d2183f1",
@@ -677356,9 +677356,9 @@
         },
         "topics": {
           "state": "reviewed",
-          "revision": "ad487d1db7cbb14c5fca278820d9b6ba284ad42b",
+          "revision": "a9e1c6e6d319fd5c3954c68e141d7d9c741c5a5f",
           "date": "2026-11-26",
-          "reviewer": "Codex with fresh-context medium correctness review",
+          "reviewer": "Codex with fresh-context medium correctness review and scope follow-up",
           "note": "Topics checked against the entry.",
           "next_action": null,
           "claim_sha256": "2f0b02b8ea409d3ecb594109d5ba07d3e1863ea7c8a453e45836c9365d2183f1",
@@ -677373,9 +677373,9 @@
         },
         "significance": {
           "state": "reviewed",
-          "revision": "ad487d1db7cbb14c5fca278820d9b6ba284ad42b",
+          "revision": "a9e1c6e6d319fd5c3954c68e141d7d9c741c5a5f",
           "date": "2026-11-26",
-          "reviewer": "Codex with fresh-context medium correctness review",
+          "reviewer": "Codex with fresh-context medium correctness review and scope follow-up",
           "note": "Significance assessed at this checkpoint.",
           "next_action": null,
           "claim_sha256": "2f0b02b8ea409d3ecb594109d5ba07d3e1863ea7c8a453e45836c9365d2183f1",
@@ -677390,13 +677390,13 @@
         },
         "relationships": {
           "state": "reviewed",
-          "revision": "ad487d1db7cbb14c5fca278820d9b6ba284ad42b",
+          "revision": "a9e1c6e6d319fd5c3954c68e141d7d9c741c5a5f",
           "date": "2026-11-26",
-          "reviewer": "Codex with fresh-context medium correctness review",
-          "note": "New claim; relationships recorded. Projected clock domination: new relationship with lem:projected-clock-domination. Self-consistency from equality of the projected variance: new relationship with lem:projected-equality-self-consistency. Calibration from one Gaussian bandwidth interval: new relationship with lem:gaussian-annulus-calibration.",
+          "reviewer": "Codex with fresh-context medium correctness review and scope follow-up",
+          "note": "New claim; relationships recorded. Projected clock domination: new relationship with lem:projected-clock-domination. Self-consistency from equality of the projected variance: new relationship with lem:projected-equality-self-consistency. Calibration from one Gaussian bandwidth interval: new relationship with lem:gaussian-annulus-calibration. Existence of an original calibrated CIR weak solution: new relationship with thm:calibrated-lattice-existence.",
           "next_action": null,
           "claim_sha256": "2f0b02b8ea409d3ecb594109d5ba07d3e1863ea7c8a453e45836c9365d2183f1",
-          "value_sha256": "b44134daef111272e86387cbd3684f2240ac02573a691329e63654ab825b8122",
+          "value_sha256": "b30e9a5ebe4034b58be72f4eeccce1b62e6fde0c3ed4e11efbdd3de3f20c8d1c",
           "evidence": [
             {
               "target": "branches/cir-heston-calibration/notebook.html#entry-2026-11-26-gaussian-clock-energy",
@@ -677437,9 +677437,9 @@
       "reviews": {
         "mathematical_status": {
           "state": "reviewed",
-          "revision": "ad487d1db7cbb14c5fca278820d9b6ba284ad42b",
+          "revision": "a9e1c6e6d319fd5c3954c68e141d7d9c741c5a5f",
           "date": "2026-11-26",
-          "reviewer": "Codex with fresh-context medium correctness review",
+          "reviewer": "Codex with fresh-context medium correctness review and scope follow-up",
           "note": "Status checked against the entry and its verification gate.",
           "next_action": null,
           "claim_sha256": "09869c7fbc1615f0f2f73aa8faccc9660a02ddf6d0965c08ca6fa809c0893281",
@@ -677454,9 +677454,9 @@
         },
         "formalization": {
           "state": "reviewed",
-          "revision": "ad487d1db7cbb14c5fca278820d9b6ba284ad42b",
+          "revision": "a9e1c6e6d319fd5c3954c68e141d7d9c741c5a5f",
           "date": "2026-11-26",
-          "reviewer": "Codex with fresh-context medium correctness review",
+          "reviewer": "Codex with fresh-context medium correctness review and scope follow-up",
           "note": "No Lean artifact.",
           "next_action": null,
           "claim_sha256": "09869c7fbc1615f0f2f73aa8faccc9660a02ddf6d0965c08ca6fa809c0893281",
@@ -677471,9 +677471,9 @@
         },
         "topics": {
           "state": "reviewed",
-          "revision": "ad487d1db7cbb14c5fca278820d9b6ba284ad42b",
+          "revision": "a9e1c6e6d319fd5c3954c68e141d7d9c741c5a5f",
           "date": "2026-11-26",
-          "reviewer": "Codex with fresh-context medium correctness review",
+          "reviewer": "Codex with fresh-context medium correctness review and scope follow-up",
           "note": "Topics checked against the entry.",
           "next_action": null,
           "claim_sha256": "09869c7fbc1615f0f2f73aa8faccc9660a02ddf6d0965c08ca6fa809c0893281",
@@ -677488,9 +677488,9 @@
         },
         "significance": {
           "state": "reviewed",
-          "revision": "ad487d1db7cbb14c5fca278820d9b6ba284ad42b",
+          "revision": "a9e1c6e6d319fd5c3954c68e141d7d9c741c5a5f",
           "date": "2026-11-26",
-          "reviewer": "Codex with fresh-context medium correctness review",
+          "reviewer": "Codex with fresh-context medium correctness review and scope follow-up",
           "note": "Significance assessed at this checkpoint.",
           "next_action": null,
           "claim_sha256": "09869c7fbc1615f0f2f73aa8faccc9660a02ddf6d0965c08ca6fa809c0893281",
@@ -677505,13 +677505,13 @@
         },
         "relationships": {
           "state": "reviewed",
-          "revision": "ad487d1db7cbb14c5fca278820d9b6ba284ad42b",
+          "revision": "a9e1c6e6d319fd5c3954c68e141d7d9c741c5a5f",
           "date": "2026-11-26",
-          "reviewer": "Codex with fresh-context medium correctness review",
-          "note": "New claim; relationships recorded. Self-consistency from equality of the projected variance: new relationship with lem:projected-equality-self-consistency. Calibration from one Gaussian bandwidth interval: new relationship with lem:gaussian-annulus-calibration.",
+          "reviewer": "Codex with fresh-context medium correctness review and scope follow-up",
+          "note": "New claim; relationships recorded. Self-consistency from equality of the projected variance: new relationship with lem:projected-equality-self-consistency. Calibration from one Gaussian bandwidth interval: new relationship with lem:gaussian-annulus-calibration. Existence of an original calibrated CIR weak solution: new relationship with thm:calibrated-lattice-existence.",
           "next_action": null,
           "claim_sha256": "09869c7fbc1615f0f2f73aa8faccc9660a02ddf6d0965c08ca6fa809c0893281",
-          "value_sha256": "97b61e90d0d0b076ae5090ae4a12fe88bd06778b19735cf775d056cafa368b9f",
+          "value_sha256": "ea301618010f3f7f79e66836644717d80b5236865544f4d55d928af2a6b8601f",
           "evidence": [
             {
               "target": "branches/cir-heston-calibration/notebook.html#entry-2026-11-26-projected-clock-domination",
@@ -677552,9 +677552,9 @@
       "reviews": {
         "mathematical_status": {
           "state": "reviewed",
-          "revision": "ad487d1db7cbb14c5fca278820d9b6ba284ad42b",
+          "revision": "a9e1c6e6d319fd5c3954c68e141d7d9c741c5a5f",
           "date": "2026-11-26",
-          "reviewer": "Codex with fresh-context medium correctness review",
+          "reviewer": "Codex with fresh-context medium correctness review and scope follow-up",
           "note": "Status checked against the entry and its verification gate.",
           "next_action": null,
           "claim_sha256": "331fd1f406ff100668a032c324863f8f3c7b4a2e2234f49aa3cd733c134dc2eb",
@@ -677569,9 +677569,9 @@
         },
         "formalization": {
           "state": "reviewed",
-          "revision": "ad487d1db7cbb14c5fca278820d9b6ba284ad42b",
+          "revision": "a9e1c6e6d319fd5c3954c68e141d7d9c741c5a5f",
           "date": "2026-11-26",
-          "reviewer": "Codex with fresh-context medium correctness review",
+          "reviewer": "Codex with fresh-context medium correctness review and scope follow-up",
           "note": "No Lean artifact.",
           "next_action": null,
           "claim_sha256": "331fd1f406ff100668a032c324863f8f3c7b4a2e2234f49aa3cd733c134dc2eb",
@@ -677586,9 +677586,9 @@
         },
         "topics": {
           "state": "reviewed",
-          "revision": "ad487d1db7cbb14c5fca278820d9b6ba284ad42b",
+          "revision": "a9e1c6e6d319fd5c3954c68e141d7d9c741c5a5f",
           "date": "2026-11-26",
-          "reviewer": "Codex with fresh-context medium correctness review",
+          "reviewer": "Codex with fresh-context medium correctness review and scope follow-up",
           "note": "Topics checked against the entry.",
           "next_action": null,
           "claim_sha256": "331fd1f406ff100668a032c324863f8f3c7b4a2e2234f49aa3cd733c134dc2eb",
@@ -677603,9 +677603,9 @@
         },
         "significance": {
           "state": "reviewed",
-          "revision": "ad487d1db7cbb14c5fca278820d9b6ba284ad42b",
+          "revision": "a9e1c6e6d319fd5c3954c68e141d7d9c741c5a5f",
           "date": "2026-11-26",
-          "reviewer": "Codex with fresh-context medium correctness review",
+          "reviewer": "Codex with fresh-context medium correctness review and scope follow-up",
           "note": "Significance assessed at this checkpoint.",
           "next_action": null,
           "claim_sha256": "331fd1f406ff100668a032c324863f8f3c7b4a2e2234f49aa3cd733c134dc2eb",
@@ -677620,13 +677620,13 @@
         },
         "relationships": {
           "state": "reviewed",
-          "revision": "ad487d1db7cbb14c5fca278820d9b6ba284ad42b",
+          "revision": "a9e1c6e6d319fd5c3954c68e141d7d9c741c5a5f",
           "date": "2026-11-26",
-          "reviewer": "Codex with fresh-context medium correctness review",
-          "note": "New claim; relationships recorded. Calibration from one Gaussian bandwidth interval: new relationship with lem:gaussian-annulus-calibration.",
+          "reviewer": "Codex with fresh-context medium correctness review and scope follow-up",
+          "note": "New claim; relationships recorded. Calibration from one Gaussian bandwidth interval: new relationship with lem:gaussian-annulus-calibration. Existence of an original calibrated CIR weak solution: new relationship with thm:calibrated-lattice-existence.",
           "next_action": null,
           "claim_sha256": "331fd1f406ff100668a032c324863f8f3c7b4a2e2234f49aa3cd733c134dc2eb",
-          "value_sha256": "19d9e4c5e6c7b2466c852ef76130ab0855d69e17feba5f9b4f0212224d958ad8",
+          "value_sha256": "60e3a3a5f06f0b0b322af5666bef4183d824028f02f6b8be76f5385d8361e1b0",
           "evidence": [
             {
               "target": "branches/cir-heston-calibration/notebook.html#entry-2026-11-26-projected-equality-self-consistency",
@@ -677746,6 +677746,121 @@
             {
               "target": "branches/cir-heston-calibration/notebook.html#entry-2026-11-26-gaussian-annulus-calibration",
               "sha256": "293db733e7f9cc43fcc782f0fce734af184047a45f3d37898875e7115c529381",
+              "normalization": "notebook-article-v1"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "thm:calibrated-lattice-existence",
+      "summary": "Fix T>0, deterministic x_0 in R and v_0>0, positive CIR parameters kappa,theta,nu, and |rho|<1. Suppose a belongs to C_b^infinity([0,T] x R), with bounded derivatives including its first spatial derivative, and 0<a_min<=a(t,x)<=a_max<infinity. The set S of continuous nonexplosive original self-consistent joint path laws is nonempty and weakly compact. For each P in S evaluate M=M_{b,delta}[Law_P(X_t,V_t)] at X_t and set m=m_P(t,X_t). As b,delta tend to zero, the supremum over P in S of E_P integral_0^T (|V_t/M - V_t/m| + |V_t/sqrt(M) - V_t/sqrt(m)|) dt tends to zero.",
+      "assessment": "Working proof. A fresh-context medium reviewer checked the positive lattice stencil, diagonal compactness, marked collisions, recovery of the conditional mean and Brownian pair, closure of the original solution set, and uniform Gaussian substitution. Follow-up review passed the corrected bounded-derivative assumption and scope of compactness and uniformity. Gaussian cluster membership and uniqueness of the joint law remain open.",
+      "record": "[Existence of an original calibrated CIR weak solution](https://kbr.is-a.dev/math-research/branches/cir-heston-calibration/#entry-2026-11-26-calibrated-lattice-existence)",
+      "mathematical_status": "working_proof",
+      "formalization": {
+        "status": "not_started",
+        "scope": "Informal proof or computation; no Lean verification.",
+        "references": [
+          "branches/cir-heston-calibration/notebook.html#entry-2026-11-26-calibrated-lattice-existence"
+        ],
+        "artifacts": []
+      },
+      "topics": [
+        "local-stochastic-volatility"
+      ],
+      "significance": {
+        "category": "route_specific",
+        "rationale": "The theorem constructs an original self-consistent law for deterministic initial data and controls what happens along sequences of such solutions. Uniform consistency quantifies regression against their varying marginals while the laws themselves satisfy the original equation.",
+        "novelty": "not_claimed",
+        "publication_status": "not_applicable",
+        "references": [
+          "branches/cir-heston-calibration/notebook.html#entry-2026-11-26-calibrated-lattice-existence"
+        ],
+        "next_action": "Determine whether at least one original solution is a cluster of the specified Gaussian regularizations, and whether all original weak solutions have the same joint path law."
+      },
+      "reviews": {
+        "mathematical_status": {
+          "state": "reviewed",
+          "revision": "a9e1c6e6d319fd5c3954c68e141d7d9c741c5a5f",
+          "date": "2026-11-26",
+          "reviewer": "Codex with fresh-context medium correctness review and scope follow-up",
+          "note": "Status checked against the entry and its verification gate.",
+          "next_action": null,
+          "claim_sha256": "de7b189d3b7c33613e612875bfc01531772c3a2899631383fc576240c8823a00",
+          "value_sha256": "758341548df3c608ddb89413e84e3bc8a6fa42d9577d3737bd5ec501464f7285",
+          "evidence": [
+            {
+              "target": "branches/cir-heston-calibration/notebook.html#entry-2026-11-26-calibrated-lattice-existence",
+              "sha256": "92e2404d39a2f19015e535d4e39761d03d0265cec43c670b3b72b65ce4e2c703",
+              "normalization": "notebook-article-v1"
+            }
+          ]
+        },
+        "formalization": {
+          "state": "reviewed",
+          "revision": "a9e1c6e6d319fd5c3954c68e141d7d9c741c5a5f",
+          "date": "2026-11-26",
+          "reviewer": "Codex with fresh-context medium correctness review and scope follow-up",
+          "note": "No Lean artifact.",
+          "next_action": null,
+          "claim_sha256": "de7b189d3b7c33613e612875bfc01531772c3a2899631383fc576240c8823a00",
+          "value_sha256": "f6138bb63c5b0f8e123819dc5220c439d9ddee794f1b4392eebbba7b406ef091",
+          "evidence": [
+            {
+              "target": "branches/cir-heston-calibration/notebook.html#entry-2026-11-26-calibrated-lattice-existence",
+              "sha256": "92e2404d39a2f19015e535d4e39761d03d0265cec43c670b3b72b65ce4e2c703",
+              "normalization": "notebook-article-v1"
+            }
+          ]
+        },
+        "topics": {
+          "state": "reviewed",
+          "revision": "a9e1c6e6d319fd5c3954c68e141d7d9c741c5a5f",
+          "date": "2026-11-26",
+          "reviewer": "Codex with fresh-context medium correctness review and scope follow-up",
+          "note": "Topics checked against the entry.",
+          "next_action": null,
+          "claim_sha256": "de7b189d3b7c33613e612875bfc01531772c3a2899631383fc576240c8823a00",
+          "value_sha256": "3c261e2b8878c99f4be1e44c7ee5ba7411c478b498977d889ebdce80a0d47ee0",
+          "evidence": [
+            {
+              "target": "branches/cir-heston-calibration/notebook.html#entry-2026-11-26-calibrated-lattice-existence",
+              "sha256": "92e2404d39a2f19015e535d4e39761d03d0265cec43c670b3b72b65ce4e2c703",
+              "normalization": "notebook-article-v1"
+            }
+          ]
+        },
+        "significance": {
+          "state": "reviewed",
+          "revision": "a9e1c6e6d319fd5c3954c68e141d7d9c741c5a5f",
+          "date": "2026-11-26",
+          "reviewer": "Codex with fresh-context medium correctness review and scope follow-up",
+          "note": "Significance assessed at this checkpoint.",
+          "next_action": null,
+          "claim_sha256": "de7b189d3b7c33613e612875bfc01531772c3a2899631383fc576240c8823a00",
+          "value_sha256": "7ffdc053412822d73f7617d92e9651ff2868fa1d4569b70ccf5cc4a8846335f6",
+          "evidence": [
+            {
+              "target": "branches/cir-heston-calibration/notebook.html#entry-2026-11-26-calibrated-lattice-existence",
+              "sha256": "92e2404d39a2f19015e535d4e39761d03d0265cec43c670b3b72b65ce4e2c703",
+              "normalization": "notebook-article-v1"
+            }
+          ]
+        },
+        "relationships": {
+          "state": "reviewed",
+          "revision": "a9e1c6e6d319fd5c3954c68e141d7d9c741c5a5f",
+          "date": "2026-11-26",
+          "reviewer": "Codex with fresh-context medium correctness review and scope follow-up",
+          "note": "New claim; relationships recorded.",
+          "next_action": null,
+          "claim_sha256": "de7b189d3b7c33613e612875bfc01531772c3a2899631383fc576240c8823a00",
+          "value_sha256": "dc1e32806f86ee7f1b3dc0a951d09e75d6265c6af3cb6bfb6777de67244c69d4",
+          "evidence": [
+            {
+              "target": "branches/cir-heston-calibration/notebook.html#entry-2026-11-26-calibrated-lattice-existence",
+              "sha256": "92e2404d39a2f19015e535d4e39761d03d0265cec43c670b3b72b65ce4e2c703",
               "normalization": "notebook-article-v1"
             }
           ]
@@ -1035488,6 +1035603,81 @@
         "date": "2026-11-26",
         "reviewer": "Codex with fresh-context medium correctness review",
         "note": "The Gaussian cell and energy bounds control averages of the normalized clock at the smoothing widths used in the comparison."
+      }
+    },
+    {
+      "id": "thm:calibrated-lattice-existence::cites::lem:projected-equality-self-consistency",
+      "type": "cites",
+      "source": {
+        "namespace": "current",
+        "id": "thm:calibrated-lattice-existence",
+        "locator": null
+      },
+      "target": {
+        "namespace": "current",
+        "id": "lem:projected-equality-self-consistency",
+        "locator": null
+      },
+      "scope": "The Gaussian equality-case result characterizes self-consistency within its own cluster set and is cited for comparison with the auxiliary price-grid construction.",
+      "evidence": [
+        "branches/cir-heston-calibration/notebook.html#entry-2026-11-26-calibrated-lattice-existence"
+      ],
+      "review_status": "reviewed",
+      "review": {
+        "revision": "a9e1c6e6d319fd5c3954c68e141d7d9c741c5a5f",
+        "date": "2026-11-26",
+        "reviewer": "Codex with fresh-context medium correctness review and scope follow-up",
+        "note": "The Gaussian equality-case result characterizes self-consistency within its own cluster set and is cited for comparison with the auxiliary price-grid construction."
+      }
+    },
+    {
+      "id": "thm:calibrated-lattice-existence::depends_on::lem:gaussian-clock-energy",
+      "type": "depends_on",
+      "source": {
+        "namespace": "current",
+        "id": "thm:calibrated-lattice-existence",
+        "locator": null
+      },
+      "target": {
+        "namespace": "current",
+        "id": "lem:gaussian-clock-energy",
+        "locator": null
+      },
+      "scope": "The uniform regression corollary uses the Gaussian cell estimate from this proof, which bounds a normalized Gaussian kernel average uniformly over the underlying finite measure and bandwidth.",
+      "evidence": [
+        "branches/cir-heston-calibration/notebook.html#entry-2026-11-26-calibrated-lattice-existence"
+      ],
+      "review_status": "reviewed",
+      "review": {
+        "revision": "a9e1c6e6d319fd5c3954c68e141d7d9c741c5a5f",
+        "date": "2026-11-26",
+        "reviewer": "Codex with fresh-context medium correctness review and scope follow-up",
+        "note": "The uniform regression corollary uses the Gaussian cell estimate from this proof, which bounds a normalized Gaussian kernel average uniformly over the underlying finite measure and bandwidth."
+      }
+    },
+    {
+      "id": "thm:calibrated-lattice-existence::depends_on::lem:projected-clock-domination",
+      "type": "depends_on",
+      "source": {
+        "namespace": "current",
+        "id": "thm:calibrated-lattice-existence",
+        "locator": null
+      },
+      "target": {
+        "namespace": "current",
+        "id": "lem:projected-clock-domination",
+        "locator": null
+      },
+      "scope": "The uniform regression corollary uses the inverse-moment estimate against the variance-weighted measure and the CIR moment bounds from this proof to obtain uniform integrability of the two sampled rates.",
+      "evidence": [
+        "branches/cir-heston-calibration/notebook.html#entry-2026-11-26-calibrated-lattice-existence"
+      ],
+      "review_status": "reviewed",
+      "review": {
+        "revision": "a9e1c6e6d319fd5c3954c68e141d7d9c741c5a5f",
+        "date": "2026-11-26",
+        "reviewer": "Codex with fresh-context medium correctness review and scope follow-up",
+        "note": "The uniform regression corollary uses the inverse-moment estimate against the variance-weighted measure and the CIR moment bounds from this proof to obtain uniform integrability of the two sampled rates."
       }
     }
   ],

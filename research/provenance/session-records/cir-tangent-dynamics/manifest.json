@@ -1,0 +1,12 @@
+[
+  {
+    "original_path": "logs/cir-tangent-dynamics.jsonl",
+    "archived_path": "session.jsonl.zst",
+    "sha256": "a5e2364dcf35fb721e4207eefb2bb546572b659751d2f345e6c6845a91082500"
+  },
+  {
+    "original_path": "logs/cir-tangent-dynamics.summary.json",
+    "archived_path": "summary.json",
+    "sha256": "4ae7733fae679023a858fc549f5890ee907a16dfd3cef3730992ed6084593812"
+  }
+]
