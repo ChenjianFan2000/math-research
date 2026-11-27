@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Scalar entropy corrections for Gaussian-calibrated frozen populations</title>
+<style>body{max-width:55em;margin:2.2em auto;padding:0 1.15em;font:1.08em/1.56 Georgia,serif;color:#202520}h1,h2{line-height:1.2}h2{margin-top:2em}a{color:#184f6a}mjx-container[display=true]{overflow-x:auto;padding:.2em 0}</style>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script></head><body><main>
+<h1>Scalar entropy corrections for Gaussian-calibrated frozen populations</h1>
+<p>Work on a circle with normalized spatial Haar integral \(\langle\cdot\rangle_x\). The finite mark law \(\beta\) has positive speeds \(w\), mean \(E_\beta w=1\), and variance \(\sigma^2\). Each positive smooth population \(U_w\) has spatial mass one. The frozen forward equation and the actual unit-bandwidth periodic Gaussian feedback are</p>
+\[
+ \partial_s U_w=w\partial_{xx}(H U_w),\quad p=E_\beta U_w,\quad
+ q=E_\beta[w U_w],\quad H=\frac{K*p}{K*q},\quad\widehat K(k)=\eta_k=e^{-k^2/2}.
+\]
+<p>All derivatives below are forward-generator derivatives at the specified smooth data: substitute this right side into the first variation of a functional. Any classical solution through those data has this instantaneous derivative. Strict increase rules out a nonpositive generator inequality over the entire positive smooth state space. The data are transient frozen states; they establish neither recurrence nor reachability from the deterministic CIR start.</p>
+
+<h2>Sharp homogeneous test for local scalar corrections</h2>
+<p>For the entropy weighted by inverse speed let
+\[
+ {\cal H}=\big\langle E_\beta[U_w\log U_w/w]\big\rangle_x .
+\]
+Integration by parts on the circle gives
+\[
+ \dot{\cal H}=-\big\langle H E_\beta[|\partial_x U_w|^2/U_w]
+                         +(\partial_x H)(\partial_xp)\big\rangle_x .       \tag{1}
+\]
+Consider adding \(\langle F(p)\rangle_x\), with \(F\) twice continuously differentiable near one and \(c=F''(1)\). Test \(U_w=1+\epsilon a_w\cos(kx)\) at a nonzero wave number, with fixed real amplitudes \(a_w\) and sufficiently small \(\epsilon\). Write \(m=E_\beta a_w\), \(d=E_\beta[(w-1)a_w]\), \(\eta=\eta_k\). Then
+\(H=1-\epsilon\eta d\cos(kx)+O(\epsilon^2)\) in the spatial smooth norms needed for this fixed mode, and \(Hq=1+\epsilon[m+(1-\eta)d]\cos(kx)+O(\epsilon^2)\).
+Since \(\partial_s p=\partial_{xx}(Hq)\), the generator of the sum is \(-\epsilon^2k^2 D/2+o(\epsilon^2)\), where
+\[
+ D=E_\beta a_w^2+c\,m^2+[c(1-\eta)-\eta]m d.                       \tag{2}
+\]
+If \(\sigma>0\), the least \(E_\beta a_w^2\) at fixed \(m,d\) is \(m^2+d^2/\sigma^2\), attained by \(a_w=m+d(w-1)/\sigma^2\). Thus (2) is nonnegative for every amplitude precisely when
+\[
+ 4(1+c)\ \ge\ \sigma^2[c(1-\eta)-\eta]^2.                         \tag{3}
+\]
+The same formula holds with \(c=M(k)\) for a quadratic correction \(\frac12\langle p-1, M(p-1)\rangle_x\), with real even Fourier multiplier \(M\) on nonconstant modes; here the displayed inner product denotes integration of the product.</p>
+<p>For a local correction \(c\) is independent of \(k\). Allowing arbitrary spatial periods realizes \(0<\eta<1\). The absolute value of the affine expression in (3) is bounded by its largest endpoint magnitude. Hence all modes pass exactly when \(4(1+c)\ge\sigma^2\max(c^2,1)\). The maximum of \(4(1+c)/\max(c^2,1)\) over \(c\ge-1\) is \(8\) at \(c=1\). If \(\sigma^2>8\), every local scalar correction has a strictly increasing smooth positive example at some finite wave number. If \(\sigma^2\le8\), \(c=1\) passes this quadratic test; this assertion concerns only linearization. One explicit obstructing law puts mass \(38/39\) at \(1/2\) and \(1/39\) at \(20\). Its mean is one and its variance is \(19/2\).</p>
+
+<h2>A Gaussian multiplier cancels the mixed term exactly at linear order</h2>
+<p>On the mean-zero space put \(C=K(I-K)^{-1}\); on a fixed circle its nonconstant multipliers are \(C(k)=\eta_k/(1-\eta_k)\). Add \(\frac12\langle p-1,C(p-1)\rangle_x\) to \(\mathcal H\). Equation (2) becomes \(E_\beta a_w^2+C(k)m^2\) at every mode and all contrasts. Parseval gives the same sign for arbitrary mean-zero linear perturbations with finite quadratic energy. Among scalar multipliers this choice uniquely cancels \(m d\) at every mode when \(\sigma>0\). Furthermore \(k^2 C(k)\to2\) at zero. The previously recorded rank-one coercivity estimate treats the homogeneous equation through its resolvent. <a href="../cir-gaussian-stability/transfer-notes.html#frozen-labels">Homogeneous frozen equation and rank-one resolvent</a>.</p>
+
+<h2>Two spatial scales reverse the sign of the nonlinear generator</h2>
+<p>The same \(C\) fails on positive two-speed data. More generally, fix any nonnegative, finite, real even aggregate multiplier \(M(k)\), chosen independently of the mark law. Suppose \(\limsup_{\ell\downarrow0}M(\ell)>0\). This includes all \(M(\ell)\sim c/\ell^2\) with \(c>0\). There is a period and a positive two-point mark law for which the generator of \({\cal H}+\frac12\langle p-1,M(p-1)\rangle_x\) is strictly positive. The construction only needs the directional quadratic derivative \(\langle M(p-1),\partial_s p\rangle_x\) at the single-mode \(p\) below. For multipliers of at most polynomial growth this is the ordinary variation on smooth functions.</p>
+<p>Take an unbounded sequence of spatial periods \(2\pi/\ell\) with \(\ell\downarrow0\) and \(M(\ell)\ge m_0>0\). Choose a fixed \(k>0\) large enough that \(\eta/(1-\eta)<m_0\) for \(\eta=e^{-k^2/2}\). Let \(n\) be an integer with \(n\ell\to k\), and take \(n\ge2\). Write \(y=\ell x\), \(f(y)=\cos y\), \(A(y)=1+\gamma f(y)\), \(\gamma=1/2\), \(\alpha=1/8\), and prescribe
+\[
+       p=1+\epsilon f(y),\qquad q=1+\alpha A(y)\cos(ny).             \tag{4}
+\]
+Both masses are one. For \(0<\tau<1/2\), take speeds \(1/2,(1+\tau)/(2\tau)\) and probabilities \(1-\tau,\tau\), respectively. Their mean is one. The populations
+\[
+ U_2=2q-p,\qquad U_1=(p-\tau U_2)/(1-\tau)
+\]
+give (4) exactly, each with mass one. For all sufficiently small positive \(\epsilon,\tau\) they are smooth and strictly positive. The fields \(p,q,H\) in (4) are independent of \(\tau\).</p>
+<p>First take \(\tau\downarrow0\) in the generator with the period, \(n\), and \(\epsilon\) fixed. Formula (1) converges to
+\(-\langle H|\partial_xp|^2/p +(\partial_xH)(\partial_xp)\rangle_x\):
+\(U_1\to p\) smoothly and the \(U_2\) term is bounded times \(\tau\). The scalar correction has exactly the variation
+\(-\epsilon\ell^2 M(\ell)\langle f Hq\rangle_x\).
+At \(\epsilon=0\) the limiting generator is zero. Its derivative with respect to \(\epsilon\) there is
+\[
+ -\ell^2\left[\langle f H_0\rangle_x+M(\ell)\langle f H_0 q\rangle_x\right],
+ \qquad H_0=1/(K*q).                                                \tag{5}
+\]
+Indeed \(\partial_x p=\epsilon\partial_x f\); the first term of the limiting entropy derivative is quadratic, while integration by parts in the second gives \(\epsilon\langle H\partial_{xx} f\rangle_x\). All denominators are bounded away from zero for these fixed data.</p>
+<p>To determine the sign in (5), note that \(q-1\) has frequencies \(n\ell,(n-1)\ell,(n+1)\ell\) and their negatives, whose Gaussian multipliers all tend to \(\eta\). Thus
+\(K*q=1+\eta\alpha A(y)\cos(ny)+o(1)\) uniformly in \(y\).
+When \(n\to\infty\), integrating a continuous two-variable periodic function of \((y,ny)\) over \(y\) converges to its product Haar integral, by trigonometric polynomial approximation. Writing spatial means over \(y\) as \(\langle\cdot\rangle_y\), this gives
+\[
+ \begin{split}
+ \langle f H_0\rangle_x&\longrightarrow b_1=\langle f B(A)\rangle_y>0,
+       \qquad B(A)=(1-\eta^2\alpha^2 A^2)^{-1/2},\\
+ \langle f H_0q\rangle_x&\longrightarrow (1-\eta^{-1})\,b_1<0 .
+ \end{split}                                                        \tag{6}
+\]
+The first phase average integrates \(1/(1+\eta\alpha A\cos z)\). The second integrates \((1+\alpha A\cos z)/(1+\eta\alpha A\cos z)=\eta^{-1}+(1-\eta^{-1})/(1+\eta\alpha A\cos z)\). The standard first integral follows, for example, by the tangent half-angle substitution. Strict positivity of \(b_1\) follows because \(f\) is nonconstant and centered, and \(B(1+\gamma f)\) is strictly increasing in \(f\): for two independent copies, twice their covariance is the expectation of the product of their differences.</p>
+<p>For sufficiently small \(\ell\) along the chosen sequence, \(\langle fH_0q\rangle_x<0\) and the bracket in (5) is at most \(\langle fH_0\rangle_x+m_0\langle fH_0q\rangle_x<0\), by (6) and the choice of \(k\). Fix that finite period. The derivative (5) is positive, so choose one sufficiently small positive \(\epsilon\) giving a positive limiting generator. Finally choose one strictly positive \(\tau\) small enough to preserve this sign for the actual two positive speeds. This order of choices works also for very slowly growing \(M\). The slow density mode detects a component of the projected flux created by the interaction of nearby fast composition modes.</p>
+
+<h2>Quantifiers and bounded alternatives</h2>
+<p>For any one mark law and any multiplier bounded near zero, (3) requires \(\liminf_{k\downarrow0}M(k)\ge\sigma^2/4-1\). If \(M(k)\to0\), the quadratic generator test therefore fails as soon as \(\sigma^2>4\). In combination with (4)–(6), no single nonnegative aggregate multiplier, chosen independently of the mark law, makes the nonlinear generator nonpositive over all periods and all positive finite mark laws. The second argument chooses its law after the multiplier. It leaves open the general case of nonlinear or Fourier corrections tuned separately to each mark distribution. A local correction at variance greater than eight fails even if tuned to that distribution.</p>
+<p>There is also a consequence for smooth aggregate functionals independent of the mark law. Suppose a functional \({\cal F}(p)\) on each circle is invariant under spatial translations and twice differentiable near \(p=1\) on smooth density variations, with its first-variation pairing differentiable against the smooth paths and fluxes used above. Its first variation at one is constant on mass-preserving perturbations (equivalently it vanishes on all such perturbations). The symmetric translation-invariant Hessian acts as a scalar \(M(k)\) on the real sine and cosine pair at each nonzero frequency. The homogeneous calculation applies with this Hessian in (2). On any fixed circle and fixed mode, arbitrarily high two-point velocity variances in (3) force \(M(k)=\eta_k/(1-\eta_k)\), since the left side is independent of the mark law. Now apply (4)–(6) with that Hessian. At \(\epsilon=0\) the first derivative in \(\epsilon\) of the aggregate generator only uses the Hessian at one: terms with the first variation vanish by mass conservation. Consequently (5) still holds, and yields a strictly positive generator on some circle and two-speed law. In particular, allowing smooth nonlinear dependence on \(p\) alone does not give a common correction for all mark laws. This conclusion allows the functional to depend on the chosen circle.</p>
+<h2 id="all-positive-weights">Changing the weights of both species</h2>
+<p>Fix any binary law with strictly positive masses \(\beta_l,\beta_h\), speed ratio \(R=w_h/w_l=256\), and speeds rescaled to mean one. For <em>every</em> pair of positive constants \(c_l,c_h\), even when chosen for this particular law, the generator of \({\cal E}=\langle \sum_i\beta_i c_i U_i\log U_i\rangle_x\) is strictly positive on some smooth positive, mass-one periodic populations with their own unit-Gaussian feedback. This tests the change of species weights alone.</p>
+<p>Set \(s_i=c_iw_i\). First use the local coefficient \(H=p/q\); the unit Gaussian enters below by spatial dilation. At a point let \(\pi_i=\beta_i U_i/p\), \(m=E_\pi w\), and \(x_i=\partial_x\log U_i\). Since \(\partial_x\log(p/q)=E_\pi[(1-w/m)x]\), the contribution to \(-\dot{\cal E}\) after integration by parts is \(Hp\) times
+\[
+ D_\pi(x)=E_\pi[s x^2]+E_\pi[s x]E_\pi[(1-w/m)x].
+\]
+In the inner product \(E_\pi[s\,uv]\), the two linear functionals in the last product are represented by \(1\) and \((1-w/m)/s\), which are orthogonal. Their product on the unit sphere has minimum minus one half the product of their norms, attained by taking the difference of the two normalized representatives and normalizing that difference. Hence every slope vector passes precisely when
+\[
+     (E_\pi s)E_\pi[(1-w/m)^2/s]\le4.                               \tag{7}
+\]
+Write \(z=\pi_h/\pi_l>0\) and \(k=s_h/s_l\). Direct substitution into the square root on the left gives
+\[
+   \frac{(R-1)\sqrt z(1+kz)}{\sqrt{k}(1+z)(1+Rz)} .
+\]
+At \(z=1\) and \(z=1/R\) the values are \((R-1)/(R+1)\) times \(\cosh((\log k)/2)\) and \(\cosh((\log k-\log R)/2)\), respectively. The larger is at least \((R-1)\cosh((\log R)/4)/(R+1)\). For \(R=256\) this is \(255\cdot17/(257\cdot8)>2\), because \(\cosh(\log 4)=17/8\). Thus one of the two positive local compositions admits a fixed vector \(x\) with \(D_\pi(x)<0\).</p>
+<p>To realize that local comparison with the required global masses, use a \(2\pi\)-periodic coordinate \(y\). Let \(a_i=\pi_i/\beta_i>0\). Choose a smooth cutoff \(0\le\phi\le1\), equal to one on a nonempty open interval, whose mean \(e=\langle\phi\rangle_y\) is small enough that \(e a_i<1\) for both species. Put \(b_i=(1-ea_i)/(1-e)\), \(U_i^0=b_i+(a_i-b_i)\phi\). These positive backgrounds have mean one and are equal to \(a_i\) on the plateau. Take a nonzero smooth \(\chi\) supported strictly within the plateau, and let
+\[
+ h_N(y)=N^{-1}\partial_y[\chi(y)\sin(Ny)],\qquad
+ U_i(y)=U_i^0(y)+\epsilon a_ix_i h_N(y)
+\]
+for integers \(N\ge1\). The perturbation has zero spatial mean and uniformly bounded amplitude. Choose \(\epsilon>0\) small enough for positivity. On its support the logarithmic slopes are \(\epsilon h_N' x_i/(1+\epsilon x_i h_N)\), and the local compositions are uniformly close to \(\pi\). By continuity and strict negativity with the chosen \(x\), decreasing \(\epsilon\) once gives a local integrand for \(-\dot{\cal E}\) bounded above by \(-c\epsilon^2|h_N'|^2\) there, with \(c>0\) independent of \(N\). Outside the support the integral is the fixed background contribution. Differentiating \(h_N\) gives \(-N\chi\sin(Ny)+O(1)\) uniformly, hence \(N^{-2}\langle|h_N'|^2\rangle_y\to\langle\chi^2\rangle_y/2>0\). Fix a finite \(N\) for which the total local-coefficient generator is strictly positive.</p>
+<p>Finally place these profiles at \(y=x/L\) on a circle of length \(2\pi L\). In the \(y\)-coordinate the actual periodic unit-bandwidth Gaussian becomes the periodic Gaussian of width \(1/L\); its convolved \(p,q\) converge in \(C^1\) to the fixed smooth positive \(p,q\) as \(L\to\infty\). Thus the ratio and its first \(y\)-derivative converge uniformly to the local ratio and derivative. Both spatial derivatives in the integrated entropy generator contribute \(L^{-1}\). Multiplying the true Gaussian generator by \(L^2\) therefore gives convergence to the strictly positive local value. Some finite \(L\) realizes strict increase with the prescribed mark law, positive weights and unit Gaussian. The order fixes the oscillatory profile before the dilation, allowing all scales to become long compared with the Gaussian bandwidth.</p>
+
+<p>The calculations concern the weighted entropies and aggregate corrections specified above, and preserve the actual Gaussian ratio in their generator. Simultaneous changes of the species weights and mark-dependent nonlinear corrections remain open. These generator tests leave the existence of a self-consistent cluster of the continuous CIR regularizations open. The temporal determinant remains a selection criterion on those actual laws. <a href="../cir-cross-band-comparison/temporal-gram.html">Temporal Gram criterion</a>.</p>
+</main></body></html>

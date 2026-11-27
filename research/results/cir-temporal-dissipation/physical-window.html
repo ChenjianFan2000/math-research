@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Which physical flux survives in the CIR temporal determinant?</title>
+<style>body{max-width:56rem;margin:2rem auto;padding:0 1rem;font:1.05rem/1.55 Georgia,serif}h1,h2{line-height:1.2}mjx-container[display=true]{overflow-x:auto}</style>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script></head><body><main>
+<h1>The second spatial derivative in the CIR temporal determinant</h1>
+<p>Use the actual Gaussian solution at bandwidth \(b>0\) and ridge \(0&lt;\delta\le1\), with \(b^2&lt;T\). Keep its law and its anchored feedback \(M(t,x)\) fixed while varying a separate observation bandwidth \(s>0\). For each time set \(P_s=K_s*p_t\), \(Q_s=K_s*q_t\), where \(p_t=\mathcal L(X_t)\), \(q_t(dx)=E[V_t;X_t\in dx]\) and \(K_s\) has standard deviation \(s\). Write \(Y=(P_s,Q_s)\), \(d=1+P_s+Q_s\). Let \(g\) be the fixed bounded, everywhere positive continuous probability density used for the spatial root. With \(t\in[0,T-b^2]\), \(u,v\in[0,1]\), put \(t_u=t+b^2u\), \(Y_u=Y(t_u,x)\), \(d_u=d(t_u,x)\). Write \(z\wedge w=z_1w_2-z_2w_1\). The observation statistic is</p>
+\[
+ W_{u,v}=\frac{Y_u\wedge Y_v}{d_u d_v},\qquad
+ J(s)=\frac12\int_0^{T-b^2}\!\int_{\mathbb R}\! g(x)\int_0^1\!\int_0^1
+       W_{u,v}^2\,du\,dv\,dx\,dt .
+\]
+<p>At \(s=b\), \(J(b)\) is the temporal Gram determinant for Gaussian cluster membership. A physical time window always has length \(b^2\), including when the observation is coarser.
+<a href="../cir-cross-band-comparison/temporal-gram.html">Temporal determinant and its equivalence to Gaussian cluster membership</a>.</p>
+
+<h2>Extraction of the principal flux on the prescribed laws</h2>
+<p>Write \(R_t=V_t/M(t,X_t)\), \(a_t=a(t,X_t)\). In the three Gaussian convolutions below the measures before smoothing have weights \(a_t^2R_t\), \(V_t a_t^2R_t\) and \(\rho\nu a_t\sqrt{V_t R_t}\) at the log spot \(X_t\). Denote their smoothed densities by \(A,C_1,C_2\), respectively, and put \(F=(A,C_1)\). Define the normalized determinant formed from the integrated flux curvature by</p>
+\[
+ W^{(2)}_{u,v}=
+ \frac{Y_u\wedge\left[\tfrac12\int_{t_u}^{t_v}\partial_{xx}F(r,x)\,dr\right]}{d_u d_v},\qquad
+ J^{(2)}(s)=\frac12\int\!dt\, g(x)dx\,du\,dv\;\min(1,|W^{(2)}_{u,v}|)^2 .
+\]
+<p>The time integral is oriented when \(v&lt;u\), and all domains are those of \(J(s)\). In particular the true endpoint normalizations are used also in \(W^{(2)}\).</p>
+<p><strong>Proposition.</strong> With constants depending only on the fixed inputs, horizon and root density, for every such law and all \(s>0\),</p>
+\[
+ |J(s)-J^{(2)}(s)|\le C b^2(s^{-1}+1),\qquad
+ J^{(2)}(s)\le C b^2s^{-2},\qquad
+ J(s)\le C b^2(s^{-2}+s^{-1}+1).                                      \tag{1}
+\]
+<p>In particular the error of discarding all terms of lower spatial order at the defining bandwidth is \(O(b)\) for \(0&lt;b\le1\), including nonzero leverage and accessible CIR zero. Thus along any convergent Gaussian sequence the limit is original exactly when \(J^{(2)}(b)\to0\). The estimates apply as well to every individual sequence without identifying a path limit. At \(s=Lb\) with \(L\ge1\), the upper bound on \(J(Lb)\) becomes \(C(L^{-2}+b/L+b^2)\).</p>
+
+<p><strong>Physical equations.</strong> Applying the joint generator to \(\varphi(X)\) and \(V\varphi(X)\) and convolving gives
+\[
+ Y_t=\tfrac12\partial_{xx}F+E,\qquad
+ E=\tfrac12\partial_xF-(0,\partial_x C_2)+(0,\kappa(\theta P_s-Q_s)).
+\]
+The first spatial derivative in the common operator comes from the log-spot drift \(-a_t^2 R_t/2\). The cross derivative in the joint generator contributes the sign \(-\partial_x C_2\); \(d[X,V]_t=\rho\nu a_t\sqrt{V_t R_t}\,dt\). The CIR time marginals have uniformly bounded moments of every positive order. The projected-clock estimate supplies a parameter-uniform bound for \(E R_t^{1+e}\) for some \(e>0\) (a uniform time-integrated bound also suffices here). In particular Hölder bounds \(E[V_tR_t]\) using this estimate and \(E V_t^{(1+e)/e}\); Cauchy–Schwarz bounds \(E\sqrt{V_tR_t}\). It follows that the original finite measures defining the three fluxes have total variation bounded after integration over time, uniformly in the Gaussian parameters. The same holds for \(p_t,q_t\). Gaussian derivative norms satisfy \(\|K_s^{(k)}\|_1=s^{-k}\|K_1^{(k)}\|_1\), giving</p>
+\[
+ \|E\|_{L^1(dt\,dx)}\le C(s^{-1}+1),\qquad
+ \|\partial_{xx}F\|_{L^1(dt\,dx)}\le C s^{-2}.                           \tag{2}
+\]
+<p>The vector norm inside these integrals is the sum of absolute values. At each fixed positive set of parameters Gaussian smoothing gives the displayed time evolution in distributions, hence an absolutely continuous time representative at almost every spatial point. Equivalently, testing the unsmoothed weak equations against Gaussian translates gives that representative directly, with the CIR moments justifying the test by truncation. This proves the identities at almost all pairs of endpoints in the integrals. <a href="../../branches/cir-heston-calibration/notebook.html#entry-2026-11-26-projected-clock-domination">Uniform clock moments</a> · <a href="../cir-cross-band-comparison/temporal-gram.html#transverse">Marked forward equations at one width</a>.</p>
+
+<p><strong>The determinant estimate.</strong> Since \(Y_u\wedge Y_u=0\), replace the second vector of the determinant by the time increment of \(Y\). Nonnegativity of its coordinates gives \(|Y_u|_1/d_u\le1\), \(d_v\ge1\) and \(|W_{u,v}|\le1\). Thus</p>
+\[
+ |W_{u,v}-W^{(2)}_{u,v}|\le
+ \int_{\min(t_u,t_v)}^{\max(t_u,t_v)} |E(r,x)|_1\,dr .
+\]
+<p>The scalar function \(w\mapsto\min(1,|w|)^2\) is globally 2-Lipschitz and agrees with \(W^2\) on the true determinant. For fixed \(u,v,r\), the allowable starting times \(t\) for which \(r\) is between \(t_u\) and \(t_v\) have total length at most \(b^2|u-v|\). Fubini, \(g\le\|g\|_\infty\) and (2) prove the first bound. The same calculation with \(\partial_{xx}F/2\), using \(\min(1,|w|)^2\le |w|\), proves the second. This clipping avoids any assumption of a uniform square moment for the integrated curvature. The third bound and the claimed equivalence now follow from the theorem on the original temporal determinant.</p>
+
+<p><strong>A smaller remainder in an expanded principal term.</strong> If the increment retained in the determinant is
+\(\int_{t_u}^{t_v}\big[\tfrac12(\partial_{xx}+\partial_x)F-(0,\partial_x C_2)\big](r,x)\,dr\), the only remainder in the physical equation is \((0,\kappa(\theta P_s-Q_s))\). The error in the clipped determinant integral is then at most \(C b^2\) independently of \(s\). At \(\rho=0\) the cross flux vanishes, so this refinement only requires the full log-spot operator on the first two fluxes.</p>
+
+<h2>Freezing the variance mark and the local volatility in the principal term</h2>
+<p>There is a further simplification for the actual CIR input. Set \(H_2(z)=z^2-1\). For each pair of endpoints replace \(W^{(2)}_{u,v}\) by</p>
+\[
+ \widehat W_{u,v}=
+ \frac{b^2 a(t_u,x)^2}{2s^2 d_u d_v}
+ \int_u^v E\!\left[
+ (P_s(t_u,x)V_{t_u}-Q_s(t_u,x)) R_{t_w}
+ H_2\!\left(\frac{x-X_{t_w}}s\right)K_s(x-X_{t_w})
+ \right]dw .
+\]
+<p>Here all random variables inside the expectation are on the same actual path. The estimator in \(R_{t_w}\) retains its own physical time and its own evolving Gaussian law. Let \(\widehat J(s)\) use the same clipped-square integration as \(J^{(2)}(s)\). Then</p>
+\[
+ |\widehat J(s)-J^{(2)}(s)|
+    \le C b^2\left(s^{-1}+(b^2+b)s^{-2}\right).                       \tag{3}
+\]
+<p>To verify this, write \(K_s''(x-y)=s^{-2}H_2((x-y)/s)K_s(x-y)\) and change physical time to \(t_w=t+b^2w\) in the oriented curvature integral. First replace \(a(t_w,X_{t_w})^2\) by \(a(t_u,x)^2\), leaving the mark \((1,V_{t_w})\) unchanged. The Lipschitz bound for \(a^2\) costs at most \(C(b^2+|x-X_{t_w}|)\). Integrating the absolute Hermite kernel, with an optional factor \(|x-X_{t_w}|\), costs a constant or a constant times \(s\), respectively. The remaining mass \(E[(1+V_{t_w})R_{t_w}]\) is uniformly bounded in time integral. The normalized first vector in the wedge has norm at most one and the second endpoint denominator is at least one. Thus the first replacement costs at most \(Cb^2(b^2+s)/s^2\) after averaging all endpoints and start times.</p>
+<p>Next replace the multiplier \(V_{t_w}\) by \(V_{t_u}\). Variation of the CIR factor over deterministic times satisfies \(\|V_{t_w}-V_{t_u}\|_{(1+e)/e}\le C b\) by its drift bound, the martingale moment inequality and its finite positive moments, enlarging the moment exponent to at least two if necessary. Hölder applied against \(R_{t_w}\), followed by time integration, therefore bounds the last replacement by \(Cb^3/s^2\). These estimates and the Lipschitz clipped square prove (3). In particular \(|J(b)-\widehat J(b)|\le Cb\) at \(0&lt;b\le1\). Even after both replacements the spatially sampled second Hermite polynomial and the actual clock are evaluated at the current spot inside the time window. The bound does not factor their mixed expectation.</p>
+
+<p><strong>Freezing the numerator of the clock.</strong> The same law also permits replacing \(R_{t_w}\) in \(\widehat W\) by
+\(V_{t_u}/(M(t_w,X_{t_w})\vee\epsilon)\), with a diagnostic floor \(0&lt;\epsilon\le1\) used in this expression only. Denote the resulting clipped-square statistic by \(\widehat J_\epsilon(s)\). There is \(\gamma>0\), depending on the fixed CIR inputs, for which</p>
+\[
+ |\widehat J_\epsilon(s)-\widehat J(s)|
+ \le C\frac{b^2}{s^2}(\epsilon^\gamma+b/\epsilon).                      \tag{4}
+\]
+<p>Indeed choose any \(0&lt;r&lt;2\kappa\theta/\nu^2\). The deterministic positive initial variance gives a uniform bound on \(E V_t^{-r}\) for this fixed model. The raw feedback is a convex combination of the unanchored Gaussian mean and the positive anchor \(v_0\). Convexity of \(x^{-r}\), followed by the Gaussian cell bound for averaging under the raw spot law, gives \(E[M(t,X_t)^{-r}]\le C(E V_t^{-r}+v_0^{-r})\). In particular \(\Pr(M(t_w,X_{t_w})&lt;\epsilon)\le C\epsilon^r\). <a href="../../branches/cir-heston-calibration/notebook.html#entry-2026-11-26-gaussian-clock-energy">Gaussian cell estimate</a> · <a href="../cir-gaussian-stability/transfer-notes.html">CIR negative moments down to time zero</a>.</p>
+<p>Abbreviate \(M(t_w,X_{t_w})\) by \(M_w\). The pointwise error in the clock is bounded by
+\(R_{t_w}\mathbf1_{M_w&lt;\epsilon}+|V_{t_w}-V_{t_u}|/\epsilon\).
+Multiplication by \(1+V_{t_u}\) bounds both mark contributions after division by \(d_u\). Apply Hölder to the first product with exponents \(1+e,2(1+e)/e,2(1+e)/e\) for the clock, the velocity multiplier and the indicator, respectively. One may take \(\gamma=re/(2(1+e))\). The second product costs \(Cb/\epsilon\) by the CIR increment estimate. Integrate the absolute Hermite kernel as before to obtain (4). Taking \(s=b\), \(\epsilon=b^{1/(1+\gamma)}\) for \(b\le1\) now gives an equivalent zero-limit test with both velocity numerators frozen. This argument keeps all of the original admissible CIR parameters.</p>
+<p>When \(2\kappa\theta/\nu^2>1\), there is a simpler unfloored version: take \(1&lt;p&lt;2\kappa\theta/\nu^2\), so \(M_w^{-1}\) is uniformly bounded in \(L^p\). By Hölder with exponents \(p,2p/(p-1),2p/(p-1)\), the cost of
+\((1+V_{t_u})|V_{t_w}-V_{t_u}|/M_w\) is \(Cb\). The error replacing \(R_{t_w}\) by \(V_{t_u}/M_w\) in the statistic is then \(Cb^3/s^2\). In both versions the denominator is obtained from the actual solution at \(t_w\), which still varies across the parabolic window.</p>
+
+<h2>Why coarse observation alone cannot close the estimate</h2>
+<p>Here is a normalized Fourier test of the proposed comparison between widths. On the circle of length \(2\pi\) with normalized Haar measure, take \(b=1/n\), \(n\) a positive integer, and two equally weighted speeds \(1-d,1+d\), where \(0&lt;\varepsilon&lt;d&lt;1\). Give the speed populations the positive mass-one spatial densities \(1\pm(\varepsilon/d)\sin(t/b^2)\cos(nx)\), with the plus sign on the faster population. Their total and first speed densities are \(1\) and \(1+\varepsilon\sin(t/b^2)\cos(nx)\). After smoothing at \(Lb\), the latter perturbation has amplitude \(c_L=\varepsilon e^{-L^2/2}\). Taking the spatial root uniformly, the determinant numerator is exactly</p>
+\[
+ c_L\cos(nx)\,[\sin(t/b^2+v)-\sin(t/b^2+u)] .
+\]
+<p>Each endpoint denominator lies in \([3-\varepsilon,3+\varepsilon]\). After squaring, the spatial mean of the cosine squared is \(1/2\), and the fast-time average of the squared sine difference over \([0,T-b^2]\) tends to \(1-\cos(v-u)\) after division by the length of the time interval. Its integral over \([0,1]^2\) is strictly positive. Consequently there are constants \(c,C>0\), independent of \(L\ge1\), such that
+\(cT\varepsilon^2 e^{-L^2}\le\liminf_{n\to\infty} J(Lb)\le\limsup_{n\to\infty}J(Lb)\le CT\varepsilon^2 e^{-L^2}\) for this family. Its unit-width limit inferior is positive even though its coarse-width bounds are smaller than any inverse power of \(L\). This is an observation-kernel calculation on prescribed smooth populations; those populations have not been shown to solve the frozen or physical equation. It rules out transferring the coarse upper bound in (1) to unit bandwidth by Gaussian smoothing and normalization alone. On the actual Gaussian laws the outstanding term is the transverse portion of the integrated second spatial derivative over windows of length \(b^2\). Its current uniform bound at \(s=b\) is of order one.</p>
+</main></body></html>

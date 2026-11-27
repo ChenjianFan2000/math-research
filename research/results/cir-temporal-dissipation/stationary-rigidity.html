@@ -1,0 +1,51 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Rigidity of a stationary calibrated flow with bounded velocity contrast</title>
+<style>body{max-width:55em;margin:2em auto;padding:0 1.1em;font:1.08em/1.55 Georgia,serif;color:#202520}h1,h2{line-height:1.2}a{color:#184f6a}mjx-container[display=true]{overflow-x:auto;padding:.2em 0}</style>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script></head><body><main>
+<h1>Rigidity of a stationary calibrated flow with bounded velocity contrast</h1>
+<p>Consider a nonempty jointly space-time ergodic component of a stationary frozen flow on the line, of finite positive mean mass intensity and finite positive mean velocity. Divide by that intensity and divide the velocities by their mean. Their intensity distribution is now a probability law \(\beta(dw)\) on positive marks with \(\int w\,d\beta=1\). Absorb the fixed positive macroscopic time factor in the fast clock. Write \(p,q\) for the mass and first normalized mark measures. The regression and reciprocal feedback are \(M=(K*q)/(K*p)\) and \(H=1/M\), with the unit spatial Gaussian \(K\). Use the frozen marked weak equation and its vaguely continuous time representative. The spatial mean of the marked measure does not change with time on this component, and nonempty slices have full time measure. <a href="../cir-cross-band-comparison/temporal-gram.html">Stationary components and nonempty slices</a>.</p>
+<p><strong>Theorem.</strong> Suppose \(0&lt;a\le M\le b&lt;\infty\) almost everywhere on the component. The mark law may have unbounded support. For a positive density \(f\) with \(\int f\,d\beta=1\), set
+\[
+ D_f=\max_{u\in\{a,b\}}\frac1u\int\frac{(w-u)^2}{f(w)}\,\beta(dw).
+\]
+If some \(f\) satisfies \(D_f\le4\), all marked populations are uniform at every fast time almost surely. In particular this holds for every mark distribution supported in a positive interval whose upper-to-lower endpoint ratio is at most \(3+2\sqrt2\). The directions of time and space translations are unrestricted.</p>
+
+<h2>A stationary energy identity for each mark</h2>
+<p>Write \(E\) for expectation on the component. The bounded feedback and the local one-dimensional density estimate give marked densities \(U_w\) with \(EU_w=1\), uniformly bounded in \(L^2\) for \(\beta\)-almost every \(w\). For positive marks without a compact support the estimate applies first on dyadic mark bands after a constant change of time on each band. The stationary density, the velocity disintegration and the scalar equation are established in the <a href="../cir-observation-rigidity/feedback-barrier.html">earlier density and Fourier argument</a>. The Gaussian regression is spatially continuous on nonempty slices, so an almost-everywhere bound on \(H\) also gives the two bounds needed on the marked mass at almost every time. With \(g_w=U_w-1\), the weak equation is \(\partial_sg_w=w\partial_{zz}(HU_w)\).</p>
+<p>We claim \(E[HU_w g_w]=0\). Use the joint spectral resolution of the commuting time and space translations on the stationary \(L^2\) space, with frequency coordinates \((\omega,k)\). The part of \(g_w\) on \(k=0\) has zero time derivative by the equation. It is invariant under both translations and vanishes by ergodicity and \(E g_w=0\). On spectral windows \(1/n\le |k|\le n\), \(|\omega|\le n\), the transform of \(HU_w\) equals that of \(g_w\) multiplied by \(-i\omega/(wk^2)\). Its real inner product with \(g_w\) on each window is zero. Exhausting \(k\ne0\) is justified by the square integrability of both fields. This proves the claim for almost every mark.</p>
+<p>Define \(\eta_w=2g_w+1-M\) and \(N=E[(M-1)^2/M]\). Since \(H(1-M)=H-1\), the preceding identity and \(Eg_w=0\) give
+\[
+ E[\eta_w^2/M]=N .
+\]
+In particular these energies have the same finite value at all relevant marks, even if the populations differ.</p>
+
+<h2>Convolution and the endpoint of the inequality</h2>
+<p>In what follows \(K\) acting on a field means spatial convolution at the current time. The calibration identity is \(\int(w-M)K U_w\,d\beta=0\). Substituting \(2U_w=1+M+\eta_w\) gives the pointwise equality
+\[
+ (M-1)(1+KM)=\int(w-M)K\eta_w\,d\beta .
+\]
+Spatial stationarity and the uniform square bound justify averaging over the marks. Put \(B(u)=\int(w-u)^2/f(w)\,d\beta\). For each \(w\), the function \((w-u)^2/u=u-2w+w^2/u\) is convex for \(u&gt;0\), so \(B(M)\le D_f M\) throughout the given interval. Cauchy–Schwarz in the marks bounds the square of the right-hand side by \(B(M)\int f|K\eta_w|^2\,d\beta\). Cauchy–Schwarz for the positive Gaussian probability kernel gives \(|K\eta_w|^2\le (KM)K(\eta_w^2/M)\). Thus
+\[
+ E\!\left[\frac{(M-1)^2}{M}\frac{(1+KM)^2}{KM}\right]
+ \le D_f E\!\left[K\int f\,\eta_w^2/M\,d\beta\right]=D_f N .
+\]
+Fubini and stationary spatial shifts give the last equality. Since \((1+x)^2/x=4+(x-1)^2/x\), \(D_f&lt;4\) forces \(N=0\).</p>
+<p>For \(D_f=4\) the same estimate gives \((M-1)(KM-1)=0\) almost surely. In particular \(E[(M-1)K(M-1)]=0\). The bounded field \(M-1\) has a finite spatial spectral measure, and the convolution multiplies it in the inner product by the strictly positive \(e^{-k^2/2}\). The spectral measure has total mass zero. Thus \(M=1\) also at the endpoint. Now the marked energy identity gives \(E[(U_w-1)^2]=0\) for almost every mark. Stationarity and Fubini recover the full uniform marked space-time measure; vague continuity extends this to every fast time almost surely.</p>
+
+<h2>A feedback excursion for unbounded marks</h2>
+<p>For any positive normalized mark law of finite mean, let \(d=\tfrac12\int|w-1|d\beta&lt;1\).
+If \(|M-1|\le\epsilon&lt;1\) and \((2d+\epsilon)^2\le4(1-\epsilon)\), the component is flat.
+For \(\epsilon&gt;0\) choose \(f=(|w-1|+\epsilon)/(2d+\epsilon)\). Every \(u\in[1-\epsilon,1+\epsilon]\) satisfies \(|w-u|\le |w-1|+\epsilon\), hence \(B(u)\le(2d+\epsilon)^2\) and \(D_f\le4\). For \(\epsilon=0\) flatness follows directly from the scalar equation with \(M=1\). Thus a nonflat component must exceed the positive excursion \(2[\sqrt{2(1+d)}-(1+d)]\) in the ordinary essential supremum of \(|M-1|\). This conclusion allows large or small individual velocities and does not assume a second velocity moment.</p>
+
+<h2>A single contrast bound for all distributions in an interval</h2>
+<p>Suppose the normalized mark support belongs to \([a,b]\), with \(R=b/a\). Its conditional Gaussian average lies in the same interval. The case of a constant mark is immediate. Otherwise \(a&lt;1&lt;b\). Define
+\[
+ C=\frac{(b-1)^2}{b}+\frac{(1-a)^2}{a},\qquad
+ f(w)=\frac{(b-1)(b-w)/b+(1-a)(w-a)/a}{C}.
+\]
+This is positive on the whole interval, of mean one under \(\beta\). At \(u=b\), retain only the first term in the numerator of \(f\) to get \(B(b)/b\le C\), since \(\int(b-w)d\beta=b-1\). The second term similarly gives \(B(a)/a\le C\). Now \(C=(R+1)a+(1+1/R)/a-4\) is convex on \([1/R,1]\). At either endpoint its value is \(R+R^{-1}-2\). Hence \(D_f\le4\) for \(1\le R\le3+2\sqrt2\).</p>
+<p>The interval guarantee from this particular test cannot be extended uniformly past this ratio. Fix \(R&gt;3+2\sqrt2\), set \(a=(1+\epsilon(R-1))^{-1}\), \(b=Ra\), and put masses \(1-\epsilon,\epsilon\) at \(a,b\). These mark laws have mean one. For every allowable tilt, Cauchy–Schwarz gives \(B(b)/b\ge (\int|b-w|d\beta)^2/b=(b-1)^2/b\). This tends to \(R+R^{-1}-2&gt;4\) as \(\epsilon\downarrow0\). The example obstructs the uniform certificate based on the whole mark interval. It supplies no spatial distributions solving the frozen equation, and an actual regression can occupy a smaller interval.</p>
+
+<h2>Relation to CIR selection</h2>
+<p>Earlier stationary rigidity assumes a small essential excursion of the reciprocal feedback about one and includes the example of marks in \([3/4,5/4]\). The short-period rigidity theorem allows arbitrary contrasts. Renewal bounds using a spatial period and a common traveling speed have different hypotheses. The present bound uses the exact stationary energy of the full nonlinear equation, and allows arbitrarily varying fast time on the full line. The endpoint test on the actual feedback remains applicable beyond bounded mark support when a finite interval for \(M\) and an admissible tilt can be established on the extracted component. For the CIR input, the marked velocity is not uniformly bounded at positive times. The preceding inequalities do not show that every defect-carrying component satisfies the test, or select a sequence attaining an original law. <a href="../cir-observation-rigidity/feedback-barrier.html">Earlier stationary feedback and period estimates</a> · <a href="../cir-law-comparison-continuation/traveling-feedback.html">Periodic traveling estimates</a> · <a href="../cir-gaussian-stability/transfer-notes.html#contrast">Separate entropy estimate for bounded smooth horizontal marks</a>.</p>
+</main></body></html>

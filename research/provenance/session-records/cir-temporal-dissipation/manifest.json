@@ -1,0 +1,12 @@
+[
+  {
+    "original_path": "logs/cir-temporal-dissipation.jsonl",
+    "archived_path": "session.jsonl.zst",
+    "sha256": "c92611326a39766987739b042e1a09e5886b1566712324d238cce3aa142f2d72"
+  },
+  {
+    "original_path": "logs/cir-temporal-dissipation.summary.json",
+    "archived_path": "summary.json",
+    "sha256": "da51d7c3fd3b93fa4e0bec2d816f7bbae9ff1c21a57205f87149a917e5c34f11"
+  }
+]
