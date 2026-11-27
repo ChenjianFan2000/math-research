@@ -677437,9 +677437,9 @@
       "reviews": {
         "mathematical_status": {
           "state": "reviewed",
-          "revision": "bc46f51f4582f40137d4945e474e39dd1167d33c",
-          "date": "2026-11-26",
-          "reviewer": "Codex and independent fresh-context medium reviewer",
+          "revision": "4b7e69cb755c8adb44a11c92bc93367250a289d6",
+          "date": "2026-11-27",
+          "reviewer": "Codex",
           "note": "Status checked against the entry and its verification gate.",
           "next_action": null,
           "claim_sha256": "09869c7fbc1615f0f2f73aa8faccc9660a02ddf6d0965c08ca6fa809c0893281",
@@ -677454,9 +677454,9 @@
         },
         "formalization": {
           "state": "reviewed",
-          "revision": "bc46f51f4582f40137d4945e474e39dd1167d33c",
-          "date": "2026-11-26",
-          "reviewer": "Codex and independent fresh-context medium reviewer",
+          "revision": "4b7e69cb755c8adb44a11c92bc93367250a289d6",
+          "date": "2026-11-27",
+          "reviewer": "Codex",
           "note": "No Lean artifact.",
           "next_action": null,
           "claim_sha256": "09869c7fbc1615f0f2f73aa8faccc9660a02ddf6d0965c08ca6fa809c0893281",
@@ -677471,9 +677471,9 @@
         },
         "topics": {
           "state": "reviewed",
-          "revision": "bc46f51f4582f40137d4945e474e39dd1167d33c",
-          "date": "2026-11-26",
-          "reviewer": "Codex and independent fresh-context medium reviewer",
+          "revision": "4b7e69cb755c8adb44a11c92bc93367250a289d6",
+          "date": "2026-11-27",
+          "reviewer": "Codex",
           "note": "Topics checked against the entry.",
           "next_action": null,
           "claim_sha256": "09869c7fbc1615f0f2f73aa8faccc9660a02ddf6d0965c08ca6fa809c0893281",
@@ -677488,9 +677488,9 @@
         },
         "significance": {
           "state": "reviewed",
-          "revision": "bc46f51f4582f40137d4945e474e39dd1167d33c",
-          "date": "2026-11-26",
-          "reviewer": "Codex and independent fresh-context medium reviewer",
+          "revision": "4b7e69cb755c8adb44a11c92bc93367250a289d6",
+          "date": "2026-11-27",
+          "reviewer": "Codex",
           "note": "Significance assessed at this checkpoint.",
           "next_action": null,
           "claim_sha256": "09869c7fbc1615f0f2f73aa8faccc9660a02ddf6d0965c08ca6fa809c0893281",
@@ -677505,13 +677505,13 @@
         },
         "relationships": {
           "state": "reviewed",
-          "revision": "bc46f51f4582f40137d4945e474e39dd1167d33c",
-          "date": "2026-11-26",
-          "reviewer": "Codex and independent fresh-context medium reviewer",
-          "note": "New claim; relationships recorded. Self-consistency from equality of the projected variance: new relationship with lem:projected-equality-self-consistency. Calibration from one Gaussian bandwidth interval: new relationship with lem:gaussian-annulus-calibration. Existence of an original calibrated CIR weak solution: new relationship with thm:calibrated-lattice-existence. Physical-time control of Gaussian regression at two bandwidths: new relationship with lem:gaussian-initial-bandwidth-loss, lem:physical-gaussian-score-balance. Subband regularity and regional regression for Gaussian CIR calibration: new relationship with thm:gaussian-subband-spatial-regularity. Frozen variance and entropy in Gaussian CIR calibration: new relationship with thm:ancient-gaussian-calibration-profile, thm:gaussian-window-tracers. CIR two-time observation and terminal payoff comparisons: new relationship with lem:terminal-put-calibration.",
+          "revision": "4b7e69cb755c8adb44a11c92bc93367250a289d6",
+          "date": "2026-11-27",
+          "reviewer": "Codex",
+          "note": "New claim; relationships recorded. Self-consistency from equality of the projected variance: new relationship with lem:projected-equality-self-consistency. Calibration from one Gaussian bandwidth interval: new relationship with lem:gaussian-annulus-calibration. Existence of an original calibrated CIR weak solution: new relationship with thm:calibrated-lattice-existence. Physical-time control of Gaussian regression at two bandwidths: new relationship with lem:gaussian-initial-bandwidth-loss, lem:physical-gaussian-score-balance. Subband regularity and regional regression for Gaussian CIR calibration: new relationship with thm:gaussian-subband-spatial-regularity. Frozen variance and entropy in Gaussian CIR calibration: new relationship with thm:ancient-gaussian-calibration-profile, thm:gaussian-window-tracers. CIR two-time observation and terminal payoff comparisons: new relationship with lem:terminal-put-calibration. Comparing marked fluxes across Gaussian bandwidths and testing calibration over time: new relationship with lem:cir-cross-band-marked-flux.",
           "next_action": null,
           "claim_sha256": "09869c7fbc1615f0f2f73aa8faccc9660a02ddf6d0965c08ca6fa809c0893281",
-          "value_sha256": "7739a779ca67a897f20ce09fce5fc6e3476db4497fc6d18c22e382fbe114d0f9",
+          "value_sha256": "ad6130a286a45c2aa4461e82d6e82344beb2368246bf8628f4feb8c2f539c31c",
           "evidence": [
             {
               "target": "branches/cir-heston-calibration/notebook.html#entry-2026-11-26-projected-clock-domination",
@@ -677667,9 +677667,9 @@
       "reviews": {
         "mathematical_status": {
           "state": "reviewed",
-          "revision": "4310efd70e32b845957da2e4ff9b776b2e219d19",
-          "date": "2026-11-26",
-          "reviewer": "Codex with fresh-context medium correctness review",
+          "revision": "4b7e69cb755c8adb44a11c92bc93367250a289d6",
+          "date": "2026-11-27",
+          "reviewer": "Codex",
           "note": "Status checked against the entry and its verification gate.",
           "next_action": null,
           "claim_sha256": "a7d0eb9bb0f0917839582a9b432070ebbcf9f0b84d9d656b640cbbbdcc5eab8d",
@@ -677684,9 +677684,9 @@
         },
         "formalization": {
           "state": "reviewed",
-          "revision": "4310efd70e32b845957da2e4ff9b776b2e219d19",
-          "date": "2026-11-26",
-          "reviewer": "Codex with fresh-context medium correctness review",
+          "revision": "4b7e69cb755c8adb44a11c92bc93367250a289d6",
+          "date": "2026-11-27",
+          "reviewer": "Codex",
           "note": "No Lean artifact.",
           "next_action": null,
           "claim_sha256": "a7d0eb9bb0f0917839582a9b432070ebbcf9f0b84d9d656b640cbbbdcc5eab8d",
@@ -677701,9 +677701,9 @@
         },
         "topics": {
           "state": "reviewed",
-          "revision": "4310efd70e32b845957da2e4ff9b776b2e219d19",
-          "date": "2026-11-26",
-          "reviewer": "Codex with fresh-context medium correctness review",
+          "revision": "4b7e69cb755c8adb44a11c92bc93367250a289d6",
+          "date": "2026-11-27",
+          "reviewer": "Codex",
           "note": "Topics checked against the entry.",
           "next_action": null,
           "claim_sha256": "a7d0eb9bb0f0917839582a9b432070ebbcf9f0b84d9d656b640cbbbdcc5eab8d",
@@ -677718,9 +677718,9 @@
         },
         "significance": {
           "state": "reviewed",
-          "revision": "4310efd70e32b845957da2e4ff9b776b2e219d19",
-          "date": "2026-11-26",
-          "reviewer": "Codex with fresh-context medium correctness review",
+          "revision": "4b7e69cb755c8adb44a11c92bc93367250a289d6",
+          "date": "2026-11-27",
+          "reviewer": "Codex",
           "note": "Significance assessed at this checkpoint.",
           "next_action": null,
           "claim_sha256": "a7d0eb9bb0f0917839582a9b432070ebbcf9f0b84d9d656b640cbbbdcc5eab8d",
@@ -677735,13 +677735,13 @@
         },
         "relationships": {
           "state": "reviewed",
-          "revision": "4310efd70e32b845957da2e4ff9b776b2e219d19",
-          "date": "2026-11-26",
-          "reviewer": "Codex with fresh-context medium correctness review",
-          "note": "New claim; relationships recorded. Physical-time control of Gaussian regression at two bandwidths: new relationship with lem:gaussian-initial-bandwidth-loss, lem:physical-gaussian-score-balance, lem:raw-noisy-regression-interpolation. Subband regularity and regional regression for Gaussian CIR calibration: new relationship with lem:gaussian-regional-regression, thm:gaussian-subband-spatial-regularity. Frozen variance and entropy in Gaussian CIR calibration: new relationship with lem:marked-heat-entropy, thm:ancient-gaussian-calibration-profile, thm:gaussian-window-tracers.",
+          "revision": "4b7e69cb755c8adb44a11c92bc93367250a289d6",
+          "date": "2026-11-27",
+          "reviewer": "Codex",
+          "note": "New claim; relationships recorded. Physical-time control of Gaussian regression at two bandwidths: new relationship with lem:gaussian-initial-bandwidth-loss, lem:physical-gaussian-score-balance, lem:raw-noisy-regression-interpolation. Subband regularity and regional regression for Gaussian CIR calibration: new relationship with lem:gaussian-regional-regression, thm:gaussian-subband-spatial-regularity. Frozen variance and entropy in Gaussian CIR calibration: new relationship with lem:marked-heat-entropy, thm:ancient-gaussian-calibration-profile, thm:gaussian-window-tracers. Comparing marked fluxes across Gaussian bandwidths and testing calibration over time: new relationship with lem:cir-cross-band-marked-flux, lem:cir-temporal-gram-calibration.",
           "next_action": null,
           "claim_sha256": "a7d0eb9bb0f0917839582a9b432070ebbcf9f0b84d9d656b640cbbbdcc5eab8d",
-          "value_sha256": "f7ab79fa535ac3daa786215ce274babf38edc794bfaae16791acec2a9b0e9223",
+          "value_sha256": "132f2ec80893fafb6414542294ba1f130238428fc1da12aebfb0e3b13b34d536",
           "evidence": [
             {
               "target": "branches/cir-heston-calibration/notebook.html#entry-2026-11-26-gaussian-annulus-calibration",
@@ -678929,9 +678929,9 @@
       "reviews": {
         "mathematical_status": {
           "state": "reviewed",
-          "revision": "bc46f51f4582f40137d4945e474e39dd1167d33c",
-          "date": "2026-11-26",
-          "reviewer": "Codex and independent fresh-context medium reviewer",
+          "revision": "4b7e69cb755c8adb44a11c92bc93367250a289d6",
+          "date": "2026-11-27",
+          "reviewer": "Codex",
           "note": "Status checked against the entry and its verification gate.",
           "next_action": null,
           "claim_sha256": "a69cbcbcd59172340b07fcb8925486f8183caa4d5de569f99bbc70cf398c6d0a",
@@ -678950,9 +678950,9 @@
         },
         "formalization": {
           "state": "reviewed",
-          "revision": "bc46f51f4582f40137d4945e474e39dd1167d33c",
-          "date": "2026-11-26",
-          "reviewer": "Codex and independent fresh-context medium reviewer",
+          "revision": "4b7e69cb755c8adb44a11c92bc93367250a289d6",
+          "date": "2026-11-27",
+          "reviewer": "Codex",
           "note": "No Lean artifact.",
           "next_action": null,
           "claim_sha256": "a69cbcbcd59172340b07fcb8925486f8183caa4d5de569f99bbc70cf398c6d0a",
@@ -678971,9 +678971,9 @@
         },
         "topics": {
           "state": "reviewed",
-          "revision": "bc46f51f4582f40137d4945e474e39dd1167d33c",
-          "date": "2026-11-26",
-          "reviewer": "Codex and independent fresh-context medium reviewer",
+          "revision": "4b7e69cb755c8adb44a11c92bc93367250a289d6",
+          "date": "2026-11-27",
+          "reviewer": "Codex",
           "note": "Topics checked against the entry.",
           "next_action": null,
           "claim_sha256": "a69cbcbcd59172340b07fcb8925486f8183caa4d5de569f99bbc70cf398c6d0a",
@@ -678992,9 +678992,9 @@
         },
         "significance": {
           "state": "reviewed",
-          "revision": "bc46f51f4582f40137d4945e474e39dd1167d33c",
-          "date": "2026-11-26",
-          "reviewer": "Codex and independent fresh-context medium reviewer",
+          "revision": "4b7e69cb755c8adb44a11c92bc93367250a289d6",
+          "date": "2026-11-27",
+          "reviewer": "Codex",
           "note": "Significance assessed at this checkpoint.",
           "next_action": null,
           "claim_sha256": "a69cbcbcd59172340b07fcb8925486f8183caa4d5de569f99bbc70cf398c6d0a",
@@ -679013,13 +679013,13 @@
         },
         "relationships": {
           "state": "reviewed",
-          "revision": "bc46f51f4582f40137d4945e474e39dd1167d33c",
-          "date": "2026-11-26",
-          "reviewer": "Codex and independent fresh-context medium reviewer",
-          "note": "New claim; relationships recorded. CIR path-law comparison and stationary feedback excursion: new relationship with lem:gaussian-feedback-barrier. CIR two-time observation and terminal payoff comparisons: new relationship with lem:periodic-traveling-feedback.",
+          "revision": "4b7e69cb755c8adb44a11c92bc93367250a289d6",
+          "date": "2026-11-27",
+          "reviewer": "Codex",
+          "note": "New claim; relationships recorded. CIR path-law comparison and stationary feedback excursion: new relationship with lem:gaussian-feedback-barrier. CIR two-time observation and terminal payoff comparisons: new relationship with lem:periodic-traveling-feedback. Comparing marked fluxes across Gaussian bandwidths and testing calibration over time: new relationship with lem:cir-temporal-gram-calibration.",
           "next_action": null,
           "claim_sha256": "a69cbcbcd59172340b07fcb8925486f8183caa4d5de569f99bbc70cf398c6d0a",
-          "value_sha256": "741793cb87cf99b7ac33e5919cb643174700144e9fbc3271cce6629ac0fb4c83",
+          "value_sha256": "407225202b754b145a2ee9200bab26d5222240ea30fe86de65e9df8e1b19e269",
           "evidence": [
             {
               "target": "branches/cir-heston-calibration/notebook.html#entry-2026-11-26-gaussian-window-tracers",
@@ -679718,6 +679718,236 @@
             {
               "target": "https://kbr.is-a.dev/math-research/branches/cir-heston-calibration/#entry-2026-11-26-cir-two-time-laws",
               "sha256": "795cd5feee91bb44bd02c47e328c6ce7a059bf748b1a17ae86fe932933474351",
+              "normalization": "notebook-article-v1"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "lem:cir-cross-band-marked-flux",
+      "summary": "For every admissible CIR input, compare two sequences of the actual Gaussian regularizations whose respective joint path laws converge to the same cluster, smoothing their spot measures at arbitrary respective Gaussian widths h_n,k_n tending to zero. For either mark f=1 or f=E[V_T|V_t], let H be the difference of the smoothed measures of f times exp(X_t/2) and J the difference of the corresponding smoothed measures with the additional factor a(t,X_t)^2 V_t/M(t,X_t). The space-time integral of H times J tends to zero. Along a convergent actual sequence, compare its j-th law at width b_j with its (j+1)-st law at width 2b_{j+1}. If along one subsequence both marks have vanishing Cesaro mean squared space-time L2 norm of the positive part of |H|-sign(H)J, its cluster is self-consistent.",
+      "assessment": "Working proof. A fresh-context medium reviewer checked the signs of the tilted energy identity, tilted uniform integrability, the total-variation cost of translating the Gaussian observation, and the telescoping comparison over adjacent laws. The actual sequence required by the one-sided residual condition has not been constructed.",
+      "record": "[Comparing marked fluxes across Gaussian bandwidths and testing calibration over time](https://kbr.is-a.dev/math-research/branches/cir-heston-calibration/#entry-2026-11-27-cir-cross-band-flux)",
+      "mathematical_status": "working_proof",
+      "formalization": {
+        "status": "not_started",
+        "scope": "Informal proof or computation; no Lean verification.",
+        "references": [
+          "branches/cir-heston-calibration/notebook.html#entry-2026-11-27-cir-cross-band-flux"
+        ],
+        "artifacts": []
+      },
+      "topics": [
+        "local-stochastic-volatility"
+      ],
+      "significance": {
+        "category": "route_specific",
+        "rationale": "The unconditional signed pairing is a restriction on actual Gaussian dynamics across different bandwidths; the one-sided estimate needed for the sufficient criterion remains open.",
+        "novelty": "not_claimed",
+        "publication_status": "not_applicable",
+        "references": [
+          "branches/cir-heston-calibration/notebook.html#entry-2026-11-27-cir-cross-band-flux"
+        ],
+        "next_action": "Bound the two one-sided marked-flux errors along an actual convergent sequence or find a dynamical obstruction to their simultaneous vanishing."
+      },
+      "reviews": {
+        "mathematical_status": {
+          "state": "reviewed",
+          "revision": "4b7e69cb755c8adb44a11c92bc93367250a289d6",
+          "date": "2026-11-27",
+          "reviewer": "Codex",
+          "note": "Status checked against the entry and its verification gate.",
+          "next_action": null,
+          "claim_sha256": "a56a6779ed4dc17530eb3ef7475dbeac3f854107c3064e6bc7523cdf1253f77f",
+          "value_sha256": "758341548df3c608ddb89413e84e3bc8a6fa42d9577d3737bd5ec501464f7285",
+          "evidence": [
+            {
+              "target": "branches/cir-heston-calibration/notebook.html#entry-2026-11-27-cir-cross-band-flux",
+              "sha256": "4458413031c3a24740fd9ef97753776def182dfde3cc1ad05a7b6ae8040dc41a",
+              "normalization": "notebook-article-v1"
+            }
+          ]
+        },
+        "formalization": {
+          "state": "reviewed",
+          "revision": "4b7e69cb755c8adb44a11c92bc93367250a289d6",
+          "date": "2026-11-27",
+          "reviewer": "Codex",
+          "note": "No Lean artifact.",
+          "next_action": null,
+          "claim_sha256": "a56a6779ed4dc17530eb3ef7475dbeac3f854107c3064e6bc7523cdf1253f77f",
+          "value_sha256": "c52881bde757763b3397bd47b1eb6ff55b66f7884cc0ad0da338e1f1e8deb66e",
+          "evidence": [
+            {
+              "target": "branches/cir-heston-calibration/notebook.html#entry-2026-11-27-cir-cross-band-flux",
+              "sha256": "4458413031c3a24740fd9ef97753776def182dfde3cc1ad05a7b6ae8040dc41a",
+              "normalization": "notebook-article-v1"
+            }
+          ]
+        },
+        "topics": {
+          "state": "reviewed",
+          "revision": "4b7e69cb755c8adb44a11c92bc93367250a289d6",
+          "date": "2026-11-27",
+          "reviewer": "Codex",
+          "note": "Topics checked against the entry.",
+          "next_action": null,
+          "claim_sha256": "a56a6779ed4dc17530eb3ef7475dbeac3f854107c3064e6bc7523cdf1253f77f",
+          "value_sha256": "3c261e2b8878c99f4be1e44c7ee5ba7411c478b498977d889ebdce80a0d47ee0",
+          "evidence": [
+            {
+              "target": "branches/cir-heston-calibration/notebook.html#entry-2026-11-27-cir-cross-band-flux",
+              "sha256": "4458413031c3a24740fd9ef97753776def182dfde3cc1ad05a7b6ae8040dc41a",
+              "normalization": "notebook-article-v1"
+            }
+          ]
+        },
+        "significance": {
+          "state": "reviewed",
+          "revision": "4b7e69cb755c8adb44a11c92bc93367250a289d6",
+          "date": "2026-11-27",
+          "reviewer": "Codex",
+          "note": "Significance assessed at this checkpoint.",
+          "next_action": null,
+          "claim_sha256": "a56a6779ed4dc17530eb3ef7475dbeac3f854107c3064e6bc7523cdf1253f77f",
+          "value_sha256": "5cefa3b0f256057cf61961a898afc487981c4286c759199c794efe764892631a",
+          "evidence": [
+            {
+              "target": "branches/cir-heston-calibration/notebook.html#entry-2026-11-27-cir-cross-band-flux",
+              "sha256": "4458413031c3a24740fd9ef97753776def182dfde3cc1ad05a7b6ae8040dc41a",
+              "normalization": "notebook-article-v1"
+            }
+          ]
+        },
+        "relationships": {
+          "state": "reviewed",
+          "revision": "4b7e69cb755c8adb44a11c92bc93367250a289d6",
+          "date": "2026-11-27",
+          "reviewer": "Codex",
+          "note": "New claim; relationships recorded.",
+          "next_action": null,
+          "claim_sha256": "a56a6779ed4dc17530eb3ef7475dbeac3f854107c3064e6bc7523cdf1253f77f",
+          "value_sha256": "e0b12cb0ce93cc4955be9c1604dd6888963b541025f623a14e55f372435b0dd2",
+          "evidence": [
+            {
+              "target": "branches/cir-heston-calibration/notebook.html#entry-2026-11-27-cir-cross-band-flux",
+              "sha256": "4458413031c3a24740fd9ef97753776def182dfde3cc1ad05a7b6ae8040dc41a",
+              "normalization": "notebook-article-v1"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "lem:cir-temporal-gram-calibration",
+      "summary": "For a prescribed CIR Gaussian calibration with its own evolving spot mass p_t and first variance measure q_t, form the bounded vector B=(K_b*p_t,K_b*q_t)/(1+K_b*p_t+K_b*q_t) at each (t,x). At fixed x average the two-by-two matrices B B^T over physical times from t to t+b^2. For any fixed bounded, continuous, everywhere positive probability density g, integrate the determinant of this matrix against g(x) dx dt over 0<t<T-b^2. Along every deterministic vanishing-parameter sequence whose joint path laws converge, the statistic tends to zero exactly when the cluster is an original self-consistent solution. Under the stipulated tightness, existence of at least one such cluster is equivalent to a zero two-parameter lower limit of this statistic.",
+      "assessment": "Working proof. A fresh-context medium reviewer checked full-window convergence in the extraction topology, invariant intensities, the treatment of empty space-time slices and both implications of the determinant criterion. No vanishing estimate on a prescribed CIR Gaussian sequence has been established.",
+      "record": "[Comparing marked fluxes across Gaussian bandwidths and testing calibration over time](https://kbr.is-a.dev/math-research/branches/cir-heston-calibration/#entry-2026-11-27-cir-cross-band-flux)",
+      "mathematical_status": "working_proof",
+      "formalization": {
+        "status": "not_started",
+        "scope": "Informal proof or computation; no Lean verification.",
+        "references": [
+          "branches/cir-heston-calibration/notebook.html#entry-2026-11-27-cir-cross-band-flux"
+        ],
+        "artifacts": []
+      },
+      "topics": [
+        "local-stochastic-volatility"
+      ],
+      "significance": {
+        "category": "route_specific",
+        "rationale": "The time-window determinant tests relative changes of the two observable densities. Its characterization does not supply the smallness needed on the actual sequence.",
+        "novelty": "not_claimed",
+        "publication_status": "not_applicable",
+        "references": [
+          "branches/cir-heston-calibration/notebook.html#entry-2026-11-27-cir-cross-band-flux"
+        ],
+        "next_action": "Estimate the moving-time-window determinant from the true joint forward equations on one Gaussian-regularization sequence."
+      },
+      "reviews": {
+        "mathematical_status": {
+          "state": "reviewed",
+          "revision": "4b7e69cb755c8adb44a11c92bc93367250a289d6",
+          "date": "2026-11-27",
+          "reviewer": "Codex",
+          "note": "Status checked against the entry and its verification gate.",
+          "next_action": null,
+          "claim_sha256": "4387b7456ccaf95b1ad9428ae4fbda90d10e5bcdd54099405199737369328c6e",
+          "value_sha256": "758341548df3c608ddb89413e84e3bc8a6fa42d9577d3737bd5ec501464f7285",
+          "evidence": [
+            {
+              "target": "branches/cir-heston-calibration/notebook.html#entry-2026-11-27-cir-cross-band-flux",
+              "sha256": "4458413031c3a24740fd9ef97753776def182dfde3cc1ad05a7b6ae8040dc41a",
+              "normalization": "notebook-article-v1"
+            }
+          ]
+        },
+        "formalization": {
+          "state": "reviewed",
+          "revision": "4b7e69cb755c8adb44a11c92bc93367250a289d6",
+          "date": "2026-11-27",
+          "reviewer": "Codex",
+          "note": "No Lean artifact.",
+          "next_action": null,
+          "claim_sha256": "4387b7456ccaf95b1ad9428ae4fbda90d10e5bcdd54099405199737369328c6e",
+          "value_sha256": "c52881bde757763b3397bd47b1eb6ff55b66f7884cc0ad0da338e1f1e8deb66e",
+          "evidence": [
+            {
+              "target": "branches/cir-heston-calibration/notebook.html#entry-2026-11-27-cir-cross-band-flux",
+              "sha256": "4458413031c3a24740fd9ef97753776def182dfde3cc1ad05a7b6ae8040dc41a",
+              "normalization": "notebook-article-v1"
+            }
+          ]
+        },
+        "topics": {
+          "state": "reviewed",
+          "revision": "4b7e69cb755c8adb44a11c92bc93367250a289d6",
+          "date": "2026-11-27",
+          "reviewer": "Codex",
+          "note": "Topics checked against the entry.",
+          "next_action": null,
+          "claim_sha256": "4387b7456ccaf95b1ad9428ae4fbda90d10e5bcdd54099405199737369328c6e",
+          "value_sha256": "3c261e2b8878c99f4be1e44c7ee5ba7411c478b498977d889ebdce80a0d47ee0",
+          "evidence": [
+            {
+              "target": "branches/cir-heston-calibration/notebook.html#entry-2026-11-27-cir-cross-band-flux",
+              "sha256": "4458413031c3a24740fd9ef97753776def182dfde3cc1ad05a7b6ae8040dc41a",
+              "normalization": "notebook-article-v1"
+            }
+          ]
+        },
+        "significance": {
+          "state": "reviewed",
+          "revision": "4b7e69cb755c8adb44a11c92bc93367250a289d6",
+          "date": "2026-11-27",
+          "reviewer": "Codex",
+          "note": "Significance assessed at this checkpoint.",
+          "next_action": null,
+          "claim_sha256": "4387b7456ccaf95b1ad9428ae4fbda90d10e5bcdd54099405199737369328c6e",
+          "value_sha256": "b8198ce851e20e45eea69825e1ae59005b50bb5008d507b3e6185a6b70214a61",
+          "evidence": [
+            {
+              "target": "branches/cir-heston-calibration/notebook.html#entry-2026-11-27-cir-cross-band-flux",
+              "sha256": "4458413031c3a24740fd9ef97753776def182dfde3cc1ad05a7b6ae8040dc41a",
+              "normalization": "notebook-article-v1"
+            }
+          ]
+        },
+        "relationships": {
+          "state": "reviewed",
+          "revision": "4b7e69cb755c8adb44a11c92bc93367250a289d6",
+          "date": "2026-11-27",
+          "reviewer": "Codex",
+          "note": "New claim; relationships recorded.",
+          "next_action": null,
+          "claim_sha256": "4387b7456ccaf95b1ad9428ae4fbda90d10e5bcdd54099405199737369328c6e",
+          "value_sha256": "41692706602a80d05d0ff1510e463c24f56f5b22c9afb1d7db522c21953f026d",
+          "evidence": [
+            {
+              "target": "branches/cir-heston-calibration/notebook.html#entry-2026-11-27-cir-cross-band-flux",
+              "sha256": "4458413031c3a24740fd9ef97753776def182dfde3cc1ad05a7b6ae8040dc41a",
               "normalization": "notebook-article-v1"
             }
           ]
@@ -1038735,6 +1038965,106 @@
         "date": "2026-11-26",
         "reviewer": "Codex and independent fresh-context medium reviewer",
         "note": "A nonflat time-dependent stationary profile is necessary for a defective cluster; the traveling family is one special class in that comparison."
+      }
+    },
+    {
+      "id": "lem:cir-cross-band-marked-flux::depends_on::lem:projected-clock-domination",
+      "type": "depends_on",
+      "source": {
+        "namespace": "current",
+        "id": "lem:cir-cross-band-marked-flux",
+        "locator": null
+      },
+      "target": {
+        "namespace": "current",
+        "id": "lem:projected-clock-domination",
+        "locator": null
+      },
+      "scope": "The atomless spot marginal for almost every deterministic time gives uniform convergence of the signed convolution in the leverage term.",
+      "evidence": [
+        "branches/cir-heston-calibration/notebook.html#entry-2026-11-27-cir-cross-band-flux"
+      ],
+      "review_status": "reviewed",
+      "review": {
+        "revision": "4b7e69cb755c8adb44a11c92bc93367250a289d6",
+        "date": "2026-11-27",
+        "reviewer": "Codex",
+        "note": "The atomless spot marginal for almost every deterministic time gives uniform convergence of the signed convolution in the leverage term."
+      }
+    },
+    {
+      "id": "lem:cir-cross-band-marked-flux::depends_on::lem:gaussian-annulus-calibration",
+      "type": "depends_on",
+      "source": {
+        "namespace": "current",
+        "id": "lem:cir-cross-band-marked-flux",
+        "locator": null
+      },
+      "target": {
+        "namespace": "current",
+        "id": "lem:gaussian-annulus-calibration",
+        "locator": null
+      },
+      "scope": "The marked one-sided error criterion is completed by the two-width regression characterization of self-consistency.",
+      "evidence": [
+        "branches/cir-heston-calibration/notebook.html#entry-2026-11-27-cir-cross-band-flux"
+      ],
+      "review_status": "reviewed",
+      "review": {
+        "revision": "4b7e69cb755c8adb44a11c92bc93367250a289d6",
+        "date": "2026-11-27",
+        "reviewer": "Codex",
+        "note": "The marked one-sided error criterion is completed by the two-width regression characterization of self-consistency."
+      }
+    },
+    {
+      "id": "lem:cir-temporal-gram-calibration::depends_on::thm:ancient-gaussian-calibration-profile",
+      "type": "depends_on",
+      "source": {
+        "namespace": "current",
+        "id": "lem:cir-temporal-gram-calibration",
+        "locator": null
+      },
+      "target": {
+        "namespace": "current",
+        "id": "thm:ancient-gaussian-calibration-profile",
+        "locator": null
+      },
+      "scope": "Uses ordinary-root microscopic extraction, the nonflat trace from a defective cluster and the rigidity of time-independent feedback.",
+      "evidence": [
+        "branches/cir-heston-calibration/notebook.html#entry-2026-11-27-cir-cross-band-flux"
+      ],
+      "review_status": "reviewed",
+      "review": {
+        "revision": "4b7e69cb755c8adb44a11c92bc93367250a289d6",
+        "date": "2026-11-27",
+        "reviewer": "Codex",
+        "note": "Uses ordinary-root microscopic extraction, the nonflat trace from a defective cluster and the rigidity of time-independent feedback."
+      }
+    },
+    {
+      "id": "lem:cir-temporal-gram-calibration::depends_on::lem:gaussian-annulus-calibration",
+      "type": "depends_on",
+      "source": {
+        "namespace": "current",
+        "id": "lem:cir-temporal-gram-calibration",
+        "locator": null
+      },
+      "target": {
+        "namespace": "current",
+        "id": "lem:gaussian-annulus-calibration",
+        "locator": null
+      },
+      "scope": "The necessity argument transfers the two-width regression loss of calibrated clusters to the time-window microscopic limit.",
+      "evidence": [
+        "branches/cir-heston-calibration/notebook.html#entry-2026-11-27-cir-cross-band-flux"
+      ],
+      "review_status": "reviewed",
+      "review": {
+        "revision": "4b7e69cb755c8adb44a11c92bc93367250a289d6",
+        "date": "2026-11-27",
+        "reviewer": "Codex",
+        "note": "The necessity argument transfers the two-width regression loss of calibrated clusters to the time-window microscopic limit."
       }
     }
   ],

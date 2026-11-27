@@ -1,0 +1,73 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Comparing two Gaussian CIR laws through their marked price and variance fluxes</title>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+<style>body{max-width:56rem;margin:2rem auto;padding:0 1rem;font:1.05rem/1.55 Georgia,serif}h1,h2{line-height:1.2}</style>
+</head><body><main>
+<h1>Comparing two Gaussian CIR laws through their marked price and variance fluxes</h1>
+<p>Fix the deterministic-start CIR model on \([0,T]\) with all the parameters in the question, including any \(|\rho|&lt;1\). For a prescribed Gaussian solution let \(M(t,X_t)\) be its own anchored regression, \(A_t=a(t,X_t)^2 V_t/M(t,X_t)\) its log-price variance rate, and \(S_t=e^{X_t}\). Consider the two nonnegative marks</p>
+\[
+ L_t=1 \quad\text{or}\quad L_t=Z_t=\theta+\beta_t(V_t-\theta),\qquad
+ \beta_t=e^{-\kappa(T-t)} .
+\]
+<p>The CIR drift gives \(Z_t=E[V_T\mid\mathcal F_t]\) and \(dZ_t=\beta_t\nu\sqrt{V_t}\,dB_t\). Under each law form the following spatial measures, specified by the indicated weights at \(X_t\):</p>
+\[
+ u_t^L(dx)=E[S_t^{1/2}L_t;X_t\in dx],\quad
+ v_t^L(dx)=E[S_t^{1/2}L_t A_t;X_t\in dx],\quad
+ c_t^L(dx)=E[S_t^{1/2}\,d[X,L]_t/dt;X_t\in dx].
+\]
+<p>Here \(c^1=0\) and \(d[X,Z]_t/dt=\rho\nu\beta_t\sqrt{A_t V_t}\). For each \(n\), take two actual Gaussian laws indexed by \(i=1,2\), with their own regularization parameters. Smooth the first law's measures with the spatial Gaussian \(K_{h_n}\) of standard deviation \(h_n\) and the second law's measures with \(K_{k_n}\). Write \(H_n^L,J_n^L,C_n^L\) for the first smoothed density minus the second smoothed density of \(u^L,v^L,c^L\), respectively. These observation widths may differ from the regularization bandwidths. Norms and integrals without an indicated domain in the estimates for \(H,J\) use \(dt\,dx\) on \([0,T]\times\mathbb R\).</p>
+
+<h2>Cross-band flux pairing</h2>
+<p><strong>Theorem.</strong> Suppose both parameter sequences tend to zero and both joint path laws converge weakly to the same cluster \(P\). For either mark and any positive \(h_n,k_n\to0\),</p>
+\[
+                       \int H_n^L J_n^L\,dt\,dx\ \longrightarrow\ 0 .                 \tag{1}
+\]
+<p>At \(\rho=0\), or with the mark \(1\) at any correlation, the integral is exactly the initial energy minus the terminal energy defined below. In particular it is nonpositive at identical observation widths. At general correlation the marked identity has one additional term, controlled using the absence of atoms at almost every limiting observation time.</p>
+
+<p><strong>Integrability of the tilted measures.</strong> The positive local martingale \(S\) satisfies \(E S_t\le S_0\). For any fixed polynomial in \(V_t\), this and the CIR moments imply uniform integrability of its product with \(S_t^{1/2}\): take a moment of order \(1+e&lt;2\) and apply Hölder with exponents \(2/(1+e)\) and \(2/(1-e)\). Thus \(\sup_{t,i,n}\|u_t^L\|_{\mathrm{TV}}&lt;\infty\). There is also a parameter-uniform bound on \(\int_0^T E[S_t^{1/2}(1+V_t)A_t]\,dt\). Indeed the drift of \(S^{1/2}(1+V)\), divided by \(S^{1/2}\), is</p>
+\[
+ -\tfrac18(1+V)A+\kappa(\theta-V)+\tfrac12\rho\nu\sqrt{AV}
+ \ \le\ -\tfrac1{16}(1+V)A+C .
+\]
+<p>Stop the martingales, discard the nonnegative stopped terminal value, and use \(E S_t^{1/2}\le S_0^{1/2}\) in the integrated upper bound before Fatou's lemma. In particular the measures \(dt\,v_t^L\) have uniformly bounded total mass. Further, \(\|c_t^Z\|_{\mathrm{TV}}^2\le C E[S_t^{1/2}A_t]E[S_t^{1/2}V_t]\), so these masses are bounded in \(L^2(dt)\) uniformly. For each fixed law the positive ridge and bounded Gaussian kernel give a positive lower bound on \(M\), so \(A\le C_{n,i}V\). This makes the masses of \(v^L\) bounded in time for each fixed law. Hence the smoothed fields used in (1) have finite \(L^2(dt\,dx)\) norm at each fixed pair of parameters. These computations allow a CIR path to hit zero.</p>
+
+<p><strong>Forward equation and energy.</strong> Let \(B=-\partial_{xx}+1/4\); its inverse on the line is convolution with \(G(x)=e^{-|x|/2}\). Test the product \(S^{1/2} L\) against a smooth compactly supported spot function. The drift \(-A/2\) of \(X\), its variance rate \(A\), and the martingale property of \(L\) give the distributional equation</p>
+\[
+  \partial_t u^L=-\tfrac12 Bv^L-(\partial_x-\tfrac12)c^L .
+\]
+<p>For bounded stopping times the tilted endpoint tests are uniformly integrable by the same Hölder estimate, using the positive local martingale bound for the stopped price and finite moments of the supremum of the CIR factor over a finite horizon. Localization and the flux bounds therefore justify the test and its endpoint terms. Gaussian convolution commutes with the spatial operators. Define \(\|w\|_{B^{-1}}^2=\int w(G*w)\,dx\), which is nonnegative by the Fourier multiplier \((\xi^2+1/4)^{-1}\). Differentiating this energy for \(H=H_n^L\) and integrating gives</p>
+\[
+  \int HJ=\|H(0)\|_{B^{-1}}^2-\|H(T)\|_{B^{-1}}^2
+       +2\int ((\partial_x+\tfrac12)G*H)\,C_n^L\,dt\,dx .                    \tag{2}
+\]
+<p>For fixed positive widths, \(H\) is absolutely continuous as an \(L^2(dx)\)-valued function since the first two derivatives of each Gaussian have finite \(L^2\) norm and the input flux masses are integrable in time. This also justifies (2) without boundary terms at spatial infinity.</p>
+
+<p>Initially the two unsmoothed measures are identical multiples of a point mass. More generally, for \(t=0,T\), the unsmoothed measures from both sequences converge weakly to the same finite measure by evaluation on continuous paths and the tilted uniform integrability above. Gaussian smoothing at vanishing widths preserves this convergence. The energies of their differences vanish: expand the square as three products of finite measures tested against the bounded continuous kernel \(G(x-y)\). Their masses converge as well.</p>
+
+<p><strong>The correlation term.</strong> Put \(D=(\partial_x+1/2)G=e^{x/2}\mathbf 1_{x&lt;0}\) up to its value at zero. This integrable kernel has bounded variation. At almost every deterministic time the spot marginal of \(P\) is atomless. Indeed its projected variance-clock measure has a space-time density and is equivalent to its space-time spot measure by positivity of \(\alpha\) almost everywhere under spot occupation. Its tilted marked marginal \(u_*^L(t)\) is absolutely continuous relative to that time's spot marginal. For each such \(t\), both sequences of marked marginals converge weakly to \(u_*^L(t)\). They are nonnegative finite measures with convergent masses, so their cumulative distribution functions converge uniformly to the continuous limiting cumulative function. Integration by parts, or expressing a bounded-variation kernel as an integral of half-line indicators, gives uniform spatial convergence of \(D*u_i^L(t)\) to \(D*u_*^L(t)\). The value assigned to the jump may be chosen consistently; any atom masses in approximants tend uniformly to zero at these times. The limiting convolution is continuous and tends to zero at both ends, by atomlessness and finite total mass. It is therefore uniformly continuous. Applying the two different Gaussian smoothings gives \(\|D*H_n^L(t)\|_\infty\to0\). The norms are bounded uniformly in \(n,t\) by the marked masses. Dominated convergence in \(L^2(dt)\) and the \(L^2(dt)\) mass bound on \(C_n^L\) send the last term of (2) to zero. This proves (1).
+<a href="../../branches/cir-heston-calibration/notebook.html#entry-2026-11-26-projected-clock-domination">Projected clock and equivalence with spot occupation</a>.</p>
+
+<h2>A sufficient estimate involving two marks</h2>
+<p>Take any sequence of regularization parameters \((b_j,\delta_j)\to(0,0)\) whose joint laws converge. For the \(j\)-th comparison use laws \(j,j+1\), observed at \(h_j=b_j\) and \(k_j=2b_{j+1}\), respectively. Put \(\operatorname{sgn}(0)=0\) and define</p>
+\[
+ R_j^L=\big[|H_j^L|-\operatorname{sgn}(H_j^L)J_j^L\big]_+ .
+\]
+<p><strong>Corollary.</strong> If along a single sequence of integers \(m\to\infty\) the Cesàro average \(m^{-1}\sum_{j=1}^m(\|R_j^1\|_2^2+\|R_j^Z\|_2^2)\) tends to zero, the common Gaussian path limit is original. No ratio restriction on successive bandwidths is needed. If there are no original Gaussian clusters, this average necessarily has strictly positive lower limit along every such convergent sequence. The estimate of the residual itself for the actual Gaussian laws is open.</p>
+
+<p><strong>Controlling the two marked observation densities.</strong> The pointwise relation \(H^2-HJ\le |H|R\) and Young's inequality give \(\|H\|_2^2\le2|\int HJ|+\|R\|_2^2\). By (1), the averaged squared \(H\)-norm therefore vanishes for both marks along the specified integers. Write \(m_t^L(dx)=E[L_t;X_t\in dx]\). The untilted observation densities are \(f^L_h(t,y)=(K_h*m_t^L)(y)\). Gaussian completion of a square yields</p>
+\[
+ K_h*u_t^L(y)=e^{y/2+h^2/8} f^L_h(t,y+h^2/2).
+\]
+<p>In particular \(\|e^{-y/2}(K_h*u_t^L)(y)-f^L_h(t,y)\|_{L^1(dy)}\le C(h+h^2)\) uniformly in the input and time for \(0&lt;h\le1\). Indeed the mass of \(m_t^L\) is bounded, and shifting a Gaussian of standard deviation \(h\) by \(h^2/2\) costs at most \((h^2/2)\|K_h'\|_1=O(h)\) in \(L^1\). On \(|y|\le r\), the tilted density difference after multiplication by \(e^{-y/2}\) has space-time \(L^1\) norm at most \(e^{r/2}\sqrt{2rT}\|H\|_2\). The untilted observation tails on \(|y|&gt;r\) have uniformly vanishing mass by spot path tightness, tight Gaussian observation noises, and Cauchy–Schwarz with the uniform second mark moments. Send the averaging index to infinity first, then \(r\) to infinity. The averaged \(L^1(dt\,dy)\) differences of the two untilted observation densities at their respective widths tend to zero for each mark. Treating the shift in total variation allows the next tests to vary arbitrarily rapidly in space.</p>
+
+<p>For the law observed at width \(w\), denote the ordinary spot observation density by \(p_w\) and the observation density weighted by \(V_t\) by \(q_w\). Then \(f_w^1=p_w\), \(f_w^Z=\theta(1-\beta_t)p_w+\beta_t q_w\) and \(\beta_t\ge e^{-\kappa T}&gt;0\). The preceding conclusion thus holds for the pair \(p_w,q_w\).</p>
+
+<p><strong>Regression comparison and summation.</strong> For a given law define
+\(F_w=\int_0^T E[E[V_t\mid X_t+wG]^2]dt\), with an independent standard normal. For measurable predictors \(|g(t,y)|\le L_0\) the supremum of
+\(\int(2gq_w-g^2p_w)dt\,dy\) differs from \(F_w\) by at most
+\(\int_0^T E[(V_t-L_0)_+^2]dt\). Indeed the optimal bounded predictor clips the nonnegative regression at \(L_0\), and conditional Jensen bounds its squared clipping loss. The error tends to zero uniformly by the CIR moments. At fixed \(L_0\), the difference of the two suprema is bounded in absolute value by \(2L_0\|\Delta q\|_1+L_0^2\|\Delta p\|_1\). Consequently along the same Cesàro subsequence the average of \(|F_{b_j}(P_j)-F_{2b_{j+1}}(P_{j+1})|\) vanishes.</p>
+
+<p>Now set \(D_j=F_{2b_j}(P_j)\) and let \(A_j=F_{b_j}(P_j)-D_j\) be the nonnegative within-law two-band loss. Its sum through \(m\) is exactly \(D_{m+1}-D_1+\sum_{j=1}^m(F_{b_j}(P_j)-F_{2b_{j+1}}(P_{j+1}))\). The \(D_j\) are bounded by the integrated second moment of the CIR factor. The averaged \(A_j\) tends to zero along the chosen integers, so there is a parameter subsequence on which \(A_j\to0\). The joint laws on that subsequence still have the same path limit. The two-band criterion identifies it as an original law. The lower-limit obstruction is the contrapositive. This reasoning has no uniqueness implication for the entire class of original laws.
+<a href="../../branches/cir-heston-calibration/notebook.html#entry-2026-11-26-gaussian-annulus-calibration">Two-band identification theorem and fixed-marginal oscillatory test</a> ·
+<a href="../cir-gaussian-stability/transfer-notes.html">Earlier same-width coupling comparison</a>.</p>
+</main></body></html>

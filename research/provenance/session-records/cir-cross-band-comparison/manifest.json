@@ -1,0 +1,12 @@
+[
+  {
+    "original_path": "logs/cir-cross-band-comparison.jsonl",
+    "archived_path": "session.jsonl.zst",
+    "sha256": "1190996c0b70ebc7e61b513aed1e0cdfb66acc39dc7b1123f1e7f3a73e0b7d03"
+  },
+  {
+    "original_path": "logs/cir-cross-band-comparison.summary.json",
+    "archived_path": "summary.json",
+    "sha256": "d8d5b9eed0842ca7c82681762e471ca48f5ffef6b243867bcac6b8c824290dae"
+  }
+]

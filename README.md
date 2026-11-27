@@ -165,7 +165,7 @@ page.
 For the CIR local stochastic volatility calibration problem, an original calibrated solution exists
 for every admissible input. Whether the specified Gaussian approximations reach an original solution
 and whether the joint path law is unique remain open. The [Chinese research guide covers all
-10 stages and 20 reviewed working proofs](research/branches/cir-heston-calibration/README.md).
+11 stages and 22 reviewed working proofs](research/branches/cir-heston-calibration/README.md).
 
 ### Browse locally
 
