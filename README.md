@@ -164,10 +164,11 @@ page.
 
 For the CIR local stochastic volatility calibration problem, an original calibrated solution exists
 for every admissible input. Whether the specified Gaussian approximations reach an original solution
-and whether the joint path law is unique remain open. The latest criteria detect a calibrated Gaussian
-limit from the ordinary spot density alone. One test uses the spatial derivative of the log of one plus
-that density at a single Gaussian smoothing width. The
-[Chinese research guide covers all 12 stages and 27 reviewed working proofs](research/branches/cir-heston-calibration/README.md).
+and whether the joint path law is unique remain open. Every Gaussian cluster is calibrated for a
+modified model using a bounded positive response of the CIR factor whose maximum-to-minimum ratio is
+at most 3 + 2√2. In the original model, sufficiently small dispersion gives a quantitative bound on
+the distance from Gaussian clusters to original laws. The [Chinese research guide covers all 13
+stages and 32 reviewed working proofs](research/branches/cir-heston-calibration/README.md).
 
 ### Browse locally
 

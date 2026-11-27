@@ -1,0 +1,12 @@
+[
+  {
+    "original_path": "logs/cir-mesoscopic-window.jsonl",
+    "archived_path": "session.jsonl.zst",
+    "sha256": "6c3d2898a33de854c17ea2aa420443b486777850c39dc5b77283f445f98b48ad"
+  },
+  {
+    "original_path": "logs/cir-mesoscopic-window.summary.json",
+    "archived_path": "summary.json",
+    "sha256": "bb244290a8391e79beb4af6cff23d2f1b793da85cb4dceb0e102563adf31ebf0"
+  }
+]

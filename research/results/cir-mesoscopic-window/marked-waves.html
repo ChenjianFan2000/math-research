@@ -1,0 +1,112 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Periodic traveling rigidity for concentrated mark laws with unbounded support</title>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+<style>body{max-width:55rem;margin:2rem auto;padding:0 1rem;font:1.08rem/1.55 Georgia,serif}</style>
+</head><body><main>
+<h1>Periodic traveling rigidity for concentrated mark laws with unbounded support</h1>
+<p>Let the positive mark law \(\beta\) have mean one and let \(\beta^*(dw)=w\beta(dw)\) be its size bias.
+Use the full microscopic equation \(\partial_s U_w=w\partial_{xx}(HU_w)\) with Gaussian feedback
+\(H=K*p/(K*q)\), where \(p=\int U_w\,d\beta\), \(q=\int wU_w\,d\beta\). Populations have unit spatial mean.
+Consider a traveling solution on a circle of arbitrary length, allowing finite positive measures for the populations initially.
+Every such solution is flat, for every wave speed, under either of the following tests.</p>
+<ul><li>\(\sqrt{E_\beta w^2-1}+\sqrt{E_\beta(1/w)-1}\le2\).</li>
+<li>There are \(m,n>1\) with \(1/m+1/n\le1\) such that
+\(C_m\|w-1\|_{L^m(\beta)}&lt;1\) and \(C_n\|1/w-1\|_{L^n(\beta^*)}&lt;1\),
+where \(C_j=\max(2,j2^{j-1})\).</li></ul>
+<p>For the mean-normalized positive-time CIR marginal from a strictly positive deterministic initial variance,
+the first test holds at all times whenever \(d=2\kappa\theta/\nu^2>1\) and
+\(d^{-1/2}+(d-1)^{-1/2}\le2\), in particular for \(d\ge2\).
+For every admissible input (\(d>0\)), the second test holds throughout some interval \(0&lt;t&lt;t_0\).
+These claims concern waves whose spatial mark law is the specified marginal.</p>
+<h2>A comparison of ordinary and size-biased averages</h2>
+<p>The <a href="../cir-law-comparison-continuation/traveling-feedback.html">periodic renewal proof</a>
+covers support ratio at most nine and a separate binary-law case, and restricts possible wave speeds at fixed period.
+It also shows that the spatially stationary case of speed zero is constant. For a nonzero speed \(c\),
+the strictly positive periodized Gaussian gives \(0&lt;z_-=\min H\le\max H=z_+&lt;\infty\).
+In the coordinate \(y=\int_0^x H^{-1}\), writing \(Z(y)=H(x(y))\), the wave equation integrates to
+\(w(HU_w)'=c(U_w-1)\). Its unique periodic solution has
+\(F_w(y)=Z(y)U_w(x(y))=\int_0^\infty e^{-v}Z(y+wv/c)\,dv\).
+This uses the full marked dynamics for almost every mark. Averaging \(F_w/z_-\) with the probability
+proportional to \(K(x-x(y))\,dy\) gives \(1\le A_x(w)\le r=z_+/z_-\).
+Changing variables in the two feedback convolutions, using \(dx=Z\,dy\), gives
+\(H(x)=J(A_x)\), where \(J(A)=E_\beta A/E_{\beta^*} A\).
+The mean-one case \(r=1\) gives \(U_w=1\) by the renewal representation and hence \(H=1\).</p>
+<p>Suppose \(r>1\). For any probability and \(1\le A\le r\) with mean \(a\),
+\(\operatorname{Var}(A)\le(r-a)(a-1)\) by expanding \((A-1)(r-A)\ge0\).
+Maximizing the latter bound divided by \(a^2\) on \([1,r]\) gives
+\(\operatorname{sd}(A)/a\le u=(r-1)/(2\sqrt r)\), with the maximum at \(a=2r/(1+r)\).
+Using Cauchy–Schwarz for the covariance of \(A\) with \(w\) under \(\beta\) gives
+\(J(A)^{-1}\le1+s_+u\), where \(s_+=\sqrt{E_\beta w^2-1}\).
+Using \(1/w\) under \(\beta^*\) gives \(J(A)\le1+s_-u\), where \(s_-=\sqrt{E_\beta(1/w)-1}\).
+Evaluate the latter at a maximum of \(H\) and the former at a minimum. Thus
+\[
+ r\le(1+s_-u)(1+s_+u)\le(1+(s_++s_-)u/2)^2 .
+\]
+Under the first test this is at most \((1+u)^2&lt;r\),
+since \(u=(\sqrt r-1)(1+r^{-1/2})/2&lt;\sqrt r-1\).</p>
+<p>For the other test take any mean-one \(f\) on a probability space and \(j>1\).
+Let \(j'=j/(j-1)\). Hölder's inequality applied first to \(A-1\), then to \(A\), shows
+\[
+ \frac{|E[(f-1)A]|}{EA}
+ \le \|f-1\|_j\,\min(r-1,r^{1/j}).
+\]
+Indeed \(A^{j'}\le r^{j'-1}A\) and \(EA\ge1\).
+Writing \(s=r^{1/j}\), for \(1&lt;s\le2\) the mean value theorem gives
+\(r-1=s^j-1\le j2^{j-1}(s-1)\). For \(s\ge2\), \(s\le2(s-1)\).
+Use the resulting bound \(C_j\|f-1\|_j(r^{1/j}-1)\) with \(f=w\) and \(f=1/w\)
+under the two respective laws. At the assumed strict thresholds,
+\(J(A_x)^{-1}&lt;r^{1/m}\) and \(J(A_x)&lt;r^{1/n}\) for every \(x\).
+Taking the extrema yields \(r&lt;r^{1/m+1/n}\le r\).</p>
+<p>There is also an amplitude bound without either concentration test.
+For \(m,n>1\) with \(1/m+1/n&lt;1\), Hölder's inequality and \(A^{m/(m-1)}\le r^{1/(m-1)}A\)
+give \(J(A)^{-1}\le\|w\|_{L^m(\beta)}r^{1/m}\), and likewise
+\(J(A)\le\|1/w\|_{L^n(\beta^*)}r^{1/n}\). Thus, independently of period and wave speed,
+\[
+ \frac{\max H}{\min H}\le
+ \left(\|w\|_{L^m(\beta)}\|1/w\|_{L^n(\beta^*)}\right)^{1/(1-1/m-1/n)} .
+\]
+For every positive-time CIR marginal with \(d>0\), take \(1&lt;n&lt;1+d\) and \(m>n/(n-1)\);
+both norms are finite because the inverse power of \(w\) under \(\beta\) is only \(n-1&lt;d\).
+This bound allows nonconstant waves outside the flatness ranges.</p>
+<h2>Application to the noncentral gamma law</h2>
+<p>Write \(a_t=\nu^2(1-e^{-\kappa t})/(2\kappa)\),
+\(\ell=v_0 e^{-\kappa t}/a_t\) and \(N\sim\mathrm{Poisson}(\ell)\).
+The CIR transition law gives \(W=V_t/EV_t\) distributed as \(G_{d+N}/(d+\ell)\), where,
+conditionally on \(N\), \(G_{d+N}\) is gamma with unit scale and shape \(d+N\).
+Indeed \(a_tG_{d+N}\) has Laplace transform
+\((1+a_t u)^{-d}\exp[-v_0 e^{-\kappa t}u/(1+a_t u)]\).
+<a href="../cir-law-comparison-continuation/two-time-recovery.html">Poisson mixture in the CIR transition law</a>.</p>
+<p>Total variance gives \(\operatorname{Var}W=(d+2\ell)/(d+\ell)^2\le1/d\).
+For \(d>1\), put \(a=d-1\). Then \(E(1/W)=(d+\ell)E[1/(a+N)]\le d/(d-1)\).
+To verify the bound multiply by \(e^\ell\) and compare the coefficients
+of \(\ell^k/k!\). They agree for \(k=0\); for \(k\ge1\) their difference is
+\[
+ \frac{d}{a}-\frac{d}{a+k}-\frac{k}{a+k-1}
+ =\frac{k(k-1)}{a(a+k)(a+k-1)}\ge0 .
+\]
+This gives the asserted all-time range.</p>
+<p>As \(t\downarrow0\), \(\ell\to\infty\), and the displayed variance shows
+\(W\to1\) in probability. All positive moments remain bounded in this limit:
+\(E e^W=(1-1/(d+\ell))^{-d}\exp[\ell/(d+\ell-1)]\) for large \(\ell\).
+Also \(\sup_{\ell\ge1} E W^{-s}&lt;\infty\) for every \(0&lt;s&lt;d\).
+In fact the gamma negative moment is
+\(\Gamma(d+k-s)/\Gamma(d+k)\le C_{d,s}(1+k)^{-s}\), by the gamma-ratio asymptotic
+and the finitely many small indices. On \(N\ge\ell/2\) this ratio times \((d+\ell)^s\) is bounded,
+while \(\Pr(N&lt;\ell/2)\le \exp[-(1-\log 2)\ell/2]\) by the exponential Markov bound.
+Choose \(1&lt;n&lt;1+d\), and \(m\ge n/(n-1)\).
+The ordinary \(m\)-th centered moment tends to zero by uniform integrability.
+The size-biased inverse centered moment is
+\(E_{\beta^*}|1/W-1|^n=E_\beta[|1-W|^n W^{1-n}]\).
+For \(W\le1\) the integrand is bounded by \(W^{-(n-1)}\);
+for \(W\ge1\) it is at most \(W\). Since \(n-1&lt;d\), the bounds just proved give
+uniform integrability on both regions, proving convergence to zero.
+Hence both strict thresholds hold for all sufficiently small positive times even when zero is accessible to CIR.</p>
+<p>The actual positive-time CIR mark law has unbounded support, so the earlier support-ratio and binary tests do not give this all-period conclusion.
+The <a href="../cir-temporal-dissipation/projected-traveler.html">finite-moment traveling profiles</a>
+retain these CIR marginals and can be nonconstant even in the present range. They fail the full marked equation used in the renewal representation.
+The <a href="../cir-temporal-dissipation/stationary-rigidity.html">stationary contrast condition</a>
+applies to more general time dependence but uses the actual regression range.
+The traveling assumption and the identification of the profile's own spatial mark law are required here.
+A general extracted component need not travel or have the unconditional CIR law. This leaves selection of an actual Gaussian sequence open.</p>
+</main></body></html>
