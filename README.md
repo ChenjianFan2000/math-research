@@ -162,10 +162,15 @@ with its living overview, then follow claim links into the full record and the e
 notebooks, each with its own goal and record and sharing the claim registry, are listed on every
 page.
 
+For the CIR local stochastic volatility calibration problem, an original calibrated solution exists
+for every admissible input. Whether the specified Gaussian approximations reach an original solution
+and whether the joint path law is unique remain open. The [Chinese research guide covers all
+10 stages and 20 reviewed working proofs](research/branches/cir-heston-calibration/README.md).
+
 ### Browse locally
 
 ```bash
-git clone https://github.com/kbr-/math-research.git
+git clone https://github.com/ChenjianFan2000/math-research.git
 cd math-research
 python3 server.py
 ```

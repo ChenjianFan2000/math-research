@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>A mixed covariance test for CIR calibration</title>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+<style>body{max-width:54rem;margin:2rem auto;padding:0 1rem;font:1.05rem/1.55 Georgia,serif}h1,h2{line-height:1.2}</style>
+</head><body><main>
+<h1>A mixed covariance test for CIR calibration</h1>
+<p><strong>Exploratory record.</strong> These calculations from the 26 November 2026 investigation await independent review and have no registered claim. They compare an original solution with a coupling that matches its prescribed component marginals. Whether two original solutions agree remains open.</p>
+
+<h2>A sign test for time- and spot-dependent local volatility</h2>
+<p>Take any original solution \((X,V)\) from the deterministic initial point \((x_0,v_0)\), with the notebook's smooth bounded uniformly positive \(a(t,x)\), positive CIR parameters \(\kappa,\theta,\nu\), and \(|\rho|&lt;1\). Write \(m_t=m(t,X_t)=E[V_t\mid X_t]\) and \(H(t)=E[\operatorname{Var}(V_t\mid X_t)/m_t]\), defined for almost every time. Introduce a function \(F\) and a spot-path observable \(Z\) by</p>
+\[
+ F(t,x)=\int_{x_0}^x\int_0^\infty e^{-z}a(t,y+z)^{-2}\,dz\,dy,\qquad
+ Z_t=F(t,X_t)-\int_0^t\partial_sF(s,X_s)\,ds .
+\]
+<p>The spatial derivative \(F_x\) lies between \((\sup a)^{-2}\) and \((\inf a)^{-2}\). Integration by parts in \(z\) gives \(F_{xx}-F_x=-a^{-2}\). With \(G(t,x)=a(t,x)F_x(t,x)\), Itô's formula gives
+\[
+ dZ_t=-\tfrac12(V_t/m_t)\,dt+G(t,X_t)\sqrt{V_t/m_t}\,dW_t,\qquad E Z_t=-t/2.
+\]
+Writing \(C(t)=\operatorname{Cov}(Z_t,V_t)\), the product rule and the CIR drift now give \(C(0)=0\) and, almost everywhere,</p>
+\[
+ C'(t)+\kappa C(t)=-\tfrac12 H(t)+\rho\nu E[G(t,X_t)\sqrt{m_t}].
+\]
+<p>Indeed \(E[V_t^2/m_t]-E[V_t]=H(t)\), and conditioning on \(X_t\) replaces \(G(t,X_t)V_t/\sqrt{m_t}\) by \(G(t,X_t)\sqrt{m_t}\) in expectation. These formulas use no uniform positive lower bound on \(m_t\). The original clock \(V_t/m_t\) has a moment of order strictly above one: to see this, use \(E[V_tm_t^{-1-r}]=E[m_t^{-r}]\le E[V_t^{-r}]\) for \(0&lt;r&lt;2\kappa\theta/\nu^2\), Hölder under the weight \(V_t\), and the finite positive CIR moments. The bounds are uniform on the finite horizon from \(v_0&gt;0\). The prescribed one-time spot marginals have moments of every finite order, and \(|F|+|F_t|\le c|x-x_0|\). These bounds justify localization and expectation of the stochastic product formula.</p>
+<p>The term \(H(t)\) is strictly positive almost everywhere. The bracket determinant of \((X,V)\) equals \((1-\rho^2)\nu^2a(t,X_t)^2V_t^2/m_t&gt;0\) in time occupation. The deterministic graph \(v=m(t,x)\) has zero Lebesgue measure in time and both state coordinates, so the graph occupation estimate gives \(V_t\ne m_t\) almost everywhere in time and probability. Thus \(E[(V_t-m_t)^2/m_t]=H(t)&gt;0\) almost everywhere. The estimate allows CIR paths that visit zero. <a href="../cir-observation-rigidity/spot-projection.html">Graph occupation argument</a>.</p>
+<p>It follows by integration with the factor \(e^{\kappa t}\) that \(C(t)&lt;0\) for every \(t&gt;0\) when \(\rho\le0\). For \(\rho=0\) the exact value is \(-\tfrac12\int_0^t e^{-\kappa(t-s)}H(s)\,ds\). For \(\rho&lt;0\), \(G\ge(\inf a)/(\sup a)^2\) and conditional Jensen gives \(E\sqrt{m_s}\ge E\sqrt{V_s}\); hence</p>
+\[
+ C(t)\le \rho\nu\frac{\inf a}{(\sup a)^2}
+                 \int_0^t e^{-\kappa(t-s)}E\sqrt{V_s}\,ds .
+\]
+
+<h2>Comparison with the scalar local-volatility coupling</h2>
+<p>Let \(X^*\) solve \(dX^*=-a(t,X^*)^2dt/2+a(t,X^*)dW\), and keep \(V\) driven by \(B\), with \(d[W,B]_t=\rho\,dt\). Each coordinate separately has the prescribed one-time marginals. At \(\rho=0\), the two driving Brownian motions are independent and each coordinate is a strong solution driven by its own Brownian motion. Consequently the observable \(Z_t^*\) formed from \(X^*\) satisfies \(\operatorname{Cov}(Z_t^*,V_t)=0\) for every \(t\). Every original law gives a strictly smaller value for \(t&gt;0\).</p>
+<p>When \(a=a(t)\), the untransformed log spot itself gives a sharper comparison with the same \(\rho\). Write \(C_X(t)=\operatorname{Cov}(X_t,V_t)\), \(C_*(t)=\operatorname{Cov}(X^*_t,V_t)\). Applying the product rule directly to both models yields</p>
+\[
+\begin{aligned}
+ C_X'+\kappa C_X&=-\tfrac12a(t)^2H(t)+\rho\nu a(t)E\sqrt{m_t},\\
+ C_*'+\kappa C_*&=\rho\nu a(t)E\sqrt{V_t}.
+\end{aligned}
+\]
+<p>Both covariances start at zero. Subtracting and using conditional Jensen and strict positivity of \(H\) gives \(C_X(t)&lt;C_*(t)\) at every positive time for \(\rho\le0\). This ordering with the correlated comparator uses the spot-independent coefficient. For either strict comparison above, the gap is uniform over all original laws and over times \(\tau\le t\le T\) for each \(\tau&gt;0\). Indeed the original law set is compact. Evaluation at a varying time is continuous on continuous paths, including the integral in \(Z\); the preceding moment bounds give uniform integrability of the covariance products. The positive gap therefore attains a positive minimum on the compact product. <a href="../../branches/cir-heston-calibration/notebook.html#entry-2026-11-26-calibrated-lattice-existence">Compactness and prescribed one-time marginals</a>.</p>
+
+<h2>What remains in the comparison</h2>
+<p>The function \(H\) and the mixed expectation containing \(\sqrt{m_t}\) depend on the original solution. The identities give no common value of the covariance across originals. The registered short-lag criterion requires equality of the two-time spot distributions throughout that class. <a href="two-observation-uniqueness.html">Two-time uniqueness criterion</a>.</p>
+<p>A separate approach considered kernel estimates for discretized local stochastic volatility models. The weak error in Friz, Jourdain, Wagenhofer and Zhou, Theorem 7.2 (arXiv version 1), includes the ratio of kernel bandwidth to Euler time step. Sending the step to zero at fixed bandwidth leaves that bound uncontrolled. To use the estimate for the prescribed continuous-time Gaussian family would require a comparison to its exact law on a joint parameter sequence, and an extension of the bounded factor hypotheses to CIR. The terminal put criterion identifies a sufficient scalar payoff if such a comparison is obtained. <a href="https://arxiv.org/html/2506.10817v1#S7">Euler kernel estimate, §7</a> · <a href="put-deficit.html">Terminal put criterion</a>.</p>
+</main></body></html>

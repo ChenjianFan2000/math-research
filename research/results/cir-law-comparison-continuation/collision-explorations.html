@@ -1,0 +1,224 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Exploratory collision inequalities for CIR Gaussian clusters</title>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+<style>body{max-width:56rem;margin:2rem auto;padding:0 1rem;font:1.05rem/1.55 Georgia,serif}h1,h2{line-height:1.2}mjx-container[display=true]{overflow-x:auto}</style>
+</head><body><main><h1>Exploratory collision inequalities for CIR Gaussian clusters</h1>
+<p><strong>Archive status.</strong> These proposed deductions from the November investigations
+await independent mathematical review. The project counts 20 working proofs separately.
+The strict inequality below uses the earlier variance-weighted collision estimate.
+The kernel arguments additionally use the earlier stopped-path collision formula. The
+converse test for calibration also uses the proposed constant-profile converse.
+These dependencies and the model-data obstruction are identified below.
+<a href="../cir-calibrated-cell-evolution/exploratory-notes.html#tilts">Variance-weighted estimates</a> ·
+<a href="../cir-calibration-route-review/clock-candidates.html">Stopped collisions and the constant-profile converse</a> ·
+<a href="../../branches/cir-heston-calibration/README.md">Research index</a>.</p>
+
+<h2>Characteristics at a Gaussian path cluster</h2>
+<p>Fix the notebook inputs, including \(v_0,\nu>0\) and \(|\rho|&lt;1\).
+Let the stipulated Gaussian laws at \(b_n,\delta_n\downarrow0\) converge weakly on
+continuous joint paths. Under the \(n\)-th law put \(R_n=V/M_n(t,X_t)\), where \(M_n\)
+is its own anchored Gaussian regression. Write \(\mu_n\) for its time-marginal joint
+measure, with \(dt\) implicit. The cluster has stopped-path occupation measure
+\(\mathbf m=dt\,\mathcal L(t,X_{\cdot\wedge t},V_{\cdot\wedge t})\); use this notation
+also when integrating functions of the present state. Pass to a further weak limit
+of the stopped measures weighted by \(R_n\) and by \(\sqrt{VR_n}\).
+Their densities relative to \(\mathbf m\) are denoted \(\widehat R,\widehat C\).
+The uniform \(1+e\) clock moment for some \(e>0\), a uniform small negative clock
+moment, and the positive CIR moments give absolute continuity, \(\widehat R>0\),
+and \(\widehat C^2\le v\widehat R\) by conditional Cauchy–Schwarz
+(equivalently attach \(R_n\) as a mark, then disintegrate its limit).
+Testing the martingale equations with bounded continuous prior cylinders identifies
+the spot, variance and mixed bracket rates as \(a^2\widehat R,\nu^2v,\rho\nu a\widehat C\).
+Their determinant is at least \((1-\rho^2)a^2\nu^2v\widehat R>0\) almost everywhere:
+the autonomous CIR law gives \(v>0\) at almost every time, including for accessible
+zero. Krylov's occupation estimate then makes the joint time-state occupation
+absolutely continuous with respect to \(dt\,dx\,dv\). In particular the conditional
+velocity law given \((t,X_t=x)\) has a density at almost every occupied state.
+<a href="../cir-observation-rigidity/spot-projection.html">Graph occupation bound and its localization</a> ·
+<a href="../../branches/cir-heston-calibration/notebook.html#entry-2026-11-26-projected-clock-domination">Clock moments and projected domination</a>.</p>
+
+<h2 id="strict">Strictness of the velocity-weighted inequality</h2>
+<p>Let \(p=p_1,\ q=p_v,\ r=r_1,\ r_v\) be the spot densities after projection of
+\(\mathbf m,v\mathbf m,\widehat R\mathbf m,v\widehat R\mathbf m\), respectively.
+The proposed strict conclusion is \(r_v>q\) at \(p\,dt\,dx\)-almost every state.
+It is local and gives no uniform lower bound on their difference.</p>
+<p>Write \(F_n(g)=K_{b_n/\sqrt2}*(g\mu_n)\), \(G_n(g)=K_{b_n/\sqrt2}*(gR_n\mu_n)\),
+integrating out velocity and convolving in spot only. Put \(Q_n=F_n(v)\) and</p>
+\[
+ J_n=F_n(1)F_n(v^2)-Q_n^2
+ =\tfrac12\iint(v-w)^2 F_n(dv)F_n(dw)\ge0 .
+\]
+<p>The earlier weighted calculation gives \(Q_n\rightharpoonup q\) in \(L^2\),
+uniform \(L^2\) bounds on \(G_n(1)\) and \(G_n(v)\), and, for smooth nonnegative
+compactly supported \(\eta\) on the open time strip,</p>
+\[
+  \limsup_n\int\eta(Q_n^2+J_n)\,dt\,dx\le\int\eta q r_v\,dt\,dx .
+\]
+<p>For the last step move the midpoint weight to the \(v^2\) endpoint. The Gaussian
+product formula and the bound on the two-copy collision with polynomial velocity
+marks make the error tend to zero. The product then pairs \(K_{b_n}*p_n\) with
+\(p_{v^2,n}\). The anchored identity bounds it by the pairing of
+\(K_{b_n}*p_{v,n}+\delta_n v_0\) with \(r_{v,n}=p_{v^2,n}/M_n\).
+The ridge contribution tends to zero and the compensated collision with mark \(v\)
+on both copies gives \(\int\eta q r_v\). The same compactly marked identity, by
+polarization, gives the limit density \(p_f r_g+p_g r_f\) for
+\(F_n(f)G_n(g)+F_n(g)G_n(f)\). These are the precise weighted inputs used here.</p>
+<p>After extraction write \(\mathcal M,\mathcal J\) for the local weak measure
+limits of \(Q_n^2,J_n\). Thus \(\mathcal M\ge q^2\,dt\,dx\) and
+\(\mathcal M+\mathcal J\le q r_v\,dt\,dx\). On \(A=\{q=r_v>0\}\) this forces
+\(\mathcal J|_A=0\) and \(\mathcal M|_A=q^2\,dt\,dx|_A\).
+We show that every pair of disjoint, separated compact velocity bands has zero
+mixed collision there. Choose smooth \(0\le f,g\le1\) supported in these bands
+inside \([l,L]\subset(0,\infty)\). Then \(F_n(f)F_n(g)\le C J_n\) by separation.
+With \(\gamma=e/(1+e)\), set \(N_n=K_{b_n/\sqrt2}*(R_n^{1+e}\mu_n)\);
+its space-time \(L^1\) norm is bounded. Hölder gives
+\(G_n(g)\le F_n(g)^\gamma N_n^{1-\gamma}\).</p>
+<p>For completeness consider \(F_n(f)G_n(g)\) on a compact physical cylinder.
+On \(Q_n\le B,N_n\le K\) it is at most \(C_{B,K}J_n^\gamma\), since
+\(F_n(f)\le Q_n/l\). Any measure limit of this part vanishes on \(A\), by
+Hölder against nonnegative smooth weights and regular approximation of Borel sets.
+On \(Q_n\le B,N_n>K\) the total integral is \(O(B/\sqrt K)\) by the \(L^1\)
+bound on \(N_n\) and the \(L^2\) bound on \(G_n(1)\). For \(Q_n>B\) take simultaneous
+local weak measure limits \(\Sigma_B\) of \(Q_n^2\mathbf1_{Q_n>B}\) at integer
+\(B\), and \(\Lambda\) of \(G_n(1)^2\). Cauchy–Schwarz bounds the mass of the
+remaining product limit on any Borel set \(E\) by
+\(l^{-1}\sqrt{\Sigma_B(E)\Lambda(E)}\), first testing against continuous weights.
+The weak \(L^2\) limits \(Q^{(B)}\) of \(Q_n\mathbf1_{Q_n\le B}\) increase to \(q\),
+since the omitted \(L^1\) tail is \(O(1/B)\). Lower semicontinuity gives
+\((Q^{(B)})^2\,dt\,dx\le\mathcal M-\Sigma_B\). Thus
+\(\Sigma_\infty|_A=0\). Let \(K\to\infty\) first, then \(B\to\infty\).
+The compactly marked collision limit gives \(p_f r_g+p_g r_f=0\) on \(A\).</p>
+<p>Positive \(\widehat R\) makes the conditional clock and occupation on
+velocity equivalent at almost every occupied state. A countable family of separated
+bands now forces the conditional velocity on \(A\) to be a point mass. Its absolute
+continuity proved above excludes this, hence the strict inequality. In particular,
+with \(m=E[V_t\mid t,X_t]\) and \(\alpha=E[\widehat R\mid t,X_t]=r/p\le1\),
+\[
+ \operatorname{Cov}(V_t,\widehat R\mid t,X_t)>m(1-\alpha)\ge0 .
+\]
+The spot bracket slope is therefore conditionally nonconstant. At almost every
+interior deterministic time it is measurable both from the past spot path and
+from arbitrarily short future spot increments, by the two one-sided bracket
+differentiations. The Markov property would force any such variable to be
+measurable from the present spot alone by conditional independence. This gives a
+candidate exclusion of Markov spot paths for <em>every</em> Gaussian cluster,
+including those for which the one-time marginal has yet to be identified.</p>
+
+<h2 id="kernel">A mixed collision kernel and a test for leverage loss</h2>
+<p>Condition on \((t,x)\) and denote the conditional law of the stopped history
+by \(\Pi\). The stopped collision argument proposes that
+\(\widehat R=v c(v)\) at the conditioning state, and that
+\[
+ L(v,w)=\frac{v c(v)+w c(w)}{v+w}
+\]
+is positive semidefinite on the conditional velocity support. To obtain the
+additional term, write \(d_{\rm hist}=\widehat C/v\) on \(v>0\).
+For a finite sum of bounded prior cylinder marks times smooth compact velocity
+cutoffs \(g\), the same ultrafine collision comparison in the preceding
+<a href="../cir-calibration-route-review/clock-candidates.html">stopped-path argument</a>
+identifies the local limit of the raw squares of
+\(U_n=p_{g,n}/\sqrt{M_n}\) with
+\(p^2\iint g g' L(v,w)\,d\Pi\,d\Pi'\).
+Indeed the endpoint replacement compares arbitrarily fine Gaussian smoothings
+of \(U_n\) to the same compensated pairing. At fixed \(n\) their squared
+norms increase to the raw square after multiplying by a smooth compact test
+weight; the fixed-parameter smooth coefficient makes the replacement error tend
+to zero. Select widths sufficiently small for each \(n\), using the finite
+limit to exclude infinite raw norms along the tail. The weak measure limit of \(U_n\)
+has density \(p E_\Pi[g\,d_{\rm hist}]\); the compact velocity cutoffs and
+above-one clock moment justify passage of the half power. Local weak \(L^2\)
+lower semicontinuity therefore gives
+\[
+ |E_\Pi[g\,d_{\rm hist}]|^2\le \iint gg' L(v,w)\,d\Pi\,d\Pi' .
+\]
+Using countable past cylinders at rational times strictly below \(t\) and compact
+positive velocity cutoffs, the inequality extends by density in
+\(L^2((1+c)d\Pi)\) on each compact band. Conditional Jensen gives
+\(d_{\rm hist}^2\le c\). Every mark centered given \(v\) annihilates the right
+side, so \(d_{\rm hist}=d(v)\) almost surely. Localization on neighborhoods in
+the support of \((v,c,d)\) then yields the proposed positive semidefinite kernel
+\[
+ L(v,w)-d(v)d(w).
+\]
+For example,
+\(\lvert d(v)-d(w)\rvert^2\le (w-v)(c(v)-c(w))/(w+v)\) when \(v&lt;w\).
+The effective cross bracket is \(\rho\nu a v d(v)\). At \(\rho=0\) its zero
+value does not identify the auxiliary half-power field.</p>
+<p>One related proposed consequence concerns bounded sampled functions of the
+feedback. Replace \(d_{\rm hist}\) in the pairing by a weak stopped density of
+\(\psi(M_n)\mathbf1_{M_n\le K}\) for bounded continuous \(\psi\).
+The multiplier of \(U_n\) becomes
+\(\sqrt{M_n}\psi(M_n)\mathbf1_{M_n\le K}\), bounded by \(\sqrt K\|\psi\|_\infty\).
+Cauchy–Schwarz gives the same nullspace implication with this factor in the
+norm bound. Uniform sampled positive moments of \(M_n\) let \(K\) increase
+along a common subsequence. A countable determining family of \(\psi\) would
+therefore make the conditional law of the limiting feedback mark given the
+stopped history depend only on \((t,x,v)\). This asserts no uniqueness for the
+resulting martingale problem.</p>
+<p>When \(\rho\ne0\), the ratio of squared mixed bracket rate to the product
+of diagonal bracket rates is \(\rho^2d(v)^2/c(v)\).
+If it equals \(\rho^2\) almost everywhere, the residual kernel has zero diagonal
+and hence vanishes. For each pair on the full-measure support,
+\[
+ (\sqrt{c(v)}-\sqrt{c(w)})
+       (v\sqrt{c(v)}-w\sqrt{c(w)})=0 .
+\]
+If there are two distinct \(c\) values, comparing every third point to that
+pair forces \(v^2 c(v)=C\) throughout; otherwise \(c\) is constant. The former
+option yields \(r_v=Cp>q\) and \(r/p=C E_\Pi[1/v]\le1\), incompatible
+with \(E_\Pi[v]E_\Pi[1/v]\ge1\), also when the inverse moment diverges.
+Thus the inverse profile is velocity independent. Invoking the earlier proposed
+constant-profile converse would make the cluster original. Conversely an original
+cluster at nonzero \(\rho\) has the stipulated correlation by its own joint
+brackets. The general attainment question still needs a Gaussian sequence for which
+this loss of correlation vanishes. For \(\rho=0\) the path correlations on both
+sides vanish identically.</p>
+
+<h2 id="plateau">A possible atom test</h2>
+<p>Write \(\beta(v)=v c(v)\). Suppose \(\beta=k>0\) on a set of support
+velocities with an accumulation point inside \((0,\infty)\).
+On this set \(L\) is the Gram kernel of the functions
+\(\sqrt{2k}e^{-vt}\) in \(L^2(0,\infty;dt)\). These span a dense subspace:
+an orthogonal function has analytic Laplace transform vanishing on that set,
+and uniqueness of the Laplace transform gives zero. In any Gram realization of
+\(L\), the projection of the vector for any other support velocity \(w\) onto
+that span consequently corresponds to
+\((k+\beta(w))e^{-wt}/\sqrt{2k}\), by its inner products.
+Its squared norm \((k+\beta(w))^2/(4kw)\) cannot exceed the total squared norm
+\(\beta(w)/w\). This forces \(\beta(w)=k\). If the conditional bracket rate
+had an atom, absolute continuity of the conditional velocity would supply such
+an accumulation set. A globally constant \(\beta=k\) would give both
+\(\alpha=k\le1\) and \(r_v=kq>q\). Under the proposed stopped kernel this
+would exclude every conditional clock atom and extend the scalar state-clock
+path singularity argument to all clusters.</p>
+
+<h2>What the inequalities still permit</h2>
+<p>For any nonconstant positive conditional velocity law of finite second moment,
+fix \(s>0\) and choose \(C\) strictly between
+\(E[v]/E[v^2/(v+s)]\) and \(1/E[v/(v+s)]\); strict covariance of \(v\)
+and \(v/(v+s)\) orders these endpoints. Set
+\(c(v)=C/(v+s)\), \(d(v)=\sqrt{Cs}/(v+s)\). Then
+\(E[v c(v)]&lt;1\), \(E[v^2 c(v)]>E[v]\), and
+\[
+ L(v,w)-d(v)d(w)
+ =\frac{2C}{v+w}\frac{v}{v+s}\frac{w}{w+s}\succeq0
+\]
+by the exponential Gram representation of \(1/(v+w)\).
+Here \(d^2&lt;c\), compatible at each velocity with the first two moments of a
+positive two-point random variable. These are conditional moment data.
+Realization by the prescribed Gaussian dynamics has not been established.</p>
+<p>A separate entropy calculation for smooth periodic frozen tracers also
+leaves a term of undetermined sign. Let
+\(\partial_t f_v=v\partial_{xx}(h f_v)\), \(p=\int f_v\,d\lambda(v)\),
+\(q=\int v f_v\,d\lambda(v)\), \(h=K*p/(K*q)\). For smooth positive data
+with finite integrals, differentiating \(\int f_v\log(f_v/p)\,d\lambda\,dx\)
+and integrating by parts gives
+\[
+ -\int h\int v f_v|\partial_x\log(f_v/p)|^2\,d\lambda\,dx
+ -\int \partial_x(hp)\,\partial_x(q/p)\,dx .
+\]
+The second integrand contains the raw regression and the Gaussian feedback
+at different spatial resolutions. The square estimate by itself supplies no
+sign for its integral. Neither calculation identifies a zero-deficit sequence
+or a counterexample to the original conjecture.</p></main></body></html>

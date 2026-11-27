@@ -36,4 +36,10 @@ $$
 
 **原始联合路径律唯一性。** 全部原始解有相同的单时刻现价边际。现在只须证明所有原始解在同一预定趋零滞后序列上有相同的双时刻现价分布，即可推出联合路径律唯一。该判据要求在整个原始解集上比较。现有论证尚未确定不同时间的现价如何联合分布。给定标量局部波动率扩散与原始解有相同的单时刻现价边际，但其完整路径律不可能出现在任何高斯聚点上。
 
-供后续检验的速度加权不等式、另一种放大取样及更强的奇异性论证，保存在单独的探索记录中，未计入上述工作证明。[早期时钟候选论证](../../results/cir-calibration-route-review/clock-candidates.html) · [待复核探索笔记](../../results/cir-calibrated-cell-evolution/exploratory-notes.html)
+## 待独立复核的探索记录
+
+下列记录保留了候选推导、所需假设及遇到的障碍。上述 20 项已复核工作证明的计数仅涵盖前十个阶段登记的结果。
+
+- **高斯聚点与随机时钟。** 早期记录讨论了速度加权不等式、另一种放大取样和路径律奇异性。进一步的碰撞估计考察了严格不等式及相关性损失，并给出一个满足所列条件矩约束的代数例子。该例子能否由校准动力学产生仍待判定。[早期时钟推导](../../results/cir-calibration-route-review/clock-candidates.html) · [放大取样与奇异性](../../results/cir-calibrated-cell-evolution/exploratory-notes.html) · [碰撞估计与条件矩算例](../../results/cir-law-comparison-continuation/collision-explorations.html)
+- **解律比较与有限次观测。** 一份记录计算混合协方差的符号，并与两种给定的耦合比较。另一份推导考察对一对指定原始解，如何由三次现价观测比较两个时刻的联合状态律，以及推广到完整路径律所需的马尔可夫假设。[混合协方差推导](../../results/cir-law-comparison-continuation/comparison-explorations.html) · [有限次现价观测](../../results/cir-law-comparison-continuation/finite-observation-explorations.html)
+- **时空周期微观解。** 在列明的光滑性、正性及周期性假设下，记录考察可分离反馈、总现价测度不随时间变化的情形，以及两个速度群之间的交叉能量恒等式。[周期反馈推导](../../results/cir-law-comparison-continuation/stationary-explorations.html)

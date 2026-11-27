@@ -1,0 +1,96 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Further calculations for periodic frozen CIR profiles</title>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+<style>body{max-width:55rem;margin:2rem auto;padding:0 1rem;font:1.05rem/1.55 Georgia,serif}h1,h2{line-height:1.2}</style>
+</head><body><main>
+<h1>Further calculations for periodic frozen CIR profiles</h1>
+<p>Exploratory arguments from the November 26 investigation. These calculations have
+not undergone the independent review of the registered results. They concern smooth
+profiles periodic in both time and one spatial coordinate. Use normalized Haar
+measure on each circle. The mark law \(\pi\) is supported on strictly positive
+\(v\) with \(\int v\,d\pi=1\). Given a smooth uniformly positive common coefficient
+\(h(t,x)\), the nonnegative forward populations satisfy</p>
+\[
+ \partial_t U_v=v\partial_{xx}(hU_v),\qquad \int U_v(t,x)\,dx=1.
+\]
+<p>Write \(p=\int U_v\,d\pi\), \(q=\int vU_v\,d\pi\).
+Assume the integrals defining the aggregate equation exist distributionally, and
+the individual populations have uniformly bounded space-time \(L^2\) norms.
+These assumptions justify the mark integrations below. When Gaussian calibration is
+imposed, \(K\) denotes the strictly positive periodized Gaussian and \(h=(K*p)/(K*q)\).
+The frozen equation and the periodic resolvent are given in the
+<a href="../cir-calibrated-cell-evolution/window-entropy.html#ancient">profile construction</a>
+and the <a href="../cir-calibration-route-review/region-estimates.html#passivity">periodic estimates</a>.</p>
+
+<h2>Feedback with a fixed spatial shape</h2>
+<p>Suppose the calibrated coefficient factors as \(h(t,x)=\lambda(t)J(x)\)
+with positive smooth periodic factors. Put \(Y_v=JU_v\); its equation is
+\(\partial_t Y_v=v\lambda J\partial_{xx}Y_v\). Spatial integration by parts gives</p>
+\[
+ \frac{d}{dt}\int\frac{Y_v^2}{2J}\,dx
+     =-v\lambda(t)\int |\partial_xY_v|^2\,dx .
+\]
+<p>Integration over one time period forces \(Y_v\) to be spatially constant;
+the mass of \(U_v\) then fixes \(Y_v=(\int J^{-1}dx)^{-1}\) for each label and
+time. Hence all populations have the same shape, \(q=p\), and the feedback identity
+yields \(h=1\). The factorization now gives constant \(J\) and every \(U_v=1\).
+The periodic argument allows arbitrary temporal and spatial periods and amplitudes.</p>
+
+<h2>Time-independent aggregate spot measure</h2>
+<p>Suppose the calibrated aggregate \(p\) is independent of time even though its
+individual populations are allowed to move. Its forward equation is
+\(0=\partial_{xx}(hq)\). On the circle this gives \(hq=\eta(t)\) with \(\eta(t)>0\),
+since \(q\) has mass one. With \(r_t=1/h(t,\cdot)\) and \(P=K*p\), calibration gives
+\(P r_t=\eta(t)K*r_t\). For any two times \(t,s\) on which these identities hold define
+the positive averaging operator
+\(T_s f=K*(r_s f)/(K*r_s)\). Then</p>
+\[
+  T_s(r_t/r_s)=\frac{\eta(s)}{\eta(t)}\frac{r_t}{r_s}.
+\]
+<p>The maximum and the positive minimum of the continuous ratio imply that its
+eigenvalue is one. At its maximum the averaging operator assigns strictly positive
+mass to every open spatial interval, so equality makes the ratio constant in space.
+The equality of the eigenvalues yields \(\eta(s)=\eta(t)\); normalization
+\(\int q(t,x)dx=\eta(t)\int r_t dx=1\) makes the constant ratio one. Thus \(h\)
+is time independent, and the preceding energy argument gives flatness. Time continuity
+extends the equalities from almost every time to each time in the smooth setting.
+General stationary-in-law microscopic limits can have a fluctuating aggregate spot measure.</p>
+
+<h2>Cross identity for two forward populations</h2>
+<p>The common coefficient may now be externally specified. Denote the space-time
+average by \(\langle\cdot\rangle\) and let \(c_v=\langle hU_v\rangle\).
+For the zero-spatial-mean parts \(g_v=U_v-1\) and \(g_w=U_w-1\),
+differentiate \(\int g_v(-\partial_{xx})^{-1}g_w\,dx\), where the inverse uses
+zero spatial mean. Integrating the derivative over one time period and using both
+forward equations gives</p>
+\[
+ (v+w)\langle hU_vU_w\rangle=v c_v+w c_w .
+\]
+<p>Taking equal labels gives \(\langle hU_v^2\rangle=c_v\). Subtraction therefore
+shows that for \(w>v>0\)</p>
+\[
+ \langle h(U_v-U_w)^2\rangle=\frac{w-v}{w+v}(c_v-c_w).
+\]
+<p>Consequently \(c_v\) is nonincreasing on the full-measure set of labels with
+the forward equation. Equality for a pair of distinct labels forces the two populations
+to coincide. Subtracting their forward equations then gives \(\partial_{xx}(hU_v)=0\)
+and \(\partial_t U_v=0\) for that pair.</p>
+<p>One integrated consequence uses a monotone coupling of a label \(V\) of law
+\(\pi\) and a label \(W\) of law \(v\pi(dv)\), with \(V\le W\). Such a coupling
+exists since size bias increases every upper-tail probability, by nonnegative covariance
+of \(v\) and the increasing tail indicator; the common-quantile coupling realizes
+the order. Jensen's inequality for the coupling followed by the cross identity
+(with zero difference for equal labels) gives</p>
+\[
+ \langle h(q-p)^2\rangle
+ \le E\,\langle h(U_W-U_V)^2\rangle
+ \le E[c_V-c_W]=\langle h(p-q)\rangle .
+\]
+<p>With Gaussian calibration the last member becomes
+\(\langle (p-q)\,K*(p-q)/(K*q)\rangle\), using \(\langle p-q\rangle=0\).
+The spatial weight \(1/(K*q)\) varies with the populations. This calculation provides
+no reverse inequality forcing the discrepancy to vanish. The separate
+<a href="traveling-feedback.html">traveling-wave argument</a> uses translation of the
+entire profile, which the cross identity does not assume.</p>
+</main></body></html>

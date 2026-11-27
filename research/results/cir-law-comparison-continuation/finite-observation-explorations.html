@@ -1,0 +1,116 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Finite spot observations and two-time CIR state laws</title>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+<style>body{max-width:55rem;margin:2rem auto;padding:0 1rem;font:1.05rem/1.55 Georgia,serif}h1,h2{line-height:1.2}</style>
+</head><body><main>
+<h1>Finite spot observations and two-time CIR state laws</h1>
+<p><strong>Exploratory deductions awaiting independent review.</strong> Fix two original CIR calibration
+laws \(P_1,P_2\) for the same admissible input, with joint state \(Z_t=(X_t,V_t)\), time horizon \(T>0\),
+and log-price bracket density \(A_t=a(t,X_t)^2V_t/m_i(t,X_t)\) under \(P_i\). Here \(m_i(t,x)=E_i[V_t\mid X_t=x]\)
+uses the log-price coordinate. The deductions below concern this particular pair. The registered uniqueness
+test for the full solution set assumes that specified two-price observables agree <em>throughout</em>
+that set and uses resampling within the set. Its quantifier is essential to that argument.
+<a href="two-observation-uniqueness.html">Solution-class uniqueness test</a>.</p>
+
+<h2>A bounded test at a uniformly sampled time</h2>
+<p>For \(0&lt;h&lt;T\) let \(U_h\) be uniform on \([0,T-h]\), independent of the process, and define</p>
+\[
+  \Lambda_h^i=\mathcal L_i\big(U_h,X_{U_h},(X_{U_h+h}-X_{U_h})/\sqrt h\big).
+\]
+<p>Let \(d_{\rm BL}\) be the bounded-Lipschitz distance on the time and two real coordinates, using tests
+of supremum norm and Lipschitz constant both at most one. The proposed equivalence is</p>
+\[
+  \mathcal L_1(Z_t)=\mathcal L_2(Z_t)\ \text{for every }t
+  \quad\Longleftrightarrow\quad
+  \liminf_{h\downarrow0}d_{\rm BL}(\Lambda_h^1,\Lambda_h^2)=0.
+\]
+<p>In fact the distance has a limit. To see this, write \(\sigma_t=\sqrt{A_t}\), so
+\(dX_t=-A_tdt/2+\sigma_t dW_t\). Calibration gives \(E_i A_t\le\|a\|_\infty^2\) for almost every time.
+The drift of the scaled return vanishes in time-averaged \(L^1\) at rate \(O(\sqrt h)\).
+Translation continuity of \(\sigma\) in \(L^2(dt\,dP_i)\) and Itô isometry allow replacement of the diffusion
+integral, with time-averaged squared error tending to zero, by \(\sigma_t(W_{t+h}-W_t)/\sqrt h\).
+At each deterministic time with defined adapted \(\sigma_t\), the Brownian increment is independent of the
+past. Thus \(\Lambda_h^i\) converges weakly to
+\(\Lambda^i=\mathcal L_i(U,X_U,\sqrt{A_U}\,N)\), with \(U\) uniform on \([0,T]\) and \(N\)
+an independent standard normal, both independent of the original process. The uniform time laws on the two
+intervals converge in total variation. The triangle inequality for \(d_{\rm BL}\) now gives the limit
+\(d_{\rm BL}(\Lambda^1,\Lambda^2)\).</p>
+<p>Conditional characteristic functions of the last coordinate of \(\Lambda^i\), given the first two,
+are Laplace transforms of \(A_U\) at \(u^2/2\). Equality of the limits identifies the conditional scale
+laws by a countable dense set of frequencies and Laplace uniqueness. Since \(a\) is known and positive,
+this implies equality of the conditional second moment of \(V/m_i\). The state-recovery theorem then gives
+all one-time joint laws. In the reverse direction, equal one-time joint laws give the same regressions
+on occupied states and therefore the same mixture limits. All observation tests in \(d_{\rm BL}\) are bounded.
+<a href="two-time-recovery.html">Integrated freezing estimate and state recovery from the conditional second moment</a>.</p>
+
+<h2>Small increments observed together with future prices</h2>
+<p>For almost every fixed interior time \(s\), the same freezing step holds in probability at that time.
+Indeed \(s\) may be chosen as a one-sided Lebesgue point both of the \(L^2(P_i)\)-valued function
+\(\sigma_s\) and of \(E_i\sigma_s^2\). Expansion of the square and Itô isometry then give
+\(h^{-1}\int_s^{s+h}E_i|\sigma_u-\sigma_s|^2du\to0\).
+The drift has expected absolute value after scaling bounded by
+\(\|a\|_\infty^2\sqrt h/2\). Intersect the full-measure sets for the two laws and impose the clock and
+regression identities there.</p>
+<p>For distinct such times \(s_1,\ldots,s_j\), the vector of standardized Brownian increments
+\(N_{k,h}=(W_{s_k+h}-W_{s_k})/\sqrt h\) converges stably to independent standard normals independent of
+the whole original probability space. For small \(h\) the intervals are disjoint. Each increment has
+covariance of absolute value at most \(\sqrt h\) with every fixed Brownian coordinate \(W_r\).
+Joint Gaussianity proves asymptotic independence from each finite Brownian cylinder. A bounded random
+test variable on the underlying space can first be conditioned on the entire path of \(W\) since the
+increments are functions of that path. Approximation of this conditional expectation in \(L^1\) by
+bounded continuous cylinder functions proves the stable convergence statement. Consequently the scaled
+spot increments converge jointly with any fixed finite vector of original observations to
+\((\sqrt{A_{s_k}}N_k)_{k=1}^j\) jointly with those observations. This uses joint stable convergence with
+the random scales, followed by the fixed-time freezing estimate. In particular the observations may
+include a spot at a time later than the increment; conditioning a finite increment directly on the later
+spot would generally change its law.</p>
+<p>For example, observing both increments at \(s&lt;t\) together with their beginning prices uses four
+spot times \(s,s+h,t,t+h\). At almost every pair of interior times the limiting conditional
+characteristic function given \((X_s,X_t)\) is the bivariate Laplace transform of \((A_s,A_t)\)
+at \((u^2/2,v^2/2)\). If all four-time spot laws agree under the given two originals, projection gives
+two-time agreement, hence a common regression field by the state-recovery theorem. Recovering both
+scales then recovers both variance coordinates using \(V_s=A_s m(s,X_s)/a(s,X_s)^2\) and the corresponding
+identity at \(t\). Continuity of the joint paths extends equality of the two-state laws to all time pairs.</p>
+
+<h2>Three spot observations suffice for two joint-state times</h2>
+<p>Suppose for this pair of originals the laws of \((X_r,X_s,X_t)\) agree for every strictly ordered
+triple in \((0,T)\). Projection and time continuity give agreement of two-time spot laws; in particular
+the state-recovery theorem supplies a common field \(m\) on the time-spot occupation. Fix a good time \(s\)
+as above, also requiring the two fields to agree at \(s\) almost surely under the common spot marginal.
+For any \(t&gt;s\) in the interior, use \((X_s,X_{s+h},X_t)\) for \(h&lt;t-s\). The single-increment
+argument with the later observation shows that, given \((X_s,X_t)\), the two Laplace transforms of
+\(A_s\) agree. This identifies \(\mathcal L_1(Z_s,X_t)=\mathcal L_2(Z_s,X_t)\) using the common field.
+The choice of good \(s\) is independent of the subsequent \(t\).</p>
+<p>For a bounded Borel function \(g\) of the earlier state, set for each \(u&gt;s\)</p>
+\[
+ \eta_j(u,dx)=E_1[g(Z_s)V_u^j;X_u\in dx]-E_2[g(Z_s)V_u^j;X_u\in dx].
+\]
+<p>The preceding comparison gives \(\eta_0(u)=0\) throughout the future interval. The forward moment
+hierarchy with the past multiplier \(g(Z_s)\) now identifies every later variance moment. More precisely,
+Itô's formula after time \(s\) gives</p>
+\[
+ \partial_u\eta_j
+ =\tfrac12(\partial_{xx}+\partial_x)(a^2\eta_{j+1}/m)
+   -j\rho\nu\partial_x(a\eta_j/\sqrt m)
+   +[j\kappa\theta+\tfrac12 j(j-1)\nu^2]\eta_{j-1}-j\kappa\eta_j,
+\]
+<p>with the negative-order term omitted at \(j=0\). Absolute fluxes on positive strips are bounded
+by \(\|g\|_\infty\) times the sum of the two unweighted flux bounds in the state-recovery proof.
+Thus if \(\eta_0,\ldots,\eta_j\) vanish, the finite signed measure \(a^2\eta_{j+1}/m\) at almost
+every later time lies in the kernel of \(\partial_{xx}+\partial_x\). Its continuous Fourier transform
+vanishes off zero, hence everywhere. Positivity and finiteness of the field identify \(\eta_{j+1}=0\)
+there, and weak continuity of the moment measures gives the equality at every later time. Uniform
+higher CIR moments justify this continuity. Induction and the CIR exponential moment identify the
+finite signed variance measure even after restriction to a later spot event. Varying \(g\) gives
+\(\mathcal L_1(Z_s,Z_t)=\mathcal L_2(Z_s,Z_t)\) for this \(s\) and all later \(t\).
+The good earlier times are dense. Continuity of both state paths, tested with bounded continuous
+functions on the state pair, extends the conclusion to all \(0\le s\le t\le T\).</p>
+<p>With the additional assumption that both joint state processes are Markov at deterministic
+times, equality of their two-state laws supplies common transition kernels on the shared
+one-time marginals. Iterating these kernels yields equality of all finite-dimensional laws and of
+the continuous path laws. For arbitrary original pairs the deduction above ends at the two-state
+laws. Neither the three-observation hypothesis for all pairs nor the additional joint Markov
+assumption has been established for the whole original solution class.
+<a href="two-time-recovery.html">Flux integrability, hierarchy and exponential-moment determinacy</a>.</p>
+</main></body></html>
