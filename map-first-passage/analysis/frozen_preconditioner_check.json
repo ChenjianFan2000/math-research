@@ -1,0 +1,30 @@
+[
+  {
+    "sb": 1,
+    "su": 1,
+    "sd": 1,
+    "relative_inverse_residual": 5.247112549306244e-17,
+    "central_difference_error": 5.1219044362944147e-11
+  },
+  {
+    "sb": 2,
+    "su": 1,
+    "sd": 3,
+    "relative_inverse_residual": 7.447041902416316e-16,
+    "central_difference_error": 4.718431933043736e-11
+  },
+  {
+    "sb": 3,
+    "su": 4,
+    "sd": 2,
+    "relative_inverse_residual": 6.381374884369089e-16,
+    "central_difference_error": 3.278888755924521e-11
+  },
+  {
+    "sb": 5,
+    "su": 5,
+    "sd": 5,
+    "relative_inverse_residual": 1.1631458436871329e-15,
+    "central_difference_error": 4.1673158739635737e-11
+  }
+]

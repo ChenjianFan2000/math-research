@@ -1,0 +1,1244 @@
+{
+  "experiment": "Conservation-constrained Newton at kappa=0, with positive-q initialization",
+  "numpy_version": "2.3.5",
+  "scipy_version": "1.17.0",
+  "thread_environment": {
+    "OPENBLAS_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1"
+  },
+  "model": {
+    "lam": 0.3333333333333333,
+    "q_target": 0.0,
+    "conservative_endpoints": true,
+    "common_jump": "paper Example 3 normalized ten-phase star PH",
+    "drift": "one on b,u; minus one on d",
+    "sb_su_sd_equal": true
+  },
+  "attempts": [
+    {
+      "s": 9,
+      "method": "direct_projected_two_ADDA_steps",
+      "status": "converged",
+      "constrained_info": {
+        "converged": true,
+        "newton_steps": 5,
+        "matvecs": 32,
+        "fallback": 0,
+        "warm_steps": 2,
+        "warm_adda_steps": 15,
+        "history": [
+          {
+            "iteration": 0,
+            "residual": 0.758266865975697,
+            "seconds": 0.0027122950000375567,
+            "gmres": 4,
+            "jvp": 5,
+            "linear_status": 0,
+            "direction_norm": 1.5919389889557005,
+            "step": 0.5
+          },
+          {
+            "iteration": 1,
+            "residual": 0.29912167590537375,
+            "seconds": 0.007746340000039709,
+            "gmres": 3,
+            "jvp": 5,
+            "linear_status": 0,
+            "direction_norm": 0.42173470835552346,
+            "step": 1.0
+          },
+          {
+            "iteration": 2,
+            "residual": 0.021138529678965623,
+            "seconds": 0.010520748000089952,
+            "gmres": 4,
+            "jvp": 5,
+            "linear_status": 0,
+            "direction_norm": 0.008925448916571033,
+            "step": 1.0
+          },
+          {
+            "iteration": 3,
+            "residual": 1.2623724919426371e-05,
+            "seconds": 0.013594998000144187,
+            "gmres": 6,
+            "jvp": 7,
+            "linear_status": 0,
+            "direction_norm": 1.1920772099709118e-05,
+            "step": 1.0
+          },
+          {
+            "iteration": 4,
+            "residual": 1.705253993566913e-12,
+            "seconds": 0.01773505899996053,
+            "gmres": 9,
+            "jvp": 10,
+            "linear_status": 0,
+            "direction_norm": 2.297837836617163e-12,
+            "step": 1.0
+          },
+          {
+            "iteration": 5,
+            "residual": 6.92154666914746e-16,
+            "seconds": 0.022562533000154872
+          }
+        ],
+        "seconds": 0.02256419500008633
+      },
+      "total_solver_seconds": 0.02256419500008633,
+      "verification": {
+        "shared_residual": 6.92154666914746e-16,
+        "independent_sylvester_residual": 1.829265905417543e-15,
+        "x_rowsum_error": 6.661338147750939e-16,
+        "u_rowsum_error": 1.1102230246251565e-16,
+        "structure": {
+          "min_u": 0.10143658212747148,
+          "min_offdiag": 0.0,
+          "max_x_rowsum": 3.3306690738754696e-16,
+          "max_u_rowsum": 1.0,
+          "spectral_abscissa": -2.1076890233118206e-16
+        }
+      }
+    },
+    {
+      "s": 9,
+      "method": "positive_q_then_conservation",
+      "q_seed": 0.01,
+      "seed_info": {
+        "converged": true,
+        "newton_steps": 5,
+        "matvecs": 35,
+        "fallback": 0,
+        "warm_steps": 2,
+        "warm_adda_steps": 15,
+        "history": [
+          {
+            "iteration": 0,
+            "residual": 0.053444307780215465,
+            "seconds": 0.002584172999831935,
+            "gmres": 4,
+            "jvp": 5,
+            "linear_status": 0,
+            "direction_norm": 0.2579251860005,
+            "step": 1.0
+          },
+          {
+            "iteration": 1,
+            "residual": 0.016625561803484595,
+            "seconds": 0.005338811999990867,
+            "gmres": 4,
+            "jvp": 5,
+            "linear_status": 0,
+            "direction_norm": 0.132992564362817,
+            "step": 1.0
+          },
+          {
+            "iteration": 2,
+            "residual": 0.0015706559060832369,
+            "seconds": 0.0076435149999269925,
+            "gmres": 5,
+            "jvp": 7,
+            "linear_status": 0,
+            "direction_norm": 0.014174122339964984,
+            "step": 1.0
+          },
+          {
+            "iteration": 3,
+            "residual": 1.5412782494034216e-05,
+            "seconds": 0.01152575799983424,
+            "gmres": 6,
+            "jvp": 7,
+            "linear_status": 0,
+            "direction_norm": 0.00014128375257414826,
+            "step": 1.0
+          },
+          {
+            "iteration": 4,
+            "residual": 1.5056025072512913e-09,
+            "seconds": 0.014860648999956538,
+            "gmres": 9,
+            "jvp": 11,
+            "linear_status": 0,
+            "direction_norm": 1.3868336007224665e-08,
+            "step": 1.0
+          },
+          {
+            "iteration": 5,
+            "residual": 4.206704429243757e-16,
+            "seconds": 0.019023123999886593
+          }
+        ],
+        "seconds": 0.019024716999865632
+      },
+      "seed_independent_residual": 1.2299189444675562e-15,
+      "projected_initial_residual": 0.28802155977801724,
+      "status": "converged",
+      "constrained_info": {
+        "converged": true,
+        "newton_steps": 4,
+        "matvecs": 22,
+        "fallback": 0,
+        "warm_steps": 0,
+        "warm_adda_steps": 0,
+        "history": [
+          {
+            "iteration": 0,
+            "residual": 0.28802155977801724,
+            "seconds": 0.0005952640001396503,
+            "gmres": 3,
+            "jvp": 4,
+            "linear_status": 0,
+            "direction_norm": 0.5003336681642477,
+            "step": 1.0
+          },
+          {
+            "iteration": 1,
+            "residual": 0.049317474416957774,
+            "seconds": 0.003938247000178308,
+            "gmres": 4,
+            "jvp": 6,
+            "linear_status": 0,
+            "direction_norm": 0.05374780135832055,
+            "step": 1.0
+          },
+          {
+            "iteration": 2,
+            "residual": 0.0007755852771419922,
+            "seconds": 0.006979768000064723,
+            "gmres": 4,
+            "jvp": 5,
+            "linear_status": 0,
+            "direction_norm": 0.0014663557913443363,
+            "step": 1.0
+          },
+          {
+            "iteration": 3,
+            "residual": 3.302278119565738e-07,
+            "seconds": 0.009829440000203249,
+            "gmres": 6,
+            "jvp": 7,
+            "linear_status": 0,
+            "direction_norm": 6.544272785436208e-07,
+            "step": 1.0
+          },
+          {
+            "iteration": 4,
+            "residual": 5.197925423416905e-14,
+            "seconds": 0.01198767300002146
+          }
+        ],
+        "seconds": 0.011988434000159032
+      },
+      "total_solver_seconds": 0.031013151000024664,
+      "verification": {
+        "shared_residual": 5.197925423416905e-14,
+        "independent_sylvester_residual": 5.202088759759249e-14,
+        "x_rowsum_error": 2.220446049250313e-16,
+        "u_rowsum_error": 2.220446049250313e-16,
+        "structure": {
+          "min_u": 0.10143658212749064,
+          "min_offdiag": 0.0,
+          "max_x_rowsum": 2.220446049250313e-16,
+          "max_u_rowsum": 1.0000000000000002,
+          "spectral_abscissa": -1.8041124150158794e-16
+        }
+      }
+    },
+    {
+      "s": 9,
+      "method": "positive_q_then_conservation",
+      "q_seed": 0.001,
+      "seed_info": {
+        "converged": true,
+        "newton_steps": 6,
+        "matvecs": 41,
+        "fallback": 0,
+        "warm_steps": 2,
+        "warm_adda_steps": 15,
+        "history": [
+          {
+            "iteration": 0,
+            "residual": 0.056070785011099696,
+            "seconds": 0.001987998000004154,
+            "gmres": 4,
+            "jvp": 5,
+            "linear_status": 0,
+            "direction_norm": 0.3092623049875914,
+            "step": 1.0
+          },
+          {
+            "iteration": 1,
+            "residual": 0.02192022100135172,
+            "seconds": 0.0032190869999340066,
+            "gmres": 4,
+            "jvp": 5,
+            "linear_status": 0,
+            "direction_norm": 0.23620906263861766,
+            "step": 1.0
+          },
+          {
+            "iteration": 2,
+            "residual": 0.004958565111542364,
+            "seconds": 0.004380201999993005,
+            "gmres": 5,
+            "jvp": 7,
+            "linear_status": 0,
+            "direction_norm": 0.08769115789320708,
+            "step": 1.0
+          },
+          {
+            "iteration": 3,
+            "residual": 0.0006591314598895434,
+            "seconds": 0.005961518000049182,
+            "gmres": 6,
+            "jvp": 8,
+            "linear_status": 0,
+            "direction_norm": 0.016846562705570257,
+            "step": 1.0
+          },
+          {
+            "iteration": 4,
+            "residual": 2.565377101578642e-05,
+            "seconds": 0.007518818000107785,
+            "gmres": 6,
+            "jvp": 7,
+            "linear_status": 0,
+            "direction_norm": 0.000736935631527331,
+            "step": 1.0
+          },
+          {
+            "iteration": 5,
+            "residual": 5.011375192598422e-08,
+            "seconds": 0.008929598000122496,
+            "gmres": 8,
+            "jvp": 9,
+            "linear_status": 0,
+            "direction_norm": 1.4581046938492306e-06,
+            "step": 1.0
+          },
+          {
+            "iteration": 6,
+            "residual": 1.97085403552677e-13,
+            "seconds": 0.01080547700007628
+          }
+        ],
+        "seconds": 0.010806118000118659
+      },
+      "seed_independent_residual": 1.97085403552677e-13,
+      "projected_initial_residual": 0.109575075993574,
+      "status": "converged",
+      "constrained_info": {
+        "converged": true,
+        "newton_steps": 4,
+        "matvecs": 28,
+        "fallback": 0,
+        "warm_steps": 0,
+        "warm_adda_steps": 0,
+        "history": [
+          {
+            "iteration": 0,
+            "residual": 0.109575075993574,
+            "seconds": 0.0003196509999270347,
+            "gmres": 4,
+            "jvp": 6,
+            "linear_status": 0,
+            "direction_norm": 0.1671905924832724,
+            "step": 1.0
+          },
+          {
+            "iteration": 1,
+            "residual": 0.00457528335109459,
+            "seconds": 0.0018787429999065353,
+            "gmres": 4,
+            "jvp": 5,
+            "linear_status": 0,
+            "direction_norm": 0.004355793929000132,
+            "step": 1.0
+          },
+          {
+            "iteration": 2,
+            "residual": 5.6765093306293535e-06,
+            "seconds": 0.0035470999998779007,
+            "gmres": 6,
+            "jvp": 7,
+            "linear_status": 0,
+            "direction_norm": 1.0396951665089916e-05,
+            "step": 1.0
+          },
+          {
+            "iteration": 3,
+            "residual": 1.7608428604098947e-11,
+            "seconds": 0.005099031999861836,
+            "gmres": 9,
+            "jvp": 10,
+            "linear_status": 0,
+            "direction_norm": 3.572130362995036e-11,
+            "step": 1.0
+          },
+          {
+            "iteration": 4,
+            "residual": 6.956241138666996e-16,
+            "seconds": 0.007036542999912854
+          }
+        ],
+        "seconds": 0.007037305000039851
+      },
+      "total_solver_seconds": 0.01784342300015851,
+      "verification": {
+        "shared_residual": 6.956241138666996e-16,
+        "independent_sylvester_residual": 1.2021633688519273e-15,
+        "x_rowsum_error": 6.661338147750939e-16,
+        "u_rowsum_error": 0.0,
+        "structure": {
+          "min_u": 0.1014365821274715,
+          "min_offdiag": 0.0,
+          "max_x_rowsum": 6.661338147750939e-16,
+          "max_u_rowsum": 1.0,
+          "spectral_abscissa": -9.58434720477186e-16
+        }
+      }
+    },
+    {
+      "s": 15,
+      "method": "direct_projected_two_ADDA_steps",
+      "status": "exception",
+      "error": "RuntimeError: Constrained Newton line search stalled",
+      "total_solver_seconds": 0.02235384900018289
+    },
+    {
+      "s": 15,
+      "method": "positive_q_then_conservation",
+      "q_seed": 0.01,
+      "seed_info": {
+        "converged": true,
+        "newton_steps": 5,
+        "matvecs": 44,
+        "fallback": 0,
+        "warm_steps": 2,
+        "warm_adda_steps": 15,
+        "history": [
+          {
+            "iteration": 0,
+            "residual": 0.049324758737155736,
+            "seconds": 0.0018460240000877093,
+            "gmres": 5,
+            "jvp": 6,
+            "linear_status": 0,
+            "direction_norm": 0.19066084224203272,
+            "step": 1.0
+          },
+          {
+            "iteration": 1,
+            "residual": 0.011549199980731215,
+            "seconds": 0.0033403390000330546,
+            "gmres": 6,
+            "jvp": 8,
+            "linear_status": 0,
+            "direction_norm": 0.1453335365059672,
+            "step": 1.0
+          },
+          {
+            "iteration": 2,
+            "residual": 0.0009858615833653172,
+            "seconds": 0.005180504999998448,
+            "gmres": 6,
+            "jvp": 7,
+            "linear_status": 0,
+            "direction_norm": 0.014349803468177758,
+            "step": 1.0
+          },
+          {
+            "iteration": 3,
+            "residual": 6.035434136323833e-06,
+            "seconds": 0.0067328869999983,
+            "gmres": 8,
+            "jvp": 10,
+            "linear_status": 0,
+            "direction_norm": 8.652337354039713e-05,
+            "step": 1.0
+          },
+          {
+            "iteration": 4,
+            "residual": 2.0436763045750261e-10,
+            "seconds": 0.008769578000055844,
+            "gmres": 12,
+            "jvp": 13,
+            "linear_status": 0,
+            "direction_norm": 2.9101797975630766e-09,
+            "step": 1.0
+          },
+          {
+            "iteration": 5,
+            "residual": 6.636401497783773e-16,
+            "seconds": 0.011267341000120723
+          }
+        ],
+        "seconds": 0.01126821299999392
+      },
+      "seed_independent_residual": 1.4311468676808659e-15,
+      "projected_initial_residual": 0.3850078852404729,
+      "status": "converged",
+      "constrained_info": {
+        "converged": true,
+        "newton_steps": 5,
+        "matvecs": 35,
+        "fallback": 0,
+        "warm_steps": 0,
+        "warm_adda_steps": 0,
+        "history": [
+          {
+            "iteration": 0,
+            "residual": 0.3850078852404729,
+            "seconds": 0.0007002219999776571,
+            "gmres": 5,
+            "jvp": 6,
+            "linear_status": 0,
+            "direction_norm": 0.7026028955398784,
+            "step": 1.0
+          },
+          {
+            "iteration": 1,
+            "residual": 0.122576076568106,
+            "seconds": 0.00258502400015459,
+            "gmres": 4,
+            "jvp": 5,
+            "linear_status": 0,
+            "direction_norm": 0.22784661104965698,
+            "step": 1.0
+          },
+          {
+            "iteration": 2,
+            "residual": 0.008988677996328059,
+            "seconds": 0.0041140120001728064,
+            "gmres": 5,
+            "jvp": 7,
+            "linear_status": 0,
+            "direction_norm": 0.035144719879886925,
+            "step": 1.0
+          },
+          {
+            "iteration": 3,
+            "residual": 9.361848364465575e-05,
+            "seconds": 0.005729659000053289,
+            "gmres": 6,
+            "jvp": 7,
+            "linear_status": 0,
+            "direction_norm": 0.00046319163094243936,
+            "step": 1.0
+          },
+          {
+            "iteration": 4,
+            "residual": 1.1167299932002273e-08,
+            "seconds": 0.0073348610001175985,
+            "gmres": 9,
+            "jvp": 10,
+            "linear_status": 0,
+            "direction_norm": 5.1850411160406077e-08,
+            "step": 1.0
+          },
+          {
+            "iteration": 5,
+            "residual": 8.530502693115949e-16,
+            "seconds": 0.009483450000061566
+          }
+        ],
+        "seconds": 0.009484171000167407
+      },
+      "total_solver_seconds": 0.020752384000161328,
+      "verification": {
+        "shared_residual": 8.530502693115949e-16,
+        "independent_sylvester_residual": 1.895619078373656e-15,
+        "x_rowsum_error": 4.440892098500626e-16,
+        "u_rowsum_error": 2.220446049250313e-16,
+        "structure": {
+          "min_u": 0.04831659674830609,
+          "min_offdiag": 0.0,
+          "max_x_rowsum": 3.677613769070831e-16,
+          "max_u_rowsum": 1.0,
+          "spectral_abscissa": -6.534030024880646e-16
+        }
+      }
+    },
+    {
+      "s": 15,
+      "method": "positive_q_then_conservation",
+      "q_seed": 0.001,
+      "seed_info": {
+        "converged": true,
+        "newton_steps": 6,
+        "matvecs": 50,
+        "fallback": 0,
+        "warm_steps": 2,
+        "warm_adda_steps": 15,
+        "history": [
+          {
+            "iteration": 0,
+            "residual": 0.05153214232553563,
+            "seconds": 0.0018322129999432946,
+            "gmres": 5,
+            "jvp": 6,
+            "linear_status": 0,
+            "direction_norm": 0.23825093799650301,
+            "step": 1.0
+          },
+          {
+            "iteration": 1,
+            "residual": 0.015290301703112128,
+            "seconds": 0.004261412999994718,
+            "gmres": 6,
+            "jvp": 8,
+            "linear_status": 0,
+            "direction_norm": 0.307048253653217,
+            "step": 1.0
+          },
+          {
+            "iteration": 2,
+            "residual": 0.003886093479109693,
+            "seconds": 0.006212243999925704,
+            "gmres": 6,
+            "jvp": 7,
+            "linear_status": 0,
+            "direction_norm": 0.12710070825473171,
+            "step": 1.0
+          },
+          {
+            "iteration": 3,
+            "residual": 0.0005032789109588737,
+            "seconds": 0.007902223999963098,
+            "gmres": 7,
+            "jvp": 9,
+            "linear_status": 0,
+            "direction_norm": 0.021975346197888924,
+            "step": 1.0
+          },
+          {
+            "iteration": 4,
+            "residual": 1.5163775134866345e-05,
+            "seconds": 0.009637501000042903,
+            "gmres": 8,
+            "jvp": 9,
+            "linear_status": 0,
+            "direction_norm": 0.0007131546468090913,
+            "step": 1.0
+          },
+          {
+            "iteration": 5,
+            "residual": 1.6132885437281086e-08,
+            "seconds": 0.011518277000050148,
+            "gmres": 10,
+            "jvp": 11,
+            "linear_status": 0,
+            "direction_norm": 7.624709262438734e-07,
+            "step": 1.0
+          },
+          {
+            "iteration": 6,
+            "residual": 1.844531472006139e-14,
+            "seconds": 0.013591061999932208
+          }
+        ],
+        "seconds": 0.013591722999990452
+      },
+      "seed_independent_residual": 1.8577153704235627e-14,
+      "projected_initial_residual": 0.15666328885378053,
+      "status": "converged",
+      "constrained_info": {
+        "converged": true,
+        "newton_steps": 4,
+        "matvecs": 29,
+        "fallback": 0,
+        "warm_steps": 0,
+        "warm_adda_steps": 0,
+        "history": [
+          {
+            "iteration": 0,
+            "residual": 0.15666328885378053,
+            "seconds": 0.0003732809998382436,
+            "gmres": 4,
+            "jvp": 5,
+            "linear_status": 0,
+            "direction_norm": 0.2530357643321977,
+            "step": 1.0
+          },
+          {
+            "iteration": 1,
+            "residual": 0.012174632933755116,
+            "seconds": 0.001979904999870996,
+            "gmres": 5,
+            "jvp": 6,
+            "linear_status": 0,
+            "direction_norm": 0.018752158697534473,
+            "step": 1.0
+          },
+          {
+            "iteration": 2,
+            "residual": 6.99588386209836e-05,
+            "seconds": 0.003455452000025616,
+            "gmres": 7,
+            "jvp": 8,
+            "linear_status": 0,
+            "direction_norm": 0.000256512863426195,
+            "step": 1.0
+          },
+          {
+            "iteration": 3,
+            "residual": 5.74812492395993e-09,
+            "seconds": 0.005309568000029685,
+            "gmres": 9,
+            "jvp": 10,
+            "linear_status": 0,
+            "direction_norm": 2.8038550991861882e-08,
+            "step": 1.0
+          },
+          {
+            "iteration": 4,
+            "residual": 9.84455572616838e-16,
+            "seconds": 0.0074709159998747054
+          }
+        ],
+        "seconds": 0.0074718270000175835
+      },
+      "total_solver_seconds": 0.021063550000008036,
+      "verification": {
+        "shared_residual": 9.84455572616838e-16,
+        "independent_sylvester_residual": 2.047298962304378e-15,
+        "x_rowsum_error": 7.303185833862358e-16,
+        "u_rowsum_error": 1.1102230246251565e-16,
+        "structure": {
+          "min_u": 0.04831659674830614,
+          "min_offdiag": 0.0,
+          "max_x_rowsum": 7.303185833862358e-16,
+          "max_u_rowsum": 1.0,
+          "spectral_abscissa": -1.3794230041930911e-16
+        }
+      }
+    },
+    {
+      "s": 30,
+      "method": "direct_projected_two_ADDA_steps",
+      "status": "exception",
+      "error": "RuntimeError: Constrained Newton line search stalled",
+      "total_solver_seconds": 0.028036829000029684
+    },
+    {
+      "s": 30,
+      "method": "positive_q_then_conservation",
+      "q_seed": 0.01,
+      "seed_info": {
+        "converged": true,
+        "newton_steps": 5,
+        "matvecs": 62,
+        "fallback": 0,
+        "warm_steps": 2,
+        "warm_adda_steps": 15,
+        "history": [
+          {
+            "iteration": 0,
+            "residual": 0.04889497899900855,
+            "seconds": 0.002863792999960424,
+            "gmres": 6,
+            "jvp": 7,
+            "linear_status": 0,
+            "direction_norm": 0.16115115596763982,
+            "step": 1.0
+          },
+          {
+            "iteration": 1,
+            "residual": 0.009821228427447929,
+            "seconds": 0.005246041999953377,
+            "gmres": 9,
+            "jvp": 10,
+            "linear_status": 0,
+            "direction_norm": 0.09924345065691077,
+            "step": 1.0
+          },
+          {
+            "iteration": 2,
+            "residual": 0.0004694839116872651,
+            "seconds": 0.008973403000027247,
+            "gmres": 10,
+            "jvp": 11,
+            "linear_status": 0,
+            "direction_norm": 0.009546208396692282,
+            "step": 1.0
+          },
+          {
+            "iteration": 3,
+            "residual": 1.1682621271604313e-06,
+            "seconds": 0.01207918999989488,
+            "gmres": 13,
+            "jvp": 14,
+            "linear_status": 0,
+            "direction_norm": 2.8235798802000284e-05,
+            "step": 1.0
+          },
+          {
+            "iteration": 4,
+            "residual": 6.6164059907974915e-12,
+            "seconds": 0.01609010699985447,
+            "gmres": 18,
+            "jvp": 20,
+            "linear_status": 0,
+            "direction_norm": 1.5387771474478213e-10,
+            "step": 1.0
+          },
+          {
+            "iteration": 5,
+            "residual": 1.0170561766907615e-15,
+            "seconds": 0.021197301000029256
+          }
+        ],
+        "seconds": 0.021198272999981782
+      },
+      "seed_independent_residual": 2.425688908633608e-15,
+      "projected_initial_residual": 0.45288906686921804,
+      "status": "exception",
+      "error": "RuntimeError: Constrained Newton line search stalled",
+      "total_solver_seconds": 0.09354652499996519
+    },
+    {
+      "s": 30,
+      "method": "positive_q_then_conservation",
+      "q_seed": 0.001,
+      "seed_info": {
+        "converged": true,
+        "newton_steps": 6,
+        "matvecs": 79,
+        "fallback": 0,
+        "warm_steps": 2,
+        "warm_adda_steps": 15,
+        "history": [
+          {
+            "iteration": 0,
+            "residual": 0.051034975292640776,
+            "seconds": 0.004387683000004472,
+            "gmres": 7,
+            "jvp": 8,
+            "linear_status": 0,
+            "direction_norm": 0.18548160119820944,
+            "step": 1.0
+          },
+          {
+            "iteration": 1,
+            "residual": 0.01270280834030051,
+            "seconds": 0.006765414999790664,
+            "gmres": 11,
+            "jvp": 13,
+            "linear_status": 0,
+            "direction_norm": 0.27728366313932995,
+            "step": 1.0
+          },
+          {
+            "iteration": 2,
+            "residual": 0.0021192409889037615,
+            "seconds": 0.009884832999887294,
+            "gmres": 10,
+            "jvp": 11,
+            "linear_status": 0,
+            "direction_norm": 0.15904038441542773,
+            "step": 1.0
+          },
+          {
+            "iteration": 3,
+            "residual": 0.00023070938300613153,
+            "seconds": 0.012645009999914691,
+            "gmres": 10,
+            "jvp": 11,
+            "linear_status": 0,
+            "direction_norm": 0.020530054373007405,
+            "step": 1.0
+          },
+          {
+            "iteration": 4,
+            "residual": 3.334159288372225e-06,
+            "seconds": 0.015462243000001763,
+            "gmres": 14,
+            "jvp": 16,
+            "linear_status": 0,
+            "direction_norm": 0.0002998938632913866,
+            "step": 1.0
+          },
+          {
+            "iteration": 5,
+            "residual": 7.000391356003222e-10,
+            "seconds": 0.019039778999967893,
+            "gmres": 18,
+            "jvp": 20,
+            "linear_status": 0,
+            "direction_norm": 6.294568602333887e-08,
+            "step": 1.0
+          },
+          {
+            "iteration": 6,
+            "residual": 1.0327567794010672e-15,
+            "seconds": 0.023864948999971602
+          }
+        ],
+        "seconds": 0.023865750999902957
+      },
+      "seed_independent_residual": 2.7060974717562497e-15,
+      "projected_initial_residual": 0.2148631589100568,
+      "status": "converged",
+      "constrained_info": {
+        "converged": true,
+        "newton_steps": 5,
+        "matvecs": 61,
+        "fallback": 0,
+        "warm_steps": 0,
+        "warm_adda_steps": 0,
+        "history": [
+          {
+            "iteration": 0,
+            "residual": 0.2148631589100568,
+            "seconds": 0.0007928609998089087,
+            "gmres": 7,
+            "jvp": 8,
+            "linear_status": 0,
+            "direction_norm": 0.3964733478851342,
+            "step": 1.0
+          },
+          {
+            "iteration": 1,
+            "residual": 0.03344919802942835,
+            "seconds": 0.0033755519998521777,
+            "gmres": 9,
+            "jvp": 11,
+            "linear_status": 0,
+            "direction_norm": 0.12949244093976925,
+            "step": 1.0
+          },
+          {
+            "iteration": 2,
+            "residual": 0.0014354812593520873,
+            "seconds": 0.006892045999848051,
+            "gmres": 10,
+            "jvp": 12,
+            "linear_status": 0,
+            "direction_norm": 0.014811116027794002,
+            "step": 1.0
+          },
+          {
+            "iteration": 3,
+            "residual": 6.5374072125683885e-06,
+            "seconds": 0.01027661199987051,
+            "gmres": 12,
+            "jvp": 14,
+            "linear_status": 0,
+            "direction_norm": 0.00010174459019259616,
+            "step": 1.0
+          },
+          {
+            "iteration": 4,
+            "residual": 1.864015669247876e-10,
+            "seconds": 0.014055439999992814,
+            "gmres": 15,
+            "jvp": 16,
+            "linear_status": 0,
+            "direction_norm": 2.9827646407090478e-09,
+            "step": 1.0
+          },
+          {
+            "iteration": 5,
+            "residual": 1.2886860903480596e-15,
+            "seconds": 0.018897365999919202
+          }
+        ],
+        "seconds": 0.01889826699994046
+      },
+      "total_solver_seconds": 0.04276401799984342,
+      "verification": {
+        "shared_residual": 1.2886860903480596e-15,
+        "independent_sylvester_residual": 2.960451301421349e-15,
+        "x_rowsum_error": 9.53718441026874e-16,
+        "u_rowsum_error": 2.220446049250313e-16,
+        "structure": {
+          "min_u": 0.016600743417378674,
+          "min_offdiag": 0.0,
+          "max_x_rowsum": 9.53718441026874e-16,
+          "max_u_rowsum": 1.0,
+          "spectral_abscissa": 1.0187271503688298e-15
+        }
+      }
+    },
+    {
+      "s": 60,
+      "method": "direct_projected_two_ADDA_steps",
+      "status": "exception",
+      "error": "RuntimeError: Constrained Newton line search stalled",
+      "total_solver_seconds": 0.01299102000007224
+    },
+    {
+      "s": 60,
+      "method": "positive_q_then_conservation",
+      "q_seed": 0.01,
+      "seed_info": {
+        "converged": true,
+        "newton_steps": 4,
+        "matvecs": 68,
+        "fallback": 0,
+        "warm_steps": 2,
+        "warm_adda_steps": 15,
+        "history": [
+          {
+            "iteration": 0,
+            "residual": 0.048889679085232514,
+            "seconds": 0.004637347999960184,
+            "gmres": 6,
+            "jvp": 7,
+            "linear_status": 0,
+            "direction_norm": 0.1600089005847487,
+            "step": 1.0
+          },
+          {
+            "iteration": 1,
+            "residual": 0.00976411560774143,
+            "seconds": 0.009057680000069013,
+            "gmres": 15,
+            "jvp": 17,
+            "linear_status": 0,
+            "direction_norm": 0.08648549148345265,
+            "step": 1.0
+          },
+          {
+            "iteration": 2,
+            "residual": 0.0003902990580670647,
+            "seconds": 0.01728588400010267,
+            "gmres": 17,
+            "jvp": 19,
+            "linear_status": 0,
+            "direction_norm": 0.005933774471051985,
+            "step": 1.0
+          },
+          {
+            "iteration": 3,
+            "residual": 5.419890259477693e-07,
+            "seconds": 0.02561476899995796,
+            "gmres": 23,
+            "jvp": 25,
+            "linear_status": 0,
+            "direction_norm": 1.0665941016038253e-05,
+            "step": 1.0
+          },
+          {
+            "iteration": 4,
+            "residual": 9.110640098787016e-13,
+            "seconds": 0.036857122000128584
+          }
+        ],
+        "seconds": 0.03685825399998066
+      },
+      "seed_independent_residual": 9.111083334187656e-13,
+      "projected_initial_residual": 0.464131700218161,
+      "status": "exception",
+      "error": "RuntimeError: Constrained Newton line search stalled",
+      "total_solver_seconds": 0.2004105769999569
+    },
+    {
+      "s": 60,
+      "method": "positive_q_then_conservation",
+      "q_seed": 0.001,
+      "seed_info": {
+        "converged": true,
+        "newton_steps": 6,
+        "matvecs": 133,
+        "fallback": 0,
+        "warm_steps": 2,
+        "warm_adda_steps": 15,
+        "history": [
+          {
+            "iteration": 0,
+            "residual": 0.05102878248736865,
+            "seconds": 0.005786735000128829,
+            "gmres": 6,
+            "jvp": 7,
+            "linear_status": 0,
+            "direction_norm": 0.1830371586774133,
+            "step": 1.0
+          },
+          {
+            "iteration": 1,
+            "residual": 0.012479074205281696,
+            "seconds": 0.010632966999992277,
+            "gmres": 18,
+            "jvp": 20,
+            "linear_status": 0,
+            "direction_norm": 0.2177969355879714,
+            "step": 1.0
+          },
+          {
+            "iteration": 2,
+            "residual": 0.001575421860427269,
+            "seconds": 0.0235095860000456,
+            "gmres": 21,
+            "jvp": 23,
+            "linear_status": 0,
+            "direction_norm": 0.12957620117830135,
+            "step": 1.0
+          },
+          {
+            "iteration": 3,
+            "residual": 7.858664962402543e-05,
+            "seconds": 0.041286849000016446,
+            "gmres": 22,
+            "jvp": 24,
+            "linear_status": 0,
+            "direction_norm": 0.012737868747122787,
+            "step": 1.0
+          },
+          {
+            "iteration": 4,
+            "residual": 3.973166379227667e-07,
+            "seconds": 0.060069231000170475,
+            "gmres": 25,
+            "jvp": 27,
+            "linear_status": 0,
+            "direction_norm": 6.546822290675824e-05,
+            "step": 1.0
+          },
+          {
+            "iteration": 5,
+            "residual": 8.636369722668513e-12,
+            "seconds": 0.08279270600019117,
+            "gmres": 30,
+            "jvp": 32,
+            "linear_status": 0,
+            "direction_norm": 1.3881426660281773e-09,
+            "step": 1.0
+          },
+          {
+            "iteration": 6,
+            "residual": 8.285276066973988e-16,
+            "seconds": 0.10555848400008472
+          }
+        ],
+        "seconds": 0.1055595060001906
+      },
+      "seed_independent_residual": 4.414950867458016e-15,
+      "projected_initial_residual": 0.25359411969687007,
+      "status": "converged",
+      "constrained_info": {
+        "converged": true,
+        "newton_steps": 6,
+        "matvecs": 114,
+        "fallback": 0,
+        "warm_steps": 0,
+        "warm_adda_steps": 0,
+        "history": [
+          {
+            "iteration": 0,
+            "residual": 0.25359411969687007,
+            "seconds": 0.0008850799999891024,
+            "gmres": 19,
+            "jvp": 20,
+            "linear_status": 0,
+            "direction_norm": 39.4429529367473,
+            "step": 0.0078125
+          },
+          {
+            "iteration": 1,
+            "residual": 0.2516073609508001,
+            "seconds": 0.012951801000099294,
+            "gmres": 11,
+            "jvp": 12,
+            "linear_status": 0,
+            "direction_norm": 0.5638947811638974,
+            "step": 1.0
+          },
+          {
+            "iteration": 2,
+            "residual": 0.0605838197616171,
+            "seconds": 0.019238518000065596,
+            "gmres": 13,
+            "jvp": 15,
+            "linear_status": 0,
+            "direction_norm": 0.23221689595864942,
+            "step": 1.0
+          },
+          {
+            "iteration": 3,
+            "residual": 0.003776789783943383,
+            "seconds": 0.032282532999943214,
+            "gmres": 15,
+            "jvp": 17,
+            "linear_status": 0,
+            "direction_norm": 0.036982980615803226,
+            "step": 1.0
+          },
+          {
+            "iteration": 4,
+            "residual": 2.460282274362527e-05,
+            "seconds": 0.042666936999921745,
+            "gmres": 19,
+            "jvp": 20,
+            "linear_status": 0,
+            "direction_norm": 0.00038774792922091487,
+            "step": 1.0
+          },
+          {
+            "iteration": 5,
+            "residual": 6.484045375274028e-10,
+            "seconds": 0.05550728100001834,
+            "gmres": 28,
+            "jvp": 30,
+            "linear_status": 0,
+            "direction_norm": 1.335344491703183e-08,
+            "step": 1.0
+          },
+          {
+            "iteration": 6,
+            "residual": 1.9246212747294064e-15,
+            "seconds": 0.07358424400013064
+          }
+        ],
+        "seconds": 0.07358590700005152
+      },
+      "total_solver_seconds": 0.17914541300024212,
+      "verification": {
+        "shared_residual": 1.9246212747294064e-15,
+        "independent_sylvester_residual": 5.3440390726863926e-15,
+        "x_rowsum_error": 8.881784197001252e-16,
+        "u_rowsum_error": 2.220446049250313e-16,
+        "structure": {
+          "min_u": 0.005165586443531533,
+          "min_offdiag": 0.0,
+          "max_x_rowsum": 8.881784197001252e-16,
+          "max_u_rowsum": 1.0000000000000002,
+          "spectral_abscissa": -6.511060191287078e-16
+        }
+      }
+    }
+  ],
+  "agreements": [
+    {
+      "s": 9,
+      "first": "direct",
+      "second": "q=0.01",
+      "difference_inf": 1.0516587600761795e-13
+    },
+    {
+      "s": 9,
+      "first": "direct",
+      "second": "q=0.001",
+      "difference_inf": 1.1579279202145187e-15
+    },
+    {
+      "s": 9,
+      "first": "q=0.01",
+      "second": "q=0.001",
+      "difference_inf": 1.0505485370515544e-13
+    },
+    {
+      "s": 15,
+      "first": "q=0.01",
+      "second": "q=0.001",
+      "difference_inf": 1.4224732503009818e-15
+    }
+  ],
+  "notes": [
+    "All attempts, including exceptions and nonconvergence, are retained.",
+    "Seconds are one execution, not benchmark medians.",
+    "Total solver seconds include both positive-q seed and constrained refinement.",
+    "Independent Sylvester verification time is not included in solver seconds.",
+    "Residuals and agreement are not unconditional forward-error bounds."
+  ]
+}

@@ -1,0 +1,210 @@
+[
+  {
+    "case": "scalar_Brownian_positive_drift_q0",
+    "M": [
+      [
+        0.0
+      ]
+    ],
+    "e": [
+      1.0
+    ],
+    "sb": 1,
+    "su": 0,
+    "sd": 0,
+    "exact_Lambda": [
+      [
+        0.0
+      ]
+    ],
+    "rank_M": 0,
+    "M_rowsums": [
+      0.0
+    ],
+    "paper": {
+      "status": "undefined_ADDA_parameter",
+      "delta": [
+        0.0
+      ],
+      "max_A_diag": 1.0,
+      "max_B_diag": 0.0,
+      "warnings": []
+    },
+    "positive_stable_shift": {
+      "status": "computed",
+      "delta": [
+        0.10000000000000009
+      ],
+      "iterations": 4,
+      "U": [],
+      "Lambda": [
+        [
+          0.0
+        ]
+      ],
+      "lqme_residual_inf": 0.0,
+      "warnings": [],
+      "Lambda_error_inf": 0.0
+    }
+  },
+  {
+    "case": "scalar_Brownian_positive_drift_q1e-20",
+    "M": [
+      [
+        1e-20
+      ]
+    ],
+    "e": [
+      1.0
+    ],
+    "sb": 1,
+    "su": 0,
+    "sd": 0,
+    "exact_Lambda": [
+      [
+        -1e-20
+      ]
+    ],
+    "rank_M": 1,
+    "M_rowsums": [
+      1e-20
+    ],
+    "paper": {
+      "status": "undefined_ADDA_parameter",
+      "delta": [
+        0.0
+      ],
+      "max_A_diag": 1.0,
+      "max_B_diag": 0.0,
+      "warnings": []
+    },
+    "positive_stable_shift": {
+      "status": "computed",
+      "delta": [
+        0.10000000000000009
+      ],
+      "iterations": 4,
+      "U": [],
+      "Lambda": [
+        [
+          0.0
+        ]
+      ],
+      "lqme_residual_inf": 1e-20,
+      "warnings": [],
+      "Lambda_error_inf": 1e-20
+    }
+  },
+  {
+    "case": "reducible_regular_M_with_down_state",
+    "M": [
+      [
+        0.0,
+        0.0
+      ],
+      [
+        -1.0,
+        1.0
+      ]
+    ],
+    "e": [
+      1.0
+    ],
+    "sb": 1,
+    "su": 0,
+    "sd": 1,
+    "exact_Lambda": [
+      [
+        0.0
+      ]
+    ],
+    "exact_U": [
+      [
+        1.0
+      ]
+    ],
+    "rank_M": 1,
+    "M_rowsums": [
+      0.0,
+      0.0
+    ],
+    "paper": {
+      "status": "undefined_ADDA_parameter",
+      "delta": [
+        0.0
+      ],
+      "max_A_diag": 1.0,
+      "max_B_diag": 0.0,
+      "warnings": []
+    },
+    "positive_stable_shift": {
+      "status": "computed",
+      "delta": [
+        0.10000000000000009
+      ],
+      "iterations": 5,
+      "U": [
+        [
+          1.0
+        ]
+      ],
+      "Lambda": [
+        [
+          0.0
+        ]
+      ],
+      "lqme_residual_inf": 0.0,
+      "warnings": [],
+      "Lambda_error_inf": 0.0,
+      "U_error_inf": 0.0
+    }
+  },
+  {
+    "case": "scalar_Brownian_critical_q0",
+    "M": [
+      [
+        0.0
+      ]
+    ],
+    "e": [
+      0.0
+    ],
+    "sb": 1,
+    "su": 0,
+    "sd": 0,
+    "exact_Lambda": [
+      [
+        0.0
+      ]
+    ],
+    "rank_M": 0,
+    "M_rowsums": [
+      0.0
+    ],
+    "paper": {
+      "status": "undefined_ADDA_parameter",
+      "delta": [
+        0.0
+      ],
+      "max_A_diag": 0.0,
+      "max_B_diag": 0.0,
+      "warnings": []
+    },
+    "positive_stable_shift": {
+      "status": "computed",
+      "delta": [
+        0.10000000000000009
+      ],
+      "iterations": 30,
+      "U": [],
+      "Lambda": [
+        [
+          -9.316842158879624e-10
+        ]
+      ],
+      "lqme_residual_inf": 8.680354781347672e-19,
+      "warnings": [],
+      "Lambda_error_inf": 9.316842158879624e-10
+    }
+  }
+]

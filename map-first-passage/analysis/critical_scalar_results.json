@@ -1,0 +1,90 @@
+{
+  "model": {
+    "sigma_squared": 1.0,
+    "drift": 1.0,
+    "jump_rate": 1.0,
+    "exponential_rate": 1.0,
+    "killing_q": 0.0,
+    "kappa": 0.0,
+    "exact_solution": 0.0
+  },
+  "paper_stopping_rule": {
+    "iterations": 816498,
+    "solution": -8.164957087519079e-07,
+    "forward_error": 8.164957087519079e-07,
+    "delta": 9.99998952247848e-13,
+    "residual": 9.999973192865553e-13,
+    "seconds": 0.18910579800001415
+  },
+  "asymptotic_error_constant": 0.6666666666666666,
+  "samples": [
+    {
+      "iteration": 10,
+      "forward_error": 0.06233410813026131,
+      "delta": 0.006358090642831445,
+      "residual": 0.005600321383465142,
+      "k_times_error": 0.6233410813026131
+    },
+    {
+      "iteration": 100,
+      "forward_error": 0.006636625849628028,
+      "delta": 6.665720532353196e-05,
+      "residual": 6.577682228083499e-05,
+      "k_times_error": 0.6636625849628028
+    },
+    {
+      "iteration": 1000,
+      "forward_error": 0.0006665346895135852,
+      "delta": 6.669955224842964e-07,
+      "residual": 6.661068153688886e-07,
+      "k_times_error": 0.6665346895135852
+    },
+    {
+      "iteration": 10000,
+      "forward_error": 6.666705162249726e-05,
+      "delta": 6.667336315222005e-09,
+      "residual": 6.666447376378227e-09,
+      "k_times_error": 0.6666705162249725
+    },
+    {
+      "iteration": 100000,
+      "forward_error": 6.6666875719920085e-06,
+      "delta": 6.66676773770187e-11,
+      "residual": 6.66667884767207e-11,
+      "k_times_error": 0.6666687571992008
+    }
+  ],
+  "unconstrained_newton_last_five": [
+    {
+      "iteration": 46,
+      "error": 7.657272952594801e-15,
+      "error_ratio": 0.49999999999999745,
+      "residual": 8.795074360580942e-29
+    },
+    {
+      "iteration": 47,
+      "error": 3.82863647629739e-15,
+      "error_ratio": 0.49999999999999867,
+      "residual": 2.198768590145229e-29
+    },
+    {
+      "iteration": 48,
+      "error": 1.9143182381486928e-15,
+      "error_ratio": 0.4999999999999994,
+      "residual": 5.4969214753630654e-30
+    },
+    {
+      "iteration": 49,
+      "error": 9.571591190743458e-16,
+      "error_ratio": 0.49999999999999967,
+      "residual": 1.3742303688407658e-30
+    },
+    {
+      "iteration": 50,
+      "error": 4.785795595371727e-16,
+      "error_ratio": 0.4999999999999998,
+      "residual": 3.4355759221019124e-31
+    }
+  ],
+  "conservation_reduced_solution": 0.0
+}

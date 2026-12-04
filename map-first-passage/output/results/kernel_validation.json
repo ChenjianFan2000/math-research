@@ -1,0 +1,35 @@
+{
+  "seed": 20261204,
+  "cases": [
+    {
+      "label": "killed",
+      "sylvester_abs_inf": 2.0816681711721685e-15,
+      "hyperexponential_abs_inf": 2.1788126858268697e-15,
+      "hyperexponential_frechet_rel_inf": 9.76084684313989e-16,
+      "action_abs_inf": 3.552713678800501e-15,
+      "reused_schur_abs_inf": 9.992007221626409e-16,
+      "frechet_central_difference_rel_inf": 7.715544681749993e-11,
+      "frechet_block_sylvester_rel_inf": 3.898247725185354e-15,
+      "min_entry": 0.008970042422093396,
+      "max_row_sum": 0.9262817809491173,
+      "positive_derivative_min": 0.09532650571896674,
+      "quadrature_abs_inf": 4.522424101871536e-15,
+      "quadrature_error_estimate": 1.298448857485935e-13,
+      "quadrature_seconds": 0.016515296000079616
+    },
+    {
+      "label": "conservative",
+      "sylvester_abs_inf": 1.887379141862766e-15,
+      "hyperexponential_abs_inf": 2.130240428499519e-15,
+      "hyperexponential_frechet_rel_inf": 9.14375348641349e-16,
+      "action_abs_inf": 1.609823385706477e-15,
+      "reused_schur_abs_inf": 1.0547118733938987e-15,
+      "frechet_central_difference_rel_inf": 2.0099012022991963e-09,
+      "frechet_block_sylvester_rel_inf": 6.353750212833698e-15,
+      "min_entry": 0.014769445763604066,
+      "max_row_sum": 1.0000000000000002,
+      "positive_derivative_min": 0.253558707455138
+    }
+  ],
+  "ph_mean": 0.9999999999999997
+}

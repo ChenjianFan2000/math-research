@@ -1,0 +1,59 @@
+{
+  "correct_all_original_drifts_and_killing": {
+    "status": "computed",
+    "delta": [],
+    "iterations": 5,
+    "U": [
+      [
+        0.4
+      ]
+    ],
+    "Lambda": [
+      [
+        -0.7000000000000001
+      ]
+    ],
+    "lqme_residual_inf": 5.551115123125783e-17,
+    "residual_in_original_model_inf": 1.1102230246251565e-16,
+    "error_in_U": 0.0,
+    "error_in_Lambda": 1.1102230246251565e-16
+  },
+  "incorrect_replace_original_downward_drift_by_minus_one": {
+    "status": "computed",
+    "delta": [],
+    "iterations": 6,
+    "U": [
+      [
+        0.6417424305044158
+      ]
+    ],
+    "Lambda": [
+      [
+        -0.45825756949558427
+      ]
+    ],
+    "lqme_residual_inf": 5.551115123125783e-17,
+    "residual_in_original_model_inf": 0.29408332644514246,
+    "error_in_U": 0.2417424305044158,
+    "error_in_Lambda": 0.24174243050441568
+  },
+  "incorrect_killing_only_in_upward_state": {
+    "status": "computed",
+    "delta": [],
+    "iterations": 6,
+    "U": [
+      [
+        0.42583426132260577
+      ]
+    ],
+    "Lambda": [
+      [
+        -0.6741657386773943
+      ]
+    ],
+    "lqme_residual_inf": 5.551115123125783e-17,
+    "residual_in_original_model_inf": 0.042583426132260516,
+    "error_in_U": 0.025834261322605745,
+    "error_in_Lambda": 0.02583426132260569
+  }
+}

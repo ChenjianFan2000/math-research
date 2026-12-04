@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+output/MAP_Reproducible_Research.zip
+output/MANIFEST_SHA256.json

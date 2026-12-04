@@ -1,0 +1,28 @@
+{
+  "seed": 20261204,
+  "derivative_checks": [
+    {
+      "kind": "star",
+      "full_residual_jvp_central_difference_relative_inf": 1.540195866711989e-11
+    },
+    {
+      "kind": "exponential",
+      "full_residual_jvp_central_difference_relative_inf": 1.9131421768075345e-11
+    },
+    {
+      "kind": "point",
+      "full_residual_jvp_central_difference_relative_inf": 2.0984102144018327e-11
+    }
+  ],
+  "validated_row_counts": {
+    "paper": 25,
+    "nearcritical": 12,
+    "nonph": 6,
+    "random": 15,
+    "ablation": 24
+  },
+  "total_comparisons": 82,
+  "max_independent_residual": 9.978753934269946e-13,
+  "max_cross_algorithm_disagreement": 1.3222846498295304e-09,
+  "note": "Agreement is not a rigorous forward-error bound; genuine forward errors are only reported against exact scalar or 80-digit mixed references."
+}
