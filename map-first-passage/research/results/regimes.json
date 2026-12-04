@@ -1,0 +1,3307 @@
+{
+  "description": "Scales, drift signs, jump laws, printed subgenerator models, and one-column exact solution",
+  "cases": [
+    {
+      "index": 0,
+      "name": "ex3_s15_conservative_star",
+      "s": 15,
+      "m": 10,
+      "q": 1e-06,
+      "kind": "star",
+      "lam": 0.3333333333333333,
+      "info": {
+        "converged": true,
+        "newton_steps": 4,
+        "seconds": 0.036281831999986025,
+        "theta": 0.00022094380349831462,
+        "h": [
+          1.004903351836898,
+          1.0047560499879165,
+          1.004461467881915,
+          1.004019648699652,
+          1.0034306572043532,
+          1.0026945797322182,
+          1.0018115486536165,
+          1.0007816933844285,
+          0.9996051648588957,
+          0.9982821355075003,
+          0.9968127992316942,
+          0.9956378505979565,
+          0.9947569426099828,
+          0.9941698151101729,
+          0.9938762947027996
+        ],
+        "spectral": {
+          "method": "stable_schur_scalar",
+          "root_strategy": "positive_vector_guard",
+          "bisections": 0,
+          "kappa": 0.0,
+          "kappa_computed": 1.0917034962663885e-15,
+          "known_kappa": 0.0,
+          "b": 20.485017908542968,
+          "calls": 14,
+          "stable_scalar_residual": -4.235164736271502e-22,
+          "eigen_residual": 4.440892098500626e-16,
+          "seconds": 0.004273855000064941,
+          "h_dynamic_range": 1.0110949996421796
+        },
+        "history": [
+          {
+            "iteration": 0,
+            "residual": 0.1518571944423503,
+            "reduced_norm": 0.10957812150983036,
+            "gmres": 6,
+            "jvp": 7,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 1,
+            "residual": 0.010818724840030026,
+            "reduced_norm": 0.00751460563413313,
+            "gmres": 6,
+            "jvp": 8,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 2,
+            "residual": 5.939690975258899e-05,
+            "reduced_norm": 4.093797987688918e-05,
+            "gmres": 7,
+            "jvp": 8,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 3,
+            "residual": 4.156265651089619e-09,
+            "reduced_norm": 3.0059927563486554e-09,
+            "gmres": 10,
+            "jvp": 11,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 4,
+            "residual": 1.2908511065612416e-15,
+            "reduced_norm": 1.842377571434864e-15
+          }
+        ],
+        "matvecs": 34,
+        "gmres_steps": 29,
+        "anchor_error": 4.248446212884449e-16
+      },
+      "verification": {
+        "residual": 1.2908511065612416e-15,
+        "independent_residual": 2.1015090709286532e-15,
+        "weighted_constraint_error": 4.248446212884449e-16,
+        "min_u": 0.048014129508835615,
+        "min_offdiag": 0.0,
+        "max_x_rowsum": -3.7456736583991665e-05,
+        "max_u_rowsum": 0.9959414827436586,
+        "spectral_abscissa": -0.0002209438034981033
+      },
+      "fluid_agreement": 2.1107698922051554e-12,
+      "fluid_verification": {
+        "residual": 4.246603069191224e-15,
+        "independent_residual": 4.846817391879199e-15,
+        "weighted_constraint_error": 2.1174173525650986e-12,
+        "min_u": 0.04801412950876405,
+        "min_offdiag": 0.0,
+        "max_x_rowsum": -3.745673659267352e-05,
+        "max_u_rowsum": 0.9959414827426993,
+        "spectral_abscissa": -0.00022094380355077055
+      }
+    },
+    {
+      "index": 1,
+      "name": "ex3_s15_conservative_star",
+      "s": 15,
+      "m": 10,
+      "q": 1e-12,
+      "kind": "star",
+      "lam": 0.3333333333333333,
+      "info": {
+        "converged": true,
+        "newton_steps": 4,
+        "seconds": 0.030130289999760862,
+        "theta": 2.2047152770201172e-07,
+        "h": [
+          1.0000048993608683,
+          1.000004752379841,
+          1.0000044584178076,
+          1.0000040174748117,
+          1.000003429550918,
+          1.0000026946462126,
+          1.0000018127608281,
+          1.0000007838948943,
+          0.9999996080485621,
+          0.9999982852220046,
+          0.999996815415416,
+          0.9999956395706636,
+          0.9999947576874018,
+          0.9999941697653711,
+          0.9999938758043991
+        ],
+        "spectral": {
+          "method": "stable_schur_scalar",
+          "root_strategy": "positive_vector_guard",
+          "bisections": 0,
+          "kappa": 0.0,
+          "kappa_computed": 1.0917034962663885e-15,
+          "known_kappa": 0.0,
+          "b": 20.572874515560613,
+          "calls": 14,
+          "stable_scalar_residual": 2.0194839173657902e-28,
+          "eigen_residual": 4.440892098500626e-16,
+          "seconds": 0.002446555000005901,
+          "h_dynamic_range": 1.00001102362398
+        },
+        "history": [
+          {
+            "iteration": 0,
+            "residual": 0.15665848980331792,
+            "reduced_norm": 0.11298207417419939,
+            "gmres": 6,
+            "jvp": 7,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 1,
+            "residual": 0.011610578497697206,
+            "reduced_norm": 0.008066565445189572,
+            "gmres": 6,
+            "jvp": 8,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 2,
+            "residual": 6.874907137018743e-05,
+            "reduced_norm": 4.73837339679463e-05,
+            "gmres": 7,
+            "jvp": 8,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 3,
+            "residual": 5.57366655259961e-09,
+            "reduced_norm": 4.0316090387168276e-09,
+            "gmres": 10,
+            "jvp": 11,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 4,
+            "residual": 1.8041124150158794e-15,
+            "reduced_norm": 3.216064335589959e-15
+          }
+        ],
+        "matvecs": 34,
+        "gmres_steps": 29,
+        "anchor_error": 8.113583017961134e-16
+      },
+      "verification": {
+        "residual": 1.8041124150158794e-15,
+        "independent_residual": 2.204833537966522e-15,
+        "weighted_constraint_error": 8.113583017961134e-16,
+        "min_u": 0.048316293505016636,
+        "min_offdiag": 0.0,
+        "max_x_rowsum": -3.6399362363407836e-08,
+        "max_u_rowsum": 0.9999959299645624,
+        "spectral_abscissa": -2.204715274503939e-07
+      },
+      "fluid_agreement": 1.4413252605316451e-09,
+      "fluid_verification": {
+        "residual": 1.6514567491299204e-15,
+        "independent_residual": 1.7830788928696606e-15,
+        "weighted_constraint_error": 1.4413298332627278e-09,
+        "min_u": 0.04831629345629864,
+        "min_offdiag": 0.0,
+        "max_x_rowsum": -3.640520997020332e-08,
+        "max_u_rowsum": 0.9999959293106853,
+        "spectral_abscissa": -2.2050694880809908e-07
+      }
+    },
+    {
+      "index": 2,
+      "name": "ex3_s15_conservative_star",
+      "s": 15,
+      "m": 10,
+      "q": 0.0,
+      "kind": "star",
+      "lam": 0.3333333333333333,
+      "info": {
+        "converged": true,
+        "newton_steps": 4,
+        "seconds": 0.024626543000067613,
+        "theta": 0.0,
+        "h": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "spectral": {
+          "method": "stable_schur_scalar",
+          "root_strategy": "positive_vector_guard",
+          "bisections": 0,
+          "kappa": 0.0,
+          "kappa_computed": 1.0917034962663885e-15,
+          "known_kappa": 0.0,
+          "b": 20.572962962962954,
+          "calls": 1,
+          "stable_scalar_residual": 0.0,
+          "eigen_residual": 0.0,
+          "seconds": 0.001102831000025617,
+          "h_dynamic_range": 1.0
+        },
+        "history": [
+          {
+            "iteration": 0,
+            "residual": 0.15666328885378056,
+            "reduced_norm": 0.11298547495982864,
+            "gmres": 6,
+            "jvp": 7,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 1,
+            "residual": 0.011611387543718259,
+            "reduced_norm": 0.008067129578364205,
+            "gmres": 6,
+            "jvp": 8,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 2,
+            "residual": 6.875899123582122e-05,
+            "reduced_norm": 4.739057139320231e-05,
+            "gmres": 7,
+            "jvp": 8,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 3,
+            "residual": 5.5752806191189386e-09,
+            "reduced_norm": 4.032776870583319e-09,
+            "gmres": 10,
+            "jvp": 11,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 4,
+            "residual": 1.5441207340538554e-15,
+            "reduced_norm": 2.239825954305518e-15
+          }
+        ],
+        "matvecs": 34,
+        "gmres_steps": 29,
+        "anchor_error": 8.988036009904832e-16
+      },
+      "verification": {
+        "residual": 1.5441207340538554e-15,
+        "independent_residual": 1.4883927423881005e-15,
+        "weighted_constraint_error": 8.988036009904832e-16,
+        "min_u": 0.04831659674830614,
+        "min_offdiag": 0.0,
+        "max_x_rowsum": 5.861196944456637e-16,
+        "max_u_rowsum": 1.0,
+        "spectral_abscissa": -5.576421208831973e-16
+      },
+      "fluid_agreement": 6.151073195931334e-08,
+      "fluid_verification": {
+        "residual": 3.1329105976141136e-15,
+        "independent_residual": 2.869232629265639e-15,
+        "weighted_constraint_error": 6.151073184135214e-08,
+        "min_u": 0.04831659466919521,
+        "min_offdiag": 0.0,
+        "max_x_rowsum": -2.495557265610321e-10,
+        "max_u_rowsum": 0.9999999720948236,
+        "spectral_abscissa": -1.5116011513458652e-09
+      }
+    },
+    {
+      "index": 3,
+      "name": "ex3_s30_conservative_star",
+      "s": 30,
+      "m": 20,
+      "q": 1e-06,
+      "kind": "star",
+      "lam": 0.3333333333333333,
+      "info": {
+        "converged": true,
+        "newton_steps": 5,
+        "seconds": 0.045925893999992695,
+        "theta": 0.00012430256981672464,
+        "h": [
+          1.0110150014610904,
+          1.0109321389833958,
+          1.01076642081939,
+          1.0105178605512823,
+          1.0101864785509957,
+          1.009772301978497,
+          1.0092753647795698,
+          1.008695707683034,
+          1.0080333781974065,
+          1.0072884306070076,
+          1.006460925967512,
+          1.0055509398764233,
+          1.004558546908891,
+          1.0034838283934697,
+          1.0023268724054546,
+          1.0010877737596635,
+          0.9997666340026667,
+          0.9983635614044646,
+          0.9968786709496149,
+          0.9953120843278098,
+          0.9936639299239028,
+          0.9921813727674351,
+          0.9908641657855515,
+          0.9897120894615281,
+          0.9887249517981893,
+          0.9879025882859107,
+          0.9872448618752031,
+          0.9867516629538727,
+          0.9864229093287541,
+          0.9862585462120123
+        ],
+        "spectral": {
+          "method": "stable_schur_scalar",
+          "root_strategy": "positive_vector_guard",
+          "bisections": 0,
+          "kappa": 0.0,
+          "kappa_computed": 3.1825738333775277e-15,
+          "known_kappa": 0.0,
+          "b": 64.72019027632007,
+          "calls": 14,
+          "stable_scalar_residual": 0.0,
+          "eigen_residual": 4.440892098500626e-16,
+          "seconds": 0.003238726999825303,
+          "h_dynamic_range": 1.0251013847678805
+        },
+        "history": [
+          {
+            "iteration": 0,
+            "residual": 0.20830409416997392,
+            "reduced_norm": 0.15333990083266602,
+            "gmres": 11,
+            "jvp": 13,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 1,
+            "residual": 0.03063230885615912,
+            "reduced_norm": 0.021361312670757145,
+            "gmres": 9,
+            "jvp": 10,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 2,
+            "residual": 0.001202903108324372,
+            "reduced_norm": 0.00069750383612488,
+            "gmres": 11,
+            "jvp": 13,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 3,
+            "residual": 4.570265962445391e-06,
+            "reduced_norm": 3.206615898280554e-06,
+            "gmres": 12,
+            "jvp": 14,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 4,
+            "residual": 9.071030124957469e-11,
+            "reduced_norm": 6.255643392795299e-11,
+            "gmres": 16,
+            "jvp": 17,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 5,
+            "residual": 2.6830141298776755e-15,
+            "reduced_norm": 4.7034677867177686e-15
+          }
+        ],
+        "matvecs": 67,
+        "gmres_steps": 59,
+        "anchor_error": 7.691059161069047e-16
+      },
+      "verification": {
+        "residual": 2.6830141298776755e-15,
+        "independent_residual": 3.2005986944950993e-15,
+        "weighted_constraint_error": 7.691059161069047e-16,
+        "min_u": 0.016355961116327353,
+        "min_offdiag": 0.0,
+        "max_x_rowsum": -1.1336649285961687e-05,
+        "max_u_rowsum": 0.993262907057815,
+        "spectral_abscissa": -0.0001243025698164214
+      },
+      "fluid_agreement": 7.30567689677386e-12,
+      "fluid_verification": {
+        "residual": 2.5118795932144167e-15,
+        "independent_residual": 2.9836430635171718e-15,
+        "weighted_constraint_error": 7.358114118005687e-12,
+        "min_u": 0.016355961116238625,
+        "min_offdiag": 0.0,
+        "max_x_rowsum": -1.1336649289610041e-05,
+        "max_u_rowsum": 0.9932629070553742,
+        "spectral_abscissa": -0.00012430256986176223
+      }
+    },
+    {
+      "index": 4,
+      "name": "ex3_s30_conservative_star",
+      "s": 30,
+      "m": 20,
+      "q": 1e-12,
+      "kind": "star",
+      "lam": 0.3333333333333333,
+      "info": {
+        "converged": true,
+        "newton_steps": 5,
+        "seconds": 0.05726035199995749,
+        "theta": 1.240184092478303e-07,
+        "h": [
+          1.0000110238254167,
+          1.0000109411464744,
+          1.0000107757885965,
+          1.000010527751797,
+          1.000010197036096,
+          1.000009783641521,
+          1.0000092875681061,
+          1.0000087088158927,
+          1.0000080473849282,
+          1.0000073032752674,
+          1.0000064764869718,
+          1.0000055670201178,
+          1.0000045748747801,
+          1.000003500051041,
+          1.0000023425489892,
+          1.0000011023687205,
+          0.9999997795103377,
+          0.9999983739739496,
+          0.9999968857596729,
+          0.9999953148676305,
+          0.9999936612979521,
+          0.9999921730860208,
+          0.9999908502315906,
+          0.9999896927344427,
+          0.9999887005943857,
+          0.9999878738112554,
+          0.9999872123849154,
+          0.9999867163152559,
+          0.9999863856021952,
+          0.9999862202456786
+        ],
+        "spectral": {
+          "method": "stable_schur_scalar",
+          "root_strategy": "positive_vector_guard",
+          "bisections": 0,
+          "kappa": 0.0,
+          "kappa_computed": 3.1825738333775277e-15,
+          "known_kappa": 0.0,
+          "b": 65.0171138629956,
+          "calls": 14,
+          "stable_scalar_residual": 4.0389678347315804e-28,
+          "eigen_residual": 4.440892098500626e-16,
+          "seconds": 0.005946704000052705,
+          "h_dynamic_range": 1.00002480392153
+        },
+        "history": [
+          {
+            "iteration": 0,
+            "residual": 0.21485661266305772,
+            "reduced_norm": 0.1580706212198648,
+            "gmres": 11,
+            "jvp": 13,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 1,
+            "residual": 0.03353139615370643,
+            "reduced_norm": 0.023283263409973654,
+            "gmres": 9,
+            "jvp": 10,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 2,
+            "residual": 0.0014404566130368762,
+            "reduced_norm": 0.0008377153500953164,
+            "gmres": 11,
+            "jvp": 13,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 3,
+            "residual": 6.577900050135782e-06,
+            "reduced_norm": 4.625562227978219e-06,
+            "gmres": 12,
+            "jvp": 14,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 4,
+            "residual": 1.8865446791554996e-10,
+            "reduced_norm": 1.29931624955195e-10,
+            "gmres": 16,
+            "jvp": 18,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 5,
+            "residual": 3.1146146859534207e-15,
+            "reduced_norm": 6.320200219618355e-15
+          }
+        ],
+        "matvecs": 68,
+        "gmres_steps": 59,
+        "anchor_error": 8.257262305128124e-16
+      },
+      "verification": {
+        "residual": 3.1146146859534207e-15,
+        "independent_residual": 3.5344990823027445e-15,
+        "weighted_constraint_error": 8.257262305128124e-16,
+        "min_u": 0.016600496599382293,
+        "min_offdiag": 0.0,
+        "max_x_rowsum": -9.999867115226502e-09,
+        "max_u_rowsum": 0.999993203353214,
+        "spectral_abscissa": -1.2401840944011654e-07
+      },
+      "fluid_agreement": 4.812131634140959e-09,
+      "fluid_verification": {
+        "residual": 3.74873743158588e-15,
+        "independent_residual": 3.74304875831212e-15,
+        "weighted_constraint_error": 4.812166332079926e-09,
+        "min_u": 0.016600496541070934,
+        "min_offdiag": 0.0,
+        "max_x_rowsum": -1.0002229864965743e-08,
+        "max_u_rowsum": 0.9999932017474898,
+        "spectral_abscissa": -1.2404770847616193e-07
+      }
+    },
+    {
+      "index": 5,
+      "name": "ex3_s30_conservative_star",
+      "s": 30,
+      "m": 20,
+      "q": 0.0,
+      "kind": "star",
+      "lam": 0.3333333333333333,
+      "info": {
+        "converged": true,
+        "newton_steps": 5,
+        "seconds": 0.06138740200003667,
+        "theta": 0.0,
+        "h": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "spectral": {
+          "method": "stable_schur_scalar",
+          "root_strategy": "positive_vector_guard",
+          "bisections": 0,
+          "kappa": 0.0,
+          "kappa_computed": 3.1825738333775277e-15,
+          "known_kappa": 0.0,
+          "b": 65.01740740740728,
+          "calls": 1,
+          "stable_scalar_residual": 0.0,
+          "eigen_residual": 0.0,
+          "seconds": 0.0011308530001770123,
+          "h_dynamic_range": 1.0
+        },
+        "history": [
+          {
+            "iteration": 0,
+            "residual": 0.21486315891005653,
+            "reduced_norm": 0.15807534551426106,
+            "gmres": 11,
+            "jvp": 13,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 1,
+            "residual": 0.033534465694993576,
+            "reduced_norm": 0.023285257938817423,
+            "gmres": 9,
+            "jvp": 10,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 2,
+            "residual": 0.0014407140784728923,
+            "reduced_norm": 0.0008378676217698787,
+            "gmres": 11,
+            "jvp": 13,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 3,
+            "residual": 6.580274013096021e-06,
+            "reduced_norm": 4.627242009128681e-06,
+            "gmres": 12,
+            "jvp": 14,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 4,
+            "residual": 1.8879116412545693e-10,
+            "reduced_norm": 1.3002567719255702e-10,
+            "gmres": 16,
+            "jvp": 18,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 5,
+            "residual": 2.9528280048960603e-15,
+            "reduced_norm": 7.529694958154465e-15
+          }
+        ],
+        "matvecs": 68,
+        "gmres_steps": 59,
+        "anchor_error": 1.3322676295501878e-15
+      },
+      "verification": {
+        "residual": 2.9528280048960603e-15,
+        "independent_residual": 3.910829044504252e-15,
+        "weighted_constraint_error": 1.3322676295501878e-15,
+        "min_u": 0.016600743417378265,
+        "min_offdiag": 0.0,
+        "max_x_rowsum": 1.1787446019262404e-15,
+        "max_u_rowsum": 1.0000000000000002,
+        "spectral_abscissa": -2.7634340461089697e-16
+      },
+      "fluid_agreement": 3.6396661845863876e-07,
+      "fluid_verification": {
+        "residual": 2.3522850334245504e-15,
+        "independent_residual": 3.131175874138137e-15,
+        "weighted_constraint_error": 3.6396661851068046e-07,
+        "min_u": 0.01660073900700719,
+        "min_offdiag": 0.0,
+        "max_x_rowsum": -1.7866133409944612e-10,
+        "max_u_rowsum": 0.9999998785512011,
+        "spectral_abscissa": -2.216051413318488e-09
+      }
+    },
+    {
+      "index": 6,
+      "name": "ex3_s60_conservative_star",
+      "s": 60,
+      "m": 40,
+      "q": 1e-06,
+      "kind": "star",
+      "lam": 0.3333333333333333,
+      "info": {
+        "converged": true,
+        "newton_steps": 6,
+        "seconds": 0.17233769299991764,
+        "theta": 6.447559065756418e-05,
+        "h": [
+          1.0227735043174266,
+          1.022730539278465,
+          1.0226446110054321,
+          1.0225157231080344,
+          1.022343881000641,
+          1.0221290919020576,
+          1.0218713648352218,
+          1.0215707106268255,
+          1.0212271419068595,
+          1.0208406731080826,
+          1.020411320465416,
+          1.0199391020152602,
+          1.0194240375947388,
+          1.018866148840864,
+          1.0182654591896283,
+          1.0176219938750195,
+          1.0169357799279612,
+          1.0162068461751768,
+          1.0154352232379789,
+          1.0146209435309823,
+          1.0137640412607436,
+          1.012864554531483,
+          1.0119225211272944,
+          1.0109379806194996,
+          1.0099109743649852,
+          1.0088415455044668,
+          1.0077297389606754,
+          1.0065756014364713,
+          1.0053791814128814,
+          1.0041405291470635,
+          1.0028596966701955,
+          1.0015367377852884,
+          1.000171708064927,
+          0.9987646648489362,
+          0.9973156672419711,
+          0.9958247761110348,
+          0.9942920540829221,
+          0.9927175655415877,
+          0.9911013766254428,
+          0.9894435552245759,
+          0.9877441709779017,
+          0.9861306660479202,
+          0.9846029001486091,
+          0.9831607404485171,
+          0.9818040615592157,
+          0.9805327455243965,
+          0.9793466818096158,
+          0.9782457672926845,
+          0.9772299062547014,
+          0.976299010371732,
+          0.9754529987071278,
+          0.9746917977044909,
+          0.9740153411812771,
+          0.9734235703230427,
+          0.9729164336783307,
+          0.9724938871541968,
+          0.9721558940123763,
+          0.9719024248660901,
+          0.9717334576774886,
+          0.971648977755737
+        ],
+        "spectral": {
+          "method": "stable_schur_scalar",
+          "root_strategy": "positive_vector_guard",
+          "bisections": 0,
+          "kappa": 0.0,
+          "kappa_computed": 2.2017073087647956e-14,
+          "known_kappa": 0.0,
+          "b": 240.55220448321492,
+          "calls": 15,
+          "stable_scalar_residual": -2.117582368135751e-22,
+          "eigen_residual": 4.440892098500626e-16,
+          "seconds": 0.007704640999691037,
+          "h_dynamic_range": 1.0526162510660737
+        },
+        "history": [
+          {
+            "iteration": 0,
+            "residual": 0.2460333181379483,
+            "reduced_norm": 0.18691407228891888,
+            "gmres": 22,
+            "jvp": 24,
+            "linear_status": 0,
+            "step": 0.0625
+          },
+          {
+            "iteration": 1,
+            "residual": 0.23063519581006053,
+            "reduced_norm": 0.1751594282376374,
+            "gmres": 17,
+            "jvp": 19,
+            "linear_status": 0,
+            "step": 0.5
+          },
+          {
+            "iteration": 2,
+            "residual": 0.1149959132372938,
+            "reduced_norm": 0.08470580055494542,
+            "gmres": 14,
+            "jvp": 15,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 3,
+            "residual": 0.006013159479586169,
+            "reduced_norm": 0.0039153537644318545,
+            "gmres": 15,
+            "jvp": 16,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 4,
+            "residual": 2.311318657002197e-05,
+            "reduced_norm": 1.1310166361522382e-05,
+            "gmres": 21,
+            "jvp": 22,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 5,
+            "residual": 3.1388440076274282e-09,
+            "reduced_norm": 1.6802195818186341e-09,
+            "gmres": 27,
+            "jvp": 28,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 6,
+            "residual": 4.1772073538885734e-15,
+            "reduced_norm": 9.971058698975823e-15
+          }
+        ],
+        "matvecs": 124,
+        "gmres_steps": 116,
+        "anchor_error": 1.4813725333212568e-15
+      },
+      "verification": {
+        "residual": 4.1772073538885734e-15,
+        "independent_residual": 6.15816966037931e-15,
+        "weighted_constraint_error": 1.4813725333212568e-15,
+        "min_u": 0.0049974828297617326,
+        "min_offdiag": 0.0,
+        "max_x_rowsum": -2.9398258305363134e-06,
+        "max_u_rowsum": 0.9895884001813794,
+        "spectral_abscissa": -6.447559065841748e-05
+      },
+      "fluid_agreement": 1.4855115401668506e-11,
+      "fluid_verification": {
+        "residual": 2.587990585722899e-15,
+        "independent_residual": 4.543098482048119e-15,
+        "weighted_constraint_error": 1.5075496406780076e-11,
+        "min_u": 0.004997482829701675,
+        "min_offdiag": 0.0,
+        "max_x_rowsum": -2.939825830137327e-06,
+        "max_u_rowsum": 0.9895884001776534,
+        "spectral_abscissa": -6.447559068020319e-05
+      }
+    },
+    {
+      "index": 7,
+      "name": "ex3_s60_conservative_star",
+      "s": 60,
+      "m": 40,
+      "q": 1e-12,
+      "kind": "star",
+      "lam": 0.3333333333333333,
+      "info": {
+        "converged": true,
+        "newton_steps": 6,
+        "seconds": 0.13409592000016346,
+        "theta": 6.417736956690567e-08,
+        "h": [
+          1.000022818477348,
+          1.0000227756924343,
+          1.0000226901226086,
+          1.0000225617678746,
+          1.0000223906282377,
+          1.0000221767037054,
+          1.0000219199942868,
+          1.0000216204999928,
+          1.0000212782208362,
+          1.0000208931568317,
+          1.0000204653079958,
+          1.0000199946743469,
+          1.000019481255905,
+          1.000018925052692,
+          1.000018326064732,
+          1.0000176842920503,
+          1.0000169997346744,
+          1.0000162723926336,
+          1.0000155022659591,
+          1.000014689354684,
+          1.0000138336588429,
+          1.0000129351784743,
+          1.000011993913617,
+          1.000011009864311,
+          1.0000099830305984,
+          1.0000089134125234,
+          1.0000078010101314,
+          1.0000066458234702,
+          1.0000054478525895,
+          1.00000420709754,
+          1.000002923558375,
+          1.0000015972351495,
+          1.0000002281279203,
+          0.9999988162367457,
+          0.9999973615616864,
+          0.9999958641028045,
+          0.9999943238601641,
+          0.999992740833831,
+          0.9999911150238732,
+          0.9999894464303599,
+          0.9999877350533627,
+          0.9999861092461197,
+          0.9999845690084916,
+          0.9999831143403469,
+          0.9999817452415608,
+          0.9999804617120164,
+          0.9999792637516037,
+          0.9999781513602203,
+          0.999977124537771,
+          0.9999761832841678,
+          0.9999753275993303,
+          0.9999745574831852,
+          0.9999738729356666,
+          0.9999732739567161,
+          0.9999727605462821,
+          0.9999723327043211,
+          0.9999719904307961,
+          0.999971733725678,
+          0.9999715625889448,
+          0.9999714770205819
+        ],
+        "spectral": {
+          "method": "stable_schur_scalar",
+          "root_strategy": "positive_vector_guard",
+          "bisections": 0,
+          "kappa": 0.0,
+          "kappa_computed": 2.2017073087647956e-14,
+          "known_kappa": 0.0,
+          "b": 242.79300736054924,
+          "calls": 14,
+          "stable_scalar_residual": 2.0194839173657902e-28,
+          "eigen_residual": 8.881784197001252e-16,
+          "seconds": 0.0033633650000410853,
+          "h_dynamic_range": 1.0000513429212192
+        },
+        "history": [
+          {
+            "iteration": 0,
+            "residual": 0.25358659605064293,
+            "reduced_norm": 0.19255904363972462,
+            "gmres": 22,
+            "jvp": 23,
+            "linear_status": 0,
+            "step": 0.0078125
+          },
+          {
+            "iteration": 1,
+            "residual": 0.25159998987140486,
+            "reduced_norm": 0.19104739456768646,
+            "gmres": 18,
+            "jvp": 20,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 2,
+            "residual": 0.06137888991354396,
+            "reduced_norm": 0.03607669098723119,
+            "gmres": 14,
+            "jvp": 15,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 3,
+            "residual": 0.0038282538600912914,
+            "reduced_norm": 0.0015152274864010415,
+            "gmres": 15,
+            "jvp": 16,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 4,
+            "residual": 2.286770533009748e-05,
+            "reduced_norm": 9.773211845183464e-06,
+            "gmres": 20,
+            "jvp": 21,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 5,
+            "residual": 3.1422242672413114e-10,
+            "reduced_norm": 1.937099143500676e-10,
+            "gmres": 29,
+            "jvp": 31,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 6,
+            "residual": 3.4645189142664887e-15,
+            "reduced_norm": 9.805675256698004e-15
+          }
+        ],
+        "matvecs": 126,
+        "gmres_steps": 118,
+        "anchor_error": 1.2741531754951031e-15
+      },
+      "verification": {
+        "residual": 3.4645189142664887e-15,
+        "independent_residual": 5.40439292303534e-15,
+        "weighted_constraint_error": 1.2741531754951031e-15,
+        "min_u": 0.005165415287854892,
+        "min_offdiag": 0.0,
+        "max_x_rowsum": -1.4757370325746422e-09,
+        "max_u_rowsum": 0.9999893959439413,
+        "spectral_abscissa": -6.417737050912723e-08
+      },
+      "fluid_agreement": 1.0079898350896788e-08,
+      "fluid_verification": {
+        "residual": 2.207207559559439e-15,
+        "independent_residual": 5.179553956417317e-15,
+        "weighted_constraint_error": 1.0080048573612999e-08,
+        "min_u": 0.0051654152472197885,
+        "min_offdiag": 0.0,
+        "max_x_rowsum": -1.4760880226449835e-09,
+        "max_u_rowsum": 0.9999893934263682,
+        "spectral_abscissa": -6.419260786114936e-08
+      }
+    },
+    {
+      "index": 8,
+      "name": "ex3_s60_conservative_star",
+      "s": 60,
+      "m": 40,
+      "q": 0.0,
+      "kind": "star",
+      "lam": 0.3333333333333333,
+      "info": {
+        "converged": true,
+        "newton_steps": 6,
+        "seconds": 0.166122261000055,
+        "theta": 0.0,
+        "h": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "spectral": {
+          "method": "stable_schur_scalar",
+          "root_strategy": "positive_vector_guard",
+          "bisections": 0,
+          "kappa": 0.0,
+          "kappa_computed": 2.2017073087647956e-14,
+          "known_kappa": 0.0,
+          "b": 242.79518518518208,
+          "calls": 1,
+          "stable_scalar_residual": 0.0,
+          "eigen_residual": 0.0,
+          "seconds": 0.001707534000161104,
+          "h_dynamic_range": 1.0
+        },
+        "history": [
+          {
+            "iteration": 0,
+            "residual": 0.2535941196968707,
+            "reduced_norm": 0.19256466617488358,
+            "gmres": 22,
+            "jvp": 23,
+            "linear_status": 0,
+            "step": 0.0078125
+          },
+          {
+            "iteration": 1,
+            "residual": 0.25160740753641486,
+            "reduced_norm": 0.19105293419517574,
+            "gmres": 18,
+            "jvp": 20,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 2,
+            "residual": 0.06157206602029471,
+            "reduced_norm": 0.03603070958336063,
+            "gmres": 14,
+            "jvp": 15,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 3,
+            "residual": 0.003835681995017825,
+            "reduced_norm": 0.0015102232120729646,
+            "gmres": 15,
+            "jvp": 16,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 4,
+            "residual": 2.2562208416284507e-05,
+            "reduced_norm": 9.58847289005149e-06,
+            "gmres": 20,
+            "jvp": 21,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 5,
+            "residual": 3.206179824671168e-10,
+            "reduced_norm": 1.9092248457893237e-10,
+            "gmres": 28,
+            "jvp": 29,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 6,
+            "residual": 4.576858462468597e-15,
+            "reduced_norm": 1.1049849052577652e-14
+          }
+        ],
+        "matvecs": 124,
+        "gmres_steps": 117,
+        "anchor_error": 2.220446049250313e-15
+      },
+      "verification": {
+        "residual": 4.576858462468597e-15,
+        "independent_residual": 6.70914616960163e-15,
+        "weighted_constraint_error": 2.220446049250313e-15,
+        "min_u": 0.005165586443530865,
+        "min_offdiag": 0.0,
+        "max_x_rowsum": 1.7763568394002505e-15,
+        "max_u_rowsum": 1.0000000000000002,
+        "spectral_abscissa": -2.8568545239863936e-16
+      },
+      "fluid_agreement": 8.565992105349571e-07,
+      "fluid_verification": {
+        "residual": 2.809384669344439e-15,
+        "independent_residual": 5.002336452643351e-15,
+        "weighted_constraint_error": 8.5659921056358e-07,
+        "min_u": 0.0051655829903355195,
+        "min_offdiag": 0.0,
+        "max_x_rowsum": -2.974428342517044e-11,
+        "max_u_rowsum": 0.9999997860550778,
+        "spectral_abscissa": -1.2947974356618104e-09
+      }
+    },
+    {
+      "index": 9,
+      "name": "ex3_s9_conservative_exponential",
+      "s": 9,
+      "m": 6,
+      "q": 0.01,
+      "kind": "exponential",
+      "lam": 0.1,
+      "info": {
+        "converged": true,
+        "newton_steps": 4,
+        "seconds": 0.015917725999770482,
+        "theta": 0.026774608632007715,
+        "h": [
+          1.1981550858957524,
+          1.180751396578294,
+          1.1461968136001532,
+          1.0949932563152813,
+          1.0282769663930011,
+          0.9469931112689614,
+          0.8522932365851144,
+          0.7911585879798806,
+          0.7611815453835608
+        ],
+        "spectral": {
+          "method": "stable_schur_scalar",
+          "root_strategy": "positive_vector_guard",
+          "bisections": 0,
+          "kappa": 0.23333333333333367,
+          "kappa_computed": 0.23333333333333367,
+          "known_kappa": null,
+          "b": 5.234618151220481,
+          "calls": 12,
+          "stable_scalar_residual": 0.0,
+          "eigen_residual": 4.440892098500626e-16,
+          "seconds": 0.006912170000305196,
+          "h_dynamic_range": 1.5740726941717955
+        },
+        "history": [
+          {
+            "iteration": 0,
+            "residual": 0.22811494005358127,
+            "reduced_norm": 0.19075831484465636,
+            "gmres": 4,
+            "jvp": 6,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 1,
+            "residual": 0.028407902382626412,
+            "reduced_norm": 0.02249667177559452,
+            "gmres": 3,
+            "jvp": 4,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 2,
+            "residual": 0.0002747196996082772,
+            "reduced_norm": 0.00020858733796675375,
+            "gmres": 4,
+            "jvp": 5,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 3,
+            "residual": 4.375870453487973e-08,
+            "reduced_norm": 3.041921625753509e-08,
+            "gmres": 6,
+            "jvp": 7,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 4,
+            "residual": 1.0245710529988017e-15,
+            "reduced_norm": 1.579066320167493e-15
+          }
+        ],
+        "matvecs": 22,
+        "gmres_steps": 17,
+        "anchor_error": 5.655198531684391e-16
+      },
+      "verification": {
+        "residual": 1.0245710529988017e-15,
+        "independent_residual": 1.0044048925905713e-15,
+        "weighted_constraint_error": 5.655198531684391e-16,
+        "min_u": 0.056260300543981664,
+        "min_offdiag": 0.0,
+        "max_x_rowsum": -0.011851999784270092,
+        "max_u_rowsum": 0.8214326776410458,
+        "spectral_abscissa": -0.026774608632007584
+      },
+      "fluid_agreement": 3.885780586188048e-15,
+      "fluid_verification": {
+        "residual": 1.0291247021232408e-15,
+        "independent_residual": 1.1041514924592377e-15,
+        "weighted_constraint_error": 4.107825191113079e-15,
+        "min_u": 0.056260300543981796,
+        "min_offdiag": 0.0,
+        "max_x_rowsum": -0.01185199978427028,
+        "max_u_rowsum": 0.8214326776410481,
+        "spectral_abscissa": -0.026774608632007868
+      }
+    },
+    {
+      "index": 10,
+      "name": "ex3_s9_conservative_exponential",
+      "s": 9,
+      "m": 6,
+      "q": 0.0,
+      "kind": "exponential",
+      "lam": 0.1,
+      "info": {
+        "converged": true,
+        "newton_steps": 3,
+        "seconds": 0.013279916000101366,
+        "theta": 0.0,
+        "h": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "spectral": {
+          "method": "stable_schur_scalar",
+          "root_strategy": "positive_vector_guard",
+          "bisections": 0,
+          "kappa": 0.23333333333333367,
+          "kappa_computed": 0.23333333333333367,
+          "known_kappa": null,
+          "b": 5.748148148148148,
+          "calls": 1,
+          "stable_scalar_residual": 0.0,
+          "eigen_residual": 0.0,
+          "seconds": 0.0008638770000288787,
+          "h_dynamic_range": 1.0
+        },
+        "history": [
+          {
+            "iteration": 0,
+            "residual": 0.04050318198339559,
+            "reduced_norm": 0.029222183985880185,
+            "gmres": 4,
+            "jvp": 6,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 1,
+            "residual": 0.0005775317797210751,
+            "reduced_norm": 0.00038532851568715335,
+            "gmres": 4,
+            "jvp": 5,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 2,
+            "residual": 8.547684498053099e-08,
+            "reduced_norm": 6.576190767781921e-08,
+            "gmres": 6,
+            "jvp": 7,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 3,
+            "residual": 4.999473057765158e-15,
+            "reduced_norm": 3.628712164558494e-15
+          }
+        ],
+        "matvecs": 18,
+        "gmres_steps": 14,
+        "anchor_error": 2.706168622523819e-16
+      },
+      "verification": {
+        "residual": 4.999473057765158e-15,
+        "independent_residual": 5.016820292524926e-15,
+        "weighted_constraint_error": 2.706168622523819e-16,
+        "min_u": 0.09254610298937141,
+        "min_offdiag": 0.0,
+        "max_x_rowsum": 3.5388358909926865e-16,
+        "max_u_rowsum": 0.9999999999999999,
+        "spectral_abscissa": -3.903127820947816e-17
+      },
+      "fluid_agreement": 1.251776460264864e-14,
+      "fluid_verification": {
+        "residual": 1.1765761975812694e-15,
+        "independent_residual": 1.1986939218999737e-15,
+        "weighted_constraint_error": 8.215650382226158e-15,
+        "min_u": 0.09254610298936859,
+        "min_offdiag": 0.0,
+        "max_x_rowsum": 6.071532165918825e-17,
+        "max_u_rowsum": 0.9999999999999951,
+        "spectral_abscissa": -3.226585665316861e-16
+      }
+    },
+    {
+      "index": 11,
+      "name": "ex3_s9_conservative_exponential",
+      "s": 9,
+      "m": 6,
+      "q": 0.01,
+      "kind": "exponential",
+      "lam": 0.3333333333333333,
+      "info": {
+        "converged": true,
+        "newton_steps": 5,
+        "seconds": 0.01166427999987718,
+        "theta": 0.04434550821211366,
+        "h": [
+          1.3067561953881184,
+          1.279086145562693,
+          1.2243319483625388,
+          1.1436530024344937,
+          1.0398821634048518,
+          0.9151147041551906,
+          0.7718698475839048,
+          0.6814978214352688,
+          0.6378081716729389
+        ],
+        "spectral": {
+          "method": "stable_schur_scalar",
+          "root_strategy": "positive_vector_guard",
+          "bisections": 0,
+          "kappa": 0.0,
+          "kappa_computed": 4.163742918159019e-16,
+          "known_kappa": 0.0,
+          "b": 5.085114394055358,
+          "calls": 13,
+          "stable_scalar_residual": 0.0,
+          "eigen_residual": 4.440892098500626e-16,
+          "seconds": 0.003009073000157514,
+          "h_dynamic_range": 2.048823225266246
+        },
+        "history": [
+          {
+            "iteration": 0,
+            "residual": 0.5527160907456874,
+            "reduced_norm": 0.6134353344213489,
+            "gmres": 5,
+            "jvp": 6,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 1,
+            "residual": 0.21343434162097719,
+            "reduced_norm": 0.18633969143007897,
+            "gmres": 4,
+            "jvp": 5,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 2,
+            "residual": 0.014721211068236997,
+            "reduced_norm": 0.01103357690076462,
+            "gmres": 4,
+            "jvp": 5,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 3,
+            "residual": 8.976662278672998e-05,
+            "reduced_norm": 6.41547154043024e-05,
+            "gmres": 5,
+            "jvp": 6,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 4,
+            "residual": 3.102806279270398e-09,
+            "reduced_norm": 2.049276316457459e-09,
+            "gmres": 8,
+            "jvp": 9,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 5,
+            "residual": 9.645062526431047e-16,
+            "reduced_norm": 1.3279872271097566e-15
+          }
+        ],
+        "matvecs": 31,
+        "gmres_steps": 26,
+        "anchor_error": 4.440892098500626e-16
+      },
+      "verification": {
+        "residual": 9.645062526431047e-16,
+        "independent_residual": 1.128437621122913e-15,
+        "weighted_constraint_error": 4.440892098500626e-16,
+        "min_u": 0.05542723737090585,
+        "min_offdiag": 0.0,
+        "max_x_rowsum": -0.019350110993706423,
+        "max_u_rowsum": 0.7286540564049795,
+        "spectral_abscissa": -0.044345508212113784
+      },
+      "fluid_agreement": 1.2490009027033011e-15,
+      "fluid_verification": {
+        "residual": 7.424616477180734e-16,
+        "independent_residual": 9.454242944073599e-16,
+        "weighted_constraint_error": 1.5543122344752192e-15,
+        "min_u": 0.055427237370906005,
+        "min_offdiag": 0.0,
+        "max_x_rowsum": -0.019350110993705975,
+        "max_u_rowsum": 0.7286540564049797,
+        "spectral_abscissa": -0.044345508212113346
+      }
+    },
+    {
+      "index": 12,
+      "name": "ex3_s9_conservative_exponential",
+      "s": 9,
+      "m": 6,
+      "q": 0.0,
+      "kind": "exponential",
+      "lam": 0.3333333333333333,
+      "info": {
+        "converged": true,
+        "newton_steps": 4,
+        "seconds": 0.019381186999908095,
+        "theta": 0.0,
+        "h": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "spectral": {
+          "method": "stable_schur_scalar",
+          "root_strategy": "positive_vector_guard",
+          "bisections": 0,
+          "kappa": 0.0,
+          "kappa_computed": 4.163742918159019e-16,
+          "known_kappa": 0.0,
+          "b": 5.981481481481481,
+          "calls": 1,
+          "stable_scalar_residual": 0.0,
+          "eigen_residual": 0.0,
+          "seconds": 0.0007981479998306895,
+          "h_dynamic_range": 1.0
+        },
+        "history": [
+          {
+            "iteration": 0,
+            "residual": 0.1518944244713683,
+            "reduced_norm": 0.1093465346856667,
+            "gmres": 5,
+            "jvp": 7,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 1,
+            "residual": 0.00822021794901566,
+            "reduced_norm": 0.005493890909271197,
+            "gmres": 4,
+            "jvp": 5,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 2,
+            "residual": 1.8064182600557865e-05,
+            "reduced_norm": 1.3312827365010959e-05,
+            "gmres": 6,
+            "jvp": 7,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 3,
+            "residual": 1.5094821573247152e-10,
+            "reduced_norm": 1.1085563782251219e-10,
+            "gmres": 10,
+            "jvp": 12,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 4,
+            "residual": 1.6618650899857812e-15,
+            "reduced_norm": 2.5999392712262684e-15
+          }
+        ],
+        "matvecs": 31,
+        "gmres_steps": 25,
+        "anchor_error": 4.440892098500626e-16
+      },
+      "verification": {
+        "residual": 1.6618650899857812e-15,
+        "independent_residual": 1.5872719805187785e-15,
+        "weighted_constraint_error": 4.440892098500626e-16,
+        "min_u": 0.10202346483066771,
+        "min_offdiag": 0.0,
+        "max_x_rowsum": 4.0592529337857286e-16,
+        "max_u_rowsum": 0.9999999999999999,
+        "spectral_abscissa": 3.642919299551295e-16
+      },
+      "fluid_agreement": 4.8451978568175846e-08,
+      "fluid_verification": {
+        "residual": 1.3253287356462806e-15,
+        "independent_residual": 1.4918621893400541e-15,
+        "weighted_constraint_error": 4.845197865144257e-08,
+        "min_u": 0.10202346169830141,
+        "min_offdiag": 0.0,
+        "max_x_rowsum": -5.702459867154563e-10,
+        "max_u_rowsum": 0.9999999715443626,
+        "spectral_abscissa": -3.2639098225366314e-09
+      }
+    },
+    {
+      "index": 13,
+      "name": "ex3_s9_conservative_exponential",
+      "s": 9,
+      "m": 6,
+      "q": 0.01,
+      "kind": "exponential",
+      "lam": 0.6,
+      "info": {
+        "converged": true,
+        "newton_steps": 5,
+        "seconds": 0.013990219000334037,
+        "theta": 0.0846177824077695,
+        "h": [
+          1.4960010746476267,
+          1.4490443934029358,
+          1.3566049134868234,
+          1.221584137623055,
+          1.0525934904288305,
+          0.8543322720705782,
+          0.632313740186494,
+          0.499721769910097,
+          0.4378042082435578
+        ],
+        "spectral": {
+          "method": "stable_schur_scalar",
+          "root_strategy": "positive_vector_guard",
+          "bisections": 0,
+          "kappa": -0.26666666666666633,
+          "kappa_computed": -0.26666666666666633,
+          "known_kappa": null,
+          "b": 4.548040908305525,
+          "calls": 13,
+          "stable_scalar_residual": -3.469446951953614e-18,
+          "eigen_residual": 4.440892098500626e-16,
+          "seconds": 0.002139717999853019,
+          "h_dynamic_range": 3.417055036198684
+        },
+        "history": [
+          {
+            "iteration": 0,
+            "residual": 0.6543068179504725,
+            "reduced_norm": 1.096779551584041,
+            "gmres": 5,
+            "jvp": 6,
+            "linear_status": 0,
+            "step": 0.5
+          },
+          {
+            "iteration": 1,
+            "residual": 0.2741558408304583,
+            "reduced_norm": 0.522554888620576,
+            "gmres": 5,
+            "jvp": 6,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 2,
+            "residual": 0.02385195489830455,
+            "reduced_norm": 0.017497582778655006,
+            "gmres": 5,
+            "jvp": 6,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 3,
+            "residual": 5.070888620047759e-05,
+            "reduced_norm": 3.75594537850343e-05,
+            "gmres": 6,
+            "jvp": 7,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 4,
+            "residual": 3.220794395075721e-10,
+            "reduced_norm": 2.7268546220409875e-10,
+            "gmres": 11,
+            "jvp": 12,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 5,
+            "residual": 1.313185671314443e-15,
+            "reduced_norm": 1.3329408385253338e-15
+          }
+        ],
+        "matvecs": 37,
+        "gmres_steps": 32,
+        "anchor_error": 7.771561172376096e-16
+      },
+      "verification": {
+        "residual": 1.313185671314443e-15,
+        "independent_residual": 1.2108369862318114e-15,
+        "weighted_constraint_error": 7.771561172376096e-16,
+        "min_u": 0.042289686387880304,
+        "min_offdiag": 0.0,
+        "max_x_rowsum": -0.04362563852961972,
+        "max_u_rowsum": 0.5885322529654559,
+        "spectral_abscissa": -0.08461778240776971
+      },
+      "fluid_agreement": 3.9065972678997696e-15,
+      "fluid_verification": {
+        "residual": 1.0824674490095276e-15,
+        "independent_residual": 1.3860440573054689e-15,
+        "weighted_constraint_error": 5.384581669432009e-15,
+        "min_u": 0.04228968638787969,
+        "min_offdiag": 0.0,
+        "max_x_rowsum": -0.04362563852962052,
+        "max_u_rowsum": 0.5885322529654535,
+        "spectral_abscissa": -0.08461778240777071
+      }
+    },
+    {
+      "index": 14,
+      "name": "ex3_s9_conservative_exponential",
+      "s": 9,
+      "m": 6,
+      "q": 0.0,
+      "kind": "exponential",
+      "lam": 0.6,
+      "info": {
+        "converged": true,
+        "newton_steps": 3,
+        "seconds": 0.015473572999781027,
+        "theta": 0.051370430849862724,
+        "h": [
+          1.3453251589659039,
+          1.3138800368307588,
+          1.2517247789684043,
+          1.1603121789000184,
+          1.0433098663968379,
+          0.9032982293799828,
+          0.7433651071343801,
+          0.6434116622663135,
+          0.5953729811573987
+        ],
+        "spectral": {
+          "method": "stable_schur_scalar",
+          "root_strategy": "positive_vector_guard",
+          "bisections": 0,
+          "kappa": -0.26666666666666633,
+          "kappa_computed": -0.26666666666666633,
+          "known_kappa": null,
+          "b": 5.1910537298399735,
+          "calls": 14,
+          "stable_scalar_residual": 0.0,
+          "eigen_residual": 4.440892098500626e-16,
+          "seconds": 0.002849121000053856,
+          "h_dynamic_range": 2.259634215094219
+        },
+        "history": [
+          {
+            "iteration": 0,
+            "residual": 0.034521432244008374,
+            "reduced_norm": 0.03255840566759162,
+            "gmres": 5,
+            "jvp": 6,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 1,
+            "residual": 0.00037225228350613176,
+            "reduced_norm": 0.0002667369130271282,
+            "gmres": 6,
+            "jvp": 7,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 2,
+            "residual": 3.73839784059693e-08,
+            "reduced_norm": 2.5187000387938776e-08,
+            "gmres": 9,
+            "jvp": 10,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 3,
+            "residual": 1.2663481374630692e-15,
+            "reduced_norm": 1.1507356419622247e-15
+          }
+        ],
+        "matvecs": 23,
+        "gmres_steps": 20,
+        "anchor_error": 8.881784197001252e-16
+      },
+      "verification": {
+        "residual": 1.2663481374630692e-15,
+        "independent_residual": 2.1458529397833104e-15,
+        "weighted_constraint_error": 8.881784197001252e-16,
+        "min_u": 0.057391852541303356,
+        "min_offdiag": 0.0,
+        "max_x_rowsum": -0.01934213810835669,
+        "max_u_rowsum": 0.6878635890731285,
+        "spectral_abscissa": -0.05137043084986283
+      },
+      "fluid_agreement": 9.027500968983304e-15,
+      "fluid_verification": {
+        "residual": 9.115971866258121e-16,
+        "independent_residual": 2.652392194768538e-15,
+        "weighted_constraint_error": 1.1213252548714081e-14,
+        "min_u": 0.05739185254130292,
+        "min_offdiag": 0.0,
+        "max_x_rowsum": -0.019342138108357783,
+        "max_u_rowsum": 0.6878635890731228,
+        "spectral_abscissa": -0.051370430849864195
+      }
+    },
+    {
+      "index": 15,
+      "name": "ex3_s9_conservative_point",
+      "s": 9,
+      "m": 6,
+      "q": 0.01,
+      "kind": "point",
+      "lam": 0.1,
+      "info": {
+        "converged": true,
+        "newton_steps": 4,
+        "seconds": 0.00849631600021894,
+        "theta": 0.026843705624219994,
+        "h": [
+          1.198617133824003,
+          1.1811708583220872,
+          1.1465322437257206,
+          1.0952054667200173,
+          1.0283321998656683,
+          0.9468617121317289,
+          0.8519504806807108,
+          0.7906847904439244,
+          0.7606451142861388
+        ],
+        "spectral": {
+          "method": "stable_schur_scalar",
+          "root_strategy": "positive_vector_guard",
+          "bisections": 0,
+          "kappa": 0.23333333333333367,
+          "kappa_computed": 0.23333333333333367,
+          "known_kappa": null,
+          "b": 5.185330136325839,
+          "calls": 13,
+          "stable_scalar_residual": -1.734723475976807e-18,
+          "eigen_residual": 4.440892098500626e-16,
+          "seconds": 0.0010753070000646403,
+          "h_dynamic_range": 1.575790222420476
+        },
+        "history": [
+          {
+            "iteration": 0,
+            "residual": 0.2347818120741419,
+            "reduced_norm": 0.19831604831262434,
+            "gmres": 4,
+            "jvp": 5,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 1,
+            "residual": 0.030862102592562383,
+            "reduced_norm": 0.024372809083752632,
+            "gmres": 3,
+            "jvp": 4,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 2,
+            "residual": 0.0003229055110739055,
+            "reduced_norm": 0.00024517268039502324,
+            "gmres": 4,
+            "jvp": 5,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 3,
+            "residual": 5.992569200585773e-08,
+            "reduced_norm": 4.187125364581382e-08,
+            "gmres": 6,
+            "jvp": 7,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 4,
+            "residual": 1.7486012637846216e-15,
+            "reduced_norm": 1.4353475620016758e-15
+          }
+        ],
+        "matvecs": 21,
+        "gmres_steps": 17,
+        "anchor_error": 5.030698080332741e-16
+      },
+      "verification": {
+        "residual": 1.7486012637846216e-15,
+        "independent_residual": null,
+        "weighted_constraint_error": 5.030698080332741e-16,
+        "min_u": 0.057071208895789,
+        "min_offdiag": 0.0,
+        "max_x_rowsum": -0.011752507520661284,
+        "max_u_rowsum": 0.8202508269561952,
+        "spectral_abscissa": -0.026843705624220303
+      }
+    },
+    {
+      "index": 16,
+      "name": "ex3_s9_conservative_point",
+      "s": 9,
+      "m": 6,
+      "q": 0.0,
+      "kind": "point",
+      "lam": 0.1,
+      "info": {
+        "converged": true,
+        "newton_steps": 3,
+        "seconds": 0.021692248999897856,
+        "theta": 0.0,
+        "h": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "spectral": {
+          "method": "stable_schur_scalar",
+          "root_strategy": "positive_vector_guard",
+          "bisections": 0,
+          "kappa": 0.23333333333333367,
+          "kappa_computed": 0.23333333333333367,
+          "known_kappa": null,
+          "b": 5.698148148148148,
+          "calls": 1,
+          "stable_scalar_residual": 0.0,
+          "eigen_residual": 0.0,
+          "seconds": 0.000348207000115508,
+          "h_dynamic_range": 1.0
+        },
+        "history": [
+          {
+            "iteration": 0,
+            "residual": 0.041162781335024566,
+            "reduced_norm": 0.029530406369590503,
+            "gmres": 4,
+            "jvp": 5,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 1,
+            "residual": 0.0005894321203068556,
+            "reduced_norm": 0.00039170552850570416,
+            "gmres": 4,
+            "jvp": 5,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 2,
+            "residual": 8.885135988415116e-08,
+            "reduced_norm": 6.853100782690386e-08,
+            "gmres": 6,
+            "jvp": 7,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 3,
+            "residual": 5.249273238305818e-15,
+            "reduced_norm": 3.848748525218729e-15
+          }
+        ],
+        "matvecs": 17,
+        "gmres_steps": 14,
+        "anchor_error": 4.440892098500626e-16
+      },
+      "verification": {
+        "residual": 5.249273238305818e-15,
+        "independent_residual": null,
+        "weighted_constraint_error": 4.440892098500626e-16,
+        "min_u": 0.09372471935508665,
+        "min_offdiag": 0.0,
+        "max_x_rowsum": 2.220446049250313e-16,
+        "max_u_rowsum": 1.0,
+        "spectral_abscissa": -3.0184188481996443e-16
+      }
+    },
+    {
+      "index": 17,
+      "name": "ex3_s9_conservative_point",
+      "s": 9,
+      "m": 6,
+      "q": 0.01,
+      "kind": "point",
+      "lam": 0.3333333333333333,
+      "info": {
+        "converged": true,
+        "newton_steps": 5,
+        "seconds": 0.018023883000296337,
+        "theta": 0.045110434012270266,
+        "h": [
+          1.311085512767667,
+          1.2829952251075982,
+          1.2274164902114002,
+          1.1455400943670868,
+          1.0402858160030766,
+          0.9138016568928463,
+          0.7686688726614255,
+          0.6771992681109344,
+          0.6330070638779637
+        ],
+        "spectral": {
+          "method": "stable_schur_scalar",
+          "root_strategy": "positive_vector_guard",
+          "bisections": 0,
+          "kappa": 0.0,
+          "kappa_computed": 4.163742918159019e-16,
+          "known_kappa": 0.0,
+          "b": 4.914122619254346,
+          "calls": 14,
+          "stable_scalar_residual": 3.469446951953614e-18,
+          "eigen_residual": 4.440892098500626e-16,
+          "seconds": 0.0014198090002537356,
+          "h_dynamic_range": 2.071202025354379
+        },
+        "history": [
+          {
+            "iteration": 0,
+            "residual": 0.5874763704110875,
+            "reduced_norm": 0.6833118655544949,
+            "gmres": 5,
+            "jvp": 6,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 1,
+            "residual": 0.2715575979899962,
+            "reduced_norm": 0.23071143626025162,
+            "gmres": 4,
+            "jvp": 5,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 2,
+            "residual": 0.02154875397279111,
+            "reduced_norm": 0.01615438768074964,
+            "gmres": 4,
+            "jvp": 5,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 3,
+            "residual": 0.00018761815227884976,
+            "reduced_norm": 0.0001347624661277132,
+            "gmres": 6,
+            "jvp": 8,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 4,
+            "residual": 1.3266982283599571e-08,
+            "reduced_norm": 8.783934394398439e-09,
+            "gmres": 9,
+            "jvp": 11,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 5,
+            "residual": 1.3201245652183502e-15,
+            "reduced_norm": 1.2558892031303185e-15
+          }
+        ],
+        "matvecs": 35,
+        "gmres_steps": 28,
+        "anchor_error": 4.440892098500626e-16
+      },
+      "verification": {
+        "residual": 1.3201245652183502e-15,
+        "independent_residual": null,
+        "weighted_constraint_error": 4.440892098500626e-16,
+        "min_u": 0.05797366055104888,
+        "min_offdiag": 0.0,
+        "max_x_rowsum": -0.01890866381910481,
+        "max_u_rowsum": 0.7216496918337856,
+        "spectral_abscissa": -0.04511043401227027
+      }
+    },
+    {
+      "index": 18,
+      "name": "ex3_s9_conservative_point",
+      "s": 9,
+      "m": 6,
+      "q": 0.0,
+      "kind": "point",
+      "lam": 0.3333333333333333,
+      "info": {
+        "converged": true,
+        "newton_steps": 4,
+        "seconds": 0.03009914500034938,
+        "theta": 0.0,
+        "h": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "spectral": {
+          "method": "stable_schur_scalar",
+          "root_strategy": "positive_vector_guard",
+          "bisections": 0,
+          "kappa": 0.0,
+          "kappa_computed": 4.163742918159019e-16,
+          "known_kappa": 0.0,
+          "b": 5.814814814814815,
+          "calls": 1,
+          "stable_scalar_residual": 0.0,
+          "eigen_residual": 0.0,
+          "seconds": 0.0006218209996404767,
+          "h_dynamic_range": 1.0
+        },
+        "history": [
+          {
+            "iteration": 0,
+            "residual": 0.1624192747553872,
+            "reduced_norm": 0.11493269574143597,
+            "gmres": 5,
+            "jvp": 6,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 1,
+            "residual": 0.008989948492196288,
+            "reduced_norm": 0.005962848857779884,
+            "gmres": 5,
+            "jvp": 7,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 2,
+            "residual": 2.2364234745636535e-05,
+            "reduced_norm": 1.603311491336987e-05,
+            "gmres": 7,
+            "jvp": 9,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 3,
+            "residual": 2.1027676128104744e-10,
+            "reduced_norm": 1.5675364248852002e-10,
+            "gmres": 10,
+            "jvp": 11,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 4,
+            "residual": 1.6063539387545234e-15,
+            "reduced_norm": 1.3600951607279333e-15
+          }
+        ],
+        "matvecs": 33,
+        "gmres_steps": 27,
+        "anchor_error": 2.5673907444456745e-16
+      },
+      "verification": {
+        "residual": 1.6063539387545234e-15,
+        "independent_residual": null,
+        "weighted_constraint_error": 2.5673907444456745e-16,
+        "min_u": 0.10143814673558278,
+        "min_offdiag": 0.0,
+        "max_x_rowsum": 0.0,
+        "max_u_rowsum": 1.0,
+        "spectral_abscissa": 3.37403716077489e-16
+      }
+    },
+    {
+      "index": 19,
+      "name": "ex3_s9_conservative_point",
+      "s": 9,
+      "m": 6,
+      "q": 0.01,
+      "kind": "point",
+      "lam": 0.6,
+      "info": {
+        "converged": true,
+        "newton_steps": 5,
+        "seconds": 0.018339429999741697,
+        "theta": 0.09002525278982579,
+        "h": [
+          1.5163615695263952,
+          1.467197503929488,
+          1.370463389225271,
+          1.2292955765692686,
+          1.0532525051437367,
+          0.8473285374010991,
+          0.6173657603046194,
+          0.48104526191082797,
+          0.4176898959892924
+        ],
+        "spectral": {
+          "method": "stable_schur_scalar",
+          "root_strategy": "positive_vector_guard",
+          "bisections": 0,
+          "kappa": -0.26666666666666633,
+          "kappa_computed": -0.26666666666666633,
+          "known_kappa": null,
+          "b": 4.196007215010288,
+          "calls": 12,
+          "stable_scalar_residual": -1.0408340855860843e-17,
+          "eigen_residual": 3.3306690738754696e-16,
+          "seconds": 0.0011314919997857942,
+          "h_dynamic_range": 3.6303525272856194
+        },
+        "history": [
+          {
+            "iteration": 0,
+            "residual": 0.7069782257976425,
+            "reduced_norm": 1.2959142022959145,
+            "gmres": 6,
+            "jvp": 7,
+            "linear_status": 0,
+            "step": 0.5
+          },
+          {
+            "iteration": 1,
+            "residual": 0.3082481395284336,
+            "reduced_norm": 0.6152874586723812,
+            "gmres": 5,
+            "jvp": 6,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 2,
+            "residual": 0.027746073108734476,
+            "reduced_norm": 0.01893047564529367,
+            "gmres": 5,
+            "jvp": 6,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 3,
+            "residual": 5.643408771794506e-05,
+            "reduced_norm": 3.2247029531990885e-05,
+            "gmres": 7,
+            "jvp": 8,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 4,
+            "residual": 1.5302274725126352e-10,
+            "reduced_norm": 9.598734806369804e-11,
+            "gmres": 11,
+            "jvp": 12,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 5,
+            "residual": 1.2160411566597418e-15,
+            "reduced_norm": 1.799783888319815e-15
+          }
+        ],
+        "matvecs": 39,
+        "gmres_steps": 34,
+        "anchor_error": 9.575673587391975e-16
+      },
+      "verification": {
+        "residual": 1.2160411566597418e-15,
+        "independent_residual": null,
+        "weighted_constraint_error": 9.575673587391975e-16,
+        "min_u": 0.0375740172964347,
+        "min_offdiag": 0.0,
+        "max_x_rowsum": -0.04502345566193532,
+        "max_u_rowsum": 0.5667964021377074,
+        "spectral_abscissa": -0.09002525278982537
+      }
+    },
+    {
+      "index": 20,
+      "name": "ex3_s9_conservative_point",
+      "s": 9,
+      "m": 6,
+      "q": 0.0,
+      "kind": "point",
+      "lam": 0.6,
+      "info": {
+        "converged": true,
+        "newton_steps": 3,
+        "seconds": 0.02887159800002337,
+        "theta": 0.05510793588038326,
+        "h": [
+          1.3647864615937462,
+          1.331409005823529,
+          1.2654703791635817,
+          1.168583188169454,
+          1.0448913490267713,
+          0.8972320720091653,
+          0.728992326060222,
+          0.6243776741307389,
+          0.5742575440227904
+        ],
+        "spectral": {
+          "method": "stable_schur_scalar",
+          "root_strategy": "positive_vector_guard",
+          "bisections": 0,
+          "kappa": -0.26666666666666633,
+          "kappa_computed": -0.26666666666666633,
+          "known_kappa": null,
+          "b": 4.838988476096988,
+          "calls": 15,
+          "stable_scalar_residual": 0.0,
+          "eigen_residual": 4.440892098500626e-16,
+          "seconds": 0.0016781290000835725,
+          "h_dynamic_range": 2.3766104177459133
+        },
+        "history": [
+          {
+            "iteration": 0,
+            "residual": 0.03805394087339007,
+            "reduced_norm": 0.035103727063478696,
+            "gmres": 5,
+            "jvp": 6,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 1,
+            "residual": 0.0004123376130567291,
+            "reduced_norm": 0.0002883706617804188,
+            "gmres": 7,
+            "jvp": 9,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 2,
+            "residual": 4.780701749751426e-08,
+            "reduced_norm": 3.0897199391320344e-08,
+            "gmres": 10,
+            "jvp": 11,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 3,
+            "residual": 1.124100812432971e-15,
+            "reduced_norm": 1.559235522337115e-15
+          }
+        ],
+        "matvecs": 26,
+        "gmres_steps": 22,
+        "anchor_error": 6.38378239159465e-16
+      },
+      "verification": {
+        "residual": 1.124100812432971e-15,
+        "independent_residual": null,
+        "weighted_constraint_error": 6.38378239159465e-16,
+        "min_u": 0.04806080892723728,
+        "min_offdiag": 0.0,
+        "max_x_rowsum": -0.019537393415744897,
+        "max_u_rowsum": 0.6663081697902024,
+        "spectral_abscissa": -0.05510793588038311
+      }
+    },
+    {
+      "index": 21,
+      "name": "ex3_s9_conservative_star",
+      "s": 9,
+      "m": 6,
+      "q": 0.01,
+      "kind": "star",
+      "lam": 0.1,
+      "info": {
+        "converged": true,
+        "newton_steps": 4,
+        "seconds": 0.012945638000019244,
+        "theta": 0.0258203254146622,
+        "h": [
+          1.1917455866298134,
+          1.1749317021782295,
+          1.14154115396505,
+          1.0920450365139134,
+          1.0275056990072973,
+          0.9488121885301514,
+          0.8570485297842638,
+          0.7977373362208914,
+          0.7686327671703893
+        ],
+        "spectral": {
+          "method": "stable_schur_scalar",
+          "root_strategy": "positive_vector_guard",
+          "bisections": 0,
+          "kappa": 0.23333333333333375,
+          "kappa_computed": 0.23333333333333375,
+          "known_kappa": null,
+          "b": 5.962684525712737,
+          "calls": 12,
+          "stable_scalar_residual": 0.0,
+          "eigen_residual": 4.440892098500626e-16,
+          "seconds": 0.0037234540000099514,
+          "h_dynamic_range": 1.5504746057301888
+        },
+        "history": [
+          {
+            "iteration": 0,
+            "residual": 0.20784961352576414,
+            "reduced_norm": 0.16591753539227902,
+            "gmres": 4,
+            "jvp": 6,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 1,
+            "residual": 0.022283409903997468,
+            "reduced_norm": 0.01757165093811359,
+            "gmres": 3,
+            "jvp": 4,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 2,
+            "residual": 0.0001646981984682501,
+            "reduced_norm": 0.00012558105136503643,
+            "gmres": 4,
+            "jvp": 5,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 3,
+            "residual": 1.6605212144540915e-08,
+            "reduced_norm": 1.144976894229548e-08,
+            "gmres": 6,
+            "jvp": 7,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 4,
+            "residual": 1.0046217330250684e-15,
+            "reduced_norm": 1.7408138087056839e-15
+          }
+        ],
+        "matvecs": 22,
+        "gmres_steps": 17,
+        "anchor_error": 6.765421556309548e-16
+      },
+      "verification": {
+        "residual": 1.0046217330250684e-15,
+        "independent_residual": 1.0718422677191697e-15,
+        "weighted_constraint_error": 6.765421556309548e-16,
+        "min_u": 0.05375669991244186,
+        "min_offdiag": 0.0,
+        "max_x_rowsum": -0.011785676701321662,
+        "max_u_rowsum": 0.828401290809518,
+        "spectral_abscissa": -0.025820325414662327
+      },
+      "fluid_agreement": 1.915134717478395e-15,
+      "fluid_verification": {
+        "residual": 9.211381657436846e-16,
+        "independent_residual": 8.829742492721948e-16,
+        "weighted_constraint_error": 2.1649348980190553e-15,
+        "min_u": 0.05375669991244211,
+        "min_offdiag": 0.0,
+        "max_x_rowsum": -0.011785676701321555,
+        "max_u_rowsum": 0.8284012908095197,
+        "spectral_abscissa": -0.02582032541466244
+      }
+    },
+    {
+      "index": 22,
+      "name": "ex3_s9_conservative_star",
+      "s": 9,
+      "m": 6,
+      "q": 0.0,
+      "kind": "star",
+      "lam": 0.1,
+      "info": {
+        "converged": true,
+        "newton_steps": 3,
+        "seconds": 0.024275723000300786,
+        "theta": 0.0,
+        "h": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "spectral": {
+          "method": "stable_schur_scalar",
+          "root_strategy": "positive_vector_guard",
+          "bisections": 0,
+          "kappa": 0.23333333333333375,
+          "kappa_computed": 0.23333333333333375,
+          "known_kappa": null,
+          "b": 7.281148148148146,
+          "calls": 1,
+          "stable_scalar_residual": 0.0,
+          "eigen_residual": 0.0,
+          "seconds": 0.001620712000203639,
+          "h_dynamic_range": 1.0
+        },
+        "history": [
+          {
+            "iteration": 0,
+            "residual": 0.03832865191886785,
+            "reduced_norm": 0.028011213756654534,
+            "gmres": 4,
+            "jvp": 6,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 1,
+            "residual": 0.0005350151283436654,
+            "reduced_norm": 0.000360060595480321,
+            "gmres": 4,
+            "jvp": 5,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 2,
+            "residual": 7.45608713173529e-08,
+            "reduced_norm": 5.73476414238987e-08,
+            "gmres": 6,
+            "jvp": 7,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 3,
+            "residual": 3.776493007201509e-15,
+            "reduced_norm": 3.0955402695218365e-15
+          }
+        ],
+        "matvecs": 18,
+        "gmres_steps": 14,
+        "anchor_error": 4.440892098500626e-16
+      },
+      "verification": {
+        "residual": 3.776493007201509e-15,
+        "independent_residual": 3.6828179394987615e-15,
+        "weighted_constraint_error": 4.440892098500626e-16,
+        "min_u": 0.08797923350490885,
+        "min_offdiag": 0.0,
+        "max_x_rowsum": 3.608224830031759e-16,
+        "max_u_rowsum": 1.0,
+        "spectral_abscissa": 2.940356291780688e-16
+      },
+      "fluid_agreement": 1.4627188349436437e-14,
+      "fluid_verification": {
+        "residual": 1.3773704399255848e-15,
+        "independent_residual": 1.4727802311043092e-15,
+        "weighted_constraint_error": 1.3766765505351941e-14,
+        "min_u": 0.08797923350490551,
+        "min_offdiag": 0.0,
+        "max_x_rowsum": -3.7643499428696714e-16,
+        "max_u_rowsum": 0.9999999999999916,
+        "spectral_abscissa": -1.618497003086361e-15
+      }
+    },
+    {
+      "index": 23,
+      "name": "ex3_s9_conservative_star",
+      "s": 9,
+      "m": 6,
+      "q": 0.01,
+      "kind": "star",
+      "lam": 0.3333333333333333,
+      "info": {
+        "converged": true,
+        "newton_steps": 5,
+        "seconds": 0.016334497000116244,
+        "theta": 0.037323662686220005,
+        "h": [
+          1.2654843222526668,
+          1.2417773707021476,
+          1.1948075817967068,
+          1.1254548641139057,
+          1.0358023475562086,
+          0.9274670921344425,
+          0.8024031379138694,
+          0.7227635081622228,
+          0.6840397753678291
+        ],
+        "spectral": {
+          "method": "stable_schur_scalar",
+          "root_strategy": "positive_vector_guard",
+          "bisections": 0,
+          "kappa": 0.0,
+          "kappa_computed": 6.38378239159465e-16,
+          "known_kappa": 0.0,
+          "b": 7.178463365541114,
+          "calls": 14,
+          "stable_scalar_residual": 3.469446951953614e-18,
+          "eigen_residual": 4.440892098500626e-16,
+          "seconds": 0.003713940000125149,
+          "h_dynamic_range": 1.8500156976576065
+        },
+        "history": [
+          {
+            "iteration": 0,
+            "residual": 0.5008159742561235,
+            "reduced_norm": 0.44242561987218604,
+            "gmres": 5,
+            "jvp": 6,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 1,
+            "residual": 0.140646432373041,
+            "reduced_norm": 0.12713043330823365,
+            "gmres": 4,
+            "jvp": 5,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 2,
+            "residual": 0.007162761804724901,
+            "reduced_norm": 0.005401068625040972,
+            "gmres": 4,
+            "jvp": 5,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 3,
+            "residual": 2.5183449231917093e-05,
+            "reduced_norm": 1.7548220413047855e-05,
+            "gmres": 6,
+            "jvp": 8,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 4,
+            "residual": 2.7054344875487857e-10,
+            "reduced_norm": 1.7780607540564112e-10,
+            "gmres": 9,
+            "jvp": 11,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 5,
+            "residual": 1.1397133237167623e-15,
+            "reduced_norm": 1.4174453889514617e-15
+          }
+        ],
+        "matvecs": 35,
+        "gmres_steps": 28,
+        "anchor_error": 2.0122792321330962e-16
+      },
+      "verification": {
+        "residual": 1.1397133237167623e-15,
+        "independent_residual": 1.6254358969902682e-15,
+        "weighted_constraint_error": 2.0122792321330962e-16,
+        "min_u": 0.05151302001192709,
+        "min_offdiag": 0.0,
+        "max_x_rowsum": -0.017279967806208225,
+        "max_u_rowsum": 0.766774795334976,
+        "spectral_abscissa": -0.03732366268621978
+      },
+      "fluid_agreement": 1.8457457784393227e-15,
+      "fluid_verification": {
+        "residual": 2.168404344971009e-15,
+        "independent_residual": 2.4771851236948805e-15,
+        "weighted_constraint_error": 1.9984014443252818e-15,
+        "min_u": 0.051513020011926966,
+        "min_offdiag": 0.0,
+        "max_x_rowsum": -0.017279967806208225,
+        "max_u_rowsum": 0.7667747953349753,
+        "spectral_abscissa": -0.0373236626862203
+      }
+    },
+    {
+      "index": 24,
+      "name": "ex3_s9_conservative_star",
+      "s": 9,
+      "m": 6,
+      "q": 0.0,
+      "kind": "star",
+      "lam": 0.3333333333333333,
+      "info": {
+        "converged": true,
+        "newton_steps": 4,
+        "seconds": 0.02182158999994499,
+        "theta": 0.0,
+        "h": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "spectral": {
+          "method": "stable_schur_scalar",
+          "root_strategy": "positive_vector_guard",
+          "bisections": 0,
+          "kappa": 0.0,
+          "kappa_computed": 6.38378239159465e-16,
+          "known_kappa": 0.0,
+          "b": 11.091481481481479,
+          "calls": 1,
+          "stable_scalar_residual": 0.0,
+          "eigen_residual": 0.0,
+          "seconds": 0.0006775649999326561,
+          "h_dynamic_range": 1.0
+        },
+        "history": [
+          {
+            "iteration": 0,
+            "residual": 0.1095750759935735,
+            "reduced_norm": 0.08092619153809964,
+            "gmres": 5,
+            "jvp": 7,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 1,
+            "residual": 0.00456189093599544,
+            "reduced_norm": 0.0030927983051738427,
+            "gmres": 5,
+            "jvp": 7,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 2,
+            "residual": 5.552607952589994e-06,
+            "reduced_norm": 4.237780577223445e-06,
+            "gmres": 6,
+            "jvp": 7,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 3,
+            "residual": 1.7610010671909038e-11,
+            "reduced_norm": 1.2603124266149345e-11,
+            "gmres": 10,
+            "jvp": 12,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 4,
+            "residual": 1.4684434224143672e-15,
+            "reduced_norm": 2.1599167030730376e-15
+          }
+        ],
+        "matvecs": 33,
+        "gmres_steps": 26,
+        "anchor_error": 1.6653345369377348e-16
+      },
+      "verification": {
+        "residual": 1.4684434224143672e-15,
+        "independent_residual": 1.7997756063259374e-15,
+        "weighted_constraint_error": 1.6653345369377348e-16,
+        "min_u": 0.10143658212747163,
+        "min_offdiag": 0.0,
+        "max_x_rowsum": 1.97758476261356e-16,
+        "max_u_rowsum": 1.0,
+        "spectral_abscissa": 2.0556473190325164e-16
+      },
+      "fluid_agreement": 6.204102634410624e-08,
+      "fluid_verification": {
+        "residual": 2.1163626406917047e-15,
+        "independent_residual": 2.0886070650760757e-15,
+        "weighted_constraint_error": 6.204102653839527e-08,
+        "min_u": 0.10143657392976843,
+        "min_offdiag": 0.0,
+        "max_x_rowsum": -1.0885603234783714e-09,
+        "max_u_rowsum": 0.9999999641392898,
+        "spectral_abscissa": -4.2622239409748075e-09
+      }
+    },
+    {
+      "index": 25,
+      "name": "ex3_s9_conservative_star",
+      "s": 9,
+      "m": 6,
+      "q": 0.01,
+      "kind": "star",
+      "lam": 0.6,
+      "info": {
+        "converged": true,
+        "newton_steps": 5,
+        "seconds": 0.0151211309998871,
+        "theta": 0.05684673161767242,
+        "h": [
+          1.373599378842759,
+          1.3393405759532273,
+          1.271677415504805,
+          1.1722974775243833,
+          1.0455735564544024,
+          0.8944615033661261,
+          0.7224860255147472,
+          0.6158004104883297,
+          0.5647636563512186
+        ],
+        "spectral": {
+          "method": "stable_schur_scalar",
+          "root_strategy": "positive_vector_guard",
+          "bisections": 0,
+          "kappa": -0.2666666666666659,
+          "kappa_computed": -0.2666666666666659,
+          "known_kappa": null,
+          "b": 7.785465630618538,
+          "calls": 13,
+          "stable_scalar_residual": 0.0,
+          "eigen_residual": 4.440892098500626e-16,
+          "seconds": 0.0026653330000954156,
+          "h_dynamic_range": 2.432166736289661
+        },
+        "history": [
+          {
+            "iteration": 0,
+            "residual": 0.6397274993817961,
+            "reduced_norm": 0.7219827901004329,
+            "gmres": 6,
+            "jvp": 8,
+            "linear_status": 0,
+            "step": 0.5
+          },
+          {
+            "iteration": 1,
+            "residual": 0.2671679761884997,
+            "reduced_norm": 0.33681529104270863,
+            "gmres": 5,
+            "jvp": 6,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 2,
+            "residual": 0.021153338621066595,
+            "reduced_norm": 0.015697565797383187,
+            "gmres": 5,
+            "jvp": 6,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 3,
+            "residual": 5.0442413951499315e-05,
+            "reduced_norm": 4.245532358117853e-05,
+            "gmres": 7,
+            "jvp": 9,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 4,
+            "residual": 8.080112343100687e-10,
+            "reduced_norm": 5.930590983220553e-10,
+            "gmres": 10,
+            "jvp": 11,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 5,
+            "residual": 2.0929438737660178e-15,
+            "reduced_norm": 2.312402098137168e-15
+          }
+        ],
+        "matvecs": 40,
+        "gmres_steps": 33,
+        "anchor_error": 6.245004513516506e-16
+      },
+      "verification": {
+        "residual": 2.0929438737660178e-15,
+        "independent_residual": 2.7096380694757727e-15,
+        "weighted_constraint_error": 6.245004513516506e-16,
+        "min_u": 0.0443422442166119,
+        "min_offdiag": 0.0,
+        "max_x_rowsum": -0.028407386699240526,
+        "max_u_rowsum": 0.6836679227248216,
+        "spectral_abscissa": -0.05684673161767247
+      },
+      "fluid_agreement": 1.2923689896027213e-15,
+      "fluid_verification": {
+        "residual": 9.376180387654642e-16,
+        "independent_residual": 1.816255479347717e-15,
+        "weighted_constraint_error": 1.7763568394002505e-15,
+        "min_u": 0.04434224421661184,
+        "min_offdiag": 0.0,
+        "max_x_rowsum": -0.028407386699241827,
+        "max_u_rowsum": 0.6836679227248215,
+        "spectral_abscissa": -0.05684673161767334
+      }
+    },
+    {
+      "index": 26,
+      "name": "ex3_s9_conservative_star",
+      "s": 9,
+      "m": 6,
+      "q": 0.0,
+      "kind": "star",
+      "lam": 0.6,
+      "info": {
+        "converged": true,
+        "newton_steps": 3,
+        "seconds": 0.025989957999627222,
+        "theta": 0.02701823163868794,
+        "h": [
+          1.1997829483093667,
+          1.1822291807728862,
+          1.147378471115855,
+          1.0957407126124379,
+          1.028471343310542,
+          0.9465300141453588,
+          0.8510856832025715,
+          0.7894895998699024,
+          0.7592920466610789
+        ],
+        "spectral": {
+          "method": "stable_schur_scalar",
+          "root_strategy": "positive_vector_guard",
+          "bisections": 0,
+          "kappa": -0.2666666666666659,
+          "kappa_computed": -0.2666666666666659,
+          "known_kappa": null,
+          "b": 9.869878615031954,
+          "calls": 14,
+          "stable_scalar_residual": -1.4998131424963612e-18,
+          "eigen_residual": 4.440892098500626e-16,
+          "seconds": 0.00438236100035283,
+          "h_dynamic_range": 1.5801336963626953
+        },
+        "history": [
+          {
+            "iteration": 0,
+            "residual": 0.039119315468418264,
+            "reduced_norm": 0.03303961860797185,
+            "gmres": 5,
+            "jvp": 6,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 1,
+            "residual": 0.0005496925255933025,
+            "reduced_norm": 0.0003849786847174298,
+            "gmres": 6,
+            "jvp": 7,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 2,
+            "residual": 7.716607480084958e-08,
+            "reduced_norm": 5.6464559007390374e-08,
+            "gmres": 9,
+            "jvp": 10,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 3,
+            "residual": 2.5743296383495817e-15,
+            "reduced_norm": 3.4744292507580753e-15
+          }
+        ],
+        "matvecs": 23,
+        "gmres_steps": 20,
+        "anchor_error": 6.418476861114186e-16
+      },
+      "verification": {
+        "residual": 2.5743296383495817e-15,
+        "independent_residual": 2.761679773755077e-15,
+        "weighted_constraint_error": 6.418476861114186e-16,
+        "min_u": 0.07177684779312843,
+        "min_offdiag": 0.0,
+        "max_x_rowsum": -0.009639174367621555,
+        "max_u_rowsum": 0.81214937801498,
+        "spectral_abscissa": -0.027018231638688224
+      },
+      "fluid_agreement": 5.7592819402429996e-15,
+      "fluid_verification": {
+        "residual": 2.2551405187698492e-15,
+        "independent_residual": 2.7608124120170885e-15,
+        "weighted_constraint_error": 2.3314683517128287e-15,
+        "min_u": 0.07177684779312728,
+        "min_offdiag": 0.0,
+        "max_x_rowsum": -0.009639174367622998,
+        "max_u_rowsum": 0.8121493780149799,
+        "spectral_abscissa": -0.027018231638689084
+      }
+    },
+    {
+      "index": 27,
+      "name": "ex3_s15_printed_star",
+      "s": 15,
+      "m": 10,
+      "q": 0.01,
+      "kind": "star",
+      "lam": 0.1,
+      "info": {
+        "converged": true,
+        "newton_steps": 3,
+        "seconds": 0.0114480730003379,
+        "theta": 0.0697079133839846,
+        "h": [
+          0.40007434484752497,
+          0.7771312092749204,
+          1.1094773777436135,
+          1.3779919755363048,
+          1.5672265501920695,
+          1.6662938674429693,
+          1.6735427084537917,
+          1.5885736373572374,
+          1.4160687398214153,
+          1.1655336241577847,
+          0.8507736298771751,
+          0.6077444153910033,
+          0.4159556005843626,
+          0.2592370072114634,
+          0.12437531210836553
+        ],
+        "spectral": {
+          "method": "direct_eigenvalue",
+          "eigen_residual": 6.661338147750939e-15,
+          "seconds": 0.003666949000034947,
+          "h_dynamic_range": 13.455586000826836
+        },
+        "history": [
+          {
+            "iteration": 0,
+            "residual": 0.06742734238374926,
+            "reduced_norm": 0.06333602028477682,
+            "gmres": 4,
+            "jvp": 5,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 1,
+            "residual": 0.0018019709623985957,
+            "reduced_norm": 0.0013485553057731704,
+            "gmres": 4,
+            "jvp": 5,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 2,
+            "residual": 7.180717371538443e-07,
+            "reduced_norm": 5.229409141920705e-07,
+            "gmres": 6,
+            "jvp": 7,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 3,
+            "residual": 2.5242373295764065e-13,
+            "reduced_norm": 1.5745322593191748e-13
+          }
+        ],
+        "matvecs": 17,
+        "gmres_steps": 14,
+        "anchor_error": 9.020562075079397e-16
+      },
+      "verification": {
+        "residual": 2.5242373295764065e-13,
+        "independent_residual": 2.5239825420658724e-13,
+        "weighted_constraint_error": 9.020562075079397e-16,
+        "min_u": 0.000756519099520923,
+        "min_offdiag": 0.0,
+        "max_x_rowsum": -0.012399511381482008,
+        "max_u_rowsum": 0.6446657834709321,
+        "spectral_abscissa": -0.06970791338398419
+      },
+      "fluid_agreement": 4.956161349378707e-13,
+      "fluid_verification": {
+        "residual": 1.4441098599056457e-15,
+        "independent_residual": 1.6255443172075168e-15,
+        "weighted_constraint_error": 4.288236432614667e-15,
+        "min_u": 0.0007565190995107905,
+        "min_offdiag": 0.0,
+        "max_x_rowsum": -0.01239951138148287,
+        "max_u_rowsum": 0.6446657834708984,
+        "spectral_abscissa": -0.06970791338398419
+      }
+    },
+    {
+      "index": 28,
+      "name": "two_state_exact",
+      "s": 2,
+      "m": 1,
+      "q": 0.1,
+      "kind": "exponential",
+      "lam": 0.0,
+      "info": {
+        "converged": true,
+        "newton_steps": 0,
+        "seconds": 0.005062209999778133,
+        "theta": 0.7,
+        "h": [
+          1.4285714285714284,
+          0.5714285714285714
+        ],
+        "spectral": {
+          "method": "stable_schur_scalar",
+          "root_strategy": "positive_vector_guard",
+          "bisections": 0,
+          "kappa": -0.5,
+          "kappa_computed": -0.5,
+          "known_kappa": null,
+          "b": 0.9183673469387754,
+          "calls": 13,
+          "stable_scalar_residual": -5.551115123125783e-17,
+          "eigen_residual": 1.2688263138573222e-17,
+          "seconds": 0.002802901999984897,
+          "h_dynamic_range": 2.5
+        },
+        "history": [],
+        "matvecs": 0,
+        "gmres_steps": 0
+      },
+      "verification": {
+        "residual": 2.220446049250313e-16,
+        "independent_residual": 2.220446049250313e-16,
+        "weighted_constraint_error": 1.1102230246251565e-16,
+        "min_u": 0.39999999999999997,
+        "min_offdiag": 0.0,
+        "max_x_rowsum": -0.7,
+        "max_u_rowsum": 0.39999999999999997,
+        "spectral_abscissa": -0.7
+      },
+      "fluid_agreement": 1.1102230246251565e-16,
+      "fluid_verification": {
+        "residual": 1.1102230246251565e-16,
+        "independent_residual": 1.1102230246251565e-16,
+        "weighted_constraint_error": 2.220446049250313e-16,
+        "min_u": 0.4,
+        "min_offdiag": 0.0,
+        "max_x_rowsum": -0.7000000000000001,
+        "max_u_rowsum": 0.4,
+        "spectral_abscissa": -0.7000000000000001
+      },
+      "exact_error": 5.551115123125783e-17,
+      "U": [
+        [
+          0.39999999999999997
+        ]
+      ],
+      "X": [
+        [
+          -0.7
+        ]
+      ]
+    }
+  ]
+}

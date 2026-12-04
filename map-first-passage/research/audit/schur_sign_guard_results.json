@@ -1,0 +1,4506 @@
+{
+  "count": 500,
+  "failures": [],
+  "trials": [
+    {
+      "seed": 0,
+      "theta": 165.86487082889988,
+      "relative_difference": 6.854184201481164e-16,
+      "calls": 26,
+      "guards": 3,
+      "scalar_residual": 7.105427357601002e-15,
+      "eigen_residual": 1.8222941828198974e-13
+    },
+    {
+      "seed": 1,
+      "theta": 3.1289932432616787,
+      "relative_difference": 1.4192718722113369e-16,
+      "calls": 16,
+      "guards": 0,
+      "scalar_residual": -5.260819991442789e-16,
+      "eigen_residual": 2.1593781097907467e-15
+    },
+    {
+      "seed": 2,
+      "theta": 3.954415781596622e-06,
+      "relative_difference": 1.6476635732892476e-11,
+      "calls": 7,
+      "guards": 0,
+      "scalar_residual": 0.0,
+      "eigen_residual": 1.6914971752931353e-15
+    },
+    {
+      "seed": 3,
+      "theta": 0.4998272923654405,
+      "relative_difference": 4.442426580473464e-16,
+      "calls": 15,
+      "guards": 0,
+      "scalar_residual": -3.241764495731658e-17,
+      "eigen_residual": 3.106779486657326e-15
+    },
+    {
+      "seed": 4,
+      "theta": 0.6019573292973724,
+      "relative_difference": 5.533065072507966e-16,
+      "calls": 11,
+      "guards": 0,
+      "scalar_residual": -2.220446049250313e-16,
+      "eigen_residual": 6.489750019458661e-16
+    },
+    {
+      "seed": 5,
+      "theta": 0.0015008383031249119,
+      "relative_difference": 2.244923163413627e-12,
+      "calls": 11,
+      "guards": 0,
+      "scalar_residual": 2.710505431213761e-20,
+      "eigen_residual": 2.793936397828843e-16
+    },
+    {
+      "seed": 6,
+      "theta": 0.27093828674483256,
+      "relative_difference": 8.195394146496219e-16,
+      "calls": 15,
+      "guards": 0,
+      "scalar_residual": 3.0873080377998366e-17,
+      "eigen_residual": 2.8288579755211315e-16
+    },
+    {
+      "seed": 7,
+      "theta": 5.144544051729335e-05,
+      "relative_difference": 1.9074007703504454e-12,
+      "calls": 8,
+      "guards": 0,
+      "scalar_residual": 0.0,
+      "eigen_residual": 6.049236865521262e-16
+    },
+    {
+      "seed": 8,
+      "theta": 4.9131363185234065,
+      "relative_difference": 0.0,
+      "calls": 20,
+      "guards": 2,
+      "scalar_residual": 3.365363543395006e-16,
+      "eigen_residual": 8.268869550945967e-16
+    },
+    {
+      "seed": 9,
+      "theta": 1.1799843304215805,
+      "relative_difference": 7.527035713964096e-16,
+      "calls": 19,
+      "guards": 6,
+      "scalar_residual": -1.3766765505351941e-14,
+      "eigen_residual": 1.443388867588303e-14
+    },
+    {
+      "seed": 10,
+      "theta": 0.9521822664652296,
+      "relative_difference": 2.331954844625744e-16,
+      "calls": 14,
+      "guards": 2,
+      "scalar_residual": 1.942890293094024e-16,
+      "eigen_residual": 3.945670677556213e-16
+    },
+    {
+      "seed": 11,
+      "theta": 0.5068395818060124,
+      "relative_difference": 2.6285785036814723e-15,
+      "calls": 14,
+      "guards": 2,
+      "scalar_residual": 8.362248068473355e-17,
+      "eigen_residual": 5.466563953070361e-16
+    },
+    {
+      "seed": 12,
+      "theta": 0.34049821611087955,
+      "relative_difference": 3.260583968121654e-16,
+      "calls": 15,
+      "guards": 3,
+      "scalar_residual": -5.551115123125783e-17,
+      "eigen_residual": 9.547038188506762e-17
+    },
+    {
+      "seed": 13,
+      "theta": 282.06681380021445,
+      "relative_difference": 0.0,
+      "calls": 28,
+      "guards": 5,
+      "scalar_residual": 5.471179065352771e-13,
+      "eigen_residual": 5.908460141919296e-13
+    },
+    {
+      "seed": 14,
+      "theta": 12.3871748821183,
+      "relative_difference": 2.868058062156753e-16,
+      "calls": 22,
+      "guards": 3,
+      "scalar_residual": 2.1760371282653068e-14,
+      "eigen_residual": 2.8652478862933636e-14
+    },
+    {
+      "seed": 15,
+      "theta": 2.2104430640630714,
+      "relative_difference": 2.0090506607927321e-16,
+      "calls": 16,
+      "guards": 2,
+      "scalar_residual": 5.35162192338845e-16,
+      "eigen_residual": 9.286781575557301e-16
+    },
+    {
+      "seed": 16,
+      "theta": 0.36675098838503634,
+      "relative_difference": 3.3299033015980383e-15,
+      "calls": 14,
+      "guards": 0,
+      "scalar_residual": -7.589415207398531e-18,
+      "eigen_residual": 1.1661590381174323e-15
+    },
+    {
+      "seed": 17,
+      "theta": 4.143473928811556,
+      "relative_difference": 2.1435598122729725e-16,
+      "calls": 15,
+      "guards": 3,
+      "scalar_residual": 1.7763568394002505e-14,
+      "eigen_residual": 4.0661032852068856e-14
+    },
+    {
+      "seed": 18,
+      "theta": 11.633956967609942,
+      "relative_difference": 3.053744902694414e-16,
+      "calls": 19,
+      "guards": 3,
+      "scalar_residual": -1.3404233709861206e-14,
+      "eigen_residual": 1.4625386057760093e-14
+    },
+    {
+      "seed": 19,
+      "theta": 341.10791218088247,
+      "relative_difference": 6.665740292844933e-16,
+      "calls": 31,
+      "guards": 4,
+      "scalar_residual": 6.5780714209040525e-15,
+      "eigen_residual": 2.7413482335388657e-13
+    },
+    {
+      "seed": 20,
+      "theta": 0.17718417142349846,
+      "relative_difference": 0.0,
+      "calls": 18,
+      "guards": 4,
+      "scalar_residual": 3.8096831462067215e-16,
+      "eigen_residual": 4.126438586236794e-16
+    },
+    {
+      "seed": 21,
+      "theta": 4.243273827212577,
+      "relative_difference": 2.093144246322593e-16,
+      "calls": 23,
+      "guards": 6,
+      "scalar_residual": 1.3091117816513287e-14,
+      "eigen_residual": 3.9762467120919095e-14
+    },
+    {
+      "seed": 22,
+      "theta": 0.22099853395359714,
+      "relative_difference": 2.5118334605293565e-16,
+      "calls": 12,
+      "guards": 0,
+      "scalar_residual": 9.71445146547012e-17,
+      "eigen_residual": 3.1596264383909713e-16
+    },
+    {
+      "seed": 23,
+      "theta": 2.432791620241452,
+      "relative_difference": 3.650861061466394e-16,
+      "calls": 16,
+      "guards": 3,
+      "scalar_residual": 7.255209887729874e-16,
+      "eigen_residual": 4.062359638633403e-15
+    },
+    {
+      "seed": 24,
+      "theta": 0.4596039318421847,
+      "relative_difference": 3.6234122938477503e-16,
+      "calls": 11,
+      "guards": 0,
+      "scalar_residual": 2.220446049250313e-16,
+      "eigen_residual": 8.994667744687615e-16
+    },
+    {
+      "seed": 25,
+      "theta": 1.362342086629016,
+      "relative_difference": 1.6298740757136794e-16,
+      "calls": 15,
+      "guards": 2,
+      "scalar_residual": 8.45482876960825e-17,
+      "eigen_residual": 1.375698197033375e-15
+    },
+    {
+      "seed": 26,
+      "theta": 1.6774186283898291,
+      "relative_difference": 9.266096179981128e-16,
+      "calls": 18,
+      "guards": 2,
+      "scalar_residual": -3.3457801416544863e-17,
+      "eigen_residual": 3.6697301024846805e-15
+    },
+    {
+      "seed": 27,
+      "theta": 29.892700925154802,
+      "relative_difference": 1.4261864209711018e-15,
+      "calls": 20,
+      "guards": 3,
+      "scalar_residual": -4.263256414560601e-14,
+      "eigen_residual": 4.1487064856321464e-13
+    },
+    {
+      "seed": 28,
+      "theta": 5.700817787434864,
+      "relative_difference": 0.0,
+      "calls": 18,
+      "guards": 2,
+      "scalar_residual": -1.7621232977545892e-15,
+      "eigen_residual": 7.007466533908355e-15
+    },
+    {
+      "seed": 29,
+      "theta": 59.3716874077615,
+      "relative_difference": 1.316447356411051e-15,
+      "calls": 20,
+      "guards": 3,
+      "scalar_residual": -8.214874542398121e-14,
+      "eigen_residual": 5.208850499322848e-14
+    },
+    {
+      "seed": 30,
+      "theta": 0.009593728588276807,
+      "relative_difference": 1.265729400212137e-15,
+      "calls": 11,
+      "guards": 0,
+      "scalar_residual": -6.938893903907228e-18,
+      "eigen_residual": 1.478740880183487e-15
+    },
+    {
+      "seed": 31,
+      "theta": 14.238392302552365,
+      "relative_difference": 2.4951649057763655e-16,
+      "calls": 26,
+      "guards": 6,
+      "scalar_residual": 5.329070518200751e-15,
+      "eigen_residual": 1.7205889289819537e-14
+    },
+    {
+      "seed": 32,
+      "theta": 1.9262785297691316,
+      "relative_difference": 1.1527128683287758e-16,
+      "calls": 15,
+      "guards": 3,
+      "scalar_residual": -4.440892098500626e-15,
+      "eigen_residual": 4.728223891928789e-15
+    },
+    {
+      "seed": 33,
+      "theta": 7.14977583993611,
+      "relative_difference": 6.211232628714563e-16,
+      "calls": 15,
+      "guards": 2,
+      "scalar_residual": -9.947598300641403e-14,
+      "eigen_residual": 1.9235955439037868e-13
+    },
+    {
+      "seed": 34,
+      "theta": 3.692635735997484,
+      "relative_difference": 0.0,
+      "calls": 21,
+      "guards": 4,
+      "scalar_residual": 3.3962633053108426e-17,
+      "eigen_residual": 2.7790992713020803e-15
+    },
+    {
+      "seed": 35,
+      "theta": 1.7248645743533413,
+      "relative_difference": 2.574632330289197e-16,
+      "calls": 17,
+      "guards": 3,
+      "scalar_residual": 2.7376104855258987e-16,
+      "eigen_residual": 1.079298837294771e-15
+    },
+    {
+      "seed": 36,
+      "theta": 0.9507475853229426,
+      "relative_difference": 1.354574787721127e-14,
+      "calls": 22,
+      "guards": 0,
+      "scalar_residual": 2.042880414935026e-16,
+      "eigen_residual": 5.803999838528345e-16
+    },
+    {
+      "seed": 37,
+      "theta": 0.031516564440317134,
+      "relative_difference": 1.3209994224555933e-15,
+      "calls": 10,
+      "guards": 0,
+      "scalar_residual": 0.0,
+      "eigen_residual": 6.371598686323943e-16
+    },
+    {
+      "seed": 38,
+      "theta": 1.6665725542504297,
+      "relative_difference": 2.6646857271077494e-16,
+      "calls": 15,
+      "guards": 2,
+      "scalar_residual": -1.4587940230792462e-15,
+      "eigen_residual": 1.7863874706869147e-15
+    },
+    {
+      "seed": 39,
+      "theta": 0.028545843937741094,
+      "relative_difference": 4.4361909223105714e-14,
+      "calls": 14,
+      "guards": 0,
+      "scalar_residual": -6.013933925505532e-20,
+      "eigen_residual": 1.333286990538769e-15
+    },
+    {
+      "seed": 40,
+      "theta": 0.15375884830391034,
+      "relative_difference": 0.0,
+      "calls": 12,
+      "guards": 0,
+      "scalar_residual": 2.7755575615628914e-17,
+      "eigen_residual": 1.225210301370512e-16
+    },
+    {
+      "seed": 41,
+      "theta": 6.244350600777332,
+      "relative_difference": 2.8447423166455774e-16,
+      "calls": 14,
+      "guards": 2,
+      "scalar_residual": 0.0,
+      "eigen_residual": 1.701270764535639e-15
+    },
+    {
+      "seed": 42,
+      "theta": 0.9381107882151771,
+      "relative_difference": 4.733867421938237e-16,
+      "calls": 14,
+      "guards": 0,
+      "scalar_residual": 1.1102230246251565e-16,
+      "eigen_residual": 2.0247401352354097e-15
+    },
+    {
+      "seed": 43,
+      "theta": 14.72489125220196,
+      "relative_difference": 1.2063632993789438e-16,
+      "calls": 15,
+      "guards": 2,
+      "scalar_residual": -3.552713678800501e-15,
+      "eigen_residual": 5.5097921832100245e-15
+    },
+    {
+      "seed": 44,
+      "theta": 1.447149801200401,
+      "relative_difference": 1.5343581206371784e-16,
+      "calls": 22,
+      "guards": 7,
+      "scalar_residual": 2.3901318207605882e-14,
+      "eigen_residual": 2.4708577290606683e-14
+    },
+    {
+      "seed": 45,
+      "theta": 0.4992592220991094,
+      "relative_difference": 8.894962580418891e-16,
+      "calls": 14,
+      "guards": 2,
+      "scalar_residual": -2.7755575615628914e-16,
+      "eigen_residual": 6.499502344268514e-16
+    },
+    {
+      "seed": 46,
+      "theta": 5.734337206140152,
+      "relative_difference": 1.548877207202065e-16,
+      "calls": 21,
+      "guards": 6,
+      "scalar_residual": -3.0020430585864233e-13,
+      "eigen_residual": 3.007090882676783e-13
+    },
+    {
+      "seed": 47,
+      "theta": 2.4130753851390354,
+      "relative_difference": 3.680690728395749e-16,
+      "calls": 15,
+      "guards": 0,
+      "scalar_residual": -1.986258379993444e-15,
+      "eigen_residual": 2.762274393063034e-15
+    },
+    {
+      "seed": 48,
+      "theta": 0.0012961235314658038,
+      "relative_difference": 2.623251511426907e-13,
+      "calls": 9,
+      "guards": 0,
+      "scalar_residual": 0.0,
+      "eigen_residual": 1.4500964537836777e-15
+    },
+    {
+      "seed": 49,
+      "theta": 5.918019838799118,
+      "relative_difference": 1.5008033833836452e-16,
+      "calls": 17,
+      "guards": 0,
+      "scalar_residual": -4.996003610813204e-16,
+      "eigen_residual": 1.1251644762702454e-15
+    },
+    {
+      "seed": 50,
+      "theta": 0.2044283986901656,
+      "relative_difference": 9.504013657313318e-16,
+      "calls": 15,
+      "guards": 0,
+      "scalar_residual": -5.577373144490666e-17,
+      "eigen_residual": 1.0270194483511904e-15
+    },
+    {
+      "seed": 51,
+      "theta": 45.66453212942485,
+      "relative_difference": 3.1120114567088626e-16,
+      "calls": 17,
+      "guards": 2,
+      "scalar_residual": -4.440892098500626e-16,
+      "eigen_residual": 9.758303371550647e-15
+    },
+    {
+      "seed": 52,
+      "theta": 7.038348298570267,
+      "relative_difference": 1.1357218253783912e-15,
+      "calls": 17,
+      "guards": 0,
+      "scalar_residual": -3.9841719333411074e-16,
+      "eigen_residual": 1.7457376066757605e-14
+    },
+    {
+      "seed": 53,
+      "theta": 0.16138240491573266,
+      "relative_difference": 3.439727599811362e-16,
+      "calls": 11,
+      "guards": 0,
+      "scalar_residual": 1.1102230246251565e-16,
+      "eigen_residual": 6.129809125210206e-16
+    },
+    {
+      "seed": 54,
+      "theta": 2.891352592518281,
+      "relative_difference": 3.0718440289793535e-16,
+      "calls": 13,
+      "guards": 2,
+      "scalar_residual": 3.552713678800501e-15,
+      "eigen_residual": 4.208789582856104e-15
+    },
+    {
+      "seed": 55,
+      "theta": 26.23193865162194,
+      "relative_difference": 1.6252159137681552e-15,
+      "calls": 20,
+      "guards": 0,
+      "scalar_residual": 5.72111802377151e-15,
+      "eigen_residual": 2.393695908387209e-14
+    },
+    {
+      "seed": 56,
+      "theta": 3.3229480471759825,
+      "relative_difference": 0.0,
+      "calls": 16,
+      "guards": 3,
+      "scalar_residual": 4.350035956446341e-15,
+      "eigen_residual": 1.9879196467163963e-15
+    },
+    {
+      "seed": 57,
+      "theta": 1.2067321199258636,
+      "relative_difference": 0.0,
+      "calls": 16,
+      "guards": 2,
+      "scalar_residual": -9.847571163460606e-16,
+      "eigen_residual": 2.466992776801684e-15
+    },
+    {
+      "seed": 58,
+      "theta": 9.12048971970081e-06,
+      "relative_difference": 1.0430093419779845e-10,
+      "calls": 8,
+      "guards": 0,
+      "scalar_residual": 0.0,
+      "eigen_residual": 4.041651438736112e-16
+    },
+    {
+      "seed": 59,
+      "theta": 5.401475569229401,
+      "relative_difference": 1.6443255334890584e-16,
+      "calls": 22,
+      "guards": 2,
+      "scalar_residual": -4.218847493575595e-15,
+      "eigen_residual": 4.025105114928106e-15
+    },
+    {
+      "seed": 60,
+      "theta": 2.508717440384712,
+      "relative_difference": 0.0,
+      "calls": 21,
+      "guards": 6,
+      "scalar_residual": -2.1671553440683056e-13,
+      "eigen_residual": 2.134474182884474e-13
+    },
+    {
+      "seed": 61,
+      "theta": 16.3097439400608,
+      "relative_difference": 0.0,
+      "calls": 25,
+      "guards": 8,
+      "scalar_residual": -8.118505867571457e-14,
+      "eigen_residual": 7.581134664564049e-14
+    },
+    {
+      "seed": 62,
+      "theta": 1.151784437040346e-05,
+      "relative_difference": 1.3644680563032756e-10,
+      "calls": 8,
+      "guards": 0,
+      "scalar_residual": 0.0,
+      "eigen_residual": 7.280708194036728e-16
+    },
+    {
+      "seed": 63,
+      "theta": 0.10068349416414683,
+      "relative_difference": 2.2053724572075927e-15,
+      "calls": 15,
+      "guards": 0,
+      "scalar_residual": 5.075421419947768e-18,
+      "eigen_residual": 1.293075396668973e-15
+    },
+    {
+      "seed": 64,
+      "theta": 1.6390588699270325,
+      "relative_difference": 0.0,
+      "calls": 18,
+      "guards": 3,
+      "scalar_residual": -1.8891884042381013e-16,
+      "eigen_residual": 8.936807875054104e-16
+    },
+    {
+      "seed": 65,
+      "theta": 0.017995171017192967,
+      "relative_difference": 1.118232902710702e-14,
+      "calls": 12,
+      "guards": 0,
+      "scalar_residual": 0.0,
+      "eigen_residual": 1.6698229343896875e-16
+    },
+    {
+      "seed": 66,
+      "theta": 0.9964616900830272,
+      "relative_difference": 0.0,
+      "calls": 21,
+      "guards": 5,
+      "scalar_residual": -5.773159728050814e-15,
+      "eigen_residual": 5.365958752022094e-15
+    },
+    {
+      "seed": 67,
+      "theta": 1.6938653018043188,
+      "relative_difference": 1.3108752194670238e-16,
+      "calls": 17,
+      "guards": 4,
+      "scalar_residual": -2.220446049250313e-15,
+      "eigen_residual": 1.3090313829964282e-15
+    },
+    {
+      "seed": 68,
+      "theta": 29.217106583901952,
+      "relative_difference": 3.647911200855848e-16,
+      "calls": 23,
+      "guards": 4,
+      "scalar_residual": -2.842170943040401e-14,
+      "eigen_residual": 1.9566245066951145e-13
+    },
+    {
+      "seed": 69,
+      "theta": 0.9235391405059231,
+      "relative_difference": 1.3223536215461982e-15,
+      "calls": 17,
+      "guards": 2,
+      "scalar_residual": 7.806255641895632e-17,
+      "eigen_residual": 1.098390161051185e-15
+    },
+    {
+      "seed": 70,
+      "theta": 3.419064174333332,
+      "relative_difference": 2.59772374665447e-16,
+      "calls": 17,
+      "guards": 2,
+      "scalar_residual": 1.6792123247455493e-15,
+      "eigen_residual": 8.627890635177064e-15
+    },
+    {
+      "seed": 71,
+      "theta": 2.1610982086979622e-05,
+      "relative_difference": 1.7129590769115824e-12,
+      "calls": 8,
+      "guards": 0,
+      "scalar_residual": 0.0,
+      "eigen_residual": 1.356251508866506e-16
+    },
+    {
+      "seed": 72,
+      "theta": 3.2188198785792905,
+      "relative_difference": 1.3796646802307956e-16,
+      "calls": 13,
+      "guards": 2,
+      "scalar_residual": -1.9984014443252818e-15,
+      "eigen_residual": 5.683780423265067e-15
+    },
+    {
+      "seed": 73,
+      "theta": 3.6601992296795474,
+      "relative_difference": 1.2132924520858471e-16,
+      "calls": 16,
+      "guards": 2,
+      "scalar_residual": 7.993605777301127e-15,
+      "eigen_residual": 1.3132352615588378e-14
+    },
+    {
+      "seed": 74,
+      "theta": 0.24826285578735816,
+      "relative_difference": 5.589957371513134e-16,
+      "calls": 14,
+      "guards": 0,
+      "scalar_residual": -6.938893903907228e-17,
+      "eigen_residual": 3.639760199295346e-16
+    },
+    {
+      "seed": 75,
+      "theta": 2.6707957997642584,
+      "relative_difference": 9.976559268722685e-16,
+      "calls": 16,
+      "guards": 3,
+      "scalar_residual": -4.608943435235879e-16,
+      "eigen_residual": 2.126690233125761e-15
+    },
+    {
+      "seed": 76,
+      "theta": 0.8212182497448302,
+      "relative_difference": 1.351922007298457e-16,
+      "calls": 15,
+      "guards": 2,
+      "scalar_residual": 4.440892098500626e-16,
+      "eigen_residual": 1.4566434887308862e-15
+    },
+    {
+      "seed": 77,
+      "theta": 3.3902001262504866,
+      "relative_difference": 5.239681355816817e-16,
+      "calls": 14,
+      "guards": 2,
+      "scalar_residual": -8.881784197001252e-15,
+      "eigen_residual": 1.7044373315016186e-14
+    },
+    {
+      "seed": 78,
+      "theta": 29.016074670441657,
+      "relative_difference": 2.4487900028873377e-16,
+      "calls": 20,
+      "guards": 5,
+      "scalar_residual": -3.019806626980426e-13,
+      "eigen_residual": 1.8352645306351323e-13
+    },
+    {
+      "seed": 79,
+      "theta": 1.6456741746517798,
+      "relative_difference": 1.3492622558290758e-16,
+      "calls": 20,
+      "guards": 4,
+      "scalar_residual": -6.800116025829084e-16,
+      "eigen_residual": 4.172058661057459e-14
+    },
+    {
+      "seed": 80,
+      "theta": 0.4756162004147976,
+      "relative_difference": 5.835708622082795e-16,
+      "calls": 13,
+      "guards": 0,
+      "scalar_residual": 0.0,
+      "eigen_residual": 9.125347130229487e-16
+    },
+    {
+      "seed": 81,
+      "theta": 2.4532998770897745,
+      "relative_difference": 0.0,
+      "calls": 20,
+      "guards": 4,
+      "scalar_residual": 3.037443208194976e-16,
+      "eigen_residual": 1.5506240571569059e-15
+    },
+    {
+      "seed": 82,
+      "theta": 1.7866995451329062e-06,
+      "relative_difference": 6.412666117604332e-10,
+      "calls": 9,
+      "guards": 0,
+      "scalar_residual": 2.117582368135751e-22,
+      "eigen_residual": 5.361240318578721e-16
+    },
+    {
+      "seed": 83,
+      "theta": 2.3296649640157296,
+      "relative_difference": 5.718709128258983e-16,
+      "calls": 18,
+      "guards": 4,
+      "scalar_residual": -3.552713678800501e-15,
+      "eigen_residual": 2.7013818755050207e-15
+    },
+    {
+      "seed": 84,
+      "theta": 12.968615263729825,
+      "relative_difference": 0.0,
+      "calls": 21,
+      "guards": 3,
+      "scalar_residual": -1.1504686092678185e-14,
+      "eigen_residual": 1.8615061040697978e-14
+    },
+    {
+      "seed": 85,
+      "theta": 0.0009023595073073054,
+      "relative_difference": 2.6433419941302735e-15,
+      "calls": 9,
+      "guards": 0,
+      "scalar_residual": 0.0,
+      "eigen_residual": 2.0222881927642123e-15
+    },
+    {
+      "seed": 86,
+      "theta": 10.718152930655744,
+      "relative_difference": 1.6573348513432423e-15,
+      "calls": 23,
+      "guards": 3,
+      "scalar_residual": 6.164773552752578e-16,
+      "eigen_residual": 3.700558961709022e-15
+    },
+    {
+      "seed": 87,
+      "theta": 2.153987377732548,
+      "relative_difference": 0.0,
+      "calls": 21,
+      "guards": 6,
+      "scalar_residual": 5.595350571763191e-15,
+      "eigen_residual": 7.67678270366794e-15
+    },
+    {
+      "seed": 88,
+      "theta": 0.002146131545092767,
+      "relative_difference": 6.870571181677215e-15,
+      "calls": 9,
+      "guards": 0,
+      "scalar_residual": 0.0,
+      "eigen_residual": 6.81513668527551e-17
+    },
+    {
+      "seed": 89,
+      "theta": 0.9032724340679017,
+      "relative_difference": 0.0,
+      "calls": 15,
+      "guards": 3,
+      "scalar_residual": 3.4867941867133823e-16,
+      "eigen_residual": 4.060663129407707e-16
+    },
+    {
+      "seed": 90,
+      "theta": 0.4854148472169175,
+      "relative_difference": 1.1435816508194183e-16,
+      "calls": 19,
+      "guards": 4,
+      "scalar_residual": -1.822560792607078e-16,
+      "eigen_residual": 1.4868423248969254e-15
+    },
+    {
+      "seed": 91,
+      "theta": 0.0020909118406739558,
+      "relative_difference": 3.899351554898567e-13,
+      "calls": 10,
+      "guards": 0,
+      "scalar_residual": 0.0,
+      "eigen_residual": 1.0310087164625384e-16
+    },
+    {
+      "seed": 92,
+      "theta": 6.72894139587366,
+      "relative_difference": 1.0559502512472793e-15,
+      "calls": 16,
+      "guards": 3,
+      "scalar_residual": 2.373047505027648e-15,
+      "eigen_residual": 2.9939067105556227e-15
+    },
+    {
+      "seed": 93,
+      "theta": 0.7024879247055018,
+      "relative_difference": 1.580415812970146e-16,
+      "calls": 29,
+      "guards": 9,
+      "scalar_residual": -3.966878908689964e-15,
+      "eigen_residual": 5.367459118684112e-15
+    },
+    {
+      "seed": 94,
+      "theta": 0.41884741808318415,
+      "relative_difference": 1.3253311070962162e-16,
+      "calls": 16,
+      "guards": 4,
+      "scalar_residual": -4.440892098500626e-16,
+      "eigen_residual": 3.6131798837215706e-16
+    },
+    {
+      "seed": 95,
+      "theta": 4.998421617460614,
+      "relative_difference": 0.0,
+      "calls": 19,
+      "guards": 3,
+      "scalar_residual": 4.417148070923194e-15,
+      "eigen_residual": 5.551521079167605e-15
+    },
+    {
+      "seed": 96,
+      "theta": 1.3436784046559596,
+      "relative_difference": 0.0,
+      "calls": 23,
+      "guards": 5,
+      "scalar_residual": -8.308024407321923e-15,
+      "eigen_residual": 8.439287363834898e-15
+    },
+    {
+      "seed": 97,
+      "theta": 5.504105247793082,
+      "relative_difference": 1.6136654001233863e-16,
+      "calls": 17,
+      "guards": 4,
+      "scalar_residual": -3.052652531795874e-15,
+      "eigen_residual": 4.130431114500105e-15
+    },
+    {
+      "seed": 98,
+      "theta": 0.6943323006758624,
+      "relative_difference": 1.5989793698845156e-16,
+      "calls": 16,
+      "guards": 3,
+      "scalar_residual": -2.0816681711721685e-17,
+      "eigen_residual": 8.511695649963177e-16
+    },
+    {
+      "seed": 99,
+      "theta": 16.00083229507562,
+      "relative_difference": 1.554231385779674e-15,
+      "calls": 24,
+      "guards": 4,
+      "scalar_residual": -1.3284946059899383e-14,
+      "eigen_residual": 2.9388387667103924e-14
+    },
+    {
+      "seed": 100,
+      "theta": 1.3266871181494084,
+      "relative_difference": 0.0,
+      "calls": 18,
+      "guards": 4,
+      "scalar_residual": -5.551115123125783e-17,
+      "eigen_residual": 9.913856988191191e-16
+    },
+    {
+      "seed": 101,
+      "theta": 0.6460314724771514,
+      "relative_difference": 3.4370555365301426e-16,
+      "calls": 13,
+      "guards": 2,
+      "scalar_residual": 5.898059818321144e-17,
+      "eigen_residual": 1.7601018812885116e-16
+    },
+    {
+      "seed": 102,
+      "theta": 12.66779052205522,
+      "relative_difference": 1.402262562131517e-16,
+      "calls": 18,
+      "guards": 3,
+      "scalar_residual": -1.0658141036401503e-14,
+      "eigen_residual": 8.040963301536087e-15
+    },
+    {
+      "seed": 103,
+      "theta": 7.388551627664585,
+      "relative_difference": 1.2021008506925271e-16,
+      "calls": 17,
+      "guards": 3,
+      "scalar_residual": -1.7763568394002505e-15,
+      "eigen_residual": 1.5517706330450235e-14
+    },
+    {
+      "seed": 104,
+      "theta": 0.6247694425517298,
+      "relative_difference": 3.554024729796965e-16,
+      "calls": 14,
+      "guards": 2,
+      "scalar_residual": -4.440892098500626e-16,
+      "eigen_residual": 2.0329483525817204e-15
+    },
+    {
+      "seed": 105,
+      "theta": 4.044206284877718,
+      "relative_difference": 0.0,
+      "calls": 19,
+      "guards": 5,
+      "scalar_residual": -4.0190073491430667e-14,
+      "eigen_residual": 3.6175636259912736e-14
+    },
+    {
+      "seed": 106,
+      "theta": 0.876779752969287,
+      "relative_difference": 2.5325015110472027e-16,
+      "calls": 19,
+      "guards": 3,
+      "scalar_residual": -3.066991105526995e-15,
+      "eigen_residual": 4.61989041375237e-15
+    },
+    {
+      "seed": 107,
+      "theta": 1.0548417276701698,
+      "relative_difference": 0.0,
+      "calls": 21,
+      "guards": 4,
+      "scalar_residual": 3.0288132130118755e-15,
+      "eigen_residual": 2.747409945332188e-14
+    },
+    {
+      "seed": 108,
+      "theta": 0.9301529543730106,
+      "relative_difference": 7.161551351778645e-16,
+      "calls": 18,
+      "guards": 3,
+      "scalar_residual": 2.383889526752503e-16,
+      "eigen_residual": 1.6468107741574633e-15
+    },
+    {
+      "seed": 109,
+      "theta": 1.0611401477227966,
+      "relative_difference": 2.0925096972491133e-15,
+      "calls": 18,
+      "guards": 5,
+      "scalar_residual": -4.6629367034256575e-15,
+      "eigen_residual": 1.9243856399133277e-14
+    },
+    {
+      "seed": 110,
+      "theta": 4.8328353866917375,
+      "relative_difference": 3.67559971997357e-16,
+      "calls": 19,
+      "guards": 2,
+      "scalar_residual": 3.319081663157031e-16,
+      "eigen_residual": 2.886953793837756e-15
+    },
+    {
+      "seed": 111,
+      "theta": 0.19935571713182781,
+      "relative_difference": 2.645301295012405e-15,
+      "calls": 14,
+      "guards": 0,
+      "scalar_residual": 8.565197162635485e-18,
+      "eigen_residual": 1.0448165697767456e-16
+    },
+    {
+      "seed": 112,
+      "theta": 0.9302251055435512,
+      "relative_difference": 2.3869986264806923e-16,
+      "calls": 15,
+      "guards": 2,
+      "scalar_residual": 4.337672663548217e-16,
+      "eigen_residual": 1.3803567849499783e-15
+    },
+    {
+      "seed": 113,
+      "theta": 95.13527898464108,
+      "relative_difference": 3.5850056551566814e-15,
+      "calls": 23,
+      "guards": 2,
+      "scalar_residual": -2.042810365310288e-14,
+      "eigen_residual": 2.4441698310815796e-14
+    },
+    {
+      "seed": 114,
+      "theta": 1.1250064556129844,
+      "relative_difference": 1.973718495722276e-15,
+      "calls": 15,
+      "guards": 0,
+      "scalar_residual": -4.360587022353814e-16,
+      "eigen_residual": 7.112917297303063e-16
+    },
+    {
+      "seed": 115,
+      "theta": 0.6534367899879122,
+      "relative_difference": 3.3981038155066045e-16,
+      "calls": 18,
+      "guards": 3,
+      "scalar_residual": -5.551115123125783e-17,
+      "eigen_residual": 6.477322995036597e-16
+    },
+    {
+      "seed": 116,
+      "theta": 3.2207125063455173,
+      "relative_difference": 4.136561791607683e-16,
+      "calls": 18,
+      "guards": 3,
+      "scalar_residual": 3.666338066476982e-15,
+      "eigen_residual": 7.874784885128173e-16
+    },
+    {
+      "seed": 117,
+      "theta": 7.918035003623132,
+      "relative_difference": 1.121715702562205e-16,
+      "calls": 22,
+      "guards": 3,
+      "scalar_residual": 1.6644671751997464e-15,
+      "eigen_residual": 9.380191832306404e-15
+    },
+    {
+      "seed": 118,
+      "theta": 3.766822828343646,
+      "relative_difference": 1.1789490243833377e-16,
+      "calls": 17,
+      "guards": 3,
+      "scalar_residual": 1.0658141036401503e-14,
+      "eigen_residual": 5.2590888747843864e-15
+    },
+    {
+      "seed": 119,
+      "theta": 0.6280415281350142,
+      "relative_difference": 1.7677541609740252e-16,
+      "calls": 19,
+      "guards": 3,
+      "scalar_residual": -9.906897351086297e-18,
+      "eigen_residual": 5.12364189875767e-16
+    },
+    {
+      "seed": 120,
+      "theta": 4.694389210798124,
+      "relative_difference": 0.0,
+      "calls": 17,
+      "guards": 0,
+      "scalar_residual": 1.942890293094024e-16,
+      "eigen_residual": 1.656756186378891e-15
+    },
+    {
+      "seed": 121,
+      "theta": 18.128049278061937,
+      "relative_difference": 3.9195763695323744e-16,
+      "calls": 23,
+      "guards": 6,
+      "scalar_residual": 2.0653400864545368e-14,
+      "eigen_residual": 2.042171146187791e-13
+    },
+    {
+      "seed": 122,
+      "theta": 14.920004155842115,
+      "relative_difference": 1.1905873623397724e-16,
+      "calls": 19,
+      "guards": 1,
+      "scalar_residual": -3.0243819601483146e-16,
+      "eigen_residual": 1.0203084063270142e-15
+    },
+    {
+      "seed": 123,
+      "theta": 0.009092924205229148,
+      "relative_difference": 2.6327266595616896e-14,
+      "calls": 10,
+      "guards": 0,
+      "scalar_residual": 0.0,
+      "eigen_residual": 7.61824390648264e-16
+    },
+    {
+      "seed": 124,
+      "theta": 0.06976508381921959,
+      "relative_difference": 1.989216818512764e-15,
+      "calls": 14,
+      "guards": 0,
+      "scalar_residual": 3.0357660829594124e-18,
+      "eigen_residual": 6.325222499294565e-16
+    },
+    {
+      "seed": 125,
+      "theta": 9.64049247041166,
+      "relative_difference": 5.527799056486572e-16,
+      "calls": 26,
+      "guards": 5,
+      "scalar_residual": -2.2065682614424986e-15,
+      "eigen_residual": 7.654295062616324e-15
+    },
+    {
+      "seed": 126,
+      "theta": 1.6798917960954614,
+      "relative_difference": 1.3217792088819357e-16,
+      "calls": 14,
+      "guards": 2,
+      "scalar_residual": 8.881784197001252e-16,
+      "eigen_residual": 1.5528317863844701e-15
+    },
+    {
+      "seed": 127,
+      "theta": 0.721647678177616,
+      "relative_difference": 3.0769115129111594e-16,
+      "calls": 13,
+      "guards": 2,
+      "scalar_residual": 4.440892098500626e-16,
+      "eigen_residual": 1.6374959305548732e-15
+    },
+    {
+      "seed": 128,
+      "theta": 4.894346590921223,
+      "relative_difference": 1.8147027457100264e-16,
+      "calls": 19,
+      "guards": 3,
+      "scalar_residual": 5.657942918433495e-16,
+      "eigen_residual": 5.954491819391495e-16
+    },
+    {
+      "seed": 129,
+      "theta": 0.30569553805608507,
+      "relative_difference": 1.8158966789064924e-16,
+      "calls": 16,
+      "guards": 3,
+      "scalar_residual": -9.367506770274758e-17,
+      "eigen_residual": 3.998014525421406e-16
+    },
+    {
+      "seed": 130,
+      "theta": 0.0011802988363123809,
+      "relative_difference": 2.079855103988992e-12,
+      "calls": 15,
+      "guards": 0,
+      "scalar_residual": 2.371692252312041e-20,
+      "eigen_residual": 1.2358748089524882e-16
+    },
+    {
+      "seed": 131,
+      "theta": 0.005518194593879499,
+      "relative_difference": 7.560461829945771e-14,
+      "calls": 10,
+      "guards": 0,
+      "scalar_residual": 3.469446951953614e-18,
+      "eigen_residual": 1.6034025976248024e-15
+    },
+    {
+      "seed": 132,
+      "theta": 4.352145272309759,
+      "relative_difference": 2.0407830256749527e-16,
+      "calls": 13,
+      "guards": 0,
+      "scalar_residual": -4.440892098500626e-16,
+      "eigen_residual": 5.899722667231339e-16
+    },
+    {
+      "seed": 133,
+      "theta": 1.0301420807925483,
+      "relative_difference": 0.0,
+      "calls": 19,
+      "guards": 5,
+      "scalar_residual": 2.4868995751603507e-14,
+      "eigen_residual": 2.5854924791686925e-14
+    },
+    {
+      "seed": 134,
+      "theta": 2.9525710406387216,
+      "relative_difference": 3.00815258117545e-16,
+      "calls": 16,
+      "guards": 3,
+      "scalar_residual": -4.440892098500626e-16,
+      "eigen_residual": 1.832656683008831e-15
+    },
+    {
+      "seed": 135,
+      "theta": 0.2887335983319463,
+      "relative_difference": 1.1535439911105598e-15,
+      "calls": 14,
+      "guards": 0,
+      "scalar_residual": -6.938893903907228e-17,
+      "eigen_residual": 2.3366325090803095e-15
+    },
+    {
+      "seed": 136,
+      "theta": 14.41170429768168,
+      "relative_difference": 1.232579299927769e-16,
+      "calls": 15,
+      "guards": 0,
+      "scalar_residual": -4.440892098500626e-15,
+      "eigen_residual": 6.1134975024986366e-15
+    },
+    {
+      "seed": 137,
+      "theta": 0.19001776651787813,
+      "relative_difference": 1.0224782285877579e-15,
+      "calls": 15,
+      "guards": 0,
+      "scalar_residual": 6.158268339717665e-17,
+      "eigen_residual": 3.5528136159807657e-16
+    },
+    {
+      "seed": 138,
+      "theta": 4.74848466985452,
+      "relative_difference": 1.870446008468079e-16,
+      "calls": 21,
+      "guards": 5,
+      "scalar_residual": 1.0480505352461478e-13,
+      "eigen_residual": 1.162794792418577e-13
+    },
+    {
+      "seed": 139,
+      "theta": 81.66331836594432,
+      "relative_difference": 0.0,
+      "calls": 27,
+      "guards": 6,
+      "scalar_residual": -2.859934511434403e-13,
+      "eigen_residual": 3.0376347057476103e-13
+    },
+    {
+      "seed": 140,
+      "theta": 1.7159092154709026,
+      "relative_difference": 1.2940346897320837e-16,
+      "calls": 17,
+      "guards": 2,
+      "scalar_residual": -5.551115123125783e-17,
+      "eigen_residual": 4.301265740630769e-15
+    },
+    {
+      "seed": 141,
+      "theta": 0.495868047391025,
+      "relative_difference": 2.238948507504199e-16,
+      "calls": 18,
+      "guards": 4,
+      "scalar_residual": -5.629177679544739e-16,
+      "eigen_residual": 1.7779694829248273e-15
+    },
+    {
+      "seed": 142,
+      "theta": 4.220187248228453e-06,
+      "relative_difference": 3.50985245184136e-10,
+      "calls": 9,
+      "guards": 0,
+      "scalar_residual": 4.235164736271502e-22,
+      "eigen_residual": 5.513151091280905e-16
+    },
+    {
+      "seed": 143,
+      "theta": 0.851337601419954,
+      "relative_difference": 1.3040925512668593e-16,
+      "calls": 15,
+      "guards": 0,
+      "scalar_residual": -3.673819061467132e-16,
+      "eigen_residual": 1.395643224450911e-15
+    },
+    {
+      "seed": 144,
+      "theta": 0.0009324951095537811,
+      "relative_difference": 1.8713020697029463e-11,
+      "calls": 10,
+      "guards": 0,
+      "scalar_residual": 0.0,
+      "eigen_residual": 1.4445777944806845e-15
+    },
+    {
+      "seed": 145,
+      "theta": 0.11292714777786012,
+      "relative_difference": 5.1614434562251285e-15,
+      "calls": 16,
+      "guards": 0,
+      "scalar_residual": 3.646476837929763e-19,
+      "eigen_residual": 1.0489349271809854e-15
+    },
+    {
+      "seed": 146,
+      "theta": 0.44085939611041336,
+      "relative_difference": 7.554946323614945e-16,
+      "calls": 11,
+      "guards": 0,
+      "scalar_residual": 4.440892098500626e-16,
+      "eigen_residual": 1.6889591364099732e-15
+    },
+    {
+      "seed": 147,
+      "theta": 4.0142761017950574,
+      "relative_difference": 0.0,
+      "calls": 14,
+      "guards": 0,
+      "scalar_residual": -3.0531133177191805e-15,
+      "eigen_residual": 3.976817719045322e-15
+    },
+    {
+      "seed": 148,
+      "theta": 2.311777126013945e-06,
+      "relative_difference": 1.6551087896419247e-10,
+      "calls": 8,
+      "guards": 0,
+      "scalar_residual": 0.0,
+      "eigen_residual": 8.065342540668567e-17
+    },
+    {
+      "seed": 149,
+      "theta": 2.679674362709715,
+      "relative_difference": 9.943503942792407e-16,
+      "calls": 22,
+      "guards": 6,
+      "scalar_residual": -1.2434497875801753e-14,
+      "eigen_residual": 9.666679365321274e-15
+    },
+    {
+      "seed": 150,
+      "theta": 13.00643685068492,
+      "relative_difference": 6.82876048141773e-16,
+      "calls": 22,
+      "guards": 4,
+      "scalar_residual": 4.973799150320701e-14,
+      "eigen_residual": 1.0057420063093157e-13
+    },
+    {
+      "seed": 151,
+      "theta": 1.6043343561551344,
+      "relative_difference": 2.9064619139620164e-15,
+      "calls": 17,
+      "guards": 0,
+      "scalar_residual": 1.2750217548429532e-16,
+      "eigen_residual": 7.836655593981886e-16
+    },
+    {
+      "seed": 152,
+      "theta": 4.978680531919197,
+      "relative_difference": 0.0,
+      "calls": 22,
+      "guards": 5,
+      "scalar_residual": 1.0132462224940117e-15,
+      "eigen_residual": 1.9831417339480025e-15
+    },
+    {
+      "seed": 153,
+      "theta": 3.1487503420312324,
+      "relative_difference": 0.0,
+      "calls": 27,
+      "guards": 4,
+      "scalar_residual": 2.671675916252319e-14,
+      "eigen_residual": 2.853298588296316e-14
+    },
+    {
+      "seed": 154,
+      "theta": 6.170013244336496,
+      "relative_difference": 1.4395081250682745e-16,
+      "calls": 17,
+      "guards": 3,
+      "scalar_residual": -2.9629076969683865e-15,
+      "eigen_residual": 8.345972542185047e-15
+    },
+    {
+      "seed": 155,
+      "theta": 0.03243878743748413,
+      "relative_difference": 0.0,
+      "calls": 16,
+      "guards": 2,
+      "scalar_residual": 2.5144173039243906e-18,
+      "eigen_residual": 1.6041276223523297e-17
+    },
+    {
+      "seed": 156,
+      "theta": 0.17258132564716872,
+      "relative_difference": 2.251564919678669e-15,
+      "calls": 14,
+      "guards": 0,
+      "scalar_residual": 2.7755575615628914e-17,
+      "eigen_residual": 2.422236673956106e-15
+    },
+    {
+      "seed": 157,
+      "theta": 6.602209292957385,
+      "relative_difference": 1.3452745593017634e-16,
+      "calls": 19,
+      "guards": 4,
+      "scalar_residual": -4.884981308350689e-15,
+      "eigen_residual": 2.1795577177790016e-14
+    },
+    {
+      "seed": 158,
+      "theta": 0.00010920642568236003,
+      "relative_difference": 1.0189858314955292e-12,
+      "calls": 10,
+      "guards": 0,
+      "scalar_residual": 1.6940658945086007e-21,
+      "eigen_residual": 1.8418013079824534e-16
+    },
+    {
+      "seed": 159,
+      "theta": 0.8032881592370393,
+      "relative_difference": 5.528392330242456e-16,
+      "calls": 14,
+      "guards": 0,
+      "scalar_residual": -4.40619762898109e-16,
+      "eigen_residual": 1.5846124546277467e-15
+    },
+    {
+      "seed": 160,
+      "theta": 2.0148911578839797,
+      "relative_difference": 0.0,
+      "calls": 18,
+      "guards": 4,
+      "scalar_residual": -1.7763568394002505e-15,
+      "eigen_residual": 1.4298573769511591e-15
+    },
+    {
+      "seed": 161,
+      "theta": 12.6671812518344,
+      "relative_difference": 1.4023300086141948e-16,
+      "calls": 21,
+      "guards": 6,
+      "scalar_residual": -6.118369699770199e-14,
+      "eigen_residual": 6.377787524557707e-14
+    },
+    {
+      "seed": 162,
+      "theta": 40.756535846276826,
+      "relative_difference": 1.220368475152206e-15,
+      "calls": 21,
+      "guards": 3,
+      "scalar_residual": -1.3075749250718305e-15,
+      "eigen_residual": 1.6737260989514765e-14
+    },
+    {
+      "seed": 163,
+      "theta": 1.7463320963921904,
+      "relative_difference": 1.271491289564918e-16,
+      "calls": 23,
+      "guards": 5,
+      "scalar_residual": -2.0816681711721685e-16,
+      "eigen_residual": 1.6816538745641787e-15
+    },
+    {
+      "seed": 164,
+      "theta": 0.008608892930844337,
+      "relative_difference": 1.20902198917694e-14,
+      "calls": 11,
+      "guards": 0,
+      "scalar_residual": 8.673617379884035e-19,
+      "eigen_residual": 1.305300367919564e-15
+    },
+    {
+      "seed": 165,
+      "theta": 0.6037127351819936,
+      "relative_difference": 0.0,
+      "calls": 13,
+      "guards": 0,
+      "scalar_residual": 0.0,
+      "eigen_residual": 5.12043595948046e-16
+    },
+    {
+      "seed": 166,
+      "theta": 1.427366246551847,
+      "relative_difference": 3.1112492040698667e-16,
+      "calls": 15,
+      "guards": 2,
+      "scalar_residual": -1.249000902703301e-16,
+      "eigen_residual": 2.5545228140219077e-16
+    },
+    {
+      "seed": 167,
+      "theta": 17.850759110081622,
+      "relative_difference": 1.990231147533678e-16,
+      "calls": 25,
+      "guards": 4,
+      "scalar_residual": -2.1649348980190553e-15,
+      "eigen_residual": 1.5370065937729815e-14
+    },
+    {
+      "seed": 168,
+      "theta": 38.112106981615554,
+      "relative_difference": 0.0,
+      "calls": 25,
+      "guards": 5,
+      "scalar_residual": -1.5010215292932116e-13,
+      "eigen_residual": 1.6460289646933214e-13
+    },
+    {
+      "seed": 169,
+      "theta": 21.334476762250823,
+      "relative_difference": 0.0,
+      "calls": 21,
+      "guards": 3,
+      "scalar_residual": 1.472346550235315e-16,
+      "eigen_residual": 1.1246876242133504e-15
+    },
+    {
+      "seed": 170,
+      "theta": 34.176408688142324,
+      "relative_difference": 4.158088945177123e-16,
+      "calls": 22,
+      "guards": 3,
+      "scalar_residual": -1.940721888749053e-17,
+      "eigen_residual": 4.257315955365124e-14
+    },
+    {
+      "seed": 171,
+      "theta": 1.929263732884112,
+      "relative_difference": 9.207433950695387e-16,
+      "calls": 15,
+      "guards": 0,
+      "scalar_residual": 3.469446951953614e-17,
+      "eigen_residual": 1.7393442981022421e-16
+    },
+    {
+      "seed": 172,
+      "theta": 0.0008365353141592289,
+      "relative_difference": 2.492328467669799e-13,
+      "calls": 9,
+      "guards": 0,
+      "scalar_residual": 8.673617379884035e-19,
+      "eigen_residual": 1.029925644647158e-15
+    },
+    {
+      "seed": 173,
+      "theta": 2.0554883068063488,
+      "relative_difference": 2.160504676088635e-16,
+      "calls": 19,
+      "guards": 5,
+      "scalar_residual": 4.263256414560601e-14,
+      "eigen_residual": 4.45009349484114e-14
+    },
+    {
+      "seed": 174,
+      "theta": 1.6702536278122309,
+      "relative_difference": 1.329406511847392e-15,
+      "calls": 15,
+      "guards": 3,
+      "scalar_residual": -1.3322676295501878e-15,
+      "eigen_residual": 2.3718152743874093e-15
+    },
+    {
+      "seed": 175,
+      "theta": 61.837750014143836,
+      "relative_difference": 1.4937567364221e-15,
+      "calls": 27,
+      "guards": 7,
+      "scalar_residual": -3.0020430585864233e-13,
+      "eigen_residual": 1.982000687601634e-13
+    },
+    {
+      "seed": 176,
+      "theta": 3.5499911367315278,
+      "relative_difference": 0.0,
+      "calls": 20,
+      "guards": 5,
+      "scalar_residual": -3.816391647148976e-15,
+      "eigen_residual": 1.0599324163495457e-14
+    },
+    {
+      "seed": 177,
+      "theta": 4.512461438633233,
+      "relative_difference": 1.968279245770448e-16,
+      "calls": 19,
+      "guards": 4,
+      "scalar_residual": -1.1368683772161603e-13,
+      "eigen_residual": 1.093834814791524e-13
+    },
+    {
+      "seed": 178,
+      "theta": 10.857397735014853,
+      "relative_difference": 8.180398668050724e-16,
+      "calls": 17,
+      "guards": 0,
+      "scalar_residual": 9.645062526431047e-16,
+      "eigen_residual": 5.495690769122139e-16
+    },
+    {
+      "seed": 179,
+      "theta": 5.827050054670005,
+      "relative_difference": 6.096933517763816e-16,
+      "calls": 14,
+      "guards": 2,
+      "scalar_residual": -1.4210854715202004e-14,
+      "eigen_residual": 4.4318513366750185e-14
+    },
+    {
+      "seed": 180,
+      "theta": 0.29265696985612283,
+      "relative_difference": 3.7935984411065596e-16,
+      "calls": 15,
+      "guards": 2,
+      "scalar_residual": 4.4994390158148434e-18,
+      "eigen_residual": 4.750741896499431e-16
+    },
+    {
+      "seed": 181,
+      "theta": 16.335867230484904,
+      "relative_difference": 2.1747934337827285e-16,
+      "calls": 19,
+      "guards": 3,
+      "scalar_residual": 5.488942633746774e-13,
+      "eigen_residual": 5.730209170384702e-13
+    },
+    {
+      "seed": 182,
+      "theta": 92.10243504525364,
+      "relative_difference": 3.08588034794511e-15,
+      "calls": 27,
+      "guards": 2,
+      "scalar_residual": -1.8159085346525217e-14,
+      "eigen_residual": 3.746549986049664e-14
+    },
+    {
+      "seed": 183,
+      "theta": 7.81739252962819,
+      "relative_difference": 1.1361568660316058e-16,
+      "calls": 22,
+      "guards": 5,
+      "scalar_residual": -3.5526147453522616e-14,
+      "eigen_residual": 7.097531545842818e-14
+    },
+    {
+      "seed": 184,
+      "theta": 0.25528361747026135,
+      "relative_difference": 6.523468107512747e-16,
+      "calls": 15,
+      "guards": 2,
+      "scalar_residual": -2.2876665839444144e-17,
+      "eigen_residual": 3.323617952263831e-16
+    },
+    {
+      "seed": 185,
+      "theta": 0.7324026542909307,
+      "relative_difference": 3.031728566576564e-16,
+      "calls": 28,
+      "guards": 8,
+      "scalar_residual": 1.2980935770734447e-14,
+      "eigen_residual": 4.0169391754348193e-14
+    },
+    {
+      "seed": 186,
+      "theta": 5.998428169933859,
+      "relative_difference": 1.480685263769556e-16,
+      "calls": 20,
+      "guards": 4,
+      "scalar_residual": -2.1515233171454096e-14,
+      "eigen_residual": 2.238848958983905e-14
+    },
+    {
+      "seed": 187,
+      "theta": 1.3516506693015744,
+      "relative_difference": 0.0,
+      "calls": 13,
+      "guards": 3,
+      "scalar_residual": -4.440892098500626e-16,
+      "eigen_residual": 1.975579124637108e-15
+    },
+    {
+      "seed": 188,
+      "theta": 3.598606634863251e-06,
+      "relative_difference": 3.526374829118227e-11,
+      "calls": 9,
+      "guards": 0,
+      "scalar_residual": 4.235164736271502e-22,
+      "eigen_residual": 1.5331329371799243e-16
+    },
+    {
+      "seed": 189,
+      "theta": 1.3551296722959418,
+      "relative_difference": 0.0,
+      "calls": 15,
+      "guards": 2,
+      "scalar_residual": 1.3322676295501878e-15,
+      "eigen_residual": 3.518872701517297e-15
+    },
+    {
+      "seed": 190,
+      "theta": 0.8663216283561257,
+      "relative_difference": 1.922305160610807e-15,
+      "calls": 18,
+      "guards": 3,
+      "scalar_residual": 2.7755575615628914e-17,
+      "eigen_residual": 1.936649776847791e-17
+    },
+    {
+      "seed": 191,
+      "theta": 118.803902256861,
+      "relative_difference": 0.0,
+      "calls": 26,
+      "guards": 4,
+      "scalar_residual": 2.0664372990530921e-13,
+      "eigen_residual": 2.2695011669121756e-13
+    },
+    {
+      "seed": 192,
+      "theta": 2.6923380793966816,
+      "relative_difference": 4.948366773643571e-16,
+      "calls": 19,
+      "guards": 2,
+      "scalar_residual": 5.380624331502437e-16,
+      "eigen_residual": 1.5336921425783677e-15
+    },
+    {
+      "seed": 193,
+      "theta": 0.3876138317281671,
+      "relative_difference": 2.8642502763001356e-16,
+      "calls": 17,
+      "guards": 3,
+      "scalar_residual": 3.677613769070831e-16,
+      "eigen_residual": 8.605877116055001e-16
+    },
+    {
+      "seed": 194,
+      "theta": 2.0707411648150083,
+      "relative_difference": 6.433771888961344e-16,
+      "calls": 20,
+      "guards": 4,
+      "scalar_residual": 8.579942312181288e-15,
+      "eigen_residual": 8.945828679583468e-15
+    },
+    {
+      "seed": 195,
+      "theta": 1.1489590842295275e-05,
+      "relative_difference": 3.68837376085162e-11,
+      "calls": 9,
+      "guards": 0,
+      "scalar_residual": 1.6940658945086007e-21,
+      "eigen_residual": 5.152090320771605e-16
+    },
+    {
+      "seed": 196,
+      "theta": 5.523042443211704,
+      "relative_difference": 0.0,
+      "calls": 16,
+      "guards": 2,
+      "scalar_residual": 1.1188966420050406e-16,
+      "eigen_residual": 1.849235321756535e-15
+    },
+    {
+      "seed": 197,
+      "theta": 4.866759084265903,
+      "relative_difference": 1.824989493668551e-16,
+      "calls": 29,
+      "guards": 3,
+      "scalar_residual": -7.703039595075012e-14,
+      "eigen_residual": 7.993963106783406e-14
+    },
+    {
+      "seed": 198,
+      "theta": 5.284117088705532,
+      "relative_difference": 0.0,
+      "calls": 21,
+      "guards": 4,
+      "scalar_residual": -1.4210854715202004e-14,
+      "eigen_residual": 2.322601809040569e-14
+    },
+    {
+      "seed": 199,
+      "theta": 3.4909192986579503,
+      "relative_difference": 0.0,
+      "calls": 18,
+      "guards": 3,
+      "scalar_residual": 1.5543122344752192e-15,
+      "eigen_residual": 2.1612022320935036e-15
+    },
+    {
+      "seed": 200,
+      "theta": 2.7484595797567675,
+      "relative_difference": 0.0,
+      "calls": 14,
+      "guards": 2,
+      "scalar_residual": 5.828670879282072e-16,
+      "eigen_residual": 1.7307225290192163e-15
+    },
+    {
+      "seed": 201,
+      "theta": 5.771222185872812,
+      "relative_difference": 6.155912152363621e-16,
+      "calls": 16,
+      "guards": 2,
+      "scalar_residual": -2.220446049250313e-15,
+      "eigen_residual": 4.0878836574610005e-15
+    },
+    {
+      "seed": 202,
+      "theta": 0.18419344970177717,
+      "relative_difference": 4.520612811242837e-16,
+      "calls": 17,
+      "guards": 3,
+      "scalar_residual": 3.303564019563332e-16,
+      "eigen_residual": 2.8401005665620468e-15
+    },
+    {
+      "seed": 203,
+      "theta": 0.8671657609996793,
+      "relative_difference": 8.962024934445004e-16,
+      "calls": 15,
+      "guards": 3,
+      "scalar_residual": 1.8111343181486175e-16,
+      "eigen_residual": 2.2698812993148545e-15
+    },
+    {
+      "seed": 204,
+      "theta": 2.8433509733503652,
+      "relative_difference": 4.685554622123756e-16,
+      "calls": 15,
+      "guards": 3,
+      "scalar_residual": -1.3322676295501878e-15,
+      "eigen_residual": 2.1881546786281533e-15
+    },
+    {
+      "seed": 205,
+      "theta": 0.8619882170622696,
+      "relative_difference": 1.0303834810261271e-15,
+      "calls": 22,
+      "guards": 6,
+      "scalar_residual": -6.2678269692473254e-15,
+      "eigen_residual": 8.95002584567828e-15
+    },
+    {
+      "seed": 206,
+      "theta": 0.06988990377085567,
+      "relative_difference": 1.9856641745157966e-16,
+      "calls": 16,
+      "guards": 3,
+      "scalar_residual": -2.7755575615628914e-17,
+      "eigen_residual": 7.30897529331639e-16
+    },
+    {
+      "seed": 207,
+      "theta": 2.829263844776796,
+      "relative_difference": 1.569628123124365e-16,
+      "calls": 20,
+      "guards": 4,
+      "scalar_residual": 8.163209725428697e-15,
+      "eigen_residual": 7.968326241992028e-15
+    },
+    {
+      "seed": 208,
+      "theta": 11.304357572276677,
+      "relative_difference": 3.1427824678098797e-16,
+      "calls": 16,
+      "guards": 3,
+      "scalar_residual": -7.105427357601002e-15,
+      "eigen_residual": 3.5856967990486086e-14
+    },
+    {
+      "seed": 209,
+      "theta": 11.239447127546285,
+      "relative_difference": 1.2643731096321669e-15,
+      "calls": 19,
+      "guards": 0,
+      "scalar_residual": 8.586186639068447e-16,
+      "eigen_residual": 1.6045210826269024e-15
+    },
+    {
+      "seed": 210,
+      "theta": 0.07639105359598643,
+      "relative_difference": 5.450031314351554e-16,
+      "calls": 15,
+      "guards": 0,
+      "scalar_residual": 1.3877787807814457e-17,
+      "eigen_residual": 2.431021884692295e-16
+    },
+    {
+      "seed": 211,
+      "theta": 0.17621158575503285,
+      "relative_difference": 5.827972623808843e-15,
+      "calls": 14,
+      "guards": 0,
+      "scalar_residual": -2.7755575615628914e-17,
+      "eigen_residual": 1.9591893583063063e-16
+    },
+    {
+      "seed": 212,
+      "theta": 0.05991777512506912,
+      "relative_difference": 1.5054901581793346e-15,
+      "calls": 19,
+      "guards": 4,
+      "scalar_residual": -1.8899846152085203e-17,
+      "eigen_residual": 4.187179284351814e-16
+    },
+    {
+      "seed": 213,
+      "theta": 9.280289406360112,
+      "relative_difference": 0.0,
+      "calls": 27,
+      "guards": 4,
+      "scalar_residual": -1.3757658207103063e-14,
+      "eigen_residual": 1.909109582568296e-14
+    },
+    {
+      "seed": 214,
+      "theta": 0.4242323464625696,
+      "relative_difference": 0.0,
+      "calls": 15,
+      "guards": 0,
+      "scalar_residual": -4.5102810375396984e-17,
+      "eigen_residual": 2.9169484324752413e-16
+    },
+    {
+      "seed": 215,
+      "theta": 21.757041657301183,
+      "relative_difference": 0.0,
+      "calls": 18,
+      "guards": 3,
+      "scalar_residual": -1.1789365395920882e-14,
+      "eigen_residual": 1.1359453422362115e-14
+    },
+    {
+      "seed": 216,
+      "theta": 5.538584249514967,
+      "relative_difference": 1.603619949950037e-16,
+      "calls": 14,
+      "guards": 2,
+      "scalar_residual": 4.440892098500626e-16,
+      "eigen_residual": 1.4073078318895954e-15
+    },
+    {
+      "seed": 217,
+      "theta": 3.1697740469100273,
+      "relative_difference": 1.401012196067955e-16,
+      "calls": 14,
+      "guards": 0,
+      "scalar_residual": 2.4424906541753444e-15,
+      "eigen_residual": 1.177468511121324e-15
+    },
+    {
+      "seed": 218,
+      "theta": 2.562145913955129,
+      "relative_difference": 0.0,
+      "calls": 16,
+      "guards": 2,
+      "scalar_residual": 2.437286483747414e-16,
+      "eigen_residual": 7.857341446964584e-16
+    },
+    {
+      "seed": 219,
+      "theta": 0.024333968968424595,
+      "relative_difference": 1.283186586129851e-15,
+      "calls": 15,
+      "guards": 0,
+      "scalar_residual": -1.2053278839428694e-18,
+      "eigen_residual": 3.783170531059792e-16
+    },
+    {
+      "seed": 220,
+      "theta": 0.0019160990784727653,
+      "relative_difference": 1.7869172315649008e-13,
+      "calls": 9,
+      "guards": 0,
+      "scalar_residual": 0.0,
+      "eigen_residual": 1.7557592608705523e-15
+    },
+    {
+      "seed": 221,
+      "theta": 2.4418124059569886,
+      "relative_difference": 1.8186868441108452e-16,
+      "calls": 19,
+      "guards": 5,
+      "scalar_residual": -8.881784197001252e-15,
+      "eigen_residual": 1.0193584516119272e-14
+    },
+    {
+      "seed": 222,
+      "theta": 3.917122805878744,
+      "relative_difference": 9.069702061596466e-16,
+      "calls": 14,
+      "guards": 3,
+      "scalar_residual": 0.0,
+      "eigen_residual": 5.069663977389643e-14
+    },
+    {
+      "seed": 223,
+      "theta": 3.0140095613373395e-06,
+      "relative_difference": 1.1464416866466824e-11,
+      "calls": 8,
+      "guards": 0,
+      "scalar_residual": 0.0,
+      "eigen_residual": 1.639189566249733e-16
+    },
+    {
+      "seed": 224,
+      "theta": 5.4332524777742846,
+      "relative_difference": 3.269417069548607e-16,
+      "calls": 21,
+      "guards": 4,
+      "scalar_residual": 7.105427357601002e-15,
+      "eigen_residual": 7.5516771097552e-14
+    },
+    {
+      "seed": 225,
+      "theta": 114.16253147311059,
+      "relative_difference": 3.7343744567934303e-16,
+      "calls": 25,
+      "guards": 3,
+      "scalar_residual": 6.394884621840902e-14,
+      "eigen_residual": 2.1957907862842723e-13
+    },
+    {
+      "seed": 226,
+      "theta": 0.05712668231190697,
+      "relative_difference": 2.4293005030544007e-16,
+      "calls": 15,
+      "guards": 0,
+      "scalar_residual": 5.204170427930421e-18,
+      "eigen_residual": 1.2690374830090106e-16
+    },
+    {
+      "seed": 227,
+      "theta": 1.1500136082241146,
+      "relative_difference": 0.0,
+      "calls": 17,
+      "guards": 2,
+      "scalar_residual": 1.2874286699378606e-15,
+      "eigen_residual": 3.480582810862321e-16
+    },
+    {
+      "seed": 228,
+      "theta": 6.375581060547761,
+      "relative_difference": 0.0,
+      "calls": 17,
+      "guards": 0,
+      "scalar_residual": 3.0253577421035516e-15,
+      "eigen_residual": 2.7158658451443375e-15
+    },
+    {
+      "seed": 229,
+      "theta": 1.288003270137378,
+      "relative_difference": 5.171833257100695e-16,
+      "calls": 15,
+      "guards": 0,
+      "scalar_residual": 1.5961488858060036e-17,
+      "eigen_residual": 5.786330287089975e-16
+    },
+    {
+      "seed": 230,
+      "theta": 12.320838053303607,
+      "relative_difference": 1.4417500106041513e-16,
+      "calls": 22,
+      "guards": 5,
+      "scalar_residual": 2.6645352591003757e-15,
+      "eigen_residual": 2.9634513306062718e-15
+    },
+    {
+      "seed": 231,
+      "theta": 0.08652322461527633,
+      "relative_difference": 1.6039378871420646e-16,
+      "calls": 14,
+      "guards": 2,
+      "scalar_residual": 6.938893903907228e-17,
+      "eigen_residual": 8.920812418390699e-17
+    },
+    {
+      "seed": 232,
+      "theta": 1.0124327693110122,
+      "relative_difference": 0.0,
+      "calls": 20,
+      "guards": 6,
+      "scalar_residual": -3.9968028886505635e-15,
+      "eigen_residual": 4.102083393868473e-15
+    },
+    {
+      "seed": 233,
+      "theta": 2.7894820122518014,
+      "relative_difference": 3.184026338220211e-16,
+      "calls": 17,
+      "guards": 2,
+      "scalar_residual": -6.217248937900877e-15,
+      "eigen_residual": 1.795273515230496e-14
+    },
+    {
+      "seed": 234,
+      "theta": 0.10562547471305135,
+      "relative_difference": 1.313867496976057e-16,
+      "calls": 13,
+      "guards": 2,
+      "scalar_residual": -5.551115123125783e-17,
+      "eigen_residual": 3.2998184544783915e-16
+    },
+    {
+      "seed": 235,
+      "theta": 54.50624728297399,
+      "relative_difference": 2.607197417467597e-16,
+      "calls": 30,
+      "guards": 8,
+      "scalar_residual": -1.8646334476457582e-12,
+      "eigen_residual": 1.9311376977082118e-12
+    },
+    {
+      "seed": 236,
+      "theta": 0.0015251797342510235,
+      "relative_difference": 2.1269184393332838e-13,
+      "calls": 10,
+      "guards": 0,
+      "scalar_residual": 2.168404344971009e-19,
+      "eigen_residual": 2.243650623858635e-16
+    },
+    {
+      "seed": 237,
+      "theta": 35.643211235316194,
+      "relative_difference": 0.0,
+      "calls": 29,
+      "guards": 8,
+      "scalar_residual": -1.9033684981047908e-14,
+      "eigen_residual": 1.2768276591669592e-13
+    },
+    {
+      "seed": 238,
+      "theta": 1.4457010723416328,
+      "relative_difference": 1.228716553777642e-15,
+      "calls": 15,
+      "guards": 0,
+      "scalar_residual": 3.361026734705064e-17,
+      "eigen_residual": 4.012300123859957e-16
+    },
+    {
+      "seed": 239,
+      "theta": 0.18919299881311472,
+      "relative_difference": 1.4670508840047456e-15,
+      "calls": 10,
+      "guards": 0,
+      "scalar_residual": 0.0,
+      "eigen_residual": 6.722772630234814e-17
+    },
+    {
+      "seed": 240,
+      "theta": 0.23401796868653701,
+      "relative_difference": 1.1860446345813308e-16,
+      "calls": 19,
+      "guards": 4,
+      "scalar_residual": 8.538092108323347e-17,
+      "eigen_residual": 7.232705401954913e-16
+    },
+    {
+      "seed": 241,
+      "theta": 3.5057974235370146,
+      "relative_difference": 2.533456193838029e-16,
+      "calls": 17,
+      "guards": 2,
+      "scalar_residual": 7.567189062862578e-16,
+      "eigen_residual": 1.571186049624491e-15
+    },
+    {
+      "seed": 242,
+      "theta": 1.4473506517290633,
+      "relative_difference": 0.0,
+      "calls": 17,
+      "guards": 3,
+      "scalar_residual": -6.661338147750939e-16,
+      "eigen_residual": 8.325290622385337e-16
+    },
+    {
+      "seed": 243,
+      "theta": 0.42790851895125503,
+      "relative_difference": 6.0971539296844605e-15,
+      "calls": 14,
+      "guards": 0,
+      "scalar_residual": -9.656175598699024e-19,
+      "eigen_residual": 3.4126346667164666e-16
+    },
+    {
+      "seed": 244,
+      "theta": 5.992675079570229,
+      "relative_difference": 1.482106751837815e-16,
+      "calls": 22,
+      "guards": 5,
+      "scalar_residual": 7.501811671861702e-15,
+      "eigen_residual": 1.0130977607799533e-14
+    },
+    {
+      "seed": 245,
+      "theta": 0.007724049553643835,
+      "relative_difference": 2.582754012022386e-15,
+      "calls": 11,
+      "guards": 0,
+      "scalar_residual": 0.0,
+      "eigen_residual": 2.7039795360176405e-16
+    },
+    {
+      "seed": 246,
+      "theta": 7.441357872350746,
+      "relative_difference": 1.4322844323887557e-15,
+      "calls": 19,
+      "guards": 2,
+      "scalar_residual": 1.9090631853124762e-15,
+      "eigen_residual": 7.288176287460614e-15
+    },
+    {
+      "seed": 247,
+      "theta": 34.51136938129906,
+      "relative_difference": 1.0294328340171958e-15,
+      "calls": 24,
+      "guards": 4,
+      "scalar_residual": 8.526512829121202e-14,
+      "eigen_residual": 2.054291253568761e-13
+    },
+    {
+      "seed": 248,
+      "theta": 25.15354237641516,
+      "relative_difference": 7.062054373167836e-16,
+      "calls": 24,
+      "guards": 3,
+      "scalar_residual": 8.881784197001252e-16,
+      "eigen_residual": 1.1711953647521455e-13
+    },
+    {
+      "seed": 249,
+      "theta": 0.010259338230248284,
+      "relative_difference": 6.763490732227567e-16,
+      "calls": 11,
+      "guards": 0,
+      "scalar_residual": 1.734723475976807e-18,
+      "eigen_residual": 7.058541848951524e-17
+    },
+    {
+      "seed": 250,
+      "theta": 1.4445324642154433,
+      "relative_difference": 0.0,
+      "calls": 18,
+      "guards": 3,
+      "scalar_residual": 4.304685812450346e-15,
+      "eigen_residual": 9.96425164601078e-15
+    },
+    {
+      "seed": 251,
+      "theta": 17.537455764065065,
+      "relative_difference": 4.0515725046960906e-16,
+      "calls": 26,
+      "guards": 6,
+      "scalar_residual": -1.2079226507921703e-13,
+      "eigen_residual": 1.4778456236541615e-13
+    },
+    {
+      "seed": 252,
+      "theta": 1.3056036441345231,
+      "relative_difference": 1.7007045432400227e-16,
+      "calls": 16,
+      "guards": 2,
+      "scalar_residual": 4.0939474033052647e-16,
+      "eigen_residual": 2.4424906541753444e-15
+    },
+    {
+      "seed": 253,
+      "theta": 2.4256414575991827,
+      "relative_difference": 5.492434281152259e-16,
+      "calls": 20,
+      "guards": 4,
+      "scalar_residual": 7.105427357601002e-15,
+      "eigen_residual": 6.005395833397209e-15
+    },
+    {
+      "seed": 254,
+      "theta": 3.7471562596930226,
+      "relative_difference": 0.0,
+      "calls": 19,
+      "guards": 3,
+      "scalar_residual": 2.6517416734650467e-15,
+      "eigen_residual": 6.356026815979021e-15
+    },
+    {
+      "seed": 255,
+      "theta": 0.14074049768190214,
+      "relative_difference": 7.099596339505635e-15,
+      "calls": 19,
+      "guards": 3,
+      "scalar_residual": -2.7950732006676304e-16,
+      "eigen_residual": 1.7763568394002505e-15
+    },
+    {
+      "seed": 256,
+      "theta": 2.2886041531834103,
+      "relative_difference": 1.1642621793699223e-15,
+      "calls": 18,
+      "guards": 3,
+      "scalar_residual": 2.9976021664879227e-15,
+      "eigen_residual": 1.4210854715202004e-14
+    },
+    {
+      "seed": 257,
+      "theta": 4.042330885753126,
+      "relative_difference": 0.0,
+      "calls": 25,
+      "guards": 7,
+      "scalar_residual": -2.2412627309620348e-15,
+      "eigen_residual": 3.552713678800501e-15
+    },
+    {
+      "seed": 258,
+      "theta": 2.344258044408134,
+      "relative_difference": 5.683109983255069e-16,
+      "calls": 16,
+      "guards": 2,
+      "scalar_residual": -8.881784197001252e-16,
+      "eigen_residual": 4.884981308350689e-15
+    },
+    {
+      "seed": 259,
+      "theta": 0.002265788352548972,
+      "relative_difference": 6.199574347236962e-13,
+      "calls": 10,
+      "guards": 0,
+      "scalar_residual": 0.0,
+      "eigen_residual": 1.1102230246251565e-15
+    },
+    {
+      "seed": 260,
+      "theta": 3.95173321839964,
+      "relative_difference": 1.1237833763229303e-16,
+      "calls": 20,
+      "guards": 3,
+      "scalar_residual": -3.6565531418703e-15,
+      "eigen_residual": 1.532107773982716e-14
+    },
+    {
+      "seed": 261,
+      "theta": 2.1229137735175576,
+      "relative_difference": 8.367541167048524e-16,
+      "calls": 18,
+      "guards": 3,
+      "scalar_residual": 2.220446049250313e-16,
+      "eigen_residual": 3.552713678800501e-15
+    },
+    {
+      "seed": 262,
+      "theta": 3.4143732629769596,
+      "relative_difference": 3.901939029327437e-16,
+      "calls": 16,
+      "guards": 2,
+      "scalar_residual": -9.913944665207453e-16,
+      "eigen_residual": 7.4870665223159e-15
+    },
+    {
+      "seed": 263,
+      "theta": 1.8212541156288273,
+      "relative_difference": 0.0,
+      "calls": 22,
+      "guards": 4,
+      "scalar_residual": -2.914899902397086e-14,
+      "eigen_residual": 3.774758283725532e-14
+    },
+    {
+      "seed": 264,
+      "theta": 0.9014358157458106,
+      "relative_difference": 1.3547779062642002e-15,
+      "calls": 13,
+      "guards": 0,
+      "scalar_residual": 3.8163916471489756e-16,
+      "eigen_residual": 2.6645352591003757e-15
+    },
+    {
+      "seed": 265,
+      "theta": 1.9725142142636252,
+      "relative_difference": 6.754159842886335e-16,
+      "calls": 14,
+      "guards": 0,
+      "scalar_residual": 4.161167937999366e-16,
+      "eigen_residual": 2.0816681711721685e-15
+    },
+    {
+      "seed": 266,
+      "theta": 9.495575891482815,
+      "relative_difference": 3.7414409819915756e-16,
+      "calls": 21,
+      "guards": 4,
+      "scalar_residual": -2.042810365310288e-14,
+      "eigen_residual": 2.4868995751603507e-13
+    },
+    {
+      "seed": 267,
+      "theta": 3.763743843590666,
+      "relative_difference": 1.179913480579473e-16,
+      "calls": 16,
+      "guards": 3,
+      "scalar_residual": -4.440892098500626e-15,
+      "eigen_residual": 7.105427357601002e-15
+    },
+    {
+      "seed": 268,
+      "theta": 0.8095054085166004,
+      "relative_difference": 1.371483146307343e-15,
+      "calls": 17,
+      "guards": 4,
+      "scalar_residual": 2.942091015256665e-15,
+      "eigen_residual": 4.440892098500626e-15
+    },
+    {
+      "seed": 269,
+      "theta": 2.7934682999234393,
+      "relative_difference": 7.948706807631111e-16,
+      "calls": 17,
+      "guards": 4,
+      "scalar_residual": 3.552713678800501e-15,
+      "eigen_residual": 8.326672684688674e-15
+    },
+    {
+      "seed": 270,
+      "theta": 2.5893116617038374,
+      "relative_difference": 0.0,
+      "calls": 16,
+      "guards": 2,
+      "scalar_residual": -1.7746221159242737e-15,
+      "eigen_residual": 5.88418203051333e-15
+    },
+    {
+      "seed": 271,
+      "theta": 0.4856513669678007,
+      "relative_difference": 1.2573271796933301e-15,
+      "calls": 15,
+      "guards": 0,
+      "scalar_residual": 2.7755575615628914e-17,
+      "eigen_residual": 8.881784197001252e-16
+    },
+    {
+      "seed": 272,
+      "theta": 1.1476605278143475,
+      "relative_difference": 1.9347585766315608e-16,
+      "calls": 16,
+      "guards": 3,
+      "scalar_residual": -2.398255205537936e-16,
+      "eigen_residual": 1.7763568394002505e-15
+    },
+    {
+      "seed": 273,
+      "theta": 0.3310156146353233,
+      "relative_difference": 6.707979778224528e-16,
+      "calls": 13,
+      "guards": 2,
+      "scalar_residual": -4.440892098500626e-16,
+      "eigen_residual": 1.5543122344752192e-15
+    },
+    {
+      "seed": 274,
+      "theta": 2.267759312075707,
+      "relative_difference": 1.1749638706858613e-15,
+      "calls": 22,
+      "guards": 4,
+      "scalar_residual": -8.493375544971898e-15,
+      "eigen_residual": 1.0658141036401503e-14
+    },
+    {
+      "seed": 275,
+      "theta": 1.7107375328493255,
+      "relative_difference": 3.8938399490517517e-16,
+      "calls": 16,
+      "guards": 3,
+      "scalar_residual": -2.1228678537266177e-16,
+      "eigen_residual": 3.2751579226442118e-15
+    },
+    {
+      "seed": 276,
+      "theta": 14.254502295055236,
+      "relative_difference": 1.2461724742339504e-16,
+      "calls": 22,
+      "guards": 3,
+      "scalar_residual": 2.17650197994676e-14,
+      "eigen_residual": 9.361955655151633e-14
+    },
+    {
+      "seed": 277,
+      "theta": 1.9032927383703602,
+      "relative_difference": 0.0,
+      "calls": 17,
+      "guards": 3,
+      "scalar_residual": 1.5543122344752192e-15,
+      "eigen_residual": 3.2751579226442118e-15
+    },
+    {
+      "seed": 278,
+      "theta": 0.7583712694368576,
+      "relative_difference": 5.4166413690268645e-15,
+      "calls": 15,
+      "guards": 0,
+      "scalar_residual": 1.0061396160665481e-16,
+      "eigen_residual": 3.552713678800501e-15
+    },
+    {
+      "seed": 279,
+      "theta": 11.251561438486007,
+      "relative_difference": 4.736294199996672e-16,
+      "calls": 22,
+      "guards": 5,
+      "scalar_residual": 4.973799150320701e-14,
+      "eigen_residual": 3.852473895449293e-14
+    },
+    {
+      "seed": 280,
+      "theta": 0.9512115728301631,
+      "relative_difference": 2.100901104871322e-15,
+      "calls": 15,
+      "guards": 0,
+      "scalar_residual": 1.142206988713479e-16,
+      "eigen_residual": 1.7763568394002505e-15
+    },
+    {
+      "seed": 281,
+      "theta": 0.5702626306227672,
+      "relative_difference": 9.734313323430605e-16,
+      "calls": 16,
+      "guards": 0,
+      "scalar_residual": 6.938893903907228e-18,
+      "eigen_residual": 1.3322676295501878e-15
+    },
+    {
+      "seed": 282,
+      "theta": 1.0844523773505041,
+      "relative_difference": 6.142582456249192e-16,
+      "calls": 15,
+      "guards": 0,
+      "scalar_residual": -5.191981623819432e-16,
+      "eigen_residual": 1.7763568394002505e-15
+    },
+    {
+      "seed": 283,
+      "theta": 3.6613726230018693,
+      "relative_difference": 4.851614468957978e-16,
+      "calls": 18,
+      "guards": 4,
+      "scalar_residual": -1.7763568394002505e-15,
+      "eigen_residual": 5.329070518200751e-15
+    },
+    {
+      "seed": 284,
+      "theta": 1.0754115447338797,
+      "relative_difference": 2.2712148350422956e-15,
+      "calls": 16,
+      "guards": 3,
+      "scalar_residual": 1.3183898417423734e-16,
+      "eigen_residual": 3.552713678800501e-15
+    },
+    {
+      "seed": 285,
+      "theta": 2.135166772978733,
+      "relative_difference": 0.0,
+      "calls": 18,
+      "guards": 3,
+      "scalar_residual": -1.8388068845354155e-15,
+      "eigen_residual": 3.608224830031759e-15
+    },
+    {
+      "seed": 286,
+      "theta": 2.061251998813376,
+      "relative_difference": 0.0,
+      "calls": 16,
+      "guards": 2,
+      "scalar_residual": -8.719357159035768e-16,
+      "eigen_residual": 3.941291737419306e-15
+    },
+    {
+      "seed": 287,
+      "theta": 3.573500839267052,
+      "relative_difference": 1.2427287128919445e-16,
+      "calls": 18,
+      "guards": 3,
+      "scalar_residual": 6.8833827526759706e-15,
+      "eigen_residual": 6.022959908591474e-15
+    },
+    {
+      "seed": 288,
+      "theta": 2.0609997461811633,
+      "relative_difference": 4.3094542895788113e-16,
+      "calls": 14,
+      "guards": 2,
+      "scalar_residual": 3.0499166153762428e-15,
+      "eigen_residual": 5.10702591327572e-15
+    },
+    {
+      "seed": 289,
+      "theta": 2.1148340512784727,
+      "relative_difference": 0.0,
+      "calls": 18,
+      "guards": 3,
+      "scalar_residual": 2.794902311770522e-15,
+      "eigen_residual": 7.827072323607354e-15
+    },
+    {
+      "seed": 290,
+      "theta": 3.5911704566758718,
+      "relative_difference": 1.2366141212387035e-16,
+      "calls": 21,
+      "guards": 4,
+      "scalar_residual": -6.476590097559409e-15,
+      "eigen_residual": 3.9968028886505635e-15
+    },
+    {
+      "seed": 291,
+      "theta": 5.431664278792554,
+      "relative_difference": 3.270373035270013e-16,
+      "calls": 19,
+      "guards": 5,
+      "scalar_residual": -1.0658141036401503e-13,
+      "eigen_residual": 1.1013412404281553e-13
+    },
+    {
+      "seed": 292,
+      "theta": 5.1985846812771435,
+      "relative_difference": 3.417000872944999e-16,
+      "calls": 17,
+      "guards": 2,
+      "scalar_residual": -2.4103982698697735e-15,
+      "eigen_residual": 2.042810365310288e-14
+    },
+    {
+      "seed": 293,
+      "theta": 1.8474418348935822,
+      "relative_difference": 0.0,
+      "calls": 18,
+      "guards": 2,
+      "scalar_residual": 4.112704100889264e-15,
+      "eigen_residual": 9.992007221626409e-15
+    },
+    {
+      "seed": 294,
+      "theta": 3.127156770468165,
+      "relative_difference": 4.2603160869057876e-16,
+      "calls": 16,
+      "guards": 2,
+      "scalar_residual": -3.95516952522712e-15,
+      "eigen_residual": 5.676015213396113e-15
+    },
+    {
+      "seed": 295,
+      "theta": 17.6264962522002,
+      "relative_difference": 0.0,
+      "calls": 21,
+      "guards": 4,
+      "scalar_residual": -2.7200464103316335e-15,
+      "eigen_residual": 4.41591208044656e-14
+    },
+    {
+      "seed": 296,
+      "theta": 1.1753115377512317e-05,
+      "relative_difference": 1.423537573672761e-10,
+      "calls": 8,
+      "guards": 0,
+      "scalar_residual": 0.0,
+      "eigen_residual": 1.3322676295501878e-15
+    },
+    {
+      "seed": 297,
+      "theta": 3.4078665374564805,
+      "relative_difference": 0.0,
+      "calls": 16,
+      "guards": 0,
+      "scalar_residual": -3.746297976697788e-15,
+      "eigen_residual": 3.552713678800501e-15
+    },
+    {
+      "seed": 298,
+      "theta": 0.6164631775383186,
+      "relative_difference": 9.004779726329603e-16,
+      "calls": 15,
+      "guards": 2,
+      "scalar_residual": 5.967448757360216e-16,
+      "eigen_residual": 3.552713678800501e-15
+    },
+    {
+      "seed": 299,
+      "theta": 0.003685278908850909,
+      "relative_difference": 2.847837921969495e-14,
+      "calls": 10,
+      "guards": 0,
+      "scalar_residual": -1.734723475976807e-18,
+      "eigen_residual": 4.440892098500626e-16
+    },
+    {
+      "seed": 300,
+      "theta": 1.447909372784393,
+      "relative_difference": 4.600659594419844e-16,
+      "calls": 16,
+      "guards": 2,
+      "scalar_residual": -1.9984014443252818e-15,
+      "eigen_residual": 3.1086244689504383e-15
+    },
+    {
+      "seed": 301,
+      "theta": 7.2484234794358455,
+      "relative_difference": 0.0,
+      "calls": 22,
+      "guards": 4,
+      "scalar_residual": -1.4210854715202004e-14,
+      "eigen_residual": 1.092459456231154e-13
+    },
+    {
+      "seed": 302,
+      "theta": 1.054484612780656,
+      "relative_difference": 2.105716880396234e-16,
+      "calls": 15,
+      "guards": 0,
+      "scalar_residual": 6.7220534694101275e-18,
+      "eigen_residual": 3.011479954295737e-15
+    },
+    {
+      "seed": 303,
+      "theta": 4.327981327122025,
+      "relative_difference": 2.0521771065281756e-16,
+      "calls": 22,
+      "guards": 3,
+      "scalar_residual": -1.1136924715771102e-15,
+      "eigen_residual": 1.5681900222830336e-14
+    },
+    {
+      "seed": 304,
+      "theta": 4.133589439269833,
+      "relative_difference": 0.0,
+      "calls": 19,
+      "guards": 3,
+      "scalar_residual": 1.8315579765728132e-15,
+      "eigen_residual": 5.766220834146907e-15
+    },
+    {
+      "seed": 305,
+      "theta": 1.3306672250284486,
+      "relative_difference": 3.3373423610141763e-16,
+      "calls": 15,
+      "guards": 2,
+      "scalar_residual": 4.85722573273506e-16,
+      "eigen_residual": 2.220446049250313e-15
+    },
+    {
+      "seed": 306,
+      "theta": 15.26467216740771,
+      "relative_difference": 0.0,
+      "calls": 19,
+      "guards": 5,
+      "scalar_residual": 1.8474111129762605e-13,
+      "eigen_residual": 1.8829382497642655e-13
+    },
+    {
+      "seed": 307,
+      "theta": 3.6817039027568113,
+      "relative_difference": 2.4124113268181853e-16,
+      "calls": 21,
+      "guards": 4,
+      "scalar_residual": -6.024694632067451e-15,
+      "eigen_residual": 1.3988810110276972e-14
+    },
+    {
+      "seed": 308,
+      "theta": 1.9456787072793857,
+      "relative_difference": 3.4236578335512493e-16,
+      "calls": 14,
+      "guards": 2,
+      "scalar_residual": -3.552713678800501e-15,
+      "eigen_residual": 1.1660811205516097e-14
+    },
+    {
+      "seed": 309,
+      "theta": 2.463130235309826,
+      "relative_difference": 9.014732625256461e-16,
+      "calls": 19,
+      "guards": 3,
+      "scalar_residual": 6.494804694057166e-15,
+      "eigen_residual": 4.440892098500626e-15
+    },
+    {
+      "seed": 310,
+      "theta": 5.048259765154297,
+      "relative_difference": 3.5187508607650987e-16,
+      "calls": 20,
+      "guards": 4,
+      "scalar_residual": -3.512730335558309e-15,
+      "eigen_residual": 2.1316282072803006e-14
+    },
+    {
+      "seed": 311,
+      "theta": 13.489644590949473,
+      "relative_difference": 2.633659956604122e-16,
+      "calls": 23,
+      "guards": 4,
+      "scalar_residual": 1.2468932136799893e-13,
+      "eigen_residual": 8.529288386682765e-13
+    },
+    {
+      "seed": 312,
+      "theta": 1.82861771430583,
+      "relative_difference": 0.0,
+      "calls": 17,
+      "guards": 3,
+      "scalar_residual": 5.384581669432009e-15,
+      "eigen_residual": 1.6764367671839864e-14
+    },
+    {
+      "seed": 313,
+      "theta": 0.649639020094768,
+      "relative_difference": 6.835938053494386e-16,
+      "calls": 14,
+      "guards": 0,
+      "scalar_residual": -5.0523821237824507e-17,
+      "eigen_residual": 2.6645352591003757e-15
+    },
+    {
+      "seed": 314,
+      "theta": 3.7537122432365466,
+      "relative_difference": 1.1830667378678915e-16,
+      "calls": 18,
+      "guards": 2,
+      "scalar_residual": 1.942890293094024e-16,
+      "eigen_residual": 5.995204332975845e-15
+    },
+    {
+      "seed": 315,
+      "theta": 6.9508089481146e-05,
+      "relative_difference": 1.5629997062279362e-11,
+      "calls": 8,
+      "guards": 0,
+      "scalar_residual": 0.0,
+      "eigen_residual": 3.941291737419306e-15
+    },
+    {
+      "seed": 316,
+      "theta": 11.072598396051136,
+      "relative_difference": 1.7647100106485683e-15,
+      "calls": 17,
+      "guards": 3,
+      "scalar_residual": -9.947598300641403e-14,
+      "eigen_residual": 3.8746783559417963e-13
+    },
+    {
+      "seed": 317,
+      "theta": 1.6222924379701908,
+      "relative_difference": 6.84354434897241e-16,
+      "calls": 16,
+      "guards": 2,
+      "scalar_residual": 4.823615465388009e-16,
+      "eigen_residual": 1.7763568394002505e-15
+    },
+    {
+      "seed": 318,
+      "theta": 0.5552366586027142,
+      "relative_difference": 9.997746072990744e-16,
+      "calls": 16,
+      "guards": 2,
+      "scalar_residual": -4.342975089798029e-16,
+      "eigen_residual": 3.552713678800501e-15
+    },
+    {
+      "seed": 319,
+      "theta": 2.803913843791761,
+      "relative_difference": 1.5838190279395903e-16,
+      "calls": 18,
+      "guards": 3,
+      "scalar_residual": 9.823305363587664e-15,
+      "eigen_residual": 7.993605777301127e-15
+    },
+    {
+      "seed": 320,
+      "theta": 2.078453402218015,
+      "relative_difference": 2.1366329857390803e-16,
+      "calls": 18,
+      "guards": 4,
+      "scalar_residual": -1.5987211554602254e-14,
+      "eigen_residual": 2.1815882433884326e-14
+    },
+    {
+      "seed": 321,
+      "theta": 3.2474350574821846,
+      "relative_difference": 4.1025227786483525e-16,
+      "calls": 18,
+      "guards": 3,
+      "scalar_residual": -5.181808758122908e-16,
+      "eigen_residual": 5.995204332975845e-15
+    },
+    {
+      "seed": 322,
+      "theta": 1.314497175282779,
+      "relative_difference": 1.689198037852492e-16,
+      "calls": 15,
+      "guards": 0,
+      "scalar_residual": 6.704706234650359e-16,
+      "eigen_residual": 1.7763568394002505e-15
+    },
+    {
+      "seed": 323,
+      "theta": 1.7311424027650208,
+      "relative_difference": 7.695886990130102e-16,
+      "calls": 16,
+      "guards": 4,
+      "scalar_residual": -1.7763568394002505e-15,
+      "eigen_residual": 3.608224830031759e-15
+    },
+    {
+      "seed": 324,
+      "theta": 2.287818095584673,
+      "relative_difference": 5.823311005894084e-16,
+      "calls": 18,
+      "guards": 3,
+      "scalar_residual": 1.3877787807814457e-17,
+      "eigen_residual": 7.438494264988549e-15
+    },
+    {
+      "seed": 325,
+      "theta": 2.6410045924590384,
+      "relative_difference": 1.6815162348376357e-16,
+      "calls": 18,
+      "guards": 2,
+      "scalar_residual": 6.675161725450129e-16,
+      "eigen_residual": 1.7763568394002505e-15
+    },
+    {
+      "seed": 326,
+      "theta": 13.375153761878991,
+      "relative_difference": 7.968611969739479e-16,
+      "calls": 23,
+      "guards": 5,
+      "scalar_residual": 3.0309088572266774e-14,
+      "eigen_residual": 2.842170943040401e-14
+    },
+    {
+      "seed": 327,
+      "theta": 5.596335861834702,
+      "relative_difference": 6.348285318307857e-16,
+      "calls": 21,
+      "guards": 3,
+      "scalar_residual": 3.758665504760648e-15,
+      "eigen_residual": 2.3314683517128287e-14
+    },
+    {
+      "seed": 328,
+      "theta": 1.4166084308575697,
+      "relative_difference": 1.5674381154897726e-16,
+      "calls": 16,
+      "guards": 2,
+      "scalar_residual": 1.218643241873707e-15,
+      "eigen_residual": 3.941291737419306e-15
+    },
+    {
+      "seed": 329,
+      "theta": 13.904557675898607,
+      "relative_difference": 1.2775356690988378e-16,
+      "calls": 20,
+      "guards": 3,
+      "scalar_residual": 2.2426505097428162e-14,
+      "eigen_residual": 3.5638159090467525e-14
+    },
+    {
+      "seed": 330,
+      "theta": 2.3764995288223996,
+      "relative_difference": 5.606008389197335e-16,
+      "calls": 19,
+      "guards": 0,
+      "scalar_residual": -2.2914612915481136e-16,
+      "eigen_residual": 4.829470157119431e-15
+    },
+    {
+      "seed": 331,
+      "theta": 5.719144507908793,
+      "relative_difference": 1.5529917428592617e-16,
+      "calls": 18,
+      "guards": 3,
+      "scalar_residual": 1.4210854715202004e-14,
+      "eigen_residual": 7.982503547054876e-14
+    },
+    {
+      "seed": 332,
+      "theta": 1.2903511353227475,
+      "relative_difference": 1.7208076069115305e-16,
+      "calls": 16,
+      "guards": 3,
+      "scalar_residual": -6.591949208711867e-17,
+      "eigen_residual": 3.4833247397614286e-15
+    },
+    {
+      "seed": 333,
+      "theta": 6.423350694939608,
+      "relative_difference": 1.382733812743313e-16,
+      "calls": 18,
+      "guards": 4,
+      "scalar_residual": -1.2434497875801753e-14,
+      "eigen_residual": 2.360611706109239e-14
+    },
+    {
+      "seed": 334,
+      "theta": 2.767195973867466,
+      "relative_difference": 4.814504076081732e-16,
+      "calls": 15,
+      "guards": 2,
+      "scalar_residual": 3.552713678800501e-15,
+      "eigen_residual": 6.050715484207103e-15
+    },
+    {
+      "seed": 335,
+      "theta": 3.1182880189061426,
+      "relative_difference": 7.120721484955122e-16,
+      "calls": 18,
+      "guards": 3,
+      "scalar_residual": -1.7770869818007837e-15,
+      "eigen_residual": 3.4406071741654998e-15
+    },
+    {
+      "seed": 336,
+      "theta": 3.476884424314631,
+      "relative_difference": 6.386309633194127e-16,
+      "calls": 17,
+      "guards": 2,
+      "scalar_residual": -3.327606202738198e-15,
+      "eigen_residual": 7.105427357601002e-15
+    },
+    {
+      "seed": 337,
+      "theta": 2.406426442809905,
+      "relative_difference": 0.0,
+      "calls": 22,
+      "guards": 7,
+      "scalar_residual": 2.4628407901397184e-14,
+      "eigen_residual": 5.684341886080802e-14
+    },
+    {
+      "seed": 338,
+      "theta": 1.770911129201786,
+      "relative_difference": 0.0,
+      "calls": 18,
+      "guards": 4,
+      "scalar_residual": -1.2212453270876722e-15,
+      "eigen_residual": 5.329070518200751e-15
+    },
+    {
+      "seed": 339,
+      "theta": 1.8591887135912804,
+      "relative_difference": 4.777236507554341e-16,
+      "calls": 17,
+      "guards": 3,
+      "scalar_residual": -2.3092638912203256e-14,
+      "eigen_residual": 2.842170943040401e-14
+    },
+    {
+      "seed": 340,
+      "theta": 0.14738166686215542,
+      "relative_difference": 5.649734367895649e-16,
+      "calls": 24,
+      "guards": 5,
+      "scalar_residual": 1.1893697832165984e-16,
+      "eigen_residual": 6.661338147750939e-16
+    },
+    {
+      "seed": 341,
+      "theta": 2.4273517606733144,
+      "relative_difference": 1.8295214440896618e-16,
+      "calls": 15,
+      "guards": 2,
+      "scalar_residual": 8.881784197001252e-16,
+      "eigen_residual": 1.4432899320127035e-14
+    },
+    {
+      "seed": 342,
+      "theta": 0.5561692192566801,
+      "relative_difference": 0.0,
+      "calls": 16,
+      "guards": 2,
+      "scalar_residual": -5.134781488891349e-16,
+      "eigen_residual": 5.329070518200751e-15
+    },
+    {
+      "seed": 343,
+      "theta": 3.465105185486211,
+      "relative_difference": 3.844811508552368e-16,
+      "calls": 17,
+      "guards": 2,
+      "scalar_residual": 1.1812785009879517e-15,
+      "eigen_residual": 7.244205235679146e-15
+    },
+    {
+      "seed": 344,
+      "theta": 2.874055874477616,
+      "relative_difference": 1.5451655404256179e-16,
+      "calls": 17,
+      "guards": 4,
+      "scalar_residual": 3.197442310920451e-14,
+      "eigen_residual": 4.39648317751562e-14
+    },
+    {
+      "seed": 345,
+      "theta": 0.00011132554649353288,
+      "relative_difference": 6.449705185814589e-11,
+      "calls": 9,
+      "guards": 0,
+      "scalar_residual": 0.0,
+      "eigen_residual": 1.7763568394002505e-15
+    },
+    {
+      "seed": 346,
+      "theta": 0.45213978541223,
+      "relative_difference": 3.928777994576795e-15,
+      "calls": 13,
+      "guards": 0,
+      "scalar_residual": 5.724587470723463e-17,
+      "eigen_residual": 1.3322676295501878e-15
+    },
+    {
+      "seed": 347,
+      "theta": 25.186819995304326,
+      "relative_difference": 2.8210895059105103e-16,
+      "calls": 20,
+      "guards": 3,
+      "scalar_residual": -1.0373646386341306e-15,
+      "eigen_residual": 1.8117451983101773e-14
+    },
+    {
+      "seed": 348,
+      "theta": 0.5408490848170384,
+      "relative_difference": 8.416237595193544e-15,
+      "calls": 14,
+      "guards": 0,
+      "scalar_residual": -1.3877787807814457e-17,
+      "eigen_residual": 3.1086244689504383e-15
+    },
+    {
+      "seed": 349,
+      "theta": 0.35361292700299257,
+      "relative_difference": 3.1396562168547572e-15,
+      "calls": 13,
+      "guards": 0,
+      "scalar_residual": -2.0816681711721685e-17,
+      "eigen_residual": 2.6645352591003757e-15
+    },
+    {
+      "seed": 350,
+      "theta": 11.719651960246681,
+      "relative_difference": 1.5157078430534388e-16,
+      "calls": 20,
+      "guards": 3,
+      "scalar_residual": -1.2789769243681803e-13,
+      "eigen_residual": 1.4210854715202004e-14
+    },
+    {
+      "seed": 351,
+      "theta": 7.940539617700891,
+      "relative_difference": 0.0,
+      "calls": 18,
+      "guards": 2,
+      "scalar_residual": 3.3858414119278257e-15,
+      "eigen_residual": 1.8540724511240114e-14
+    },
+    {
+      "seed": 352,
+      "theta": 0.6178261530091043,
+      "relative_difference": 1.7969828878525908e-16,
+      "calls": 16,
+      "guards": 2,
+      "scalar_residual": -1.0755285551056204e-16,
+      "eigen_residual": 1.7763568394002505e-15
+    },
+    {
+      "seed": 353,
+      "theta": 4.387677808965781,
+      "relative_difference": 6.072768728951936e-16,
+      "calls": 15,
+      "guards": 3,
+      "scalar_residual": -2.842170943040401e-14,
+      "eigen_residual": 1.747061696699692e-14
+    },
+    {
+      "seed": 354,
+      "theta": 2.533174690987107,
+      "relative_difference": 1.7530935052766282e-16,
+      "calls": 15,
+      "guards": 2,
+      "scalar_residual": -3.1431020980354774e-15,
+      "eigen_residual": 6.043776590303196e-15
+    },
+    {
+      "seed": 355,
+      "theta": 2.9720917671015807,
+      "relative_difference": 4.48259251042383e-16,
+      "calls": 14,
+      "guards": 2,
+      "scalar_residual": 1.3461454173580023e-15,
+      "eigen_residual": 6.106226635438361e-15
+    },
+    {
+      "seed": 356,
+      "theta": 3.1161007361217696,
+      "relative_difference": 0.0,
+      "calls": 16,
+      "guards": 2,
+      "scalar_residual": -3.325248063013042e-16,
+      "eigen_residual": 8.881784197001252e-15
+    },
+    {
+      "seed": 357,
+      "theta": 0.8703678891686983,
+      "relative_difference": 0.0,
+      "calls": 15,
+      "guards": 2,
+      "scalar_residual": 6.012578672789926e-17,
+      "eigen_residual": 1.8596235662471372e-15
+    },
+    {
+      "seed": 358,
+      "theta": 0.44238117024266727,
+      "relative_difference": 5.897683453475037e-15,
+      "calls": 15,
+      "guards": 2,
+      "scalar_residual": 9.584347204771859e-17,
+      "eigen_residual": 2.3869795029440866e-15
+    },
+    {
+      "seed": 359,
+      "theta": 1.1840555781941928,
+      "relative_difference": 1.1251732216675464e-15,
+      "calls": 16,
+      "guards": 2,
+      "scalar_residual": -1.7594907193545228e-16,
+      "eigen_residual": 1.7763568394002505e-15
+    },
+    {
+      "seed": 360,
+      "theta": 0.6086777063019849,
+      "relative_difference": 1.6415924418084509e-15,
+      "calls": 17,
+      "guards": 2,
+      "scalar_residual": -1.300771556439484e-16,
+      "eigen_residual": 2.6645352591003757e-15
+    },
+    {
+      "seed": 361,
+      "theta": 2.7305558909934966,
+      "relative_difference": 0.0,
+      "calls": 24,
+      "guards": 7,
+      "scalar_residual": 1.4210854715202004e-14,
+      "eigen_residual": 4.070077608275824e-13
+    },
+    {
+      "seed": 362,
+      "theta": 1.8742190504370755,
+      "relative_difference": 2.0140432799705302e-15,
+      "calls": 16,
+      "guards": 2,
+      "scalar_residual": 2.498001805406602e-16,
+      "eigen_residual": 3.552713678800501e-15
+    },
+    {
+      "seed": 363,
+      "theta": 3.5066927109183803,
+      "relative_difference": 7.598428145141218e-16,
+      "calls": 15,
+      "guards": 2,
+      "scalar_residual": 2.6645352591003757e-15,
+      "eigen_residual": 5.773159728050814e-15
+    },
+    {
+      "seed": 364,
+      "theta": 1.3310884435490997,
+      "relative_difference": 1.8349574485545775e-15,
+      "calls": 16,
+      "guards": 3,
+      "scalar_residual": -2.6645352591003757e-15,
+      "eigen_residual": 4.440892098500626e-15
+    },
+    {
+      "seed": 365,
+      "theta": 0.24713338386121567,
+      "relative_difference": 4.492404090774852e-16,
+      "calls": 11,
+      "guards": 2,
+      "scalar_residual": 0.0,
+      "eigen_residual": 8.881784197001252e-16
+    },
+    {
+      "seed": 366,
+      "theta": 6.186083248169289,
+      "relative_difference": 1.4357686181526462e-16,
+      "calls": 21,
+      "guards": 4,
+      "scalar_residual": 5.062616992290714e-14,
+      "eigen_residual": 5.321090790211258e-14
+    },
+    {
+      "seed": 367,
+      "theta": 4.537485541752473,
+      "relative_difference": 0.0,
+      "calls": 18,
+      "guards": 3,
+      "scalar_residual": 2.6645352591003757e-15,
+      "eigen_residual": 1.2656542480726785e-14
+    },
+    {
+      "seed": 368,
+      "theta": 1.7518591366518728,
+      "relative_difference": 0.0,
+      "calls": 18,
+      "guards": 4,
+      "scalar_residual": 4.440892098500626e-15,
+      "eigen_residual": 1.0658141036401503e-14
+    },
+    {
+      "seed": 369,
+      "theta": 1.9499175481959738,
+      "relative_difference": 3.416215292751162e-16,
+      "calls": 16,
+      "guards": 0,
+      "scalar_residual": -1.1193032178197226e-16,
+      "eigen_residual": 4.440892098500626e-15
+    },
+    {
+      "seed": 370,
+      "theta": 18.959522340749913,
+      "relative_difference": 5.621524026211276e-16,
+      "calls": 22,
+      "guards": 4,
+      "scalar_residual": 8.668621376273222e-13,
+      "eigen_residual": 1.0879162154475708e-12
+    },
+    {
+      "seed": 371,
+      "theta": 3.395016583770146,
+      "relative_difference": 7.848371851372292e-16,
+      "calls": 19,
+      "guards": 2,
+      "scalar_residual": -2.1387920731349985e-15,
+      "eigen_residual": 1.4210854715202004e-14
+    },
+    {
+      "seed": 372,
+      "theta": 0.5309871948499779,
+      "relative_difference": 2.9272122747034625e-15,
+      "calls": 15,
+      "guards": 2,
+      "scalar_residual": 2.7538735181131813e-17,
+      "eigen_residual": 3.1086244689504383e-15
+    },
+    {
+      "seed": 373,
+      "theta": 7.638265723114978,
+      "relative_difference": 0.0,
+      "calls": 24,
+      "guards": 5,
+      "scalar_residual": 3.4854931441063997e-15,
+      "eigen_residual": 1.4210854715202004e-14
+    },
+    {
+      "seed": 374,
+      "theta": 0.5616376388292661,
+      "relative_difference": 8.302393538199314e-15,
+      "calls": 14,
+      "guards": 0,
+      "scalar_residual": 2.5153829214842605e-16,
+      "eigen_residual": 3.552713678800501e-15
+    },
+    {
+      "seed": 375,
+      "theta": 2.1811740346176274,
+      "relative_difference": 4.0720199562426377e-16,
+      "calls": 17,
+      "guards": 3,
+      "scalar_residual": -5.656282733856877e-16,
+      "eigen_residual": 3.552713678800501e-15
+    },
+    {
+      "seed": 376,
+      "theta": 2.273796422844887,
+      "relative_difference": 1.9530737465689004e-16,
+      "calls": 19,
+      "guards": 4,
+      "scalar_residual": -5.993632239825741e-15,
+      "eigen_residual": 4.263256414560601e-14
+    },
+    {
+      "seed": 377,
+      "theta": 17.53726073134551,
+      "relative_difference": 1.0129043906071649e-15,
+      "calls": 19,
+      "guards": 3,
+      "scalar_residual": -6.164123031449087e-15,
+      "eigen_residual": 3.4638958368304884e-14
+    },
+    {
+      "seed": 378,
+      "theta": 0.07221963345232127,
+      "relative_difference": 1.9408248167233472e-14,
+      "calls": 11,
+      "guards": 0,
+      "scalar_residual": 0.0,
+      "eigen_residual": 6.661338147750939e-16
+    },
+    {
+      "seed": 379,
+      "theta": 4.393587873990618,
+      "relative_difference": 2.0215333007404e-16,
+      "calls": 19,
+      "guards": 2,
+      "scalar_residual": -2.8651580196245195e-14,
+      "eigen_residual": 4.8877568659122517e-14
+    },
+    {
+      "seed": 380,
+      "theta": 7.591599513924132,
+      "relative_difference": 7.019693950433546e-16,
+      "calls": 19,
+      "guards": 4,
+      "scalar_residual": -6.031958786623104e-15,
+      "eigen_residual": 1.7763568394002505e-14
+    },
+    {
+      "seed": 381,
+      "theta": 3.899020404728413,
+      "relative_difference": 1.138976367785887e-16,
+      "calls": 21,
+      "guards": 4,
+      "scalar_residual": 8.340550472496489e-15,
+      "eigen_residual": 1.0595690991266338e-14
+    },
+    {
+      "seed": 382,
+      "theta": 0.40055377213364307,
+      "relative_difference": 1.3858601539454906e-15,
+      "calls": 15,
+      "guards": 2,
+      "scalar_residual": 7.541134329405036e-17,
+      "eigen_residual": 1.6653345369377348e-15
+    },
+    {
+      "seed": 383,
+      "theta": 1.02139418730502,
+      "relative_difference": 4.3478728914818465e-16,
+      "calls": 15,
+      "guards": 0,
+      "scalar_residual": -2.429188848771663e-16,
+      "eigen_residual": 1.2073675392798577e-15
+    },
+    {
+      "seed": 384,
+      "theta": 1.7777694505547343,
+      "relative_difference": 0.0,
+      "calls": 15,
+      "guards": 2,
+      "scalar_residual": 2.0816681711721685e-15,
+      "eigen_residual": 1.7763568394002505e-14
+    },
+    {
+      "seed": 385,
+      "theta": 0.9330180754270802,
+      "relative_difference": 2.379853196556695e-16,
+      "calls": 16,
+      "guards": 3,
+      "scalar_residual": 2.220446049250313e-16,
+      "eigen_residual": 1.7763568394002505e-15
+    },
+    {
+      "seed": 386,
+      "theta": 6.242958057959231,
+      "relative_difference": 9.958819008842156e-16,
+      "calls": 20,
+      "guards": 5,
+      "scalar_residual": 5.684341886080802e-14,
+      "eigen_residual": 2.6117996654306808e-14
+    },
+    {
+      "seed": 387,
+      "theta": 2.831694732990138,
+      "relative_difference": 4.704841994544291e-16,
+      "calls": 17,
+      "guards": 2,
+      "scalar_residual": 4.848552115355176e-16,
+      "eigen_residual": 3.552713678800501e-15
+    },
+    {
+      "seed": 388,
+      "theta": 1.0586838674392596,
+      "relative_difference": 0.0,
+      "calls": 21,
+      "guards": 5,
+      "scalar_residual": -2.144985578045322e-15,
+      "eigen_residual": 1.4377388168895777e-14
+    },
+    {
+      "seed": 389,
+      "theta": 2.186794617924424,
+      "relative_difference": 2.0307769472725606e-16,
+      "calls": 16,
+      "guards": 3,
+      "scalar_residual": 2.220446049250313e-16,
+      "eigen_residual": 5.10702591327572e-15
+    },
+    {
+      "seed": 390,
+      "theta": 0.002289577359341514,
+      "relative_difference": 2.903735789740901e-12,
+      "calls": 11,
+      "guards": 0,
+      "scalar_residual": 1.0842021724855044e-19,
+      "eigen_residual": 1.7763568394002505e-15
+    },
+    {
+      "seed": 391,
+      "theta": 0.6835934764964247,
+      "relative_difference": 3.410606496220733e-15,
+      "calls": 15,
+      "guards": 2,
+      "scalar_residual": -2.9658350428340974e-16,
+      "eigen_residual": 2.55351295663786e-15
+    },
+    {
+      "seed": 392,
+      "theta": 6.414220369977756,
+      "relative_difference": 4.15410619749196e-16,
+      "calls": 17,
+      "guards": 3,
+      "scalar_residual": -7.815970093361102e-14,
+      "eigen_residual": 3.0406233086921475e-14
+    },
+    {
+      "seed": 393,
+      "theta": 1.6097475079134806,
+      "relative_difference": 2.2070005770069233e-15,
+      "calls": 16,
+      "guards": 3,
+      "scalar_residual": -9.465491541613136e-16,
+      "eigen_residual": 3.552713678800501e-15
+    },
+    {
+      "seed": 394,
+      "theta": 8.211775256716145,
+      "relative_difference": 0.0,
+      "calls": 20,
+      "guards": 4,
+      "scalar_residual": -1.235549341874545e-14,
+      "eigen_residual": 2.842170943040401e-14
+    },
+    {
+      "seed": 395,
+      "theta": 12.485020624665726,
+      "relative_difference": 5.691161890083973e-16,
+      "calls": 19,
+      "guards": 4,
+      "scalar_residual": 0.0,
+      "eigen_residual": 9.50350909079134e-14
+    },
+    {
+      "seed": 396,
+      "theta": 1.525126335067666,
+      "relative_difference": 0.0,
+      "calls": 15,
+      "guards": 0,
+      "scalar_residual": -5.574425469834221e-16,
+      "eigen_residual": 1.7763568394002505e-15
+    },
+    {
+      "seed": 397,
+      "theta": 0.9769553330277947,
+      "relative_difference": 5.682056216348889e-16,
+      "calls": 16,
+      "guards": 2,
+      "scalar_residual": 1.1208956397605607e-16,
+      "eigen_residual": 3.552713678800501e-15
+    },
+    {
+      "seed": 398,
+      "theta": 3.8277304443123055,
+      "relative_difference": 2.320378701221989e-16,
+      "calls": 19,
+      "guards": 3,
+      "scalar_residual": 2.864360495753032e-16,
+      "eigen_residual": 7.105427357601002e-15
+    },
+    {
+      "seed": 399,
+      "theta": 1.1075772828860253,
+      "relative_difference": 4.00955505960627e-16,
+      "calls": 15,
+      "guards": 2,
+      "scalar_residual": 7.632783294297951e-17,
+      "eigen_residual": 2.6645352591003757e-15
+    },
+    {
+      "seed": 400,
+      "theta": 9.392483294570136,
+      "relative_difference": 5.673760975738471e-16,
+      "calls": 21,
+      "guards": 5,
+      "scalar_residual": 2.0605739337042905e-13,
+      "eigen_residual": 7.815970093361102e-14
+    },
+    {
+      "seed": 401,
+      "theta": 1.8455054801040605,
+      "relative_difference": 4.812656636760808e-16,
+      "calls": 16,
+      "guards": 2,
+      "scalar_residual": 9.459392904392905e-16,
+      "eigen_residual": 3.885780586188048e-15
+    },
+    {
+      "seed": 402,
+      "theta": 4.471261864047926,
+      "relative_difference": 1.986415572842426e-16,
+      "calls": 26,
+      "guards": 6,
+      "scalar_residual": 2.0605739337042905e-13,
+      "eigen_residual": 2.6123547769429933e-13
+    },
+    {
+      "seed": 403,
+      "theta": 2.0947555496312598,
+      "relative_difference": 4.24000986585987e-16,
+      "calls": 19,
+      "guards": 4,
+      "scalar_residual": -8.881784197001252e-15,
+      "eigen_residual": 6.8833827526759706e-15
+    },
+    {
+      "seed": 404,
+      "theta": 3.4189017732962337,
+      "relative_difference": 1.428815927531309e-15,
+      "calls": 18,
+      "guards": 5,
+      "scalar_residual": 2.1316282072803006e-13,
+      "eigen_residual": 3.126388037344441e-13
+    },
+    {
+      "seed": 405,
+      "theta": 0.2276325592754203,
+      "relative_difference": 2.9263556008660175e-15,
+      "calls": 15,
+      "guards": 0,
+      "scalar_residual": 2.4936649967166602e-18,
+      "eigen_residual": 5.551115123125783e-16
+    },
+    {
+      "seed": 406,
+      "theta": 0.6068127440189806,
+      "relative_difference": 3.6591948193837845e-16,
+      "calls": 17,
+      "guards": 2,
+      "scalar_residual": -7.19910242530375e-17,
+      "eigen_residual": 1.1102230246251565e-15
+    },
+    {
+      "seed": 407,
+      "theta": 4.246648458491861,
+      "relative_difference": 4.182961826868755e-16,
+      "calls": 20,
+      "guards": 3,
+      "scalar_residual": -1.687538997430238e-14,
+      "eigen_residual": 7.072120666862247e-14
+    },
+    {
+      "seed": 408,
+      "theta": 4.202353608386844,
+      "relative_difference": 0.0,
+      "calls": 15,
+      "guards": 2,
+      "scalar_residual": 1.8207657603852567e-14,
+      "eigen_residual": 4.218847493575595e-15
+    },
+    {
+      "seed": 409,
+      "theta": 0.0004854871468666124,
+      "relative_difference": 4.907512566322025e-13,
+      "calls": 10,
+      "guards": 0,
+      "scalar_residual": 1.0842021724855044e-19,
+      "eigen_residual": 9.159339953157541e-16
+    },
+    {
+      "seed": 410,
+      "theta": 1.2425560432088423,
+      "relative_difference": 1.7869987123607848e-16,
+      "calls": 20,
+      "guards": 5,
+      "scalar_residual": -3.1086244689504383e-15,
+      "eigen_residual": 1.0658141036401503e-14
+    },
+    {
+      "seed": 411,
+      "theta": 0.6577258151745025,
+      "relative_difference": 0.0,
+      "calls": 17,
+      "guards": 3,
+      "scalar_residual": 0.0,
+      "eigen_residual": 2.220446049250313e-16
+    },
+    {
+      "seed": 412,
+      "theta": 0.192896886207771,
+      "relative_difference": 2.158322212552441e-15,
+      "calls": 14,
+      "guards": 0,
+      "scalar_residual": 3.0682921481339775e-17,
+      "eigen_residual": 2.831068712794149e-15
+    },
+    {
+      "seed": 413,
+      "theta": 1.9261842216218712,
+      "relative_difference": 0.0,
+      "calls": 20,
+      "guards": 3,
+      "scalar_residual": -1.2709559966961326e-16,
+      "eigen_residual": 3.3306690738754696e-15
+    },
+    {
+      "seed": 414,
+      "theta": 1.2254982374714354,
+      "relative_difference": 1.8118720870882265e-16,
+      "calls": 18,
+      "guards": 3,
+      "scalar_residual": 2.802093409734474e-15,
+      "eigen_residual": 3.1086244689504383e-15
+    },
+    {
+      "seed": 415,
+      "theta": 0.0925364225116858,
+      "relative_difference": 1.7096703839951092e-14,
+      "calls": 14,
+      "guards": 0,
+      "scalar_residual": -6.071532165918825e-18,
+      "eigen_residual": 8.881784197001252e-16
+    },
+    {
+      "seed": 416,
+      "theta": 0.9352525800850421,
+      "relative_difference": 1.8993338026811222e-15,
+      "calls": 14,
+      "guards": 3,
+      "scalar_residual": -4.440892098500626e-16,
+      "eigen_residual": 3.552713678800501e-15
+    },
+    {
+      "seed": 417,
+      "theta": 3.315468401209507,
+      "relative_difference": 1.3394463650688259e-16,
+      "calls": 19,
+      "guards": 4,
+      "scalar_residual": -3.552713678800501e-15,
+      "eigen_residual": 1.8762769116165146e-14
+    },
+    {
+      "seed": 418,
+      "theta": 18.899147017612265,
+      "relative_difference": 0.0,
+      "calls": 22,
+      "guards": 3,
+      "scalar_residual": 1.0880185641326534e-14,
+      "eigen_residual": 9.400466516318318e-15
+    },
+    {
+      "seed": 419,
+      "theta": 2.8128256205247344,
+      "relative_difference": 4.736403209032389e-16,
+      "calls": 16,
+      "guards": 2,
+      "scalar_residual": -2.3314683517128287e-15,
+      "eigen_residual": 5.037636974236648e-15
+    },
+    {
+      "seed": 420,
+      "theta": 9.019575503527392,
+      "relative_difference": 3.938892331918615e-16,
+      "calls": 19,
+      "guards": 3,
+      "scalar_residual": 1.7648100862632798e-15,
+      "eigen_residual": 7.993605777301127e-15
+    },
+    {
+      "seed": 421,
+      "theta": 1.5920315089878514,
+      "relative_difference": 6.973624694972223e-16,
+      "calls": 17,
+      "guards": 3,
+      "scalar_residual": 1.0641308797673665e-15,
+      "eigen_residual": 3.3306690738754696e-15
+    },
+    {
+      "seed": 422,
+      "theta": 9.969622272571439,
+      "relative_difference": 1.0690616700418368e-15,
+      "calls": 18,
+      "guards": 4,
+      "scalar_residual": 8.171241461241152e-14,
+      "eigen_residual": 1.2523315717771766e-13
+    },
+    {
+      "seed": 423,
+      "theta": 3.650594809091578,
+      "relative_difference": 1.216484526697091e-16,
+      "calls": 23,
+      "guards": 5,
+      "scalar_residual": -8.434919429589627e-14,
+      "eigen_residual": 1.1901590823981678e-13
+    },
+    {
+      "seed": 424,
+      "theta": 3.2409490936272936,
+      "relative_difference": 0.0,
+      "calls": 21,
+      "guards": 5,
+      "scalar_residual": 3.782466961171904e-14,
+      "eigen_residual": 3.907985046680551e-14
+    },
+    {
+      "seed": 425,
+      "theta": 2.001119995188818,
+      "relative_difference": 2.2192033007403933e-16,
+      "calls": 19,
+      "guards": 3,
+      "scalar_residual": -5.051514762044462e-15,
+      "eigen_residual": 1.1102230246251565e-14
+    },
+    {
+      "seed": 426,
+      "theta": 1.4504409647347587,
+      "relative_difference": 0.0,
+      "calls": 15,
+      "guards": 3,
+      "scalar_residual": 1.609823385706477e-15,
+      "eigen_residual": 6.439293542825908e-15
+    },
+    {
+      "seed": 427,
+      "theta": 0.7242802541969545,
+      "relative_difference": 1.5328638578668913e-16,
+      "calls": 21,
+      "guards": 4,
+      "scalar_residual": 1.2236314189000876e-15,
+      "eigen_residual": 1.4210854715202004e-14
+    },
+    {
+      "seed": 428,
+      "theta": 1.579244282000768,
+      "relative_difference": 1.4060181028087666e-16,
+      "calls": 19,
+      "guards": 3,
+      "scalar_residual": -1.0824674490095276e-15,
+      "eigen_residual": 2.6645352591003757e-15
+    },
+    {
+      "seed": 429,
+      "theta": 11.761975415407461,
+      "relative_difference": 0.0,
+      "calls": 21,
+      "guards": 3,
+      "scalar_residual": 3.6769198796804403e-14,
+      "eigen_residual": 5.129230373768223e-14
+    },
+    {
+      "seed": 430,
+      "theta": 3.453954202009575,
+      "relative_difference": 1.2857414542198712e-16,
+      "calls": 21,
+      "guards": 5,
+      "scalar_residual": 1.4502288259166107e-15,
+      "eigen_residual": 1.50712775592865e-14
+    },
+    {
+      "seed": 431,
+      "theta": 0.8680799217511672,
+      "relative_difference": 3.836823074028198e-16,
+      "calls": 16,
+      "guards": 2,
+      "scalar_residual": -3.0643005053700417e-16,
+      "eigen_residual": 3.802513859341161e-15
+    },
+    {
+      "seed": 432,
+      "theta": 1.29172232166375,
+      "relative_difference": 1.2032866572076027e-15,
+      "calls": 16,
+      "guards": 3,
+      "scalar_residual": 2.0026399971933423e-16,
+      "eigen_residual": 4.218847493575595e-15
+    },
+    {
+      "seed": 433,
+      "theta": 0.8377092764879897,
+      "relative_difference": 0.0,
+      "calls": 18,
+      "guards": 5,
+      "scalar_residual": 4.6629367034256575e-15,
+      "eigen_residual": 1.0255685189974884e-14
+    },
+    {
+      "seed": 434,
+      "theta": 3.8764290170399245,
+      "relative_difference": 0.0,
+      "calls": 20,
+      "guards": 5,
+      "scalar_residual": 9.56683056342264e-16,
+      "eigen_residual": 8.049116928532385e-15
+    },
+    {
+      "seed": 435,
+      "theta": 0.22505884734764658,
+      "relative_difference": 9.372765264052949e-15,
+      "calls": 15,
+      "guards": 0,
+      "scalar_residual": 6.223320470066795e-17,
+      "eigen_residual": 1.7763568394002505e-15
+    },
+    {
+      "seed": 436,
+      "theta": 11.339016910164652,
+      "relative_difference": 6.266352201337197e-16,
+      "calls": 20,
+      "guards": 4,
+      "scalar_residual": -1.0658141036401503e-14,
+      "eigen_residual": 1.5987211554602254e-14
+    },
+    {
+      "seed": 437,
+      "theta": 0.5473027453838271,
+      "relative_difference": 4.05707091363684e-16,
+      "calls": 15,
+      "guards": 2,
+      "scalar_residual": -3.2380375507637393e-17,
+      "eigen_residual": 3.552713678800501e-15
+    },
+    {
+      "seed": 438,
+      "theta": 0.6735620064366334,
+      "relative_difference": 8.241431479327374e-16,
+      "calls": 14,
+      "guards": 0,
+      "scalar_residual": -7.355227538141662e-16,
+      "eigen_residual": 1.7763568394002505e-15
+    },
+    {
+      "seed": 439,
+      "theta": 5.830779817143952,
+      "relative_difference": 1.5232583763301406e-16,
+      "calls": 24,
+      "guards": 6,
+      "scalar_residual": -2.4279189769771392e-14,
+      "eigen_residual": 2.8255175976710234e-14
+    },
+    {
+      "seed": 440,
+      "theta": 1.3631858230696103,
+      "relative_difference": 1.6288652740316292e-16,
+      "calls": 16,
+      "guards": 2,
+      "scalar_residual": 1.1882855810441129e-15,
+      "eigen_residual": 3.552713678800501e-15
+    },
+    {
+      "seed": 441,
+      "theta": 5.799348632246898,
+      "relative_difference": 0.0,
+      "calls": 21,
+      "guards": 4,
+      "scalar_residual": 3.552713678800501e-15,
+      "eigen_residual": 7.352451980580099e-14
+    },
+    {
+      "seed": 442,
+      "theta": 1.6281215293622031,
+      "relative_difference": 2.727617084113058e-16,
+      "calls": 14,
+      "guards": 2,
+      "scalar_residual": -3.9968028886505635e-15,
+      "eigen_residual": 5.6343818499726694e-15
+    },
+    {
+      "seed": 443,
+      "theta": 4.75163132928477,
+      "relative_difference": 1.8692073482767795e-16,
+      "calls": 15,
+      "guards": 0,
+      "scalar_residual": -1.1006634107824445e-15,
+      "eigen_residual": 8.43769498715119e-15
+    },
+    {
+      "seed": 444,
+      "theta": 1.1992423494157196,
+      "relative_difference": 3.7030814502708863e-16,
+      "calls": 15,
+      "guards": 3,
+      "scalar_residual": 1.7251155812561016e-15,
+      "eigen_residual": 7.105427357601002e-15
+    },
+    {
+      "seed": 445,
+      "theta": 0.21130235025906555,
+      "relative_difference": 2.101676622648019e-15,
+      "calls": 15,
+      "guards": 2,
+      "scalar_residual": -7.568620548543438e-17,
+      "eigen_residual": 1.7763568394002505e-15
+    },
+    {
+      "seed": 446,
+      "theta": 1.5282585116091103,
+      "relative_difference": 1.4529256878879711e-16,
+      "calls": 15,
+      "guards": 2,
+      "scalar_residual": 1.7573223150095518e-15,
+      "eigen_residual": 4.218847493575595e-15
+    },
+    {
+      "seed": 447,
+      "theta": 0.3870707703303937,
+      "relative_difference": 1.5775478551961575e-15,
+      "calls": 15,
+      "guards": 2,
+      "scalar_residual": -1.3877787807814457e-17,
+      "eigen_residual": 2.1094237467877974e-15
+    },
+    {
+      "seed": 448,
+      "theta": 0.48701701956352245,
+      "relative_difference": 4.55927813619396e-16,
+      "calls": 16,
+      "guards": 2,
+      "scalar_residual": 3.3521159480999485e-16,
+      "eigen_residual": 2.6645352591003757e-15
+    },
+    {
+      "seed": 449,
+      "theta": 0.47075231525121025,
+      "relative_difference": 5.89600405912344e-16,
+      "calls": 17,
+      "guards": 3,
+      "scalar_residual": 1.9127359201717709e-16,
+      "eigen_residual": 1.7763568394002505e-15
+    },
+    {
+      "seed": 450,
+      "theta": 0.3192909004199052,
+      "relative_difference": 6.7804465932849815e-15,
+      "calls": 15,
+      "guards": 2,
+      "scalar_residual": -1.5265566588595902e-16,
+      "eigen_residual": 1.7763568394002505e-15
+    },
+    {
+      "seed": 451,
+      "theta": 2.8740737238344445,
+      "relative_difference": 4.635467832650941e-16,
+      "calls": 23,
+      "guards": 7,
+      "scalar_residual": 1.1723955140041653e-13,
+      "eigen_residual": 5.497824417943775e-13
+    },
+    {
+      "seed": 452,
+      "theta": 12.018167380543082,
+      "relative_difference": 4.4341789804228345e-16,
+      "calls": 23,
+      "guards": 4,
+      "scalar_residual": 1.1013412404281553e-13,
+      "eigen_residual": 3.552713678800501e-14
+    },
+    {
+      "seed": 453,
+      "theta": 1.2430639371197902,
+      "relative_difference": 0.0,
+      "calls": 15,
+      "guards": 0,
+      "scalar_residual": -1.6653345369377348e-15,
+      "eigen_residual": 1.7763568394002505e-15
+    },
+    {
+      "seed": 454,
+      "theta": 2.383098567218345,
+      "relative_difference": 5.590484791005806e-16,
+      "calls": 20,
+      "guards": 4,
+      "scalar_residual": 6.394884621840902e-14,
+      "eigen_residual": 1.0114131754335176e-13
+    },
+    {
+      "seed": 455,
+      "theta": 1.1772929787633737,
+      "relative_difference": 1.8860607251583756e-16,
+      "calls": 14,
+      "guards": 0,
+      "scalar_residual": -1.8721054437578766e-15,
+      "eigen_residual": 3.552713678800501e-15
+    },
+    {
+      "seed": 456,
+      "theta": 1.4756077833872594,
+      "relative_difference": 4.514301308752813e-16,
+      "calls": 15,
+      "guards": 3,
+      "scalar_residual": -4.440892098500626e-16,
+      "eigen_residual": 3.552713678800501e-15
+    },
+    {
+      "seed": 457,
+      "theta": 0.00932650866267073,
+      "relative_difference": 7.849167714734529e-14,
+      "calls": 14,
+      "guards": 0,
+      "scalar_residual": 8.673617379884035e-19,
+      "eigen_residual": 2.6645352591003757e-15
+    },
+    {
+      "seed": 458,
+      "theta": 4.479751540268069,
+      "relative_difference": 0.0,
+      "calls": 20,
+      "guards": 4,
+      "scalar_residual": -7.816281970892281e-15,
+      "eigen_residual": 2.771394225220547e-14
+    },
+    {
+      "seed": 459,
+      "theta": 6.674690646020122,
+      "relative_difference": 0.0,
+      "calls": 17,
+      "guards": 3,
+      "scalar_residual": 1.5543122344752192e-15,
+      "eigen_residual": 1.867950238931826e-14
+    },
+    {
+      "seed": 460,
+      "theta": 0.5366671162233773,
+      "relative_difference": 1.0343684111279204e-15,
+      "calls": 15,
+      "guards": 3,
+      "scalar_residual": -1.5997403055023618e-16,
+      "eigen_residual": 1.7763568394002505e-15
+    },
+    {
+      "seed": 461,
+      "theta": 3.4542870385991855,
+      "relative_difference": 0.0,
+      "calls": 20,
+      "guards": 4,
+      "scalar_residual": -2.55351295663786e-15,
+      "eigen_residual": 1.4210854715202004e-14
+    },
+    {
+      "seed": 462,
+      "theta": 0.7877833177200255,
+      "relative_difference": 7.046499968026258e-16,
+      "calls": 15,
+      "guards": 3,
+      "scalar_residual": -7.632783294297951e-17,
+      "eigen_residual": 3.552713678800501e-15
+    },
+    {
+      "seed": 463,
+      "theta": 5.239704011528519,
+      "relative_difference": 1.0170556402567016e-15,
+      "calls": 21,
+      "guards": 4,
+      "scalar_residual": 1.790234627208065e-15,
+      "eigen_residual": 6.661338147750939e-15
+    },
+    {
+      "seed": 464,
+      "theta": 1.4962610349610213,
+      "relative_difference": 7.419982200191957e-16,
+      "calls": 15,
+      "guards": 2,
+      "scalar_residual": -1.6653345369377348e-16,
+      "eigen_residual": 1.7763568394002505e-15
+    },
+    {
+      "seed": 465,
+      "theta": 1.4736712480345897,
+      "relative_difference": 1.6574189510943209e-15,
+      "calls": 17,
+      "guards": 4,
+      "scalar_residual": -6.973588373426765e-16,
+      "eigen_residual": 3.9968028886505635e-15
+    },
+    {
+      "seed": 466,
+      "theta": 0.26181541482963194,
+      "relative_difference": 9.117031953589577e-15,
+      "calls": 15,
+      "guards": 0,
+      "scalar_residual": -6.862999751833243e-17,
+      "eigen_residual": 1.7763568394002505e-15
+    },
+    {
+      "seed": 467,
+      "theta": 5.3484587777374175,
+      "relative_difference": 1.3284999759513623e-15,
+      "calls": 18,
+      "guards": 3,
+      "scalar_residual": -4.085620730620576e-14,
+      "eigen_residual": 1.1435297153639112e-14
+    },
+    {
+      "seed": 468,
+      "theta": 0.9750179885742379,
+      "relative_difference": 0.0,
+      "calls": 19,
+      "guards": 4,
+      "scalar_residual": -1.8591017939516286e-15,
+      "eigen_residual": 2.4424906541753444e-15
+    },
+    {
+      "seed": 469,
+      "theta": 4.02551625116786,
+      "relative_difference": 4.412742934238318e-16,
+      "calls": 19,
+      "guards": 3,
+      "scalar_residual": -3.375077994860476e-14,
+      "eigen_residual": 3.774758283725532e-14
+    },
+    {
+      "seed": 470,
+      "theta": 14.356238237198426,
+      "relative_difference": 7.424048598458893e-16,
+      "calls": 24,
+      "guards": 4,
+      "scalar_residual": -3.2352592826967452e-15,
+      "eigen_residual": 2.4868995751603507e-14
+    },
+    {
+      "seed": 471,
+      "theta": 72.14732532944389,
+      "relative_difference": 9.84849725912324e-16,
+      "calls": 27,
+      "guards": 5,
+      "scalar_residual": -3.082091670097466e-14,
+      "eigen_residual": 2.3092638912203256e-14
+    },
+    {
+      "seed": 472,
+      "theta": 1.1592961874325713,
+      "relative_difference": 1.3407378125839143e-15,
+      "calls": 17,
+      "guards": 3,
+      "scalar_residual": 1.5628028927384963e-15,
+      "eigen_residual": 1.9984014443252818e-15
+    },
+    {
+      "seed": 473,
+      "theta": 5.3752714095349585,
+      "relative_difference": 3.304683064466751e-16,
+      "calls": 18,
+      "guards": 3,
+      "scalar_residual": -3.3119123762914704e-15,
+      "eigen_residual": 1.3801459974871477e-14
+    },
+    {
+      "seed": 474,
+      "theta": 0.44686125015897293,
+      "relative_difference": 3.726737407518072e-16,
+      "calls": 15,
+      "guards": 3,
+      "scalar_residual": 2.640760738336842e-16,
+      "eigen_residual": 1.7763568394002505e-15
+    },
+    {
+      "seed": 475,
+      "theta": 0.0001880076067089302,
+      "relative_difference": 5.477017825729457e-13,
+      "calls": 9,
+      "guards": 0,
+      "scalar_residual": 0.0,
+      "eigen_residual": 1.7763568394002505e-15
+    },
+    {
+      "seed": 476,
+      "theta": 0.4394465338609197,
+      "relative_difference": 2.652732667190303e-15,
+      "calls": 14,
+      "guards": 0,
+      "scalar_residual": -5.689893001203927e-16,
+      "eigen_residual": 5.329070518200751e-15
+    },
+    {
+      "seed": 477,
+      "theta": 9.66734830102145,
+      "relative_difference": 1.8374809555714058e-16,
+      "calls": 18,
+      "guards": 3,
+      "scalar_residual": -1.474376176702208e-13,
+      "eigen_residual": 1.4405143744511406e-13
+    },
+    {
+      "seed": 478,
+      "theta": 1.3897586590915672,
+      "relative_difference": 4.793161822862972e-16,
+      "calls": 18,
+      "guards": 4,
+      "scalar_residual": -9.769962616701378e-15,
+      "eigen_residual": 1.509903313490213e-14
+    },
+    {
+      "seed": 479,
+      "theta": 1.17366074271557,
+      "relative_difference": 1.891897691076156e-16,
+      "calls": 17,
+      "guards": 2,
+      "scalar_residual": 1.3877787807814457e-16,
+      "eigen_residual": 2.121566811119635e-15
+    },
+    {
+      "seed": 480,
+      "theta": 0.8688108582781073,
+      "relative_difference": 1.2778650428304994e-16,
+      "calls": 14,
+      "guards": 0,
+      "scalar_residual": -1.0824674490095276e-15,
+      "eigen_residual": 5.329070518200751e-15
+    },
+    {
+      "seed": 481,
+      "theta": 1.0239540155146336,
+      "relative_difference": 2.1685017252794597e-16,
+      "calls": 15,
+      "guards": 0,
+      "scalar_residual": -6.938893903907228e-17,
+      "eigen_residual": 1.7763568394002505e-15
+    },
+    {
+      "seed": 482,
+      "theta": 0.8344546615138968,
+      "relative_difference": 2.128763755933157e-15,
+      "calls": 13,
+      "guards": 0,
+      "scalar_residual": 2.42861286636753e-16,
+      "eigen_residual": 1.3877787807814457e-15
+    },
+    {
+      "seed": 483,
+      "theta": 1.2985978198445276,
+      "relative_difference": 0.0,
+      "calls": 15,
+      "guards": 3,
+      "scalar_residual": -5.13105454392343e-16,
+      "eigen_residual": 3.1086244689504383e-15
+    },
+    {
+      "seed": 484,
+      "theta": 0.2496679036196596,
+      "relative_difference": 1.6675496857964952e-15,
+      "calls": 15,
+      "guards": 0,
+      "scalar_residual": -4.751516020917723e-17,
+      "eigen_residual": 1.7763568394002505e-15
+    },
+    {
+      "seed": 485,
+      "theta": 3.923343428665032,
+      "relative_difference": 0.0,
+      "calls": 16,
+      "guards": 2,
+      "scalar_residual": 1.6431300764452317e-14,
+      "eigen_residual": 2.5757174171303632e-14
+    },
+    {
+      "seed": 486,
+      "theta": 4.679592711223371,
+      "relative_difference": 3.795964625596364e-16,
+      "calls": 17,
+      "guards": 2,
+      "scalar_residual": 1.7763568394002505e-15,
+      "eigen_residual": 1.6042722705833512e-14
+    },
+    {
+      "seed": 487,
+      "theta": 1.5685198827912448,
+      "relative_difference": 1.4156314329270338e-16,
+      "calls": 20,
+      "guards": 3,
+      "scalar_residual": -1.7572443879784044e-15,
+      "eigen_residual": 1.0658141036401503e-14
+    },
+    {
+      "seed": 488,
+      "theta": 1.4565313961562059,
+      "relative_difference": 0.0,
+      "calls": 18,
+      "guards": 3,
+      "scalar_residual": -1.4117362606615863e-15,
+      "eigen_residual": 2.067790383364354e-15
+    },
+    {
+      "seed": 489,
+      "theta": 5.572617526125255,
+      "relative_difference": 1.5938262684209236e-16,
+      "calls": 21,
+      "guards": 4,
+      "scalar_residual": -4.191176197738218e-15,
+      "eigen_residual": 3.086420008457935e-14
+    },
+    {
+      "seed": 490,
+      "theta": 0.5344943561553098,
+      "relative_difference": 1.0385731971158143e-15,
+      "calls": 14,
+      "guards": 2,
+      "scalar_residual": -1.1102230246251565e-16,
+      "eigen_residual": 1.7763568394002505e-15
+    },
+    {
+      "seed": 491,
+      "theta": 0.4920206664994724,
+      "relative_difference": 4.512912160881139e-16,
+      "calls": 16,
+      "guards": 2,
+      "scalar_residual": 2.220446049250313e-16,
+      "eigen_residual": 1.7763568394002505e-15
+    },
+    {
+      "seed": 492,
+      "theta": 1.3547716077576784,
+      "relative_difference": 1.6389818302477102e-16,
+      "calls": 16,
+      "guards": 3,
+      "scalar_residual": -5.186823193170653e-16,
+      "eigen_residual": 8.881784197001252e-16
+    },
+    {
+      "seed": 493,
+      "theta": 20.212827870874285,
+      "relative_difference": 5.272958887538599e-15,
+      "calls": 19,
+      "guards": 3,
+      "scalar_residual": 2.5579538487363607e-13,
+      "eigen_residual": 1.5764915414773206e-12
+    },
+    {
+      "seed": 494,
+      "theta": 0.9168767093886286,
+      "relative_difference": 3.6326248008811907e-16,
+      "calls": 15,
+      "guards": 3,
+      "scalar_residual": 4.552158346451951e-16,
+      "eigen_residual": 3.552713678800501e-15
+    },
+    {
+      "seed": 495,
+      "theta": 3.193435274957845,
+      "relative_difference": 1.3906316289937166e-16,
+      "calls": 18,
+      "guards": 4,
+      "scalar_residual": -4.529783971150229e-15,
+      "eigen_residual": 2.831068712794149e-15
+    },
+    {
+      "seed": 496,
+      "theta": 0.9213597491871287,
+      "relative_difference": 2.1689697711326976e-15,
+      "calls": 18,
+      "guards": 4,
+      "scalar_residual": 2.220446049250313e-15,
+      "eigen_residual": 3.1086244689504383e-15
+    },
+    {
+      "seed": 497,
+      "theta": 2.8228903592471286,
+      "relative_difference": 3.1463440186072413e-16,
+      "calls": 16,
+      "guards": 2,
+      "scalar_residual": 1.3877787807814457e-17,
+      "eigen_residual": 8.659739592076221e-15
+    },
+    {
+      "seed": 498,
+      "theta": 4.4133475540682,
+      "relative_difference": 1.00624119086362e-15,
+      "calls": 18,
+      "guards": 3,
+      "scalar_residual": 2.042810365310288e-14,
+      "eigen_residual": 3.985700658404312e-14
+    },
+    {
+      "seed": 499,
+      "theta": 1.6131525675572742,
+      "relative_difference": 4.1293912812214114e-16,
+      "calls": 17,
+      "guards": 3,
+      "scalar_residual": 2.9940242993187205e-16,
+      "eigen_residual": 1.199040866595169e-14
+    }
+  ]
+}

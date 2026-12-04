@@ -1,0 +1,107 @@
+[
+  {
+    "id": "F01",
+    "conjecture": "共同列因子宽度为 $r$ 时，跳跃 Jacobian 秩至多 $rm$",
+    "status_and_evidence": "**已证明**，定理 1；三组独立线性核验"
+  },
+  {
+    "id": "F02",
+    "conjecture": "多种不同跳幅分布也可共享同一反馈空间",
+    "status_and_evidence": "**已证明且实现**，三族 54→6 维测试"
+  },
+  {
+    "id": "F03",
+    "conjecture": "原非线性问题能精确降为 $rm$ 个源变量",
+    "status_and_evidence": "**已证明，须固定冻结解分支**；16 个新模型验证"
+  },
+  {
+    "id": "F04",
+    "conjecture": "原外迭代全部非零局部慢谱都包含在小核心中",
+    "status_and_evidence": "**已证明**，定理 3；谱匹配至 $2\\times10^{-16}$"
+  },
+  {
+    "id": "F05",
+    "conjecture": "精确、无重启预条件 GMRES 至多 $rm+1$ 步终止",
+    "status_and_evidence": "**已证明**；浮点/重启需要另加条件"
+  },
+  {
+    "id": "F06",
+    "conjecture": "非负低秩因子和小核心 $\\rho<1$ 可给 Newton 正性保证",
+    "status_and_evidence": "**带明确冻结逆条件的定理**，定理 5"
+  },
+  {
+    "id": "F07",
+    "conjecture": "任意有限个正 Neumann 项都保持下界及非负线性残差",
+    "status_and_evidence": "**已证明**，定理 6；3×8 次方向试验"
+  },
+  {
+    "id": "F08",
+    "conjecture": "只要 Krylov 范数相对误差很小，方向就保持正性",
+    "status_and_evidence": "**已推翻**：$(1,10^{-16})$ 近似为 $(1,-10^{-12})$，相对误差约 $10^{-12}$ 但破坏非负性"
+  },
+  {
+    "id": "F09",
+    "conjecture": "任意概率可行初值都可直接采用完整 Newton 步",
+    "status_and_evidence": "**已推翻**：标量 $\\mu=1,\\lambda=2,q=.1,x=0$ 给 $F=-.1,F'=1$，下一步 $x=.1>0$ 不再是次生成元"
+  },
+  {
+    "id": "F10",
+    "conjecture": "只要线性核心维数更小，总耗时就一定更短",
+    "status_and_evidence": "**已推翻**：60 状态双族显式核心约比矩阵自由 GMRES 慢 4.75 倍"
+  },
+  {
+    "id": "F11",
+    "conjecture": "任意带符号的秩分解或源坐标变化仍保留核心非负性",
+    "status_and_evidence": "**已推翻**：相同模型经源基变换后核心出现约 $-74$ 的元素，原反馈算子未改变"
+  },
+  {
+    "id": "F12",
+    "conjecture": "$10^{-16}$ 级残差蕴含 $10^{-16}$ 级前向误差",
+    "status_and_evidence": "**已推翻**：附件临界标量取 $x=-10^{-8}$，误差 $10^{-8}$ 而 $F=x^2(1/2+1/(1-x))\\approx1.5\\times10^{-16}$"
+  },
+  {
+    "id": "F13",
+    "conjecture": "临界三态约束解可以获得真正机器精度前向证书",
+    "status_and_evidence": "**计算机辅助证明成立**：binary64 中心误差 $\\le7.58\\times10^{-17}$"
+  },
+  {
+    "id": "F14",
+    "conjecture": "小型有理 MAP 可以只用精确分数区间完成零点认证",
+    "status_and_evidence": "**已实现并通过 5 个证书**，含临界与 $q=10^{-12}$"
+  },
+  {
+    "id": "F15",
+    "conjecture": "跳幅的随机大小次序使矩阵 $\\phi(X)$ 逐元素同序",
+    "status_and_evidence": "**已推翻**：$X=[[-1,1],[0,0]]$，$e^{2X}-e^X$ 的对角元素为负、右上元素为正"
+  },
+  {
+    "id": "F16",
+    "conjecture": "从原算法下界初值出发，所有非退化有杀死混合 MAP 的完整 Newton 都无需回溯",
+    "status_and_evidence": "**数值支持、一般定理未完成**：本次 120/120 成功；不能据此删除条件"
+  },
+  {
+    "id": "F17",
+    "conjecture": "用前两个跳幅矩即可精确决定首次通过矩阵",
+    "status_and_evidence": "**已推翻**：Exp(1) 与 $P(J=1/4)=16/25,P(J=7/3)=9/25$ 都有一阶矩 1、二阶矩 2，但在 $X=-1$ 时 Laplace 值不同"
+  },
+  {
+    "id": "F18",
+    "conjecture": "低秩方法只适用于 PH 跳跃",
+    "status_and_evidence": "**已推翻**：定长族用 $e^{aX}$ 及精确 Fréchet 导数直接实现"
+  },
+  {
+    "id": "F19",
+    "conjecture": "固定正数目的 Neumann 内迭代同时保证全局正性与局部二次收敛",
+    "status_and_evidence": "**前半有条件成立，后半一般不成立**：固定截断保留非零线性误差传播，通常只有线性；需内精度随残差收紧"
+  },
+  {
+    "id": "F20",
+    "conjecture": "可用同一个低秩框架同时解释非线性维数、Newton 线性代数和外迭代慢谱",
+    "status_and_evidence": "**已建立精确代数体系**，定理 1–4；大规模最快实现仍待研究"
+  },
+  {
+    "id": "F21",
+    "conjecture": "精确源空间与 Perron 谱约束可把未知数进一步减为 $r(m-1)$",
+    "status_and_evidence": "**已证明局部等价，尚未通用实现**，定理 4B；需要受限冻结 Jacobian 可逆与选定分支"
+  }
+]

@@ -1,0 +1,89 @@
+{
+  "info": {
+    "converged": true,
+    "newton_steps": 4,
+    "seconds": 0.00568882500010659,
+    "theta": 0.0,
+    "h": [
+      1.0,
+      1.0
+    ],
+    "spectral": {
+      "method": "stable_schur_scalar",
+      "root_strategy": "positive_vector_guard",
+      "bisections": 0,
+      "kappa": 0.0,
+      "kappa_computed": 0.0,
+      "known_kappa": 0.0,
+      "b": 0.5,
+      "calls": 1,
+      "stable_scalar_residual": 0.0,
+      "eigen_residual": 0.0,
+      "seconds": 0.0015552419999949052,
+      "h_dynamic_range": 1.0
+    },
+    "history": [
+      {
+        "iteration": 0,
+        "residual": 0.7200000000000001,
+        "reduced_norm": 1.4400000000000002,
+        "preconditioner_fallback": "Frozen Sylvester derivative is numerically singular (info=1)",
+        "gmres": 1,
+        "jvp": 2,
+        "linear_status": 0,
+        "step": 1.0
+      },
+      {
+        "iteration": 1,
+        "residual": 0.10125000000000006,
+        "reduced_norm": 0.20250000000000012,
+        "preconditioner_fallback": "Frozen Sylvester derivative is numerically singular (info=1)",
+        "gmres": 1,
+        "jvp": 2,
+        "linear_status": 0,
+        "step": 1.0
+      },
+      {
+        "iteration": 2,
+        "residual": 0.0012196980963707915,
+        "reduced_norm": 0.002439396192741583,
+        "preconditioner_fallback": "Frozen Sylvester derivative is numerically singular (info=1)",
+        "gmres": 1,
+        "jvp": 2,
+        "linear_status": 0,
+        "step": 1.0
+      },
+      {
+        "iteration": 3,
+        "residual": 1.858445939362241e-07,
+        "reduced_norm": 3.7168918787244825e-07,
+        "preconditioner_fallback": "Frozen Sylvester derivative is numerically singular (info=1)",
+        "gmres": 1,
+        "jvp": 2,
+        "linear_status": 0,
+        "step": 1.0
+      },
+      {
+        "iteration": 4,
+        "residual": 4.218847493575595e-15,
+        "reduced_norm": 8.43769498715119e-15
+      }
+    ],
+    "seed_info": null,
+    "matvecs": 8,
+    "gmres_steps": 4,
+    "anchor_error": 2.220446049250313e-16
+  },
+  "X": [
+    [
+      -1.0000000000000009,
+      1.000000000000001
+    ],
+    [
+      1.0000000000000009,
+      -1.000000000000001
+    ]
+  ],
+  "exact_error": 1.9984014443252818e-15,
+  "residual": 4.218847493575595e-15
+}

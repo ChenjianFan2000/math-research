@@ -1,0 +1,73 @@
+[
+  {
+    "q": "0.1",
+    "critical": false,
+    "eta_exact_match": true,
+    "contraction_exact_match": true,
+    "forward_exact_match": true,
+    "binary_bound_exact_match": true,
+    "contraction_less_than_one": true,
+    "self_map_strict": true,
+    "binary_bound": 9.183217369911609e-17,
+    "physical_box_exact_margin": "5248799886373229/25000000000000000",
+    "physical_box_strict": true,
+    "physical_box_matches_stored": true
+  },
+  {
+    "q": "0.001",
+    "critical": false,
+    "eta_exact_match": true,
+    "contraction_exact_match": true,
+    "forward_exact_match": true,
+    "binary_bound_exact_match": true,
+    "contraction_less_than_one": true,
+    "self_map_strict": true,
+    "binary_bound": 1.1479324142037444e-15,
+    "physical_box_exact_margin": "100423418528873/5000000000000000",
+    "physical_box_strict": true,
+    "physical_box_matches_stored": true
+  },
+  {
+    "q": "0.000001",
+    "critical": false,
+    "eta_exact_match": true,
+    "contraction_exact_match": true,
+    "forward_exact_match": true,
+    "binary_bound_exact_match": true,
+    "contraction_less_than_one": true,
+    "self_map_strict": true,
+    "binary_bound": 3.2818434013638294e-13,
+    "physical_box_exact_margin": "63253861512873/100000000000000000",
+    "physical_box_strict": true,
+    "physical_box_matches_stored": true
+  },
+  {
+    "q": "0.000000000001",
+    "critical": false,
+    "eta_exact_match": true,
+    "contraction_exact_match": true,
+    "forward_exact_match": true,
+    "binary_bound_exact_match": true,
+    "contraction_less_than_one": true,
+    "self_map_strict": true,
+    "binary_bound": 7.354826214897439e-11,
+    "physical_box_exact_margin": "63231878213/100000000000000000",
+    "physical_box_strict": true,
+    "physical_box_matches_stored": true
+  },
+  {
+    "q": "0",
+    "critical": true,
+    "eta_exact_match": true,
+    "contraction_exact_match": true,
+    "forward_exact_match": true,
+    "binary_bound_exact_match": true,
+    "contraction_less_than_one": true,
+    "self_map_strict": true,
+    "binary_bound": 7.572549196379311e-17,
+    "binary_complement_exact": true,
+    "physical_box_exact_margin": "150901232764263/400000000000000",
+    "physical_box_strict": true,
+    "physical_box_matches_stored": true
+  }
+]

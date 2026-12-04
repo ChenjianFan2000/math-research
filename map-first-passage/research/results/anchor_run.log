@@ -1,0 +1,79 @@
+/workspace/scratch/51a5dd857ff3/baseline/experiments/map_solvers.py:188: RuntimeWarning: overflow encountered in matmul
+  Fn = Fk@la.lu_solve(l2, Fk, check_finite=False)
+/workspace/scratch/51a5dd857ff3/baseline/experiments/map_solvers.py:189: RuntimeWarning: invalid value encountered in matmul
+  Zn = Zk+Fk@la.lu_solve(l2, Zk@Ek, check_finite=False)
+high_precision 0 [('full_newton', 2.230991492657708e-07), ('fluid_embedding', None), ('anchored_newton', 1.1102230246251565e-16)]
+high_precision 1e-2 [('full_newton', 1.6346534511962318e-15), ('fluid_embedding', 1.246075392577427e-15), ('anchored_newton', 3.0896632559500237e-16)]
+high_precision 1e-6 [('full_newton', 5.640673568779906e-13), ('fluid_embedding', 2.768151524721792e-14), ('anchored_newton', 1.5767666162052759e-16)]
+high_precision 1e-12 [('full_newton', 8.767459237785538e-09), ('fluid_embedding', 7.83849859960026e-11), ('anchored_newton', 1.6244924462250683e-16)]
+high_precision 1e-20 [('full_newton', 2.2297265815937134e-07), ('fluid_embedding', None), ('anchored_newton', 9.463028521007354e-17)]
+high_precision 1e-28 [('full_newton', 2.2309913661666015e-07), ('fluid_embedding', None), ('anchored_newton', 1.0730638243590236e-16)]
+q_sweep 0.01 {'full_newton': 5, 'fluid_embedding': None, 'anchored_newton': 4} {'full_sigma_min': 0.08494154142285586, 'full_condition': 86.13230191712239, 'reduced_sigma_min': 0.4058431699164637, 'reduced_condition': 18.004691248472394}
+q_sweep 0.0001 {'full_newton': 6, 'fluid_embedding': None, 'anchored_newton': 4} {'full_sigma_min': 0.008869889114395617, 'full_condition': 823.6060603805486, 'reduced_sigma_min': 0.35052103276720686, 'reduced_condition': 20.808356177243624}
+q_sweep 1e-06 {'full_newton': 9, 'fluid_embedding': None, 'anchored_newton': 4} {'full_sigma_min': 0.0009234986792665401, 'full_condition': 7910.671923207211, 'reduced_sigma_min': 0.3458863741969331, 'reduced_condition': 21.086964561836744}
+q_sweep 1e-08 {'full_newton': 11, 'fluid_embedding': None, 'anchored_newton': 4} {'full_sigma_min': 9.282449836718089e-05, 'full_condition': 78702.58009755144, 'reduced_sigma_min': 0.3454395548881426, 'reduced_condition': 21.114255296272866}
+q_sweep 1e-10 {'full_newton': 14, 'fluid_embedding': None, 'anchored_newton': 4} {'full_sigma_min': 9.287328765975138e-06, 'full_condition': 786612.7138021453, 'reduced_sigma_min': 0.3453950565460648, 'reduced_condition': 21.11697739015862}
+q_sweep 1e-12 {'full_newton': 16, 'fluid_embedding': None, 'anchored_newton': 4} {'full_sigma_min': 9.287818018737785e-07, 'full_condition': 7865713.139234285, 'reduced_sigma_min': 0.34539060856665493, 'reduced_condition': 21.117249528333492}
+q_sweep 1e-16 {'full_newton': 18, 'fluid_embedding': None, 'anchored_newton': 4} {'full_sigma_min': 9.287872311829862e-09, 'full_condition': 786566719.9535336, 'reduced_sigma_min': 0.3453901193095289, 'reduced_condition': 21.11727946274069}
+q_sweep 1e-20 {'full_newton': 18, 'fluid_embedding': None, 'anchored_newton': 4} {'full_sigma_min': 9.287882141257262e-11, 'full_condition': 78656588756.47815, 'reduced_sigma_min': 0.3453901144169784, 'reduced_condition': 21.11727976208396}
+q_sweep 1e-24 {'full_newton': 18, 'fluid_embedding': None, 'anchored_newton': 4} {'full_sigma_min': 9.289024842924018e-13, 'full_condition': 7864691271230.542, 'reduced_sigma_min': 0.3453901143680527, 'reduced_condition': 21.117279765077406}
+q_sweep 0.0 {'full_newton': 18, 'fluid_embedding': None, 'anchored_newton': 4} {'full_sigma_min': 1.0015434436025841e-16, 'full_condition': 7.29427296110154e+16, 'reduced_sigma_min': 0.3453901143675584, 'reduced_condition': 21.11727976510765}
+regime 0 ex3_s15_conservative_star 1e-06 True
+regime 1 ex3_s15_conservative_star 1e-12 True
+regime 2 ex3_s15_conservative_star 0.0 True
+regime 3 ex3_s30_conservative_star 1e-06 True
+regime 4 ex3_s30_conservative_star 1e-12 True
+regime 5 ex3_s30_conservative_star 0.0 True
+regime 6 ex3_s60_conservative_star 1e-06 True
+regime 7 ex3_s60_conservative_star 1e-12 True
+regime 8 ex3_s60_conservative_star 0.0 True
+regime 9 ex3_s9_conservative_exponential 0.01 True
+regime 10 ex3_s9_conservative_exponential 0.0 True
+regime 11 ex3_s9_conservative_exponential 0.01 True
+regime 12 ex3_s9_conservative_exponential 0.0 True
+regime 13 ex3_s9_conservative_exponential 0.01 True
+regime 14 ex3_s9_conservative_exponential 0.0 True
+regime 15 ex3_s9_conservative_point 0.01 True
+regime 16 ex3_s9_conservative_point 0.0 True
+regime 17 ex3_s9_conservative_point 0.01 True
+regime 18 ex3_s9_conservative_point 0.0 True
+regime 19 ex3_s9_conservative_point 0.01 True
+regime 20 ex3_s9_conservative_point 0.0 True
+regime 21 ex3_s9_conservative_star 0.01 True
+regime 22 ex3_s9_conservative_star 0.0 True
+regime 23 ex3_s9_conservative_star 0.01 True
+regime 24 ex3_s9_conservative_star 0.0 True
+regime 25 ex3_s9_conservative_star 0.01 True
+regime 26 ex3_s9_conservative_star 0.0 True
+regime 27 ex3_s15_printed_star 0.01 True
+regime 28 two_state_exact 0.1 True
+random 0 positive 0.0 star True
+random 1 critical 0.0 star True
+random 2 negative 0.0 star True
+random 3 positive 0.0001 star True
+random 4 critical 0.0001 star True
+random 5 negative 0.0001 star True
+random 6 positive 1e-12 star True
+random 7 critical 1e-12 star True
+random 8 negative 1e-12 star True
+random 9 positive 0.0 exponential True
+random 10 critical 0.0 exponential True
+random 11 negative 0.0 exponential True
+random 12 positive 0.0001 exponential True
+random 13 critical 0.0001 exponential True
+random 14 negative 0.0001 exponential True
+random 15 positive 1e-12 exponential True
+random 16 critical 1e-12 exponential True
+random 17 negative 1e-12 exponential True
+random 18 positive 0.0 point True
+random 19 critical 0.0 point True
+random 20 negative 0.0 point True
+random 21 positive 0.0001 point True
+random 22 critical 0.0001 point True
+random 23 negative 0.0001 point True
+random 24 positive 1e-12 point True
+random 25 critical 1e-12 point True
+random 26 negative 1e-12 point True
+random 27 positive 0.0 star True
+random 28 critical 0.0 star True
+random 29 negative 0.0 star True

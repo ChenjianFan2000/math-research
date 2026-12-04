@@ -1,0 +1,71 @@
+{
+  "model": {
+    "Q": [
+      [
+        -1.0,
+        1.0
+      ],
+      [
+        1.0,
+        -1.0
+      ]
+    ],
+    "mu": [
+      0,
+      0
+    ],
+    "sigma2": [
+      1,
+      1
+    ],
+    "B": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "q": 0,
+    "sb": 2,
+    "su": 0
+  },
+  "exact_X": [
+    [
+      -1.0,
+      1.0
+    ],
+    [
+      1.0,
+      -1.0
+    ]
+  ],
+  "rows": [
+    {
+      "precondition": true,
+      "dense": false,
+      "success": false,
+      "exception": "LinAlgError: Frozen Sylvester derivative is numerically singular (info=1)"
+    },
+    {
+      "precondition": false,
+      "dense": false,
+      "success": true,
+      "converged": true,
+      "newton_steps": 4,
+      "error_vs_exact": 1.9984014443252818e-15,
+      "residual": 4.218847493575595e-15
+    },
+    {
+      "precondition": false,
+      "dense": true,
+      "success": true,
+      "converged": true,
+      "newton_steps": 4,
+      "error_vs_exact": 1.9984014443252818e-15,
+      "residual": 4.218847493575595e-15
+    }
+  ]
+}

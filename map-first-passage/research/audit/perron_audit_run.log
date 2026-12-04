@@ -1,0 +1,8 @@
+{
+  "count": 500,
+  "weighted_identity_error": 8.145780036993113e-16,
+  "frozen_inverse_tangent_error": 1.4432899320127035e-15,
+  "frozen_inverse_reduced_residual": 1.1864326121248207e-15
+}
+failures 0
+[]

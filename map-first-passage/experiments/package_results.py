@@ -139,6 +139,14 @@ def main():
     files=[]
     for folder in ['experiments','analysis']:
         files += [p for p in (ROOT/folder).rglob('*') if p.is_file() and p.suffix in ['.py','.md','.json']]
+    # Include the follow-up study; source-paper copies and temporary renders stay local.
+    research=ROOT/'research'
+    if research.is_dir():
+        excluded={'paper.txt','paper_p15.png','paper_p21.png','paper_p23.png','paper_p25.png'}
+        suffixes={'.py','.md','.json','.csv','.npz','.png','.pdf','.log'}
+        files += [p for p in research.rglob('*') if p.is_file()
+                  and '__pycache__' not in p.parts and p.suffix in suffixes
+                  and p.name not in excluded]
     files += [ROOT/'README.md',ROOT/'requirements.txt']
     files += [p for p in (ROOT/'.gitignore',) if p.is_file()]
     files += [p for p in OUT.rglob('*') if p.is_file() and p.suffix in ['.md','.csv','.json','.npz','.png','.pdf','.log']]

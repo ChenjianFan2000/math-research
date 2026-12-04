@@ -1,0 +1,17 @@
+{
+  "recorded_distinct_map_configurations": 150,
+  "configuration_breakdown": {
+    "linear_identity_models": 3,
+    "random_models": 120,
+    "shared_source_model": 1,
+    "timing_models": 5,
+    "nonlinear_source_models": 16,
+    "certified_models": 5
+  },
+  "timed_full_solver_runs": 42,
+  "random_references": {
+    "multi_PH_fluid": 8,
+    "dense_Newton": 8
+  },
+  "note": "Counts refer to retained final experiment records, excluding exploratory reruns and elementary algebraic counterexamples. These 150 cases overlap no parameter/seed configurations within this branch, but can include models studied by other research branches."
+}

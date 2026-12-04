@@ -1,0 +1,236 @@
+{
+  "audit_date": "2026-12-04",
+  "integrity": {
+    "files_checked": 58,
+    "mismatches": [],
+    "paper_sha_matches": true,
+    "external_csv_equals_packaged_csv": true,
+    "external_report_equals_packaged_report": true
+  },
+  "derivative_checks": [
+    {
+      "kind": "star",
+      "relative_inf_error": 7.341082255822016e-12
+    },
+    {
+      "kind": "exponential",
+      "relative_inf_error": 5.232241372567142e-12
+    },
+    {
+      "kind": "point",
+      "relative_inf_error": 6.6809379045721e-12
+    }
+  ],
+  "preconditioner_checks": [
+    {
+      "kind": "star",
+      "inverse_rel_error": 1.159983421077013e-15
+    },
+    {
+      "kind": "exponential",
+      "inverse_rel_error": 1.0099624427254757e-15
+    },
+    {
+      "kind": "point",
+      "inverse_rel_error": 1.237139887235566e-15
+    }
+  ],
+  "selected_reruns": [
+    {
+      "s": 15,
+      "method": "algorithm2_shared_phi",
+      "seconds_samples": [
+        0.02064065800004755,
+        0.0218585070001609,
+        0.018672251000225515
+      ],
+      "seconds_median": 0.02064065800004755,
+      "residual": 4.5315969943518497e-13,
+      "newton_steps": null,
+      "outer_steps": 21,
+      "converged": true,
+      "discrepancy_vs_fluid": 1.8192326985133622e-12
+    },
+    {
+      "s": 15,
+      "method": "fluid_embedding",
+      "seconds_samples": [
+        0.013256884999918839,
+        0.013124767000135762,
+        0.014234333999866067
+      ],
+      "seconds_median": 0.013256884999918839,
+      "residual": 1.4137657516032076e-15,
+      "newton_steps": null,
+      "outer_steps": null,
+      "converged": true,
+      "discrepancy_vs_fluid": 0.0
+    },
+    {
+      "s": 15,
+      "method": "newton_preconditioned",
+      "seconds_samples": [
+        0.007014899000296282,
+        0.011405570000079024,
+        0.010668876999716304
+      ],
+      "seconds_median": 0.010668876999716304,
+      "residual": 3.549992331347562e-14,
+      "newton_steps": 3,
+      "outer_steps": null,
+      "converged": true,
+      "discrepancy_vs_fluid": 1.3674955265385869e-13
+    },
+    {
+      "s": 75,
+      "method": "algorithm2_shared_phi",
+      "seconds_samples": [
+        0.32192254700021294,
+        0.3886791639997682,
+        0.48326819199974125
+      ],
+      "seconds_median": 0.3886791639997682,
+      "residual": 9.178478121029062e-13,
+      "newton_steps": null,
+      "outer_steps": 73,
+      "converged": true,
+      "discrepancy_vs_fluid": 2.578188408579741e-11
+    },
+    {
+      "s": 75,
+      "method": "fluid_embedding",
+      "seconds_samples": [
+        1.2567461849998836,
+        1.103289087000121,
+        1.1085841670001173
+      ],
+      "seconds_median": 1.1085841670001173,
+      "residual": 1.8346566083823267e-15,
+      "newton_steps": null,
+      "outer_steps": null,
+      "converged": true,
+      "discrepancy_vs_fluid": 0.0
+    },
+    {
+      "s": 75,
+      "method": "newton_preconditioned",
+      "seconds_samples": [
+        0.04896922500029177,
+        0.04942255500009196,
+        0.05011590799995247
+      ],
+      "seconds_median": 0.04942255500009196,
+      "residual": 6.831639481926786e-16,
+      "newton_steps": 4,
+      "outer_steps": null,
+      "converged": true,
+      "discrepancy_vs_fluid": 1.994001955197243e-15
+    }
+  ],
+  "embedding_correction": [
+    {
+      "case": "correct",
+      "U": [
+        [
+          0.4
+        ]
+      ],
+      "X": [
+        [
+          -0.7000000000000001
+        ]
+      ],
+      "residual_original": 1.1102230246251565e-16
+    },
+    {
+      "case": "wrong_down_speed",
+      "U": [
+        [
+          0.6417424305044158
+        ]
+      ],
+      "X": [
+        [
+          -0.45825756949558427
+        ]
+      ],
+      "residual_original": 0.29408332644514246
+    },
+    {
+      "case": "wrong_down_killing",
+      "U": [
+        [
+          0.42583426132260577
+        ]
+      ],
+      "X": [
+        [
+          -0.6741657386773943
+        ]
+      ],
+      "residual_original": 0.042583426132260516
+    }
+  ],
+  "zero_shift_boundary": [
+    {
+      "safe_shift": false,
+      "exception": "FloatingPointError: divide by zero encountered in scalar divide"
+    },
+    {
+      "safe_shift": true,
+      "X": [
+        [
+          -0.0
+        ]
+      ],
+      "steps": 4,
+      "exception": null
+    }
+  ],
+  "critical_scalar": {
+    "start": -1.0,
+    "iterations": 816498,
+    "step": 9.999995937694264e-13,
+    "forward_error": 8.164959705995523e-07,
+    "residual": 9.999979606785687e-13,
+    "asymptotic_checks": [
+      {
+        "iteration": 100,
+        "k_times_abs_x": 0.665395153079101
+      },
+      {
+        "iteration": 1000,
+        "k_times_abs_x": 0.6667092121034751
+      },
+      {
+        "iteration": 10000,
+        "k_times_abs_x": 0.6666879732282985
+      },
+      {
+        "iteration": 100000,
+        "k_times_abs_x": 0.6666705028666599
+      }
+    ]
+  },
+  "high_precision_reference": {
+    "parameters": [
+      "0.37725308191065760835386586753969562786203204905000430480458092923461206892818682",
+      "0.52479738574347366092340257565477780848090928182745665929380226633914329657923846",
+      "0.54736676574682604764086664686282788622796939522925370382507376973565166288461457"
+    ],
+    "max_difference_from_stored": "5.0601878532102260569975242004679708602587691510845347035676278043885947050658526e-81",
+    "residual": "1.054219794323052322434857405127001900770996138236850755007776302510814429096976e-81"
+  }
+}
+{
+  "integrity": {
+    "files_checked": 58,
+    "mismatches": [],
+    "paper_sha_matches": true,
+    "external_csv_equals_packaged_csv": true,
+    "external_report_equals_packaged_report": true
+  },
+  "comparisons": 82,
+  "all_accepted": true,
+  "max_saved_residual": 9.975943682238864e-13
+}

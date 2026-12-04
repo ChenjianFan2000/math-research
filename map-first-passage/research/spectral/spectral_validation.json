@@ -1,0 +1,884 @@
+{
+  "model": "critical three-state Exp(1) model",
+  "thread_environment": {
+    "OPENBLAS_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1"
+  },
+  "critical": {
+    "U": [
+      [
+        0.5473667657468261,
+        0.452633234253174
+      ]
+    ],
+    "X": [
+      [
+        -0.37725308191065754,
+        0.3772530819106576
+      ],
+      [
+        0.5247973857434736,
+        -0.5247973857434737
+      ]
+    ],
+    "residual": 2.7755575615628914e-16,
+    "full_jacobian_singular_values": [
+      3.0633008923021237,
+      2.1514984769248233,
+      2.124830863074582,
+      1.643601104459392,
+      1.0593922562271811,
+      3.896256794723169e-16
+    ],
+    "tangent_singular_values": [
+      3.0548555318399546,
+      2.1315251647006908,
+      1.0476768165115462
+    ],
+    "hprime": [
+      0.6666666666666667,
+      0.6666666666666666,
+      -1.3333333333333333
+    ],
+    "beta": 2.5,
+    "effective_variance": 5.0
+  },
+  "theta_derivative": {
+    "dX": [
+      [
+        -0.5817827322990694,
+        -0.41821726770093076
+      ],
+      [
+        -0.5817827322990695,
+        -0.4182172677009305
+      ]
+    ],
+    "dU": [
+      [
+        -1.1635654645981384,
+        -0.8364345354018615
+      ]
+    ],
+    "full_J_times_derivative": 1.1102230246251565e-15,
+    "differentiated_X_anchor_error": 2.220446049250313e-16,
+    "differentiated_U_anchor_error": 0.0,
+    "pure_translation_error": 1.163565464598139,
+    "nonzero_dU": 2.0,
+    "rank_one_formula_error": 6.106226635438361e-16,
+    "rank_one_singular_values": [
+      1.755067230515006,
+      6.740063733344266e-17
+    ],
+    "ladder_stationary": [
+      0.5817827322990692,
+      0.41821726770093076
+    ]
+  },
+  "expansions": [
+    {
+      "q": 0.001,
+      "theta": 0.020135205930146154,
+      "theta_over_sqrt_q": 0.6367311189579106,
+      "predicted_theta_over_sqrt_q": 0.6324555320336759,
+      "derivative_error_inf": 0.049483861609283086,
+      "first_order_remainder_inf": 0.0009963677437217662,
+      "remainder_over_q": 0.9963677437217662,
+      "finite_q_difference_singular_values": [
+        0.0347276390878882,
+        0.0005065762887153019
+      ],
+      "residual": 3.3306690738754696e-16
+    },
+    {
+      "q": 1e-05,
+      "theta": 0.0020013352006992757,
+      "theta_over_sqrt_q": 0.632877759567992,
+      "predicted_theta_over_sqrt_q": 0.6324555320336759,
+      "derivative_error_inf": 0.004966561035803285,
+      "first_order_remainder_inf": 9.939753427374567e-06,
+      "remainder_over_q": 0.9939753427374566,
+      "finite_q_difference_singular_values": [
+        0.0035063450490315146,
+        5.071422483654672e-06
+      ],
+      "residual": 4.718447854656915e-16
+    },
+    {
+      "q": 1e-07,
+      "theta": 0.000200013335200071,
+      "theta_over_sqrt_q": 0.6324977016389542,
+      "predicted_theta_over_sqrt_q": 0.6324555320336759,
+      "derivative_error_inf": 0.000496823747856423,
+      "first_order_remainder_inf": 9.9371374815381e-08,
+      "remainder_over_q": 0.99371374815381,
+      "finite_q_difference_singular_values": [
+        0.0003509755009865289,
+        5.071964019945763e-08
+      ],
+      "residual": 4.996003610813204e-16
+    },
+    {
+      "q": 1e-09,
+      "theta": 2.0000133335200006e-05,
+      "theta_over_sqrt_q": 0.6324597484629187,
+      "predicted_theta_over_sqrt_q": 0.6324555320336759,
+      "derivative_error_inf": 4.9684031325325506e-05,
+      "first_order_remainder_inf": 9.936872511386431e-10,
+      "remainder_over_q": 0.9936872511386431,
+      "finite_q_difference_singular_values": [
+        3.5100965108336665e-05,
+        5.072018844814333e-10
+      ],
+      "residual": 2.220446049250313e-16
+    },
+    {
+      "q": 1e-11,
+      "theta": 2.0000013333352e-06,
+      "theta_over_sqrt_q": 0.6324559536712876,
+      "predicted_theta_over_sqrt_q": 0.6324555320336759,
+      "derivative_error_inf": 4.968477625988399e-06,
+      "first_order_remainder_inf": 9.93696187625922e-12,
+      "remainder_over_q": 0.9936961876259219,
+      "finite_q_difference_singular_values": [
+        3.5101306658583915e-06,
+        5.0721001096276786e-12
+      ],
+      "residual": 2.220446049250313e-16
+    },
+    {
+      "q": 1e-13,
+      "theta": 2.0000001333333522e-07,
+      "theta_over_sqrt_q": 0.632455574197384,
+      "predicted_theta_over_sqrt_q": 0.6324555320336759,
+      "derivative_error_inf": 4.971514039331382e-07,
+      "first_order_remainder_inf": 9.943028740532445e-14,
+      "remainder_over_q": 0.9943028740532445,
+      "finite_q_difference_singular_values": [
+        3.510134081594151e-07,
+        5.078910502702534e-14
+      ],
+      "residual": 2.7755575615628914e-16
+    }
+  ],
+  "preconditioner_checks": [
+    {
+      "q": 0.0,
+      "theta": 0.0,
+      "rhs_anchor": 2.220446049250313e-16,
+      "direction_anchor": 2.220446049250313e-16,
+      "inverse_residual": 1.7763568394002505e-15
+    },
+    {
+      "q": 1e-09,
+      "theta": 2.0000133335200006e-05,
+      "rhs_anchor": 1.1593716767923986e-16,
+      "direction_anchor": 4.4761668163442284e-17,
+      "inverse_residual": 2.220446049250313e-16
+    },
+    {
+      "q": 0.01,
+      "theta": 0.06463825622882052,
+      "rhs_anchor": 2.5724880291492374e-16,
+      "direction_anchor": 9.052642339288818e-17,
+      "inverse_residual": 6.661338147750939e-16
+    }
+  ],
+  "weak_mixing": [
+    {
+      "rate": 1.0,
+      "parameters": [
+        0.3772530819106575,
+        0.5247973857434738,
+        0.5473667657468262
+      ],
+      "residual": 3.3306690738754696e-16,
+      "fast_eigenvalue": -0.9020504676541312,
+      "restricted_sigma_min": 1.0476768165115466,
+      "restricted_cond": 2.9158376740755974,
+      "nonlinear_solver_success": true
+    },
+    {
+      "rate": 0.3,
+      "parameters": [
+        0.15540722824189698,
+        0.18282448514191402,
+        0.5268833729999396
+      ],
+      "residual": 2.1760371282653068e-14,
+      "fast_eigenvalue": -0.338231713383811,
+      "restricted_sigma_min": 0.4665305039381099,
+      "restricted_cond": 4.319604397978998,
+      "nonlinear_solver_success": true
+    },
+    {
+      "rate": 0.1,
+      "parameters": [
+        0.0629425766252246,
+        0.06782050776321745,
+        0.5132673944570304
+      ],
+      "residual": 2.3592239273284576e-16,
+      "fast_eigenvalue": -0.13076308438844203,
+      "restricted_sigma_min": 0.16982605569529524,
+      "restricted_cond": 10.545960945016493,
+      "nonlinear_solver_success": true
+    },
+    {
+      "rate": 0.03,
+      "parameters": [
+        0.02110773384347976,
+        0.021684602497099453,
+        0.5049638861395408
+      ],
+      "residual": 1.1449174941446927e-16,
+      "fast_eigenvalue": -0.04279233634057921,
+      "restricted_sigma_min": 0.051840630708119145,
+      "restricted_cond": 33.61799979646814,
+      "nonlinear_solver_success": true
+    },
+    {
+      "rate": 0.01,
+      "parameters": [
+        0.007330608489062929,
+        0.007401509485569728,
+        0.5017932659196194
+      ],
+      "residual": 2.229119666630197e-16,
+      "fast_eigenvalue": -0.014732117974632657,
+      "restricted_sigma_min": 0.01731556248125662,
+      "restricted_cond": 100.18315913729053,
+      "nonlinear_solver_success": true
+    },
+    {
+      "rate": 0.003,
+      "parameters": [
+        0.002234214907394023,
+        0.002240848987755999,
+        0.5005548362663184
+      ],
+      "residual": 2.224782857940255e-16,
+      "fast_eigenvalue": -0.004475063895150022,
+      "restricted_sigma_min": 0.005196013743147453,
+      "restricted_cond": 333.4763928390419,
+      "nonlinear_solver_success": true
+    },
+    {
+      "rate": 0.001,
+      "parameters": [
+        0.000748227983460168,
+        0.00074897363092199,
+        0.5001866381049194
+      ],
+      "residual": 2.622685055242435e-16,
+      "fast_eigenvalue": -0.001497201614382158,
+      "restricted_sigma_min": 0.001732045613702688,
+      "restricted_cond": 1000.1310817019045,
+      "nonlinear_solver_success": true
+    },
+    {
+      "rate": 0.0003,
+      "parameters": [
+        0.0002248399379256488,
+        0.00022490731983631712,
+        0.5000561720968514
+      ],
+      "residual": 6.033585089881832e-17,
+      "fast_eigenvalue": -0.0004497472577619659,
+      "restricted_sigma_min": 0.0005196151014826042,
+      "restricted_cond": 3333.460164461973,
+      "nonlinear_solver_success": true
+    },
+    {
+      "rate": 0.0001,
+      "parameters": [
+        7.498219678710577e-05,
+        7.498969240718603e-05,
+        0.5000187413328733
+      ],
+      "residual": 2.220446049250313e-16,
+      "fast_eigenvalue": -0.0001499718891942918,
+      "restricted_sigma_min": 0.00017320507553679284,
+      "restricted_cond": 10000.125611000603,
+      "nonlinear_solver_success": true
+    },
+    {
+      "rate": 3e-05,
+      "parameters": [
+        2.249839712585436e-05,
+        2.249907200755147e-05,
+        0.5000056242197469
+      ],
+      "residual": 3.33070295519336e-16,
+      "fast_eigenvalue": -4.499746913340583e-05,
+      "restricted_sigma_min": 5.196152408594582e-05,
+      "restricted_cond": 33333.45851677859,
+      "nonlinear_solver_success": true
+    },
+    {
+      "rate": 1e-05,
+      "parameters": [
+        7.499821884379561e-06,
+        7.49989687989217e-06,
+        0.5000018749097481
+      ],
+      "residual": 2.2204545195797856e-16,
+      "fast_eigenvalue": -1.499971876427173e-05,
+      "restricted_sigma_min": 1.7320508070670334e-05,
+      "restricted_cond": 100000.12505994907,
+      "nonlinear_solver_success": true
+    }
+  ],
+  "predictor_comparison": [
+    {
+      "q": 0.01,
+      "theta": 0.06463825622882052,
+      "notes": "Single-run wall times; no amortized speed claim.",
+      "critical_solution": {
+        "converged": true,
+        "steps": 4,
+        "seconds": 0.0023736109997116728,
+        "history": [
+          {
+            "iteration": 0,
+            "residual": 0.1391079766141563,
+            "reduced_norm": 0.20116849467481507,
+            "sigma_min": 0.6830787600388643,
+            "gmres": 0,
+            "jvp": 3,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 1,
+            "residual": 0.0019009924586071425,
+            "reduced_norm": 0.002721557887516742,
+            "sigma_min": 0.6681723580494929,
+            "gmres": 0,
+            "jvp": 3,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 2,
+            "residual": 2.98599279108247e-07,
+            "reduced_norm": 4.222849589629887e-07,
+            "sigma_min": 0.6680671257198915,
+            "gmres": 0,
+            "jvp": 3,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 3,
+            "residual": 6.522560269672795e-15,
+            "reduced_norm": 9.883444759141269e-15,
+            "sigma_min": 0.6680671264326735,
+            "gmres": 0,
+            "jvp": 3,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 4,
+            "residual": 2.220446049250313e-16,
+            "reduced_norm": 2.4915697887510125e-16
+          }
+        ],
+        "residual": 2.220446049250313e-16
+      },
+      "rank_one_predictor": {
+        "converged": true,
+        "steps": 3,
+        "seconds": 0.0018844479991457774,
+        "history": [
+          {
+            "iteration": 0,
+            "residual": 0.009949220346117865,
+            "reduced_norm": 0.01408728721620379,
+            "sigma_min": 0.6665356639561479,
+            "gmres": 0,
+            "jvp": 3,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 1,
+            "residual": 1.4257387435767654e-05,
+            "reduced_norm": 1.5833763380383756e-05,
+            "sigma_min": 0.6680687962907205,
+            "gmres": 0,
+            "jvp": 3,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 2,
+            "residual": 2.943789656484341e-11,
+            "reduced_norm": 2.1352162929238473e-11,
+            "sigma_min": 0.6680671264351699,
+            "gmres": 0,
+            "jvp": 3,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 3,
+            "residual": 2.220446049250313e-16,
+            "reduced_norm": 2.4915697887510125e-16
+          }
+        ],
+        "residual": 2.220446049250313e-16
+      }
+    },
+    {
+      "q": 0.0001,
+      "theta": 0.006337947750223215,
+      "notes": "Single-run wall times; no amortized speed claim.",
+      "critical_solution": {
+        "converged": true,
+        "steps": 3,
+        "seconds": 0.0014868210000713589,
+        "history": [
+          {
+            "iteration": 0,
+            "residual": 0.014283020951322445,
+            "reduced_norm": 0.02068017107561477,
+            "sigma_min": 0.633176344636858,
+            "gmres": 0,
+            "jvp": 3,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 1,
+            "residual": 2.1319980653383697e-05,
+            "reduced_norm": 3.06652871442263e-05,
+            "sigma_min": 0.6313120111122261,
+            "gmres": 0,
+            "jvp": 3,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 2,
+            "residual": 3.89683008084063e-11,
+            "reduced_norm": 5.5119152783280264e-11,
+            "sigma_min": 0.6313105655839727,
+            "gmres": 0,
+            "jvp": 3,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 3,
+            "residual": 3.608224830031759e-16,
+            "reduced_norm": 5.222171065812287e-16
+          }
+        ],
+        "residual": 3.608224830031759e-16
+      },
+      "rank_one_predictor": {
+        "converged": true,
+        "steps": 2,
+        "seconds": 0.0009531700006846222,
+        "history": [
+          {
+            "iteration": 0,
+            "residual": 0.00010027880995683303,
+            "reduced_norm": 0.00013961290955998089,
+            "sigma_min": 0.6312934652732504,
+            "gmres": 0,
+            "jvp": 3,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 1,
+            "residual": 1.5170394385144448e-09,
+            "reduced_norm": 1.5808637482708842e-09,
+            "sigma_min": 0.6313105657756634,
+            "gmres": 0,
+            "jvp": 3,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 2,
+            "residual": 3.3306690738754696e-16,
+            "reduced_norm": 2.1499511332176445e-16
+          }
+        ],
+        "residual": 3.3306690738754696e-16
+      }
+    },
+    {
+      "q": 1e-06,
+      "theta": 0.0006325889244032659,
+      "notes": "Single-run wall times; no amortized speed claim.",
+      "critical_solution": {
+        "converged": true,
+        "steps": 2,
+        "seconds": 0.0011984679995293845,
+        "history": [
+          {
+            "iteration": 0,
+            "residual": 0.0014320941712541724,
+            "reduced_norm": 0.002073772748308707,
+            "sigma_min": 0.6277288229314367,
+            "gmres": 0,
+            "jvp": 3,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 1,
+            "residual": 2.1563604379881696e-07,
+            "reduced_norm": 3.1033529454227874e-07,
+            "sigma_min": 0.6275382816367054,
+            "gmres": 0,
+            "jvp": 3,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 2,
+            "residual": 3.969047313034935e-15,
+            "reduced_norm": 5.6133550430674504e-15
+          }
+        ],
+        "residual": 3.969047313034935e-15
+      },
+      "rank_one_predictor": {
+        "converged": true,
+        "steps": 2,
+        "seconds": 0.0010270309994666604,
+        "history": [
+          {
+            "iteration": 0,
+            "residual": 1.0035448013145931e-06,
+            "reduced_norm": 1.394941108016857e-06,
+            "sigma_min": 0.6275380939032195,
+            "gmres": 0,
+            "jvp": 3,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 1,
+            "residual": 1.528221993396528e-13,
+            "reduced_norm": 1.5861825189581742e-13,
+            "sigma_min": 0.6275382667290609,
+            "gmres": 0,
+            "jvp": 3,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 2,
+            "residual": 4.440892098500626e-16,
+            "reduced_norm": 6.485545781546056e-16
+          }
+        ],
+        "residual": 4.440892098500626e-16
+      }
+    },
+    {
+      "q": 1e-08,
+      "theta": 6.324688659573082e-05,
+      "notes": "Single-run wall times; no amortized speed claim.",
+      "critical_solution": {
+        "converged": true,
+        "steps": 2,
+        "seconds": 0.0014645780001956155,
+        "history": [
+          {
+            "iteration": 0,
+            "residual": 0.00014324740756499477,
+            "reduced_norm": 0.00020743495356735108,
+            "sigma_min": 0.6271793688450954,
+            "gmres": 0,
+            "jvp": 3,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 1,
+            "residual": 2.1588094367697153e-09,
+            "reduced_norm": 3.1070600221521944e-09,
+            "sigma_min": 0.6271602732711526,
+            "gmres": 0,
+            "jvp": 3,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 2,
+            "residual": 2.220446049250313e-16,
+            "reduced_norm": 1.618414262602097e-16
+          }
+        ],
+        "residual": 2.220446049250313e-16
+      },
+      "rank_one_predictor": {
+        "converged": true,
+        "steps": 1,
+        "seconds": 0.0008093850001387182,
+        "history": [
+          {
+            "iteration": 0,
+            "residual": 1.0036202868768385e-08,
+            "reduced_norm": 1.394822920108343e-08,
+            "sigma_min": 0.6271602713915346,
+            "gmres": 0,
+            "jvp": 3,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 1,
+            "residual": 2.220446049250313e-16,
+            "reduced_norm": 1.1775693447979438e-16
+          }
+        ],
+        "residual": 2.220446049250313e-16
+      }
+    },
+    {
+      "q": 1e-10,
+      "theta": 6.324568653729122e-06,
+      "notes": "Single-run wall times; no amortized speed claim.",
+      "critical_solution": {
+        "converged": true,
+        "steps": 2,
+        "seconds": 0.0013217839996286784,
+        "history": [
+          {
+            "iteration": 0,
+            "residual": 1.4325120730296348e-05,
+            "reduced_norm": 2.0744072266044223e-05,
+            "sigma_min": 0.6271243763138445,
+            "gmres": 0,
+            "jvp": 3,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 1,
+            "residual": 2.1590590426612266e-11,
+            "reduced_norm": 3.107441269721429e-11,
+            "sigma_min": 0.6271224663416409,
+            "gmres": 0,
+            "jvp": 3,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 2,
+            "residual": 2.7755575615628914e-16,
+            "reduced_norm": 1.3165625507230895e-16
+          }
+        ],
+        "residual": 2.7755575615628914e-16
+      },
+      "rank_one_predictor": {
+        "converged": true,
+        "steps": 1,
+        "seconds": 0.0008059689998844988,
+        "history": [
+          {
+            "iteration": 0,
+            "residual": 1.0036310671424076e-10,
+            "reduced_norm": 1.3948108161570092e-10,
+            "sigma_min": 0.6271224663228425,
+            "gmres": 0,
+            "jvp": 3,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 1,
+            "residual": 2.7755575615628914e-16,
+            "reduced_norm": 2.229102791838049e-16
+          }
+        ],
+        "residual": 2.7755575615628914e-16
+      }
+    }
+  ],
+  "exact_rank_one_split": [
+    {
+      "q": 0.001,
+      "theta": 0.020135205930146154,
+      "total_difference_singular_values": [
+        0.0347276390878882,
+        0.0005065762887153019
+      ],
+      "singular_part_singular_values": [
+        0.03476516993148103,
+        2.2136098215292845e-16
+      ],
+      "exact_split_formula_error": 3.7470027081099033e-16,
+      "regular_part_difference_over_q": 0.7451246243638243,
+      "regular_part_residual_identity_error": 6.162605148407607e-16
+    },
+    {
+      "q": 1e-05,
+      "theta": 0.0020013352006992757,
+      "total_difference_singular_values": [
+        0.0035063450490315146,
+        5.071422483654672e-06
+      ],
+      "singular_part_singular_values": [
+        0.0035067240331077567,
+        9.993020925358176e-17
+      ],
+      "exact_split_formula_error": 1.3227266504323154e-16,
+      "regular_part_difference_over_q": 0.7450248841966988,
+      "regular_part_residual_identity_error": 1.4491547881394923e-16
+    },
+    {
+      "q": 1e-07,
+      "theta": 0.000200013335200071,
+      "total_difference_singular_values": [
+        0.0003509755009865289,
+        5.071964019945763e-08
+      ],
+      "singular_part_singular_values": [
+        0.00035097929487504795,
+        1.488915753543215e-16
+      ],
+      "exact_split_formula_error": 2.441216716622674e-16,
+      "regular_part_difference_over_q": 0.7450238903583539,
+      "regular_part_residual_identity_error": 5.49336203450182e-16
+    },
+    {
+      "q": 1e-09,
+      "theta": 2.0000133335200006e-05,
+      "total_difference_singular_values": [
+        3.5100965108336665e-05,
+        5.072018844814333e-10
+      ],
+      "singular_part_singular_values": [
+        3.510100305126686e-05,
+        1.7584288660566902e-16
+      ],
+      "exact_split_formula_error": 2.2940193310488216e-16,
+      "regular_part_difference_over_q": 0.7450241534812108,
+      "regular_part_residual_identity_error": 5.8092715314317e-16
+    },
+    {
+      "q": 1e-11,
+      "theta": 2.0000013333352e-06,
+      "total_difference_singular_values": [
+        3.5101306658583915e-06,
+        5.0721001096276786e-12
+      ],
+      "singular_part_singular_values": [
+        3.5101310452733963e-06,
+        2.524946368091464e-16
+      ],
+      "exact_split_formula_error": 3.2891771649542177e-16,
+      "regular_part_difference_over_q": 0.7450817740561888,
+      "regular_part_residual_identity_error": 8.140922972551776e-16
+    },
+    {
+      "q": 1e-13,
+      "theta": 2.0000001333333522e-07,
+      "total_difference_singular_values": [
+        3.510134081594151e-07,
+        5.078910502702534e-14
+      ],
+      "singular_part_singular_values": [
+        3.51013411959589e-07,
+        9.196438338521339e-17
+      ],
+      "exact_split_formula_error": 1.7265972536390862e-16,
+      "regular_part_difference_over_q": 0.74495964952348,
+      "regular_part_residual_identity_error": 2.690433339459851e-16
+    }
+  ],
+  "tilt_identity": {
+    "q": 0.013,
+    "theta": 0.07393234262254537,
+    "algebraic_error": 2.498001805406602e-16,
+    "tilted_generator_rowsum": 2.220446049250313e-16,
+    "tilted_drift": [
+      2.0739323426225456,
+      2.0,
+      -1.0
+    ]
+  },
+  "fast_nonlinear_root": {
+    "lam": -0.9020504676541312,
+    "G_singular_values": [
+      2.5177526087939084,
+      1.207996750486827,
+      8.11477942946977e-17
+    ],
+    "kernel_error": 1.700029006457271e-16,
+    "simple_root_slope": -2.0256336983314838,
+    "explanation": "Nonzero slope and rank s-1 verify hypotheses of the restricted Jacobian theorem numerically."
+  },
+  "jordan_model": {
+    "Q": [
+      [
+        -1.0,
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        -1.0,
+        1.0
+      ],
+      [
+        4.0,
+        0.0,
+        -4.0
+      ]
+    ],
+    "exact_Q_eigenvalues": [
+      0.0,
+      -3.0,
+      -3.0
+    ],
+    "Q_plus_3I_singular_values": [
+      4.582575694955841,
+      2.4494897427831774,
+      6.538591795481667e-17
+    ],
+    "theta_fast": 1.8820205448570686,
+    "polynomial_coefficients": [
+      0.8925748847163553,
+      0.08841156769911082
+    ],
+    "X": [
+      [
+        -0.8041633170172444,
+        0.7157517493181336,
+        0.08841156769911082
+      ],
+      [
+        0.3536462707964433,
+        -0.8041633170172444,
+        0.45051704622080113
+      ],
+      [
+        1.8020681848832045,
+        0.3536462707964433,
+        -2.155714455679648
+      ]
+    ],
+    "residual": 2.7755575615628914e-15,
+    "X_minus_fast_eigenvalue_singular_values": [
+      2.3279496940625366,
+      1.0953423572124883,
+      6.405889788528613e-17
+    ],
+    "full_sigma_min": 8.179147309348725e-17,
+    "restricted_sigma_min": 1.2005127893885608,
+    "restricted_cond": 2.978257422288634,
+    "comment": "Fast eigenvalue is defective (geometric multiplicity 1, algebraic multiplicity 2); theorem 4b applies, theorem 4 does not."
+  }
+}

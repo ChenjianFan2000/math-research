@@ -3,9 +3,32 @@
 本子项目研究 Liu、Xue、Zhang 的 *Computation of First Passage of Markov Additive Processes* （Journal of
 Scientific Computing 103:81, 2025， [DOI:
 10.1007/s10915-025-02892-3](https://doi.org/10.1007/s10915-025-02892-3)）。
-主要结论是共享PH精确消元、Sylvester预条件Newton以及临界守恒降维。原算法、强化基线、失败案例、完整数值结果都保留。
+项目包含两轮工作：共享PH精确消元、Sylvester预条件Newton与临界守恒降维，以及进一步的Perron谱约束、临界正则性、低秩源方程和精确有理证书。原算法、强化基线、失败案例、完整数值结果都保留。
 
-## 阅读入口
+## 最新研究：Perron约束与低秩源方程
+
+2026年12月4日的进一步研究已纳入 [`research/`](research/README.md)。建议先阅读：
+
+- [进一步研究主报告](research/MAP_Further_Research_ZH.md)：原论文与附件审计、新算法、100位参考及适用边界。
+- [完整数学附录](research/MAP_Mathematical_Appendix_ZH.md)：一般Jordan非主谱正则性、临界秩一分解、低秩源方程及严格证书。
+- [40项命题与猜想台账](research/Conjecture_Ledger_ZH.md)：22项有条件证明、14项否定、1项数值支持、1项严格证书、2项开放问题。
+- [独立审计与失败记录](research/audit/)：保留旧括根策略的371/500失败及修复后500/500验证。
+- [原始结果](research/results/)、[谱理论验证](research/spectral/)、[低秩及证书结果](research/frontier/)。
+
+实现包括稳定Perron括根、加权谱约束Newton和低秩源Newton。`r(m−1)`维组合降维给出了条件定理，通用组合求解器尚未实现；任意初值全局收敛、自动多慢模态选择和通用大规模非PH认证仍开放。报告中的“已证”是明确假设下的工作证明，不表示已完成形式化或外部同行评议。
+
+从本子项目根目录运行进一步研究：
+
+```bash
+OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 \
+  python3 research/run_research.py --quick
+OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 \
+  python3 research/run_research.py --all
+```
+
+复用下方相同的依赖版本。完整入口核验仓库清单，并在原附件未提供时明确标注附件比较未执行；数值实验不依赖原论文PDF。重新运行会更新相应结果，建议在独立工作副本中执行。详见[进一步研究的复现与导入说明](research/README.md)。
+
+## 第一轮研究入口
 
 - [完整中文报告](output/MAP_Algorithm_Improvements_ZH.md)：数学推导、算法、实验结果及适用边界。
 - [已执行的复现Notebook](Reproduce_MAP_Study.ipynb)：含实际运行输出和收敛曲线。
@@ -79,11 +102,11 @@ python3 experiments/build_figures.py
 - `output/All_Main_Comparisons.csv`：82组主结果合表。
 - `MANIFEST_SHA256.json`：交付文件的SHA-256校验值。
 
-本包不包含上传的原论文PDF；其DOI及SHA-256在清单中。所有实现均由公式重新编写，不是作者代码。一般跳跃族、多初值全局保证和一般临界受限Jacobian非奇异性没有被冒称为已完成。
+本包不包含上传的原论文PDF；其DOI及SHA-256在清单中。所有实现均由公式重新编写，不是作者代码。第一轮未解决的一般临界受限Jacobian问题，在进一步研究中给出了明确谱分离条件下的论证；一般跳跃族的可扩展端到端认证和多初值全局保证仍未完成，范围以最新报告为准。
 
 ## 重新打包
 
-保留现有Notebook的实际运行输出并重建清单、CSV合表和ZIP：
+保留现有Notebook的实际运行输出并重建清单、CSV合表和ZIP（包含进一步研究目录）：
 
 ```bash
 python3 experiments/package_results.py --reuse-notebook
@@ -95,6 +118,6 @@ python3 experiments/package_results.py --reuse-notebook
 ## 导入与许可
 
 本子项目于2026年12月4日从已完成的研究包导入。发布时保留数值实验结果、图表与Notebook输出； 仅完善入口说明和重打包脚本的可迁移性。计算环境及时间样本以各结果JSON中的记录为准。
-代码与研究材料遵循仓库的
+同日追加进一步研究：保留研究数据、证书与失败快照，适配源码导入路径及可选附件审计，并将全部成果纳入清单与重打包入口；数学和数值求解公式未因发布而改变。 代码与研究材料遵循仓库的
 [许可说明](https://github.com/ChenjianFan2000/math-research/blob/main/LICENSE)：原创软件使用MIT，原创研究文字与图表使用CC
 BY 4.0。 上述论文及依赖库保留各自的权利和许可；本项目不包含原论文全文。

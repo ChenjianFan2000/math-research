@@ -1,0 +1,2597 @@
+{
+  "description": "Thirty fixed-seed mixed models, positive/critical/negative drift; no favorable case selection",
+  "cases": [
+    {
+      "seed": 2026120400,
+      "name": "random_0_positive",
+      "s": 6,
+      "q": 0.0,
+      "kind": "star",
+      "regime": "positive",
+      "target_kappa": 0.08,
+      "computed_kappa": 0.0799999999999999,
+      "info": {
+        "converged": true,
+        "newton_steps": 3,
+        "seconds": 0.02933152900004643,
+        "theta": 0.0,
+        "h": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "spectral": {
+          "method": "stable_schur_scalar",
+          "root_strategy": "positive_vector_guard",
+          "bisections": 0,
+          "kappa": 0.08000000000000045,
+          "kappa_computed": 0.08000000000000045,
+          "known_kappa": null,
+          "b": 14.56372681865227,
+          "calls": 1,
+          "stable_scalar_residual": 0.0,
+          "eigen_residual": 2.220446049250313e-16,
+          "seconds": 0.0046047030000408995,
+          "h_dynamic_range": 1.0
+        },
+        "history": [
+          {
+            "iteration": 0,
+            "residual": 0.04316372964927281,
+            "reduced_norm": 0.05490776879684419,
+            "gmres": 4,
+            "jvp": 5,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 1,
+            "residual": 0.00012052185071478424,
+            "reduced_norm": 0.00014957822353979603,
+            "gmres": 6,
+            "jvp": 7,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 2,
+            "residual": 9.58557454701412e-10,
+            "reduced_norm": 1.1953205260955674e-09,
+            "gmres": 9,
+            "jvp": 10,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 3,
+            "residual": 6.567374636597976e-16,
+            "reduced_norm": 6.47802514521074e-16
+          }
+        ],
+        "matvecs": 22,
+        "gmres_steps": 19,
+        "anchor_error": 1.6653345369377348e-16
+      },
+      "verification": {
+        "residual": 6.567374636597976e-16,
+        "independent_residual": 1.8096355539705002e-15,
+        "weighted_constraint_error": 1.6653345369377348e-16,
+        "min_u": 0.07288568318994337,
+        "min_offdiag": 0.0,
+        "max_x_rowsum": 1.1102230246251565e-16,
+        "max_u_rowsum": 1.0,
+        "spectral_abscissa": -4.440892098500626e-16
+      },
+      "fluid_agreement": 7.355227538141662e-15,
+      "fluid_residual": 3.978022466925305e-15
+    },
+    {
+      "seed": 2026120401,
+      "name": "random_1_critical",
+      "s": 6,
+      "q": 0.0,
+      "kind": "star",
+      "regime": "critical",
+      "target_kappa": 0.0,
+      "computed_kappa": 1.5969367598619556e-16,
+      "info": {
+        "converged": true,
+        "newton_steps": 3,
+        "seconds": 0.015771294999922247,
+        "theta": 0.0,
+        "h": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "spectral": {
+          "method": "stable_schur_scalar",
+          "root_strategy": "positive_vector_guard",
+          "bisections": 0,
+          "kappa": 0.0,
+          "kappa_computed": 4.146937784485494e-16,
+          "known_kappa": 0.0,
+          "b": 7.237133397918378,
+          "calls": 1,
+          "stable_scalar_residual": 0.0,
+          "eigen_residual": 2.220446049250313e-16,
+          "seconds": 0.0008407420000366983,
+          "h_dynamic_range": 1.0
+        },
+        "history": [
+          {
+            "iteration": 0,
+            "residual": 0.06567185525641547,
+            "reduced_norm": 0.08190882294308155,
+            "gmres": 3,
+            "jvp": 4,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 1,
+            "residual": 0.00032324280439872293,
+            "reduced_norm": 0.00030348702135830257,
+            "gmres": 5,
+            "jvp": 6,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 2,
+            "residual": 7.822155117540516e-09,
+            "reduced_norm": 7.076290615956032e-09,
+            "gmres": 7,
+            "jvp": 8,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 3,
+            "residual": 4.338086379549036e-16,
+            "reduced_norm": 6.709030428177113e-16
+          }
+        ],
+        "matvecs": 18,
+        "gmres_steps": 15,
+        "anchor_error": 4.440892098500626e-16
+      },
+      "verification": {
+        "residual": 4.338086379549036e-16,
+        "independent_residual": 1.1440682708640884e-15,
+        "weighted_constraint_error": 4.440892098500626e-16,
+        "min_u": 0.08564809156825698,
+        "min_offdiag": 0.0,
+        "max_x_rowsum": 1.1102230246251565e-16,
+        "max_u_rowsum": 1.0000000000000002,
+        "spectral_abscissa": 3.284048380458593e-16
+      },
+      "fluid_agreement": 4.75908354946597e-08,
+      "fluid_residual": 6.0911467982734495e-15
+    },
+    {
+      "seed": 2026120402,
+      "name": "random_2_negative",
+      "s": 6,
+      "q": 0.0,
+      "kind": "star",
+      "regime": "negative",
+      "target_kappa": -0.08,
+      "computed_kappa": -0.08000000000000008,
+      "info": {
+        "converged": true,
+        "newton_steps": 3,
+        "seconds": 0.02571968000029301,
+        "theta": 0.009915583163713382,
+        "h": [
+          0.997724735326002,
+          1.008496477377309,
+          0.9960369000882476,
+          1.0020219283873155,
+          0.9908643767095497,
+          0.9909831482142691
+        ],
+        "spectral": {
+          "method": "stable_schur_scalar",
+          "root_strategy": "positive_vector_guard",
+          "bisections": 0,
+          "kappa": -0.07999999999999971,
+          "kappa_computed": -0.07999999999999971,
+          "known_kappa": null,
+          "b": 8.068108418752827,
+          "calls": 15,
+          "stable_scalar_residual": 1.3760635913675187e-19,
+          "eigen_residual": 4.440892098500626e-16,
+          "seconds": 0.0026002029999290244,
+          "h_dynamic_range": 1.0177946660332182
+        },
+        "history": [
+          {
+            "iteration": 0,
+            "residual": 0.05828913431338833,
+            "reduced_norm": 0.09920674656235391,
+            "gmres": 4,
+            "jvp": 6,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 1,
+            "residual": 0.00031479900132985815,
+            "reduced_norm": 0.0005126632208611325,
+            "gmres": 5,
+            "jvp": 6,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 2,
+            "residual": 1.0056560098901371e-08,
+            "reduced_norm": 1.7575477256570492e-08,
+            "gmres": 8,
+            "jvp": 10,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 3,
+            "residual": 8.458884827231967e-16,
+            "reduced_norm": 1.624175107278127e-15
+          }
+        ],
+        "matvecs": 22,
+        "gmres_steps": 17,
+        "anchor_error": 7.4593109467002705e-16
+      },
+      "verification": {
+        "residual": 8.458884827231967e-16,
+        "independent_residual": 2.0744078580807406e-15,
+        "weighted_constraint_error": 7.4593109467002705e-16,
+        "min_u": 0.05625536312566523,
+        "min_offdiag": 0.0,
+        "max_x_rowsum": -0.006696240498650224,
+        "max_u_rowsum": 0.9869250121247763,
+        "spectral_abscissa": -0.00991558316371334
+      },
+      "fluid_agreement": 6.372680161348399e-14,
+      "fluid_residual": 5.5285256000979946e-15
+    },
+    {
+      "seed": 2026120403,
+      "name": "random_3_positive",
+      "s": 6,
+      "q": 0.0001,
+      "kind": "star",
+      "regime": "positive",
+      "target_kappa": 0.08,
+      "computed_kappa": 0.08000000000000011,
+      "info": {
+        "converged": true,
+        "newton_steps": 3,
+        "seconds": 0.03492236600004617,
+        "theta": 0.0010700081450580577,
+        "h": [
+          1.0005348713116535,
+          1.0005636921394179,
+          1.0002559137752227,
+          1.000307805286499,
+          0.9991077501611895,
+          0.9988136416022185
+        ],
+        "spectral": {
+          "method": "stable_schur_scalar",
+          "root_strategy": "positive_vector_guard",
+          "bisections": 0,
+          "kappa": 0.08000000000000065,
+          "kappa_computed": 0.08000000000000065,
+          "known_kappa": null,
+          "b": 12.576757075996909,
+          "calls": 11,
+          "stable_scalar_residual": -1.3552527156068805e-20,
+          "eigen_residual": 2.220446049250313e-16,
+          "seconds": 0.002703179000036471,
+          "h_dynamic_range": 1.0017521291903784
+        },
+        "history": [
+          {
+            "iteration": 0,
+            "residual": 0.020528127311112716,
+            "reduced_norm": 0.025676692686255092,
+            "gmres": 4,
+            "jvp": 5,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 1,
+            "residual": 2.9729428067353827e-05,
+            "reduced_norm": 2.9291897571897952e-05,
+            "gmres": 6,
+            "jvp": 7,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 2,
+            "residual": 5.149808779984453e-11,
+            "reduced_norm": 4.307837796198839e-11,
+            "gmres": 10,
+            "jvp": 11,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 3,
+            "residual": 4.277013863689475e-16,
+            "reduced_norm": 3.7711263182922437e-16
+          }
+        ],
+        "matvecs": 23,
+        "gmres_steps": 20,
+        "anchor_error": 2.3310346708438345e-16
+      },
+      "verification": {
+        "residual": 4.277013863689475e-16,
+        "independent_residual": 7.021937439446188e-16,
+        "weighted_constraint_error": 2.3310346708438345e-16,
+        "min_u": 0.1412836687678629,
+        "min_offdiag": 0.0,
+        "max_x_rowsum": -0.0009444074159675742,
+        "max_u_rowsum": 0.9987075846952784,
+        "spectral_abscissa": -0.0010700081450580878
+      },
+      "fluid_agreement": 5.467848396278896e-15,
+      "fluid_residual": 1.6824738541040102e-15
+    },
+    {
+      "seed": 2026120404,
+      "name": "random_4_critical",
+      "s": 6,
+      "q": 0.0001,
+      "kind": "star",
+      "regime": "critical",
+      "target_kappa": 0.0,
+      "computed_kappa": -1.6606161888976025e-16,
+      "info": {
+        "converged": true,
+        "newton_steps": 3,
+        "seconds": 0.01566191699976116,
+        "theta": 0.003960209205273328,
+        "h": [
+          1.0022168934630755,
+          1.0014172886353656,
+          1.002993613753102,
+          1.00235872582165,
+          0.9957871816858868,
+          0.9965554938065793
+        ],
+        "spectral": {
+          "method": "stable_schur_scalar",
+          "root_strategy": "positive_vector_guard",
+          "bisections": 0,
+          "kappa": 0.0,
+          "kappa_computed": 1.971079549578647e-16,
+          "known_kappa": 0.0,
+          "b": 6.376226591313139,
+          "calls": 14,
+          "stable_scalar_residual": -1.3552527156068805e-20,
+          "eigen_residual": 4.440892098500626e-16,
+          "seconds": 0.002237843999864708,
+          "h_dynamic_range": 1.0072369198958904
+        },
+        "history": [
+          {
+            "iteration": 0,
+            "residual": 0.05125318751401417,
+            "reduced_norm": 0.04096539216860754,
+            "gmres": 3,
+            "jvp": 4,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 1,
+            "residual": 0.00018050600350164644,
+            "reduced_norm": 0.00013769585165585973,
+            "gmres": 5,
+            "jvp": 6,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 2,
+            "residual": 2.3095694470230727e-09,
+            "reduced_norm": 1.83314430750435e-09,
+            "gmres": 7,
+            "jvp": 8,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 3,
+            "residual": 5.105809213689888e-16,
+            "reduced_norm": 4.986660234987719e-16
+          }
+        ],
+        "matvecs": 18,
+        "gmres_steps": 15,
+        "anchor_error": 2.220446049250313e-16
+      },
+      "verification": {
+        "residual": 5.105809213689888e-16,
+        "independent_residual": 5.365426631335136e-16,
+        "weighted_constraint_error": 2.220446049250313e-16,
+        "min_u": 0.1292663747059281,
+        "min_offdiag": 0.0,
+        "max_x_rowsum": -0.0031287393454316192,
+        "max_u_rowsum": 0.9943655750545742,
+        "spectral_abscissa": -0.003960209205273291
+      },
+      "fluid_agreement": 1.6653345369377348e-15,
+      "fluid_residual": 1.9733626357146667e-15
+    },
+    {
+      "seed": 2026120405,
+      "name": "random_5_negative",
+      "s": 6,
+      "q": 0.0001,
+      "kind": "star",
+      "regime": "negative",
+      "target_kappa": -0.08,
+      "computed_kappa": -0.07999999999999996,
+      "info": {
+        "converged": true,
+        "newton_steps": 3,
+        "seconds": 0.027054428000155895,
+        "theta": 0.015510925020129688,
+        "h": [
+          1.0007204797296614,
+          1.0057096984945866,
+          1.0048458315888533,
+          1.0128008123271708,
+          0.9817875620710921,
+          0.9932895982891717
+        ],
+        "spectral": {
+          "method": "stable_schur_scalar",
+          "root_strategy": "positive_vector_guard",
+          "bisections": 0,
+          "kappa": -0.07999999999999971,
+          "kappa_computed": -0.07999999999999971,
+          "known_kappa": null,
+          "b": 5.57330195581786,
+          "calls": 14,
+          "stable_scalar_residual": 1.7618285302889447e-19,
+          "eigen_residual": 6.661338147750939e-16,
+          "seconds": 0.0036408870000741445,
+          "h_dynamic_range": 1.0315885548505583
+        },
+        "history": [
+          {
+            "iteration": 0,
+            "residual": 0.05429982896047651,
+            "reduced_norm": 0.05945528084303868,
+            "gmres": 3,
+            "jvp": 4,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 1,
+            "residual": 0.00022375122535940524,
+            "reduced_norm": 0.0002061744680442559,
+            "gmres": 5,
+            "jvp": 6,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 2,
+            "residual": 3.980341945365863e-09,
+            "reduced_norm": 3.6135949941133845e-09,
+            "gmres": 7,
+            "jvp": 8,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 3,
+            "residual": 8.187892644356138e-16,
+            "reduced_norm": 9.838258468141032e-16
+          }
+        ],
+        "matvecs": 18,
+        "gmres_steps": 15,
+        "anchor_error": 3.7643499428696714e-16
+      },
+      "verification": {
+        "residual": 8.187892644356138e-16,
+        "independent_residual": 7.786271113925316e-16,
+        "weighted_constraint_error": 3.7643499428696714e-16,
+        "min_u": 0.08536039870142245,
+        "min_offdiag": 0.0,
+        "max_x_rowsum": -0.009915313445961194,
+        "max_u_rowsum": 0.9867325643811905,
+        "spectral_abscissa": -0.015510925020129232
+      },
+      "fluid_agreement": 2.403632848313464e-14,
+      "fluid_residual": 4.3146821212425014e-15
+    },
+    {
+      "seed": 2026120406,
+      "name": "random_6_positive",
+      "s": 6,
+      "q": 1e-12,
+      "kind": "star",
+      "regime": "positive",
+      "target_kappa": 0.08,
+      "computed_kappa": 0.07999999999999995,
+      "info": {
+        "converged": true,
+        "newton_steps": 3,
+        "seconds": 0.04088892100025987,
+        "theta": 1.2499999987836235e-11,
+        "h": [
+          1.0000000000032379,
+          1.0000000000064386,
+          1.0000000000091642,
+          1.000000000008256,
+          0.999999999988849,
+          0.999999999985936
+        ],
+        "spectral": {
+          "method": "stable_schur_scalar",
+          "root_strategy": "positive_vector_guard",
+          "bisections": 0,
+          "kappa": 0.08000000000000015,
+          "kappa_computed": 0.08000000000000015,
+          "known_kappa": null,
+          "b": 6.227835151729787,
+          "calls": 7,
+          "stable_scalar_residual": 0.0,
+          "eigen_residual": 5.551115123125783e-16,
+          "seconds": 0.0016210220001084963,
+          "h_dynamic_range": 1.0000000000232283
+        },
+        "history": [
+          {
+            "iteration": 0,
+            "residual": 0.03362330703894785,
+            "reduced_norm": 0.032865513266695845,
+            "gmres": 3,
+            "jvp": 4,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 1,
+            "residual": 8.902111970390126e-05,
+            "reduced_norm": 8.383669619104725e-05,
+            "gmres": 5,
+            "jvp": 6,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 2,
+            "residual": 6.407612368255071e-10,
+            "reduced_norm": 5.943631084674595e-10,
+            "gmres": 8,
+            "jvp": 9,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 3,
+            "residual": 5.408356128989593e-16,
+            "reduced_norm": 3.070705560144149e-16
+          }
+        ],
+        "matvecs": 19,
+        "gmres_steps": 16,
+        "anchor_error": 1.6548711577360432e-16
+      },
+      "verification": {
+        "residual": 5.408356128989593e-16,
+        "independent_residual": 4.609806901890459e-16,
+        "weighted_constraint_error": 1.6548711577360432e-16,
+        "min_u": 0.11798882081381604,
+        "min_offdiag": 0.0,
+        "max_x_rowsum": -9.09902708734478e-12,
+        "max_u_rowsum": 0.9999999999826374,
+        "spectral_abscissa": -1.2499778989649712e-11
+      },
+      "fluid_agreement": 1.4863110742169283e-14,
+      "fluid_residual": 3.827859201857247e-15
+    },
+    {
+      "seed": 2026120407,
+      "name": "random_7_critical",
+      "s": 6,
+      "q": 1e-12,
+      "kind": "star",
+      "regime": "critical",
+      "target_kappa": 0.0,
+      "computed_kappa": -4.9846809829933736e-17,
+      "info": {
+        "converged": true,
+        "newton_steps": 3,
+        "seconds": 0.026649335000001884,
+        "theta": 3.892319748605028e-07,
+        "h": [
+          1.0000001582684996,
+          1.0000001348470458,
+          1.0000002663832497,
+          1.0000000372394662,
+          0.9999997475090606,
+          0.9999996473726401
+        ],
+        "spectral": {
+          "method": "stable_schur_scalar",
+          "root_strategy": "positive_vector_guard",
+          "bisections": 0,
+          "kappa": 0.0,
+          "kappa_computed": 2.064049885869279e-16,
+          "known_kappa": 0.0,
+          "b": 6.600593395490609,
+          "calls": 14,
+          "stable_scalar_residual": -2.0194839173657902e-28,
+          "eigen_residual": 4.440892098500626e-16,
+          "seconds": 0.0023010699997030315,
+          "h_dynamic_range": 1.000000619010828
+        },
+        "history": [
+          {
+            "iteration": 0,
+            "residual": 0.05125792365453605,
+            "reduced_norm": 0.08748648927665119,
+            "gmres": 3,
+            "jvp": 4,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 1,
+            "residual": 0.0002647258293863812,
+            "reduced_norm": 0.00028215445148654526,
+            "gmres": 5,
+            "jvp": 6,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 2,
+            "residual": 6.515056206999368e-09,
+            "reduced_norm": 4.71608456157985e-09,
+            "gmres": 7,
+            "jvp": 8,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 3,
+            "residual": 6.80168024828427e-16,
+            "reduced_norm": 1.2978514219939405e-15
+          }
+        ],
+        "matvecs": 18,
+        "gmres_steps": 15,
+        "anchor_error": 1.7293326406631255e-16
+      },
+      "verification": {
+        "residual": 6.80168024828427e-16,
+        "independent_residual": 7.779030668191463e-16,
+        "weighted_constraint_error": 1.7293326406631255e-16,
+        "min_u": 0.0844907841107489,
+        "min_offdiag": 0.0,
+        "max_x_rowsum": -2.9381641508674505e-07,
+        "max_u_rowsum": 0.999999580016385,
+        "spectral_abscissa": -3.89231975074511e-07
+      },
+      "fluid_agreement": 3.91885857098373e-10,
+      "fluid_residual": 2.3568956935052988e-15
+    },
+    {
+      "seed": 2026120408,
+      "name": "random_8_negative",
+      "s": 6,
+      "q": 1e-12,
+      "kind": "star",
+      "regime": "negative",
+      "target_kappa": -0.08,
+      "computed_kappa": -0.08000000000000004,
+      "info": {
+        "converged": true,
+        "newton_steps": 3,
+        "seconds": 0.03616513099996155,
+        "theta": 0.014389577093731754,
+        "h": [
+          1.0124467446455554,
+          1.0091898092923501,
+          1.005096260350123,
+          1.0042266541878948,
+          0.9862239184110627,
+          0.9913558500532633
+        ],
+        "spectral": {
+          "method": "stable_schur_scalar",
+          "root_strategy": "positive_vector_guard",
+          "bisections": 0,
+          "kappa": -0.07999999999999977,
+          "kappa_computed": -0.07999999999999977,
+          "known_kappa": null,
+          "b": 5.559579656051415,
+          "calls": 13,
+          "stable_scalar_residual": -3.377168758038872e-20,
+          "eigen_residual": 2.220446049250313e-16,
+          "seconds": 0.002179786999931821,
+          "h_dynamic_range": 1.0265891201226809
+        },
+        "history": [
+          {
+            "iteration": 0,
+            "residual": 0.04190030569195638,
+            "reduced_norm": 0.042573897938708714,
+            "gmres": 4,
+            "jvp": 5,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 1,
+            "residual": 0.00013212979269479677,
+            "reduced_norm": 0.00011648823229809978,
+            "gmres": 5,
+            "jvp": 6,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 2,
+            "residual": 1.3292127174456908e-09,
+            "reduced_norm": 1.2605098741558965e-09,
+            "gmres": 8,
+            "jvp": 9,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 3,
+            "residual": 1.054521171679011e-15,
+            "reduced_norm": 7.582602255719764e-16
+          }
+        ],
+        "matvecs": 20,
+        "gmres_steps": 17,
+        "anchor_error": 3.2959746043559335e-16
+      },
+      "verification": {
+        "residual": 1.054521171679011e-15,
+        "independent_residual": 1.8454120504382696e-15,
+        "weighted_constraint_error": 3.2959746043559335e-16,
+        "min_u": 0.17696783740147903,
+        "min_offdiag": 0.0,
+        "max_x_rowsum": -0.011263442340951918,
+        "max_u_rowsum": 0.983347619322611,
+        "spectral_abscissa": -0.014389577093731676
+      },
+      "fluid_agreement": 3.450018049022674e-14,
+      "fluid_residual": 4.998278443585963e-15
+    },
+    {
+      "seed": 2026120409,
+      "name": "random_9_positive",
+      "s": 6,
+      "q": 0.0,
+      "kind": "exponential",
+      "regime": "positive",
+      "target_kappa": 0.08,
+      "computed_kappa": 0.07999999999999997,
+      "info": {
+        "converged": true,
+        "newton_steps": 3,
+        "seconds": 0.01354075900007956,
+        "theta": 0.0,
+        "h": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "spectral": {
+          "method": "stable_schur_scalar",
+          "root_strategy": "positive_vector_guard",
+          "bisections": 0,
+          "kappa": 0.07999999999999997,
+          "kappa_computed": 0.07999999999999997,
+          "known_kappa": null,
+          "b": 2.0010016562008817,
+          "calls": 1,
+          "stable_scalar_residual": 0.0,
+          "eigen_residual": 2.220446049250313e-16,
+          "seconds": 0.0008330499999829044,
+          "h_dynamic_range": 1.0
+        },
+        "history": [
+          {
+            "iteration": 0,
+            "residual": 0.07742198850049636,
+            "reduced_norm": 0.08014356728837146,
+            "gmres": 4,
+            "jvp": 5,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 1,
+            "residual": 0.0004522373614919019,
+            "reduced_norm": 0.00039964623019111305,
+            "gmres": 6,
+            "jvp": 7,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 2,
+            "residual": 1.7047763456661765e-08,
+            "reduced_norm": 1.5581142671234106e-08,
+            "gmres": 8,
+            "jvp": 9,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 3,
+            "residual": 1.2668324712149942e-15,
+            "reduced_norm": 9.760190053183066e-16
+          }
+        ],
+        "matvecs": 21,
+        "gmres_steps": 18,
+        "anchor_error": 1.1102230246251565e-16
+      },
+      "verification": {
+        "residual": 1.2668324712149942e-15,
+        "independent_residual": 1.0803997609167234e-15,
+        "weighted_constraint_error": 1.1102230246251565e-16,
+        "min_u": 0.150089514125078,
+        "min_offdiag": 0.0,
+        "max_x_rowsum": 5.551115123125783e-17,
+        "max_u_rowsum": 1.0,
+        "spectral_abscissa": 0.0
+      },
+      "fluid_agreement": 9.2148511043888e-15,
+      "fluid_residual": 1.1502324441146509e-15
+    },
+    {
+      "seed": 2026120410,
+      "name": "random_10_critical",
+      "s": 6,
+      "q": 0.0,
+      "kind": "exponential",
+      "regime": "critical",
+      "target_kappa": 0.0,
+      "computed_kappa": -2.271558009659975e-17,
+      "info": {
+        "converged": true,
+        "newton_steps": 3,
+        "seconds": 0.012692940999841085,
+        "theta": 0.0,
+        "h": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "spectral": {
+          "method": "stable_schur_scalar",
+          "root_strategy": "positive_vector_guard",
+          "bisections": 0,
+          "kappa": 0.0,
+          "kappa_computed": -1.9786689647860456e-17,
+          "known_kappa": 0.0,
+          "b": 1.1012262706647347,
+          "calls": 1,
+          "stable_scalar_residual": 0.0,
+          "eigen_residual": 1.6653345369377348e-16,
+          "seconds": 0.0008418630000051053,
+          "h_dynamic_range": 1.0
+        },
+        "history": [
+          {
+            "iteration": 0,
+            "residual": 0.13817081446998608,
+            "reduced_norm": 0.20532105917532797,
+            "gmres": 4,
+            "jvp": 5,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 1,
+            "residual": 0.0014948260330313443,
+            "reduced_norm": 0.002243949974945381,
+            "gmres": 4,
+            "jvp": 5,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 2,
+            "residual": 1.9348473580888018e-07,
+            "reduced_norm": 3.135970671674907e-07,
+            "gmres": 7,
+            "jvp": 8,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 3,
+            "residual": 4.884079536014653e-15,
+            "reduced_norm": 7.775462546509356e-15
+          }
+        ],
+        "matvecs": 18,
+        "gmres_steps": 15,
+        "anchor_error": 2.220446049250313e-16
+      },
+      "verification": {
+        "residual": 4.884079536014653e-15,
+        "independent_residual": 4.912365710933656e-15,
+        "weighted_constraint_error": 2.220446049250313e-16,
+        "min_u": 0.1443003313025217,
+        "min_offdiag": 0.0,
+        "max_x_rowsum": 0.0,
+        "max_u_rowsum": 1.0,
+        "spectral_abscissa": 0.0
+      },
+      "fluid_agreement": 1.8961931358418838e-08,
+      "fluid_residual": 1.1964829497492242e-15
+    },
+    {
+      "seed": 2026120411,
+      "name": "random_11_negative",
+      "s": 6,
+      "q": 0.0,
+      "kind": "exponential",
+      "regime": "negative",
+      "target_kappa": -0.08,
+      "computed_kappa": -0.08000000000000003,
+      "info": {
+        "converged": true,
+        "newton_steps": 3,
+        "seconds": 0.016500245000315772,
+        "theta": 0.07329523034079174,
+        "h": [
+          1.0002366565473477,
+          1.0473450547426213,
+          1.0568204723013932,
+          1.0114904871784172,
+          0.9361745968994734,
+          0.9269501064675233
+        ],
+        "spectral": {
+          "method": "stable_schur_scalar",
+          "root_strategy": "positive_vector_guard",
+          "bisections": 0,
+          "kappa": -0.08000000000000002,
+          "kappa_computed": -0.08000000000000002,
+          "known_kappa": null,
+          "b": 1.0914762069514474,
+          "calls": 14,
+          "stable_scalar_residual": 0.0,
+          "eigen_residual": 1.942890293094024e-16,
+          "seconds": 0.0023608410001543234,
+          "h_dynamic_range": 1.140105022835358
+        },
+        "history": [
+          {
+            "iteration": 0,
+            "residual": 0.029594953902412444,
+            "reduced_norm": 0.07581074017636927,
+            "gmres": 4,
+            "jvp": 5,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 1,
+            "residual": 0.00013612409517913972,
+            "reduced_norm": 0.0003408297464592666,
+            "gmres": 5,
+            "jvp": 6,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 2,
+            "residual": 3.346133551771808e-09,
+            "reduced_norm": 8.985410084773174e-09,
+            "gmres": 8,
+            "jvp": 9,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 3,
+            "residual": 4.607220104333854e-16,
+            "reduced_norm": 8.141724863949585e-16
+          }
+        ],
+        "matvecs": 20,
+        "gmres_steps": 17,
+        "anchor_error": 1.3877787807814457e-16
+      },
+      "verification": {
+        "residual": 4.607220104333854e-16,
+        "independent_residual": 6.806120608675013e-16,
+        "weighted_constraint_error": 1.3877787807814457e-16,
+        "min_u": 0.07416900863521003,
+        "min_offdiag": 0.0,
+        "max_x_rowsum": -0.05492326373619416,
+        "max_u_rowsum": 0.9060058169372143,
+        "spectral_abscissa": -0.07329523034079205
+      },
+      "fluid_agreement": 3.774758283725532e-15,
+      "fluid_residual": 4.0836723652050077e-16
+    },
+    {
+      "seed": 2026120412,
+      "name": "random_12_positive",
+      "s": 6,
+      "q": 0.0001,
+      "kind": "exponential",
+      "regime": "positive",
+      "target_kappa": 0.08,
+      "computed_kappa": 0.08000000000000003,
+      "info": {
+        "converged": true,
+        "newton_steps": 3,
+        "seconds": 0.015351257000020269,
+        "theta": 0.0012202885239005897,
+        "h": [
+          0.9995833934989731,
+          1.0009768377925112,
+          1.00115982899473,
+          1.0003181096982248,
+          0.9993857061611717,
+          0.9985716128613842
+        ],
+        "spectral": {
+          "method": "stable_schur_scalar",
+          "root_strategy": "positive_vector_guard",
+          "bisections": 0,
+          "kappa": 0.07999999999999999,
+          "kappa_computed": 0.07999999999999999,
+          "known_kappa": null,
+          "b": 1.5962068181676168,
+          "calls": 11,
+          "stable_scalar_residual": 1.3552527156068805e-20,
+          "eigen_residual": 3.3306690738754696e-16,
+          "seconds": 0.00244252399988909,
+          "h_dynamic_range": 1.0025919183962475
+        },
+        "history": [
+          {
+            "iteration": 0,
+            "residual": 0.096659991221108,
+            "reduced_norm": 0.08179545904624684,
+            "gmres": 4,
+            "jvp": 5,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 1,
+            "residual": 0.000677941112297503,
+            "reduced_norm": 0.0005574444417659127,
+            "gmres": 5,
+            "jvp": 6,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 2,
+            "residual": 3.437821311925473e-08,
+            "reduced_norm": 2.8895224382869295e-08,
+            "gmres": 7,
+            "jvp": 8,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 3,
+            "residual": 7.50035605067391e-16,
+            "reduced_norm": 3.9799573242891154e-16
+          }
+        ],
+        "matvecs": 19,
+        "gmres_steps": 16,
+        "anchor_error": 7.361732751176575e-16
+      },
+      "verification": {
+        "residual": 7.50035605067391e-16,
+        "independent_residual": 7.500356050673911e-16,
+        "weighted_constraint_error": 7.361732751176575e-16,
+        "min_u": 0.07020246477113704,
+        "min_offdiag": 0.0,
+        "max_x_rowsum": -0.0009516187906142004,
+        "max_u_rowsum": 0.9985131686776575,
+        "spectral_abscissa": -0.001220288523900992
+      },
+      "fluid_agreement": 8.604228440844963e-16,
+      "fluid_residual": 8.412561516296413e-16
+    },
+    {
+      "seed": 2026120413,
+      "name": "random_13_critical",
+      "s": 6,
+      "q": 0.0001,
+      "kind": "exponential",
+      "regime": "critical",
+      "target_kappa": 0.0,
+      "computed_kappa": -2.2371788820943104e-17,
+      "info": {
+        "converged": true,
+        "newton_steps": 3,
+        "seconds": 0.0342286069999318,
+        "theta": 0.0074832656332092014,
+        "h": [
+          1.0099497838819713,
+          1.008256954706163,
+          1.0044185549637836,
+          1.0036114046910718,
+          0.9893029971584196,
+          0.9942972658330741
+        ],
+        "spectral": {
+          "method": "stable_schur_scalar",
+          "root_strategy": "positive_vector_guard",
+          "bisections": 0,
+          "kappa": 0.0,
+          "kappa_computed": -4.264980296014853e-17,
+          "known_kappa": 0.0,
+          "b": 1.7857377382809072,
+          "calls": 14,
+          "stable_scalar_residual": 1.3552527156068805e-20,
+          "eigen_residual": 2.220446049250313e-16,
+          "seconds": 0.0020214080000187096,
+          "h_dynamic_range": 1.0208700335315424
+        },
+        "history": [
+          {
+            "iteration": 0,
+            "residual": 0.05970008590255222,
+            "reduced_norm": 0.07106278182412629,
+            "gmres": 4,
+            "jvp": 5,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 1,
+            "residual": 0.0002422065544282528,
+            "reduced_norm": 0.0002784589101631885,
+            "gmres": 5,
+            "jvp": 6,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 2,
+            "residual": 8.359466983990682e-09,
+            "reduced_norm": 7.460178004255292e-09,
+            "gmres": 8,
+            "jvp": 10,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 3,
+            "residual": 6.655897334784886e-16,
+            "reduced_norm": 7.240966503448004e-16
+          }
+        ],
+        "matvecs": 21,
+        "gmres_steps": 17,
+        "anchor_error": 5.238864897449957e-16
+      },
+      "verification": {
+        "residual": 6.655897334784886e-16,
+        "independent_residual": 7.732586609529498e-16,
+        "weighted_constraint_error": 5.238864897449957e-16,
+        "min_u": 0.09940934211672739,
+        "min_offdiag": 0.0,
+        "max_x_rowsum": -0.006085836465155425,
+        "max_u_rowsum": 0.9865490496916532,
+        "spectral_abscissa": -0.007483265633209335
+      },
+      "fluid_agreement": 8.881784197001252e-16,
+      "fluid_residual": 4.698280471612859e-16
+    },
+    {
+      "seed": 2026120414,
+      "name": "random_14_negative",
+      "s": 6,
+      "q": 0.0001,
+      "kind": "exponential",
+      "regime": "negative",
+      "target_kappa": -0.08,
+      "computed_kappa": -0.08000000000000014,
+      "info": {
+        "converged": true,
+        "newton_steps": 3,
+        "seconds": 0.015858223000122962,
+        "theta": 0.048973455606737014,
+        "h": [
+          1.0273755300275815,
+          1.0215817616809255,
+          1.000744486827417,
+          1.029076952815267,
+          0.9436926951926956,
+          0.9637651722243095
+        ],
+        "spectral": {
+          "method": "stable_schur_scalar",
+          "root_strategy": "positive_vector_guard",
+          "bisections": 0,
+          "kappa": -0.08000000000000003,
+          "kappa_computed": -0.08000000000000003,
+          "known_kappa": null,
+          "b": 1.6752324594021732,
+          "calls": 14,
+          "stable_scalar_residual": -4.0657581468206416e-19,
+          "eigen_residual": 2.220446049250313e-16,
+          "seconds": 0.002269361999879038,
+          "h_dynamic_range": 1.0904788794673637
+        },
+        "history": [
+          {
+            "iteration": 0,
+            "residual": 0.036903584936927095,
+            "reduced_norm": 0.042869793829782794,
+            "gmres": 4,
+            "jvp": 5,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 1,
+            "residual": 0.00011850085726232456,
+            "reduced_norm": 0.00010628946773659774,
+            "gmres": 6,
+            "jvp": 7,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 2,
+            "residual": 1.2572885452521573e-09,
+            "reduced_norm": 1.0662123806781502e-09,
+            "gmres": 9,
+            "jvp": 10,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 3,
+            "residual": 7.228016255070418e-16,
+            "reduced_norm": 6.893238613389383e-16
+          }
+        ],
+        "matvecs": 22,
+        "gmres_steps": 19,
+        "anchor_error": 1.0408340855860843e-16
+      },
+      "verification": {
+        "residual": 7.228016255070418e-16,
+        "independent_residual": 8.260590005794764e-16,
+        "weighted_constraint_error": 1.0408340855860843e-16,
+        "min_u": 0.03360753697453073,
+        "min_offdiag": 0.0,
+        "max_x_rowsum": -0.04546367235116047,
+        "max_u_rowsum": 0.9403382185394881,
+        "spectral_abscissa": -0.04897345560673716
+      },
+      "fluid_agreement": 4.6629367034256575e-15,
+      "fluid_residual": 1.1292087851164726e-15
+    },
+    {
+      "seed": 2026120415,
+      "name": "random_15_positive",
+      "s": 6,
+      "q": 1e-12,
+      "kind": "exponential",
+      "regime": "positive",
+      "target_kappa": 0.08,
+      "computed_kappa": 0.08000000000000004,
+      "info": {
+        "converged": true,
+        "newton_steps": 3,
+        "seconds": 0.01983165400042708,
+        "theta": 1.2499999998216366e-11,
+        "h": [
+          1.0000000000076954,
+          1.0000000000008105,
+          1.0000000000002707,
+          1.0000000000103009,
+          0.9999999999924308,
+          0.9999999999900309
+        ],
+        "spectral": {
+          "method": "stable_schur_scalar",
+          "root_strategy": "positive_vector_guard",
+          "bisections": 0,
+          "kappa": 0.08000000000000003,
+          "kappa_computed": 0.08000000000000003,
+          "known_kappa": null,
+          "b": 0.9132186052803043,
+          "calls": 7,
+          "stable_scalar_residual": 0.0,
+          "eigen_residual": 2.220446049250313e-16,
+          "seconds": 0.001271011999961047,
+          "h_dynamic_range": 1.00000000002027
+        },
+        "history": [
+          {
+            "iteration": 0,
+            "residual": 0.049404533305384815,
+            "reduced_norm": 0.0965119374020877,
+            "gmres": 4,
+            "jvp": 5,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 1,
+            "residual": 0.00020383917627843327,
+            "reduced_norm": 0.000376672431597791,
+            "gmres": 5,
+            "jvp": 6,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 2,
+            "residual": 3.7339387588740946e-09,
+            "reduced_norm": 7.045236890283742e-09,
+            "gmres": 7,
+            "jvp": 8,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 3,
+            "residual": 5.377584290684427e-16,
+            "reduced_norm": 7.21615775356551e-16
+          }
+        ],
+        "matvecs": 19,
+        "gmres_steps": 16,
+        "anchor_error": 4.451252447381016e-16
+      },
+      "verification": {
+        "residual": 5.377584290684427e-16,
+        "independent_residual": 5.038362608379499e-16,
+        "weighted_constraint_error": 4.451252447381016e-16,
+        "min_u": 0.10143651510944529,
+        "min_offdiag": 0.0,
+        "max_x_rowsum": -8.590128608432224e-12,
+        "max_u_rowsum": 0.9999999999864901,
+        "spectral_abscissa": -1.2499816286204446e-11
+      },
+      "fluid_agreement": 7.771561172376096e-15,
+      "fluid_residual": 1.3110143378011019e-15
+    },
+    {
+      "seed": 2026120416,
+      "name": "random_16_critical",
+      "s": 6,
+      "q": 1e-12,
+      "kind": "exponential",
+      "regime": "critical",
+      "target_kappa": 0.0,
+      "computed_kappa": -6.428594623896335e-17,
+      "info": {
+        "converged": true,
+        "newton_steps": 3,
+        "seconds": 0.01644432000011875,
+        "theta": 9.196000382653815e-07,
+        "h": [
+          1.0000006838053508,
+          1.000000149037705,
+          1.000000347954146,
+          1.0000004922777832,
+          0.999999444465981,
+          0.9999994160116799
+        ],
+        "spectral": {
+          "method": "stable_schur_scalar",
+          "root_strategy": "positive_vector_guard",
+          "bisections": 0,
+          "kappa": 0.0,
+          "kappa_computed": -8.307699146670178e-17,
+          "known_kappa": 0.0,
+          "b": 1.1825024212663922,
+          "calls": 14,
+          "stable_scalar_residual": -2.0194839173657902e-28,
+          "eigen_residual": 2.220446049250313e-16,
+          "seconds": 0.0023158730000432115,
+          "h_dynamic_range": 1.0000012677944112
+        },
+        "history": [
+          {
+            "iteration": 0,
+            "residual": 0.12354388853522663,
+            "reduced_norm": 0.3194625890052682,
+            "gmres": 4,
+            "jvp": 5,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 1,
+            "residual": 0.0009458501924520892,
+            "reduced_norm": 0.0024875917520227283,
+            "gmres": 4,
+            "jvp": 5,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 2,
+            "residual": 7.244742292651169e-08,
+            "reduced_norm": 2.1057785885983477e-07,
+            "gmres": 7,
+            "jvp": 8,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 3,
+            "residual": 7.427751050567022e-16,
+            "reduced_norm": 1.642258307963919e-15
+          }
+        ],
+        "matvecs": 18,
+        "gmres_steps": 15,
+        "anchor_error": 3.8137859620449846e-16
+      },
+      "verification": {
+        "residual": 7.427751050567022e-16,
+        "independent_residual": 1.043724763705427e-15,
+        "weighted_constraint_error": 3.8137859620449846e-16,
+        "min_u": 0.09678782400138358,
+        "min_offdiag": 0.0,
+        "max_x_rowsum": -7.631058395740631e-07,
+        "max_u_rowsum": 0.9999989599008009,
+        "spectral_abscissa": -9.196000381184177e-07
+      },
+      "fluid_agreement": 8.211126223400811e-12,
+      "fluid_residual": 7.357677927448467e-16
+    },
+    {
+      "seed": 2026120417,
+      "name": "random_17_negative",
+      "s": 6,
+      "q": 1e-12,
+      "kind": "exponential",
+      "regime": "negative",
+      "target_kappa": -0.08,
+      "computed_kappa": -0.07999999999999999,
+      "info": {
+        "converged": true,
+        "newton_steps": 3,
+        "seconds": 0.019314360999942437,
+        "theta": 0.0496123803610345,
+        "h": [
+          1.0145271670789997,
+          1.02711982945928,
+          1.0388789189188503,
+          1.043986909790156,
+          0.9514608341438852,
+          0.9506137258111169
+        ],
+        "spectral": {
+          "method": "stable_schur_scalar",
+          "root_strategy": "positive_vector_guard",
+          "bisections": 0,
+          "kappa": -0.07999999999999999,
+          "kappa_computed": -0.07999999999999999,
+          "known_kappa": null,
+          "b": 1.6125007394925996,
+          "calls": 14,
+          "stable_scalar_residual": 3.129025218972692e-19,
+          "eigen_residual": 3.3306690738754696e-16,
+          "seconds": 0.0032465299996147223,
+          "h_dynamic_range": 1.0982241066415992
+        },
+        "history": [
+          {
+            "iteration": 0,
+            "residual": 0.05496305871811355,
+            "reduced_norm": 0.04567253895931643,
+            "gmres": 3,
+            "jvp": 4,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 1,
+            "residual": 0.00021456694353552973,
+            "reduced_norm": 0.00015745066708679052,
+            "gmres": 5,
+            "jvp": 6,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 2,
+            "residual": 3.3888604757852628e-09,
+            "reduced_norm": 2.307874016715841e-09,
+            "gmres": 7,
+            "jvp": 8,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 3,
+            "residual": 9.361319727006753e-16,
+            "reduced_norm": 5.205039752777905e-16
+          }
+        ],
+        "matvecs": 18,
+        "gmres_steps": 15,
+        "anchor_error": 2.220446049250313e-16
+      },
+      "verification": {
+        "residual": 9.361319727006753e-16,
+        "independent_residual": 9.223653260433126e-16,
+        "weighted_constraint_error": 2.220446049250313e-16,
+        "min_u": 0.1288390187394061,
+        "min_offdiag": 0.0,
+        "max_x_rowsum": -0.033569142054223455,
+        "max_u_rowsum": 0.9239933893627454,
+        "spectral_abscissa": -0.04961238036103466
+      },
+      "fluid_agreement": 1.6930901125533637e-15,
+      "fluid_residual": 7.020989795255066e-16
+    },
+    {
+      "seed": 2026120418,
+      "name": "random_18_positive",
+      "s": 6,
+      "q": 0.0,
+      "kind": "point",
+      "regime": "positive",
+      "target_kappa": 0.08,
+      "computed_kappa": 0.08000000000000003,
+      "info": {
+        "converged": true,
+        "newton_steps": 3,
+        "seconds": 0.04454729400003998,
+        "theta": 0.0,
+        "h": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "spectral": {
+          "method": "stable_schur_scalar",
+          "root_strategy": "positive_vector_guard",
+          "bisections": 0,
+          "kappa": 0.08000000000000006,
+          "kappa_computed": 0.08000000000000006,
+          "known_kappa": null,
+          "b": 1.2966601902908603,
+          "calls": 1,
+          "stable_scalar_residual": 0.0,
+          "eigen_residual": 2.220446049250313e-16,
+          "seconds": 0.00025010899980770773,
+          "h_dynamic_range": 1.0
+        },
+        "history": [
+          {
+            "iteration": 0,
+            "residual": 0.040411279724109454,
+            "reduced_norm": 0.04417054386571029,
+            "gmres": 4,
+            "jvp": 5,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 1,
+            "residual": 0.00013246066165892344,
+            "reduced_norm": 0.00014177179223045537,
+            "gmres": 6,
+            "jvp": 7,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 2,
+            "residual": 2.4719747984990464e-09,
+            "reduced_norm": 2.092970469373716e-09,
+            "gmres": 9,
+            "jvp": 10,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 3,
+            "residual": 7.206690607934694e-16,
+            "reduced_norm": 6.085567204279113e-16
+          }
+        ],
+        "matvecs": 22,
+        "gmres_steps": 19,
+        "anchor_error": 1.1102230246251565e-16
+      },
+      "verification": {
+        "residual": 7.206690607934694e-16,
+        "independent_residual": null,
+        "weighted_constraint_error": 1.1102230246251565e-16,
+        "min_u": 0.13049339863634496,
+        "min_offdiag": 0.0,
+        "max_x_rowsum": 8.326672684688674e-17,
+        "max_u_rowsum": 1.0,
+        "spectral_abscissa": 1.1102230246251565e-16
+      }
+    },
+    {
+      "seed": 2026120419,
+      "name": "random_19_critical",
+      "s": 6,
+      "q": 0.0,
+      "kind": "point",
+      "regime": "critical",
+      "target_kappa": 0.0,
+      "computed_kappa": -3.847545213265866e-17,
+      "info": {
+        "converged": true,
+        "newton_steps": 3,
+        "seconds": 0.023381692999919323,
+        "theta": 0.0,
+        "h": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "spectral": {
+          "method": "stable_schur_scalar",
+          "root_strategy": "positive_vector_guard",
+          "bisections": 0,
+          "kappa": 0.0,
+          "kappa_computed": 6.1257422745431e-18,
+          "known_kappa": 0.0,
+          "b": 1.0863007645072444,
+          "calls": 1,
+          "stable_scalar_residual": 0.0,
+          "eigen_residual": 2.220446049250313e-16,
+          "seconds": 0.0002711800002543896,
+          "h_dynamic_range": 1.0
+        },
+        "history": [
+          {
+            "iteration": 0,
+            "residual": 0.15089092843910018,
+            "reduced_norm": 0.1805636384151145,
+            "gmres": 4,
+            "jvp": 5,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 1,
+            "residual": 0.0016771266499973885,
+            "reduced_norm": 0.0018652241625704616,
+            "gmres": 5,
+            "jvp": 6,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 2,
+            "residual": 2.024904843325972e-07,
+            "reduced_norm": 2.0765697501316023e-07,
+            "gmres": 7,
+            "jvp": 8,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 3,
+            "residual": 2.8909201931206675e-15,
+            "reduced_norm": 2.6240925268752915e-15
+          }
+        ],
+        "matvecs": 19,
+        "gmres_steps": 16,
+        "anchor_error": 1.1102230246251565e-16
+      },
+      "verification": {
+        "residual": 2.8909201931206675e-15,
+        "independent_residual": null,
+        "weighted_constraint_error": 1.1102230246251565e-16,
+        "min_u": 0.1359223320027702,
+        "min_offdiag": 0.0,
+        "max_x_rowsum": 0.0,
+        "max_u_rowsum": 1.0,
+        "spectral_abscissa": 1.734412544358324e-17
+      }
+    },
+    {
+      "seed": 2026120420,
+      "name": "random_20_negative",
+      "s": 6,
+      "q": 0.0,
+      "kind": "point",
+      "regime": "negative",
+      "target_kappa": -0.08,
+      "computed_kappa": -0.08000000000000008,
+      "info": {
+        "converged": true,
+        "newton_steps": 3,
+        "seconds": 0.026403873000163003,
+        "theta": 0.07217989554922191,
+        "h": [
+          0.9901348183715133,
+          1.009138677627531,
+          1.0132956603636785,
+          1.052369904978213,
+          0.9237224082325717,
+          0.929649934370713
+        ],
+        "spectral": {
+          "method": "stable_schur_scalar",
+          "root_strategy": "positive_vector_guard",
+          "bisections": 0,
+          "kappa": -0.08000000000000006,
+          "kappa_computed": -0.08000000000000006,
+          "known_kappa": null,
+          "b": 1.1083418643276552,
+          "calls": 17,
+          "stable_scalar_residual": -1.0016972744223128e-18,
+          "eigen_residual": 2.220446049250313e-16,
+          "seconds": 0.0013254350001261628,
+          "h_dynamic_range": 1.1392707328512168
+        },
+        "history": [
+          {
+            "iteration": 0,
+            "residual": 0.0452986778476823,
+            "reduced_norm": 0.040807599070342614,
+            "gmres": 5,
+            "jvp": 6,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 1,
+            "residual": 0.0002982835948853683,
+            "reduced_norm": 0.0002317352631046646,
+            "gmres": 7,
+            "jvp": 8,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 2,
+            "residual": 1.3398783652469534e-08,
+            "reduced_norm": 9.729241120583842e-09,
+            "gmres": 10,
+            "jvp": 11,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 3,
+            "residual": 4.096587742634624e-16,
+            "reduced_norm": 4.0230251795608106e-16
+          }
+        ],
+        "matvecs": 25,
+        "gmres_steps": 22,
+        "anchor_error": 2.0816681711721685e-16
+      },
+      "verification": {
+        "residual": 4.096587742634624e-16,
+        "independent_residual": null,
+        "weighted_constraint_error": 2.0816681711721685e-16,
+        "min_u": 0.11380373380232309,
+        "min_offdiag": 0.0,
+        "max_x_rowsum": -0.046702627068952784,
+        "max_u_rowsum": 0.9129880830513921,
+        "spectral_abscissa": -0.07217989554922166
+      }
+    },
+    {
+      "seed": 2026120421,
+      "name": "random_21_positive",
+      "s": 6,
+      "q": 0.0001,
+      "kind": "point",
+      "regime": "positive",
+      "target_kappa": 0.08,
+      "computed_kappa": 0.08000000000000008,
+      "info": {
+        "converged": true,
+        "newton_steps": 3,
+        "seconds": 0.025291841000125714,
+        "theta": 0.0012280033967807336,
+        "h": [
+          1.0001773651956392,
+          1.00060331865938,
+          1.0009159084978816,
+          1.0001604947786804,
+          0.9993259989691191,
+          0.9984329144655353
+        ],
+        "spectral": {
+          "method": "stable_schur_scalar",
+          "root_strategy": "positive_vector_guard",
+          "bisections": 0,
+          "kappa": 0.08000000000000002,
+          "kappa_computed": 0.08000000000000002,
+          "known_kappa": null,
+          "b": 1.1669344783396711,
+          "calls": 10,
+          "stable_scalar_residual": 0.0,
+          "eigen_residual": 2.220446049250313e-16,
+          "seconds": 0.0006406089996744413,
+          "h_dynamic_range": 1.0024868912035771
+        },
+        "history": [
+          {
+            "iteration": 0,
+            "residual": 0.03309766766219497,
+            "reduced_norm": 0.0787108471755244,
+            "gmres": 4,
+            "jvp": 5,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 1,
+            "residual": 8.99558690912491e-05,
+            "reduced_norm": 0.00020292605378615633,
+            "gmres": 6,
+            "jvp": 7,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 2,
+            "residual": 2.7414822713932066e-09,
+            "reduced_norm": 2.7413715176875676e-09,
+            "gmres": 8,
+            "jvp": 9,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 3,
+            "residual": 1.442146744967398e-15,
+            "reduced_norm": 1.9412471767354122e-15
+          }
+        ],
+        "matvecs": 21,
+        "gmres_steps": 18,
+        "anchor_error": 5.99563801384484e-16
+      },
+      "verification": {
+        "residual": 1.442146744967398e-15,
+        "independent_residual": null,
+        "weighted_constraint_error": 5.99563801384484e-16,
+        "min_u": 0.04719508713723314,
+        "min_offdiag": 0.0,
+        "max_x_rowsum": -0.0008402898105177581,
+        "max_u_rowsum": 0.998745621163645,
+        "spectral_abscissa": -0.0012280033967806414
+      }
+    },
+    {
+      "seed": 2026120422,
+      "name": "random_22_critical",
+      "s": 6,
+      "q": 0.0001,
+      "kind": "point",
+      "regime": "critical",
+      "target_kappa": 0.0,
+      "computed_kappa": -7.017445135878549e-17,
+      "info": {
+        "converged": true,
+        "newton_steps": 3,
+        "seconds": 0.030304652999802784,
+        "theta": 0.008446231220485023,
+        "h": [
+          1.0044710271822745,
+          1.0104563430378248,
+          1.0068122132523987,
+          1.0021543176483498,
+          0.9936457135318084,
+          0.9879427513844787
+        ],
+        "spectral": {
+          "method": "stable_schur_scalar",
+          "root_strategy": "positive_vector_guard",
+          "bisections": 0,
+          "kappa": 0.0,
+          "kappa_computed": -9.33227019966898e-17,
+          "known_kappa": 0.0,
+          "b": 1.4017613052041327,
+          "calls": 14,
+          "stable_scalar_residual": -4.0657581468206416e-20,
+          "eigen_residual": 2.220446049250313e-16,
+          "seconds": 0.0015470399998775974,
+          "h_dynamic_range": 1.0227883565336109
+        },
+        "history": [
+          {
+            "iteration": 0,
+            "residual": 0.06256584465352774,
+            "reduced_norm": 0.08663502868867357,
+            "gmres": 5,
+            "jvp": 7,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 1,
+            "residual": 0.0005334705119839783,
+            "reduced_norm": 0.0005460849091857581,
+            "gmres": 5,
+            "jvp": 6,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 2,
+            "residual": 7.88821673305656e-08,
+            "reduced_norm": 7.792024116215951e-08,
+            "gmres": 7,
+            "jvp": 8,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 3,
+            "residual": 1.642141432626225e-15,
+            "reduced_norm": 1.6084034457137186e-15
+          }
+        ],
+        "matvecs": 21,
+        "gmres_steps": 17,
+        "anchor_error": 5.499073418846478e-16
+      },
+      "verification": {
+        "residual": 1.642141432626225e-15,
+        "independent_residual": null,
+        "weighted_constraint_error": 5.499073418846478e-16,
+        "min_u": 0.04872858781670952,
+        "min_offdiag": 0.0,
+        "max_x_rowsum": -0.006387158013448593,
+        "max_u_rowsum": 0.9869288682255466,
+        "spectral_abscissa": -0.008446231220485191
+      }
+    },
+    {
+      "seed": 2026120423,
+      "name": "random_23_negative",
+      "s": 6,
+      "q": 0.0001,
+      "kind": "point",
+      "regime": "negative",
+      "target_kappa": -0.08,
+      "computed_kappa": -0.07999999999999992,
+      "info": {
+        "converged": true,
+        "newton_steps": 3,
+        "seconds": 0.02246427499994752,
+        "theta": 0.09481311145634792,
+        "h": [
+          1.0255751449884156,
+          1.004188420606798,
+          1.0655324469262437,
+          1.0328373146993826,
+          0.9399593658361836,
+          0.9189020778797785
+        ],
+        "spectral": {
+          "method": "stable_schur_scalar",
+          "root_strategy": "positive_vector_guard",
+          "bisections": 0,
+          "kappa": -0.07999999999999992,
+          "kappa_computed": -0.07999999999999992,
+          "known_kappa": null,
+          "b": 0.8548892152456539,
+          "calls": 13,
+          "stable_scalar_residual": -5.0550926292136644e-18,
+          "eigen_residual": 5.551115123125783e-16,
+          "seconds": 0.0012236610000400105,
+          "h_dynamic_range": 1.1595712672505776
+        },
+        "history": [
+          {
+            "iteration": 0,
+            "residual": 0.0412130325885605,
+            "reduced_norm": 0.06390043057471231,
+            "gmres": 3,
+            "jvp": 4,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 1,
+            "residual": 0.00012664019252425245,
+            "reduced_norm": 0.0001955344297765897,
+            "gmres": 6,
+            "jvp": 7,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 2,
+            "residual": 1.2983969730104423e-09,
+            "reduced_norm": 2.057981456087897e-09,
+            "gmres": 8,
+            "jvp": 9,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 3,
+            "residual": 7.808181851153489e-16,
+            "reduced_norm": 7.517902785594675e-16
+          }
+        ],
+        "matvecs": 20,
+        "gmres_steps": 17,
+        "anchor_error": 2.498001805406602e-16
+      },
+      "verification": {
+        "residual": 7.808181851153489e-16,
+        "independent_residual": null,
+        "weighted_constraint_error": 2.498001805406602e-16,
+        "min_u": 0.14450826362492974,
+        "min_offdiag": 0.0,
+        "max_x_rowsum": -0.0537568389328984,
+        "max_u_rowsum": 0.9115828471631803,
+        "spectral_abscissa": -0.09481311145634796
+      }
+    },
+    {
+      "seed": 2026120424,
+      "name": "random_24_positive",
+      "s": 6,
+      "q": 1e-12,
+      "kind": "point",
+      "regime": "positive",
+      "target_kappa": 0.08,
+      "computed_kappa": 0.08000000000000004,
+      "info": {
+        "converged": true,
+        "newton_steps": 3,
+        "seconds": 0.0232338890000392,
+        "theta": 1.2499999998498622e-11,
+        "h": [
+          1.0000000000031612,
+          1.0000000000043925,
+          1.0000000000026237,
+          1.0000000000093177,
+          0.9999999999903165,
+          0.999999999987887
+        ],
+        "spectral": {
+          "method": "stable_schur_scalar",
+          "root_strategy": "positive_vector_guard",
+          "bisections": 0,
+          "kappa": 0.08000000000000006,
+          "kappa_computed": 0.08000000000000006,
+          "known_kappa": null,
+          "b": 0.7687002116590289,
+          "calls": 7,
+          "stable_scalar_residual": 0.0,
+          "eigen_residual": 6.106226635438361e-16,
+          "seconds": 0.0008390289999624656,
+          "h_dynamic_range": 1.0000000000214306
+        },
+        "history": [
+          {
+            "iteration": 0,
+            "residual": 0.0305563880534887,
+            "reduced_norm": 0.078424392520143,
+            "gmres": 4,
+            "jvp": 5,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 1,
+            "residual": 6.374932784656451e-05,
+            "reduced_norm": 0.00016995094553649828,
+            "gmres": 6,
+            "jvp": 7,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 2,
+            "residual": 5.588537539779344e-10,
+            "reduced_norm": 8.155126541126268e-10,
+            "gmres": 9,
+            "jvp": 10,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 3,
+            "residual": 7.552094565737895e-16,
+            "reduced_norm": 6.87362150939642e-16
+          }
+        ],
+        "matvecs": 22,
+        "gmres_steps": 19,
+        "anchor_error": 2.2308032814369394e-16
+      },
+      "verification": {
+        "residual": 7.552094565737895e-16,
+        "independent_residual": null,
+        "weighted_constraint_error": 2.2308032814369394e-16,
+        "min_u": 0.15933280325491286,
+        "min_offdiag": 0.0,
+        "max_x_rowsum": -7.829847881168917e-12,
+        "max_u_rowsum": 0.9999999999855049,
+        "spectral_abscissa": -1.2499778989649712e-11
+      }
+    },
+    {
+      "seed": 2026120425,
+      "name": "random_25_critical",
+      "s": 6,
+      "q": 1e-12,
+      "kind": "point",
+      "regime": "critical",
+      "target_kappa": 0.0,
+      "computed_kappa": 3.2471098377576326e-17,
+      "info": {
+        "converged": true,
+        "newton_steps": 3,
+        "seconds": 0.02034821400002329,
+        "theta": 9.434359086988912e-07,
+        "h": [
+          1.0000001458820056,
+          1.0000001423944527,
+          1.0000000270254907,
+          1.0000010021646244,
+          0.9999988829550805,
+          0.9999993390326264
+        ],
+        "spectral": {
+          "method": "stable_schur_scalar",
+          "root_strategy": "positive_vector_guard",
+          "bisections": 0,
+          "kappa": 0.0,
+          "kappa_computed": -1.7631837830045516e-17,
+          "known_kappa": 0.0,
+          "b": 1.1235054814938337,
+          "calls": 13,
+          "stable_scalar_residual": 0.0,
+          "eigen_residual": 4.440892098500626e-16,
+          "seconds": 0.0011712609998539847,
+          "h_dynamic_range": 1.000002119211911
+        },
+        "history": [
+          {
+            "iteration": 0,
+            "residual": 0.12134465085082088,
+            "reduced_norm": 0.1906463303882793,
+            "gmres": 4,
+            "jvp": 5,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 1,
+            "residual": 0.0012132109343234428,
+            "reduced_norm": 0.0018008060270994445,
+            "gmres": 5,
+            "jvp": 6,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 2,
+            "residual": 1.1429481724286294e-07,
+            "reduced_norm": 1.9439391930304026e-07,
+            "gmres": 7,
+            "jvp": 8,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 3,
+            "residual": 3.4355518098743317e-15,
+            "reduced_norm": 3.5017457648823928e-15
+          }
+        ],
+        "matvecs": 19,
+        "gmres_steps": 16,
+        "anchor_error": 2.895149084594542e-16
+      },
+      "verification": {
+        "residual": 3.4355518098743317e-15,
+        "independent_residual": null,
+        "weighted_constraint_error": 2.895149084594542e-16,
+        "min_u": 0.06421232342858302,
+        "min_offdiag": 0.0,
+        "max_x_rowsum": -4.1176712617385647e-07,
+        "max_u_rowsum": 0.9999989045030949,
+        "spectral_abscissa": -9.434359085069843e-07
+      }
+    },
+    {
+      "seed": 2026120426,
+      "name": "random_26_negative",
+      "s": 6,
+      "q": 1e-12,
+      "kind": "point",
+      "regime": "negative",
+      "target_kappa": -0.08,
+      "computed_kappa": -0.07999999999999996,
+      "info": {
+        "converged": true,
+        "newton_steps": 3,
+        "seconds": 0.023737009999877046,
+        "theta": 0.0898435966208091,
+        "h": [
+          0.981897925509144,
+          1.0661681089322195,
+          1.0403523276625888,
+          0.9926329291582374,
+          0.9284186161144942,
+          0.951046954905577
+        ],
+        "spectral": {
+          "method": "stable_schur_scalar",
+          "root_strategy": "positive_vector_guard",
+          "bisections": 0,
+          "kappa": -0.07999999999999997,
+          "kappa_computed": -0.07999999999999997,
+          "known_kappa": null,
+          "b": 0.8904363028650301,
+          "calls": 16,
+          "stable_scalar_residual": -5.88534411525762e-18,
+          "eigen_residual": 4.440892098500626e-16,
+          "seconds": 0.001084840999737935,
+          "h_dynamic_range": 1.1483700244984507
+        },
+        "history": [
+          {
+            "iteration": 0,
+            "residual": 0.060608852029412144,
+            "reduced_norm": 0.1852144997098581,
+            "gmres": 4,
+            "jvp": 5,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 1,
+            "residual": 0.0003056939170173342,
+            "reduced_norm": 0.0009630340002109928,
+            "gmres": 5,
+            "jvp": 6,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 2,
+            "residual": 9.356901193713064e-09,
+            "reduced_norm": 3.2361350161867844e-08,
+            "gmres": 7,
+            "jvp": 8,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 3,
+            "residual": 1.4289472165756167e-15,
+            "reduced_norm": 3.737603360320072e-15
+          }
+        ],
+        "matvecs": 19,
+        "gmres_steps": 16,
+        "anchor_error": 8.743006318923108e-16
+      },
+      "verification": {
+        "residual": 1.4289472165756167e-15,
+        "independent_residual": null,
+        "weighted_constraint_error": 8.743006318923108e-16,
+        "min_u": 0.059684209260851856,
+        "min_offdiag": 0.0,
+        "max_x_rowsum": -0.07658963687373455,
+        "max_u_rowsum": 0.9104763201456927,
+        "spectral_abscissa": -0.08984359662080957
+      }
+    },
+    {
+      "seed": 2026120427,
+      "name": "random_27_positive",
+      "s": 6,
+      "q": 0.0,
+      "kind": "star",
+      "regime": "positive",
+      "target_kappa": 0.08,
+      "computed_kappa": 0.08,
+      "info": {
+        "converged": true,
+        "newton_steps": 3,
+        "seconds": 0.018336972999804857,
+        "theta": 0.0,
+        "h": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "spectral": {
+          "method": "stable_schur_scalar",
+          "root_strategy": "positive_vector_guard",
+          "bisections": 0,
+          "kappa": 0.08000000000000015,
+          "kappa_computed": 0.08000000000000015,
+          "known_kappa": null,
+          "b": 4.293503390015989,
+          "calls": 1,
+          "stable_scalar_residual": 0.0,
+          "eigen_residual": 2.220446049250313e-16,
+          "seconds": 0.0007031039999674249,
+          "h_dynamic_range": 1.0
+        },
+        "history": [
+          {
+            "iteration": 0,
+            "residual": 0.03150419288807389,
+            "reduced_norm": 0.03630258877246605,
+            "gmres": 3,
+            "jvp": 4,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 1,
+            "residual": 9.629793736338878e-05,
+            "reduced_norm": 8.497488210495129e-05,
+            "gmres": 5,
+            "jvp": 6,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 2,
+            "residual": 8.84367611846683e-10,
+            "reduced_norm": 7.384793920339177e-10,
+            "gmres": 7,
+            "jvp": 8,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 3,
+            "residual": 6.6778323516536e-16,
+            "reduced_norm": 7.443116061395689e-16
+          }
+        ],
+        "matvecs": 18,
+        "gmres_steps": 15,
+        "anchor_error": 2.220446049250313e-16
+      },
+      "verification": {
+        "residual": 6.6778323516536e-16,
+        "independent_residual": 5.251910762246974e-16,
+        "weighted_constraint_error": 2.220446049250313e-16,
+        "min_u": 0.08527351003115255,
+        "min_offdiag": 0.0,
+        "max_x_rowsum": 1.1102230246251565e-16,
+        "max_u_rowsum": 1.0,
+        "spectral_abscissa": -2.636779683484747e-16
+      },
+      "fluid_agreement": 1.6653345369377348e-14,
+      "fluid_residual": 2.6322814933713884e-15
+    },
+    {
+      "seed": 2026120428,
+      "name": "random_28_critical",
+      "s": 6,
+      "q": 0.0,
+      "kind": "star",
+      "regime": "critical",
+      "target_kappa": 0.0,
+      "computed_kappa": 4.370409973812268e-17,
+      "info": {
+        "converged": true,
+        "newton_steps": 3,
+        "seconds": 0.027971793999768124,
+        "theta": 0.0,
+        "h": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "spectral": {
+          "method": "stable_schur_scalar",
+          "root_strategy": "positive_vector_guard",
+          "bisections": 0,
+          "kappa": 0.0,
+          "kappa_computed": 5.095750210681871e-16,
+          "known_kappa": 0.0,
+          "b": 13.273578844444593,
+          "calls": 1,
+          "stable_scalar_residual": 0.0,
+          "eigen_residual": 2.7755575615628914e-16,
+          "seconds": 0.00079157700020005,
+          "h_dynamic_range": 1.0
+        },
+        "history": [
+          {
+            "iteration": 0,
+            "residual": 0.030890022743104813,
+            "reduced_norm": 0.05349395217236319,
+            "gmres": 5,
+            "jvp": 7,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 1,
+            "residual": 9.283507118537034e-05,
+            "reduced_norm": 0.00011283482333438973,
+            "gmres": 6,
+            "jvp": 7,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 2,
+            "residual": 7.466736847602285e-10,
+            "reduced_norm": 7.418010580643188e-10,
+            "gmres": 10,
+            "jvp": 12,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 3,
+            "residual": 3.7189386827984325e-16,
+            "reduced_norm": 7.6817504378761e-16
+          }
+        ],
+        "matvecs": 26,
+        "gmres_steps": 21,
+        "anchor_error": 1.1102230246251565e-16
+      },
+      "verification": {
+        "residual": 3.7189386827984325e-16,
+        "independent_residual": 1.0946922761668168e-15,
+        "weighted_constraint_error": 1.1102230246251565e-16,
+        "min_u": 0.08002854730177572,
+        "min_offdiag": 0.0,
+        "max_x_rowsum": 1.3877787807814457e-17,
+        "max_u_rowsum": 1.0,
+        "spectral_abscissa": -3.3306690738754696e-16
+      },
+      "fluid_agreement": 1.410480177099771e-08,
+      "fluid_residual": 3.4837456816416265e-15
+    },
+    {
+      "seed": 2026120429,
+      "name": "random_29_negative",
+      "s": 6,
+      "q": 0.0,
+      "kind": "star",
+      "regime": "negative",
+      "target_kappa": -0.08,
+      "computed_kappa": -0.08000000000000006,
+      "info": {
+        "converged": true,
+        "newton_steps": 3,
+        "seconds": 0.05247298599988426,
+        "theta": 0.01146060797411861,
+        "h": [
+          1.003927563143068,
+          1.0084539095739027,
+          1.0010958338760414,
+          1.0007638562197283,
+          0.986489224067245,
+          0.9912875202008632
+        ],
+        "spectral": {
+          "method": "stable_schur_scalar",
+          "root_strategy": "positive_vector_guard",
+          "bisections": 0,
+          "kappa": -0.07999999999999961,
+          "kappa_computed": -0.07999999999999961,
+          "known_kappa": null,
+          "b": 6.980432467515065,
+          "calls": 14,
+          "stable_scalar_residual": -1.5904788561336438e-19,
+          "eigen_residual": 3.3306690738754696e-16,
+          "seconds": 0.0230503369998587,
+          "h_dynamic_range": 1.0222655098208762
+        },
+        "history": [
+          {
+            "iteration": 0,
+            "residual": 0.04297400075944814,
+            "reduced_norm": 0.05418802310123447,
+            "gmres": 4,
+            "jvp": 5,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 1,
+            "residual": 0.00010237871059672145,
+            "reduced_norm": 0.0001217431272236037,
+            "gmres": 5,
+            "jvp": 6,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 2,
+            "residual": 8.52856395805638e-10,
+            "reduced_norm": 9.357893358058397e-10,
+            "gmres": 8,
+            "jvp": 9,
+            "linear_status": 0,
+            "step": 1.0
+          },
+          {
+            "iteration": 3,
+            "residual": 7.930482778685001e-16,
+            "reduced_norm": 8.686672863746456e-16
+          }
+        ],
+        "matvecs": 20,
+        "gmres_steps": 17,
+        "anchor_error": 2.7582103268031233e-16
+      },
+      "verification": {
+        "residual": 7.930482778685001e-16,
+        "independent_residual": 8.950047334776636e-16,
+        "weighted_constraint_error": 2.7582103268031233e-16,
+        "min_u": 0.0951730899890656,
+        "min_offdiag": 0.0,
+        "max_x_rowsum": -0.009116679423844497,
+        "max_u_rowsum": 0.9858141187088009,
+        "spectral_abscissa": -0.01146060797411863
+      },
+      "fluid_agreement": 5.3179682879545e-14,
+      "fluid_residual": 7.957610695712785e-15
+    }
+  ]
+}

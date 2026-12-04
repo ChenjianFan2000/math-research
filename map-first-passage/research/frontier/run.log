@@ -1,0 +1,12 @@
+random cases 20 / 120
+random cases 40 / 120
+random cases 60 / 120
+random cases 80 / 120
+random cases 100 / 120
+random cases 120 / 120
+timing s 6 ('exponential',) {'reduced': 0.003726337000443891, 'gmres': 0.00523241600012625, 'dense': 0.005594342000222241}
+timing s 15 ('exponential',) {'reduced': 0.005734931000006327, 'gmres': 0.006928828000127396, 'dense': 0.027937992000261147}
+timing s 30 ('exponential',) {'reduced': 0.012746563999826321, 'gmres': 0.008539989999917452, 'dense': 0.17183903600016492}
+timing s 30 ('exponential', 'erlang') {'reduced': 0.023936376000165183, 'gmres': 0.012394201000006433, 'dense': 0.2619489590001649}
+timing s 60 ('exponential', 'erlang') {'reduced': 0.11719050400006381, 'gmres': 0.024648370999784674}
+Saved /workspace/scratch/51a5dd857ff3/research/frontier/frontier_results.json
